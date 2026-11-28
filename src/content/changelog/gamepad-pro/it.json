@@ -3,6 +3,17 @@
   "locale": "it",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Nuovo pannello di gioco: dal pulsante flottante cambi schema, modifichi i pulsanti, metti in pausa la mappatura, regoli il movimento camera o attivi la modalità streaming.",
+        "Non serve più la tastiera per configurare. Gioco in pausa durante la mappatura? Attivagli la modalità compatibilità dal pannello (Android 11–15).",
+        "Novità: Inverti asse Y in Impostazioni → Movimento camera.",
+        "Corretto: alcuni giochi passavano alla loro modalità controller con un pulsante non mappato."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

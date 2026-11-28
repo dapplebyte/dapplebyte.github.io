@@ -3,6 +3,17 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Novo Painel no jogo: toque no botão flutuante para trocar de esquema, editar botões, pausar o mapeamento, ajustar a sensação da câmera ou ativar o modo streaming.",
+        "A configuração não usa mais o teclado. Se um jogo pausar com o mapeamento ativo, ative para ele o Modo de compatibilidade no painel (Android 11–15).",
+        "Novo: Inverter eixo Y em Configurações → Sensação da câmera.",
+        "Corrigido: jogos mudavam para o próprio modo de controle ao apertar um botão não mapeado."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

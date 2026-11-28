@@ -3,6 +3,17 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Mới: Bảng trong game. Chạm nút nổi để chuyển Phase, sửa nút, tạm dừng ánh xạ, chỉnh cảm giác góc nhìn hoặc bật chế độ stream.",
+        "Không cần bàn phím khi thiết lập nữa. Nếu game tự tạm dừng khi bật ánh xạ, hãy bật Chế độ tương thích cho game đó trong bảng (Android 11–15).",
+        "Mới: Đảo trục Y trong Cài đặt → Cảm giác góc nhìn.",
+        "Sửa lỗi game tự chuyển sang chế độ tay cầm riêng khi bấm nút chưa ánh xạ."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

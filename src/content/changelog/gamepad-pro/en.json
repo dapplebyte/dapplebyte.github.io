@@ -3,6 +3,17 @@
   "locale": "en",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "New in-game panel: tap the floating button to switch phases, edit buttons, pause mapping, tune look feel or turn on stream mode.",
+        "The keyboard is no longer part of setup. If a game pauses while mapping is on, turn on Compatibility mode for it in the panel (Android 11–15).",
+        "New: Invert Y-axis in Settings → Look feel.",
+        "Fixed games switching to their own controller mode when you press an unmapped button."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

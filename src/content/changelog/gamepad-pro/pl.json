@@ -3,6 +3,17 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Nowy Panel w grze: stuknij pływający przycisk, aby przełączać układy, edytować przyciski, wstrzymać mapowanie, dostroić sterowanie kamerą lub włączyć tryb streamowania.",
+        "Konfiguracja nie wymaga już klawiatury. Jeśli gra pauzuje się przy włączonym mapowaniu, włącz dla niej w panelu Tryb zgodności (Android 11–15).",
+        "Nowość: Odwróć oś Y w Ustawienia → Sterowanie kamerą.",
+        "Naprawiono przełączanie gier na własny tryb kontrolera po naciśnięciu nieprzypisanego przycisku."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

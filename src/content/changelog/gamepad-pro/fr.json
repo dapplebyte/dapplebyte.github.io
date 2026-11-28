@@ -3,6 +3,17 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Nouveau panneau en jeu : touchez le bouton flottant pour changer de phase, éditer les boutons, suspendre le mappage, régler le ressenti caméra ou activer le mode streaming.",
+        "Plus besoin du clavier pour configurer. Si un jeu se met en pause pendant le mappage, activez son mode de compatibilité dans le panneau (Android 11 à 15).",
+        "Nouveau : Inverser l'axe Y dans Paramètres → Ressenti caméra.",
+        "Corrigé : des jeux passaient en mode manette natif avec un bouton non mappé."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -150,5 +161,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

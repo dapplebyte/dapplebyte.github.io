@@ -3,6 +3,17 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Nieuw gamepaneel: met de zwevende knop wissel je van indeling, bewerk je knoppen, pauzeer je de toewijzing, stel je de camerabesturing af of zet je de streammodus aan.",
+        "Instellen kan nu zonder toetsenbord. Pauzeert een game als de toewijzing aan staat? Zet in het paneel de compatibiliteitsmodus voor die game aan (Android 11–15).",
+        "Nieuw: Y-as omkeren in Instellingen → Camerabesturing.",
+        "Opgelost: games gingen naar hun eigen controllermodus bij een niet-toegewezen knop."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

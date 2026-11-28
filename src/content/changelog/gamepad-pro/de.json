@@ -3,6 +3,17 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Neues In-Game-Panel über die schwebende Schaltfläche: Layouts wechseln, Tasten bearbeiten, Zuordnung pausieren, Kamerasteuerung anpassen oder Streaming-Modus starten.",
+        "Die Einrichtung geht jetzt ohne Tastatur. Pausiert ein Spiel bei aktiver Zuordnung, schalte im Panel den Kompatibilitätsmodus dafür ein (Android 11–15).",
+        "Neu: Y-Achse invertieren unter Einstellungen → Kamerasteuerung.",
+        "Behoben: Nicht zugeordnete Tasten schalteten Spiele in ihren eigenen Controller-Modus."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }

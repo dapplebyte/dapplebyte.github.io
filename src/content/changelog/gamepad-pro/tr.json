@@ -3,6 +3,17 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 2010,
+      "name": "2.0.1",
+      "date": "2026-11-28",
+      "items": [
+        "Yeni oyun içi panel: yüzen düğmeye dokunarak düzen değiştirin, düğmeleri düzenleyin, eşlemeyi duraklatın, kamera hissini ayarlayın veya yayın modunu açın.",
+        "Kurulumda artık klavye gerekmiyor. Eşleme açıkken bir oyun duraklıyorsa paneldeki Uyumluluk modunu o oyun için açın (Android 11–15).",
+        "Yeni: Ayarlar → Kamera hissi altında Y eksenini ters çevir.",
+        "Eşlenmemiş bir düğmeye basınca oyunların kendi kumanda moduna geçmesi düzeltildi."
+      ]
+    },
+    {
       "code": 2000,
       "name": "2.0.0",
       "date": "2026-11-19",
@@ -151,5 +162,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-20"
+  "extractedAt": "2026-11-28"
 }
