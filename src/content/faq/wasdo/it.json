@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Dopo un po' in background smette di funzionare. Come risolvo?",
           "a": [
-            "Android può chiudere le app in background per risparmiare energia. Consenti a Wasdo di funzionare in background disattivando l'ottimizzazione della batteria. Alcune marche (come MIUI o Samsung) aggiungono regole extra di risparmio energetico — la guida su dontkillmyapp.com spiega come disattivarle sul tuo dispositivo."
+            "Android può chiudere le app in background per risparmiare energia. Tocca il pulsante qui sotto e segui i passaggi per far funzionare Wasdo senza limiti di batteria. Alcune marche aggiungono limiti propri:",
+            "• Xiaomi, Redmi, POCO: consenti l'avvio automatico per Wasdo e imposta il risparmio batteria su «Nessuna restrizione».",
+            "• vivo, iQOO, OPPO, realme, OnePlus: nelle impostazioni della batteria, consenti a Wasdo di avviarsi automaticamente e di funzionare in background.",
+            "• Samsung: in Impostazioni → Batteria, apri i limiti di utilizzo in background e aggiungi Wasdo alle app che non vanno mai in sospensione.",
+            "I nomi dei menu cambiano tra le versioni di Android; su dontkillmyapp.com trovi i passaggi per ogni marca. Aiuta anche bloccare Wasdo nella schermata delle app recenti."
           ]
         },
         {
           "id": "q06",
-          "q": "Wasdo richiede l'accesso root?",
+          "q": "Wasdo richiede il root, un PC o un'attivazione?",
           "a": [
-            "No. Wasdo funziona tramite il servizio di accessibilità e non richiede il root né altre app di supporto."
+            "No. Wasdo funziona tramite il servizio di accessibilità di Android. Niente root, niente computer, niente ADB o debug wireless e nessuna app di supporto. Attivi il servizio una volta sola; dopo un riavvio non c'è nessuna attivazione da ripetere."
           ]
         },
         {
           "id": "q18",
           "q": "Wasdo supporta i controller?",
           "a": [
-            "No. Wasdo è pensato solo per tastiera e mouse. Per i controller usa la nostra app gemella Gamepad Pro, creata apposta e compatibile con Wasdo: quando sono installate entrambe e Gamepad Pro è in esecuzione, l'input del controller passa automaticamente a Gamepad Pro."
+            "No. Wasdo è pensato solo per tastiera e mouse. Per i controller usa la nostra app gemella JoyMapper, compatibile con Wasdo: se ne occupa l'app che apre il gioco per prima, e se avvii un gioco dall'interno di un'app, il controllo passa a quell'app."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Cosa mi serve per giocare con Wasdo?",
+          "a": [
+            "Una tastiera e un mouse fisici. Collegali con un adattatore o un hub USB-C, un ricevitore a 2,4 GHz o via Bluetooth. La tastiera sullo schermo non conta e il touchpad non può ruotare la camera. Collegali prima di aprire il gioco, perché alcuni giochi si ricaricano quando colleghi una tastiera. Per verificare che Wasdo li rilevi entrambi, tocca «Test dei dispositivi» qui sotto. I Chromebook non sono supportati."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "La mia mappatura non funziona. Cosa devo controllare?",
           "a": [
-            "1. Assicurati che il servizio di accessibilità sia attivo (Impostazioni → Accessibilità → Wasdo).",
-            "2. Assicurati che la mappatura sia attiva (non in pausa).",
+            "1. Assicurati che il servizio di accessibilità sia attivo (Impostazioni → Accessibilità → Wasdo). Senza di esso, i tuoi tasti non fanno nulla nel gioco.",
+            "2. Assicurati che la mappatura non sia in pausa. Tocca il pulsante mobile e scegli «Riprendi la mappatura», oppure riattivala dalla schermata Home di Wasdo o dal riquadro Impostazioni rapide.",
             "3. Verifica che la tastiera risulti connessa nella schermata Home.",
-            "4. Se prima funzionava e poi ha smesso, controlla le impostazioni di batteria / background (vedi la domanda successiva)."
+            "4. Se i tasti si rilasciano da soli, tieni le dita lontane dallo schermo: un tocco reale annulla i tocchi che Wasdo sta tenendo premuti.",
+            "5. Se prima funzionava e poi ha smesso, controlla le impostazioni di batteria e background (vedi «Dopo un po' in background smette di funzionare. Come risolvo?»)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "No, e non lo farà mai. Il controllo del rinculo, la mira assistita e qualsiasi cosa agisca nel gioco al posto tuo sono considerati cheat dalla maggior parte dei giochi e possono far bannare l'account. Wasdo si limita a trasformare i tasti che premi e i movimenti del tuo mouse in tocchi e scorrimenti."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Esiste uno schema già pronto per il mio gioco?",
+          "a": [
+            "Apri la pagina del tuo gioco e tocca «Nuovo schema». Se Wasdo ha uno schema predefinito per quel gioco, lo trovi in «Per questo gioco»: sceglilo e viene aggiunto l'intero set. Ci sono schemi predefiniti per giochi come Free Fire, PUBG MOBILE e Call of Duty: Mobile, validi anche per versioni regionali come Free Fire MAX, Free Fire India e BGMI. Col tempo si aggiungono altri giochi.",
+            "Gli schemi predefiniti seguono la disposizione standard dei pulsanti del gioco. Se un tasto non è allineato al suo pulsante, tocca il pulsante mobile nel gioco, scegli «Modifica tasti» e trascinalo al suo posto. Se hai spostato i pulsanti dentro il gioco, la soluzione più rapida è riportare il gioco alla disposizione standard.",
+            "Nessuno schema predefinito per il tuo gioco? Parti da un modello per genere e dicci quale gioco vorresti."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Un gioco smette di rispondere a mouse e tasti con la mappatura attiva. Cosa posso fare?",
+          "a": [
+            "Alcuni giochi ignorano qualsiasi tocco mentre un'altra finestra ha il focus di input dello schermo, ed è proprio così che Wasdo blocca normalmente il mouse. Standoff 2 è uno di questi. In questi casi Wasdo usa la modalità compatibilità: legge il mouse tramite il proprio servizio di tastiera, così il gioco mantiene il focus e torna a rispondere.",
+            "• Per i giochi che sappiamo averne bisogno, la modalità compatibilità si attiva da sola e te lo segnala una volta.",
+            "• Per qualsiasi altro gioco che smetta di rispondere con la mappatura attiva, apri il gioco, tocca il pulsante mobile e attiva «Modalità compatibilità». Per disattivarla, segui gli stessi passaggi.",
+            "Mentre giochi, la tastiera passa a Wasdo e torna quella di prima quando scrivi, metti in pausa la mappatura o esci dal gioco. La tastiera Wasdo non ha una schermata di digitazione e non legge ciò che scrivi. Tutto il resto funziona come al solito: con Esc passi ancora dalla modalità camera alla modalità cursore e viceversa. Il mouse arriva a Wasdo quando è il gioco stesso a bloccarlo, di solito all'inizio di una partita; nei menu del gioco fai clic con il normale puntatore di sistema.",
+            "Su Android 13 e versioni successive non serve configurare nulla. Su Android 11 e 12 ti verrà chiesto di attivare una volta la tastiera Wasdo nelle impostazioni di sistema. La modalità compatibilità non è disponibile su Android 10 e versioni precedenti."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Come collego tastiera e mouse?",
           "a": [
-            "Collegali via USB (va bene un adattatore o un hub USB-C) oppure associali via Bluetooth nelle impostazioni del telefono. Una volta connessi, compaiono nella schermata Home. Il touchpad non può essere usato per guardarsi intorno (vedi sotto), quindi per la camera usa un mouse normale."
+            "Collegali via USB (va bene un adattatore o un hub USB-C) oppure associali via Bluetooth nelle impostazioni del telefono. Una volta connessi, compaiono nella schermata Home. Il touchpad non può essere usato per guardarsi intorno, quindi per la camera usa un mouse normale (vedi «Perché non posso usare il touchpad per guardarmi intorno?»). Collegali prima di aprire il gioco: alcuni giochi si ricaricano quando colleghi una tastiera."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Come scrivo in un gioco?",
           "a": [
-            "Premi Enter per entrare in modalità digitazione: la tastiera passa direttamente al gioco così puoi scrivere in chat, e il mouse passa alla modalità cursore. Premi di nuovo Enter per inviare e tornare alle tue mappature, oppure Esc per tornare senza inviare. Puoi anche premere il tasto modalità digitazione (Ctrl destro per impostazione predefinita) o toccare il pulsante mobile e scegliere Modalità digitazione. Se una delle tue mappature usa già Enter, Enter continua a fare ciò che gli hai assegnato: in quel caso usa il tasto modalità digitazione. Per disattivare Enter o cambiare tasto, vai su Impostazioni → Tastiera e mouse."
+            "Premi Enter per entrare in modalità digitazione: la tastiera passa direttamente al gioco così puoi scrivere in chat, e il mouse passa alla modalità cursore. In modalità cursore puoi anche cliccare sul campo della chat del gioco e Wasdo passa da solo alla modalità digitazione. Premi di nuovo Enter per inviare e tornare alle tue mappature, oppure Esc per tornare senza inviare. Puoi anche premere il tasto modalità digitazione (Ctrl destro per impostazione predefinita) o toccare il pulsante mobile e scegliere Modalità digitazione. Se una delle tue mappature usa già Enter, Enter continua a fare ciò che gli hai assegnato: in quel caso usa il tasto modalità digitazione. Per disattivare Enter o cambiare tasto, vai su Impostazioni → Tastiera e mouse."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Sì. La tastiera e il mouse del computer non compaiono tra i dispositivi connessi del telefono, quindi la schermata Home potrebbe mostrare «Nessuna tastiera». Premi un tasto lettera qualsiasi dentro Wasdo e riconoscerà la tua tastiera, poi aggiungi il tuo gioco e crea la mappatura come al solito. La modalità camera richiede un mouse che invii movimenti relativi. Nella modalità predefinita di scrcpy il mouse usa coordinate assolute, quindi la modalità camera potrebbe non riuscire a bloccarlo. Avvia scrcpy con --mouse=uhid (o -M) per simulare un mouse fisico. Altri strumenti di mirroring potrebbero funzionare in modo diverso."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Come imposto il fuoco rapido, il cambio rapido o una macro?",
+          "a": [
+            "Si imposta tutto nell'editor dello schema:",
+            "• Fuoco rapido (tocchi a raffica): tocca un tasto e scegli «Usa raffica». Finché tieni premuto il tasto, il tocco si ripete di continuo.",
+            "• Premi una volta per attivare, di nuovo per fermare (accovacciarsi, correre): tocca un tasto, apri le sue impostazioni e attiva «Toggle».",
+            "• Cambio rapido o combo: tocca un tasto e scegli «Converti in macro», così una sola pressione riproduce l'intera serie di tocchi e scorrimenti. Se invece vuoi che ogni pressione tocchi solo il punto successivo, tocca + e aggiungi un tasto «Sequenza».",
+            "• Un tasto che passa a un altro schema dello stesso gioco, ad esempio per guidare: tocca + e aggiungi un tasto «Scena».",
+            "Wasdo ripete solo ciò che hai impostato tu. Non controlla il rinculo e non mira al posto tuo."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Assicurati di aver effettuato l'accesso al Play Store del nuovo telefono con lo stesso account Google usato per acquistare Pro, poi apri Wasdo e vai su Impostazioni → Ripristina acquisto. Se l'hai acquistato con un altro account, passa prima a quell'account nel Play Store. Nelle regioni in cui Google Play non vende Pro, le funzioni Pro sono a tua disposizione, e tutto quello che hai già salvato continua a funzionare anche se in seguito Pro viene messo in vendita lì."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Pro è un acquisto una tantum? Resta dopo gli aggiornamenti?",
+          "a": [
+            "Sì. Pro è un acquisto una tantum, non un abbonamento. È legato all'account Google con cui l'hai acquistato, resta a ogni aggiornamento, anche quando Wasdo uscirà dall'accesso anticipato, e include tutte le funzioni Pro, comprese quelle aggiunte in futuro. Su un nuovo telefono, accedi al Play Store con lo stesso account e Pro torna da solo; se non succede, tocca «Ripristina acquisto» qui sotto.",
+            "Il pagamento passa da Google Play, quindi i metodi che puoi usare (carte, carte regalo, addebito sul credito telefonico e così via) dipendono dal tuo paese e dal tuo account Google. Non possiamo accettare pagamenti in altri modi.",
+            "Hai un codice promozionale? Riscattalo nel Play Store (icona del profilo → Pagamenti e abbonamenti → Utilizza codice), poi apri Wasdo e Pro si attiva."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

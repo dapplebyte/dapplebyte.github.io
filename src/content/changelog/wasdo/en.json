@@ -3,6 +3,18 @@
   "locale": "en",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "New compatibility mode for games that ignore touch while Wasdo locks the mouse. Turn it on from the floating pill",
+        "Four more popular games in the preset library (Pro)",
+        "The launch check makes sure accessibility is on, then starts your game",
+        "Reorganized FAQ & Help; setup screens link straight to the answer",
+        "Fixed crashes with duplicate layout names or an external display"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

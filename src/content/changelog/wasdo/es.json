@@ -3,6 +3,18 @@
   "locale": "es",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Nuevo modo de compatibilidad para juegos que ignoran el toque mientras Wasdo bloquea el mouse. Actívalo desde el botón flotante",
+        "Cuatro juegos populares más en la biblioteca de esquemas predefinidos (Pro)",
+        "La revisión previa confirma que la accesibilidad esté activada y luego abre tu juego",
+        "Preguntas frecuentes reorganizadas, con enlaces directos desde la configuración",
+        "Se corrigieron cierres con nombres repetidos o con pantalla externa"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

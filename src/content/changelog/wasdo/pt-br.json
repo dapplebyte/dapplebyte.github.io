@@ -3,6 +3,18 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Novo modo de compatibilidade para jogos que ignoram o toque enquanto o Wasdo trava o mouse. Ative no botão flutuante",
+        "Mais quatro jogos populares na biblioteca de esquemas predefinidos (Pro)",
+        "A verificação inicial confere se a acessibilidade está ativa e depois abre seu jogo",
+        "Perguntas frequentes reorganizadas, com links diretos a partir da configuração",
+        "Corrigido o app fechando com nomes repetidos ou com tela externa"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

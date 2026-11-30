@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Nach einer Weile im Hintergrund hört es auf zu funktionieren. Wie behebe ich das?",
           "a": [
-            "Android schließt Apps im Hintergrund möglicherweise, um Energie zu sparen. Erlaube Wasdo die Ausführung im Hintergrund, indem du die Akkuoptimierung deaktivierst. Manche Marken (wie MIUI oder Samsung) haben zusätzliche Energiesparregeln – die Anleitung auf dontkillmyapp.com zeigt, wie du diese für dein Gerät ausschaltest."
+            "Android schließt Apps im Hintergrund möglicherweise, um Energie zu sparen. Tippe auf die Schaltfläche unten und folge den Schritten, damit Wasdo ohne Akku-Einschränkungen laufen kann. Manche Marken haben zusätzlich eigene Einschränkungen:",
+            "• Xiaomi, Redmi, POCO: Erlaube Autostart für Wasdo und stelle den Akku-Sparmodus auf „Keine Einschränkungen“.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: Erlaube Wasdo in den Akku-Einstellungen, automatisch zu starten und im Hintergrund zu laufen.",
+            "• Samsung: Füge Wasdo unter Einstellungen → Akku bei den Limits für die Hintergrundnutzung zu den Apps hinzu, die nie in den Standby-Modus wechseln.",
+            "Die Menünamen unterscheiden sich je nach Android-Version; auf dontkillmyapp.com findest du die Schritte für jede Marke. Es hilft auch, Wasdo in der Übersicht der zuletzt verwendeten Apps zu sperren."
           ]
         },
         {
           "id": "q06",
-          "q": "Benötigt Wasdo Root-Zugriff?",
+          "q": "Braucht Wasdo Root, einen PC oder eine Aktivierung?",
           "a": [
-            "Nein. Wasdo arbeitet über die Bedienungshilfe und benötigt weder Root noch eine andere Hilfs-App."
+            "Nein. Wasdo arbeitet über die Bedienungshilfe von Android. Kein Root, kein Computer, kein ADB oder kabelloses Debugging und keine Hilfs-App. Du schaltest die Bedienungshilfe einmal ein; nach einem Neustart musst du nichts erneut aktivieren."
           ]
         },
         {
           "id": "q18",
           "q": "Unterstützt Wasdo Controller?",
           "a": [
-            "Nein. Wasdo ist nur für Tastatur und Maus gemacht. Für Controller gibt es unsere Schwester-App Gamepad Pro, die genau dafür entwickelt wurde und sich mit Wasdo verträgt: Sind beide installiert und läuft Gamepad Pro, gehen Controller-Eingaben automatisch an Gamepad Pro."
+            "Nein. Wasdo ist nur für Tastatur und Maus gemacht. Für Controller gibt es unsere Schwester-App JoyMapper, die sich mit Wasdo verträgt: Die App, die ein Spiel zuerst öffnet, übernimmt es, und wenn du ein Spiel aus einer der Apps heraus startest, übernimmt diese App."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Was brauche ich, um mit Wasdo zu spielen?",
+          "a": [
+            "Eine echte Tastatur und eine echte Maus. Verbinde sie über einen USB-C-Adapter oder Hub, einen 2,4-GHz-Empfänger oder per Bluetooth. Die Bildschirmtastatur zählt nicht, und mit einem Touchpad lässt sich die Kamera nicht drehen. Verbinde sie, bevor du das Spiel öffnest, denn manche Spiele laden neu, wenn eine Tastatur angeschlossen wird. Um zu prüfen, ob Wasdo beide erkennt, tippe unten auf „Gerätetest“. Chromebooks werden nicht unterstützt."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Meine Tastenzuordnung funktioniert nicht. Was soll ich prüfen?",
           "a": [
-            "1. Stelle sicher, dass die Bedienungshilfe aktiviert ist (Einstellungen → Bedienungshilfen → Wasdo).",
-            "2. Stelle sicher, dass die Zuordnung eingeschaltet (nicht pausiert) ist.",
+            "1. Stelle sicher, dass die Bedienungshilfe aktiviert ist (Einstellungen → Bedienungshilfen → Wasdo). Ohne sie bewirken deine Tasten im Spiel nichts.",
+            "2. Stelle sicher, dass die Zuordnung nicht pausiert ist. Tippe auf den schwebenden Umschalter und wähle „Zuordnung fortsetzen“, oder schalte sie auf dem Startbildschirm von Wasdo oder über die Schnelleinstellungen-Kachel wieder ein.",
             "3. Prüfe, ob die Tastatur auf dem Startbildschirm als verbunden angezeigt wird.",
-            "4. Wenn es früher ging und nun stoppt, prüfe die Akku-/Hintergrundeinstellungen (siehe nächste Frage)."
+            "4. Werden Tasten von selbst losgelassen, nimm die Finger vom Bildschirm: Eine echte Berührung bricht die Berührungen ab, die Wasdo gerade hält.",
+            "5. Wenn es früher ging und nun stoppt, prüfe die Akku- und Hintergrundeinstellungen (siehe „Nach einer Weile im Hintergrund hört es auf zu funktionieren. Wie behebe ich das?“)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Nein, und das wird es auch nie. Rückstoßkontrolle, Zielhilfe und alles, was im Spiel für dich handelt, gilt in den meisten Spielen als Cheating und kann zur Sperrung deines Kontos führen. Wasdo setzt nur deine eigenen Tastendrücke und Mausbewegungen in Tipp- und Wischgesten um."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Gibt es ein fertiges Layout für mein Spiel?",
+          "a": [
+            "Öffne die Seite deines Spiels und tippe auf „Neues Layout“. Hat Wasdo ein Preset für dieses Spiel, steht es unter „Für dieses Spiel“. Wähle es aus, und das komplette Set wird hinzugefügt. Presets gibt es unter anderem für Free Fire, PUBG MOBILE und Call of Duty: Mobile, und sie gelten auch für regionale Versionen wie Free Fire MAX, Free Fire India und BGMI. Nach und nach kommen weitere Spiele dazu.",
+            "Presets passen zur Standardanordnung der Schaltflächen im Spiel. Sitzt eine Taste neben ihrer Schaltfläche, tippe im Spiel auf den schwebenden Umschalter, wähle „Tasten bearbeiten“ und zieh sie an die richtige Stelle. Hast du die Schaltflächen im Spiel selbst umgestellt, setzt du das Spiel am schnellsten wieder auf seine Standardanordnung zurück.",
+            "Kein Preset für dein Spiel? Starte mit einer Genre-Vorlage und sag uns, welches Spiel du dir wünschst."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Ein Spiel reagiert nicht mehr auf Maus und Tasten, sobald die Zuordnung an ist. Was kann ich tun?",
+          "a": [
+            "Manche Spiele ignorieren jede Berührung, solange ein anderes Fenster den Eingabefokus des Bildschirms hält – und genau so fixiert Wasdo normalerweise die Maus. Standoff 2 ist eines davon. Für diese Spiele nutzt Wasdo den Kompatibilitätsmodus: Die Maus wird dann über einen eigenen Tastaturdienst gelesen, sodass das Spiel den Fokus behält und wieder reagiert.",
+            "• Bei Spielen, von denen wir wissen, dass sie ihn brauchen, schaltet sich der Kompatibilitätsmodus von selbst ein und sagt dir einmal Bescheid.",
+            "• Reagiert ein anderes Spiel nicht mehr, sobald die Zuordnung an ist, öffne das Spiel, tippe auf den schwebenden Umschalter und schalte Kompatibilitätsmodus ein. Ausschalten geht genauso.",
+            "Während du spielst, wechselt deine Tastatur zu Wasdo und wieder zurück, wenn du schreibst, die Zuordnung pausierst oder das Spiel verlässt. Die Wasdo-Tastatur blendet keine Tasten zum Tippen ein und liest nicht mit, was du eingibst. Alles andere funktioniert wie gewohnt: Mit Esc wechselst du weiterhin zwischen Kameramodus und Cursormodus. Die Maus kommt erst bei Wasdo an, wenn das Spiel sie selbst fixiert, meist zu Beginn einer Runde; in den Menüs des Spiels klickst du mit dem normalen Systemzeiger.",
+            "Unter Android 13 und neuer musst du nichts einrichten. Unter Android 11 und 12 schaltest du die Wasdo-Tastatur einmalig in den Systemeinstellungen ein, wenn du dazu aufgefordert wirst. Unter Android 10 und älter ist der Kompatibilitätsmodus nicht verfügbar."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Wie verbinde ich Tastatur und Maus?",
           "a": [
-            "Schließe sie per USB an (ein USB-C-Adapter oder Hub funktioniert auch) oder kopple sie in den Bluetooth-Einstellungen deines Handys. Sobald sie verbunden sind, zeigt die Startseite sie an. Mit einem Touchpad kannst du dich nicht umsehen (siehe unten), nutze für die Kamera also eine normale Maus."
+            "Schließe sie per USB an (ein USB-C-Adapter oder Hub funktioniert auch) oder kopple sie in den Bluetooth-Einstellungen deines Handys. Sobald sie verbunden sind, zeigt die Startseite sie an. Mit einem Touchpad kannst du dich nicht umsehen, nutze für die Kamera also eine normale Maus (siehe „Warum kann ich mich nicht mit dem Touchpad umsehen?“). Verbinde sie, bevor du das Spiel öffnest: Manche Spiele laden neu, wenn eine Tastatur angeschlossen wird."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Wie schreibe ich in einem Spiel?",
           "a": [
-            "Drücke Enter, um in den Schreibmodus zu wechseln: Deine Tastatur geht direkt an das Spiel, damit du chatten kannst, und die Maus wechselt in den Cursormodus. Drückst du Enter erneut, wird gesendet und deine Zuordnungen gelten wieder; mit Esc kehrst du zurück, ohne zu senden. Du kannst auch die „Taste für Schreibmodus“ drücken (standardmäßig die rechte Ctrl-Taste) oder auf den schwebenden Umschalter tippen und „Schreibmodus“ wählen. Wenn eine deiner Zuordnungen Enter bereits verwendet, gilt für Enter weiter diese Zuordnung; nimm dann die Taste für Schreibmodus. Enter ausschalten oder die Taste ändern kannst du unter Einstellungen → Tastatur & Maus."
+            "Drücke Enter, um in den Schreibmodus zu wechseln: Deine Tastatur geht direkt an das Spiel, damit du chatten kannst, und die Maus wechselt in den Cursormodus. Im Cursormodus kannst du auch auf das Chatfeld des Spiels klicken, dann wechselt Wasdo von selbst in den Schreibmodus. Drückst du Enter erneut, wird gesendet und deine Zuordnungen gelten wieder; mit Esc kehrst du zurück, ohne zu senden. Du kannst auch die „Taste für Schreibmodus“ drücken (standardmäßig die rechte Ctrl-Taste) oder auf den schwebenden Umschalter tippen und „Schreibmodus“ wählen. Wenn eine deiner Zuordnungen Enter bereits verwendet, gilt für Enter weiter diese Zuordnung; nimm dann die Taste für Schreibmodus. Enter ausschalten oder die Taste ändern kannst du unter Einstellungen → Tastatur & Maus."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Ja. Tastatur und Maus deines Computers tauchen auf dem Handy nicht als verbundene Geräte auf, deshalb zeigt der Startbildschirm eventuell „Keine Tastatur“ an. Drücke in Wasdo eine beliebige Buchstabentaste, dann erkennt es deine Tastatur. Danach fügst du wie gewohnt dein Spiel hinzu und richtest die Zuordnung ein. Der Kameramodus braucht eine Maus, die relative Bewegungen sendet. Im Standardmodus von scrcpy arbeitet die Maus mit absoluten Koordinaten, daher kann der Kameramodus sie eventuell nicht fixieren. Starte scrcpy mit --mouse=uhid (oder -M), um eine physische Maus zu simulieren. Andere Tools zur Bildschirmspiegelung funktionieren unter Umständen anders."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Wie richte ich Dauerfeuer, Schnellwechsel oder ein Makro ein?",
+          "a": [
+            "All das stellst du im Layout-Editor ein:",
+            "• Dauerfeuer (schnelles Antippen): Tippe auf eine Taste und wähle „Turbo verwenden“. Solange du die Taste gedrückt hältst, tippt sie immer wieder.",
+            "• Einmal drücken zum Einschalten, noch einmal zum Ausschalten (Ducken, Sprinten): Tippe auf eine Taste, öffne ihre Einstellungen und schalte „Toggle“ ein.",
+            "• Schnellwechsel oder eine Kombo: Tippe auf eine Taste und wähle „In Makro umwandeln“, dann spielt ein einziger Druck die ganze Folge aus Tipp- und Wischgesten ab. Soll stattdessen jeder Druck nur den nächsten Punkt antippen, tippe auf + und füge eine „Sequenz“-Taste hinzu.",
+            "• Eine Taste, die zu einem anderen Layout desselben Spiels wechselt, etwa fürs Fahren: Tippe auf + und füge eine „Szene“-Taste hinzu.",
+            "Wasdo wiederholt nur, was du selbst eingerichtet hast. Es gleicht keinen Rückstoß aus und zielt nicht für dich."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Achte darauf, dass im Play Store auf dem neuen Handy dasselbe Google-Konto angemeldet ist, mit dem du Pro gekauft hast. Öffne dann Wasdo und gehe zu Einstellungen → Kauf wiederherstellen. Hast du mit einem anderen Konto gekauft, wechsle im Play Store zuerst zu diesem Konto. In Regionen, in denen Google Play Pro nicht verkauft, stehen dir die Pro-Funktionen offen, und alles, was du schon gespeichert hast, funktioniert weiter, auch wenn Pro dort später in den Verkauf geht."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Ist Pro ein einmaliger Kauf? Bleibt es nach Updates erhalten?",
+          "a": [
+            "Ja. Pro ist ein einmaliger Kauf, kein Abo. Es ist an das Google-Konto gebunden, mit dem du es gekauft hast, bleibt bei jedem Update erhalten, auch wenn Wasdo die Early-Access-Phase verlässt, und umfasst alle Pro-Funktionen, auch solche, die später dazukommen. Melde dich auf einem neuen Handy im Play Store mit demselben Konto an, dann ist Pro von selbst wieder da; falls nicht, tippe unten auf „Kauf wiederherstellen“.",
+            "Die Zahlung läuft über Google Play. Welche Zahlungsmethoden du nutzen kannst (Karten, Geschenkkarten, Abrechnung über den Mobilfunkanbieter und so weiter), hängt von deinem Land und deinem Google-Konto ab. Andere Zahlungswege können wir nicht anbieten.",
+            "Du hast einen Promo-Code? Löse ihn im Play Store ein (Profilbild → Zahlungen und Abos → Code einlösen), öffne dann Wasdo, und Pro wird freigeschaltet."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

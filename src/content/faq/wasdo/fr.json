@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Ça s'arrête après un moment en arrière-plan. Comment corriger ?",
           "a": [
-            "Android peut fermer les apps en arrière-plan pour économiser la batterie. Autorise Wasdo à fonctionner en arrière-plan en désactivant l'optimisation de la batterie. Certaines marques (comme MIUI ou Samsung) ajoutent des règles d'économie d'énergie supplémentaires — le guide sur dontkillmyapp.com explique comment les désactiver pour ton appareil."
+            "Android peut fermer les apps en arrière-plan pour économiser la batterie. Touche le bouton ci-dessous et suis les étapes pour que Wasdo fonctionne sans restriction de batterie. Certaines marques ajoutent leurs propres limites :",
+            "• Xiaomi, Redmi, POCO : autorise le démarrage automatique pour Wasdo et règle son économiseur de batterie sur « Aucune restriction ».",
+            "• vivo, iQOO, OPPO, realme, OnePlus : dans les réglages de batterie, autorise Wasdo à démarrer automatiquement et à fonctionner en arrière-plan.",
+            "• Samsung : dans Paramètres → Batterie, ouvre les limites d'utilisation en arrière-plan et ajoute Wasdo aux applications jamais mises en veille.",
+            "Les noms des menus changent selon la version d'Android ; dontkillmyapp.com détaille les étapes pour chaque marque. Verrouiller Wasdo dans l'écran des apps récentes aide aussi."
           ]
         },
         {
           "id": "q06",
-          "q": "Wasdo a-t-il besoin d'un accès root ?",
+          "q": "Wasdo a-t-il besoin du root, d'un PC ou d'une activation ?",
           "a": [
-            "Non. Wasdo fonctionne via le service d'accessibilité et ne nécessite ni root ni aucune autre app auxiliaire."
+            "Non. Wasdo fonctionne via le service d'accessibilité d'Android. Pas de root, pas d'ordinateur, pas d'ADB ni de débogage sans fil, et aucune app auxiliaire. Tu actives le service une seule fois ; il n'y a aucune activation à refaire après un redémarrage."
           ]
         },
         {
           "id": "q18",
           "q": "Wasdo prend-il en charge les manettes ?",
           "a": [
-            "Non. Wasdo est conçu uniquement pour le clavier et la souris. Pour les manettes, utilise notre app sœur Gamepad Pro, faite pour ça et compatible avec Wasdo : quand les deux sont installées et que Gamepad Pro est en cours d'exécution, les commandes de la manette sont automatiquement envoyées à Gamepad Pro."
+            "Non. Wasdo est conçu uniquement pour le clavier et la souris. Pour les manettes, utilise notre app sœur JoyMapper, compatible avec Wasdo : l'app qui ouvre un jeu en premier le prend en charge, et si tu lances un jeu depuis l'une des apps, c'est elle qui prend le relais."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "De quoi ai-je besoin pour jouer avec Wasdo ?",
+          "a": [
+            "Un vrai clavier et une vraie souris. Connecte-les avec un adaptateur ou un hub USB-C, un récepteur 2,4 GHz ou en Bluetooth. Le clavier à l'écran ne compte pas, et un pavé tactile ne peut pas faire tourner la caméra. Connecte-les avant d'ouvrir le jeu, car certains jeux se rechargent quand on branche un clavier. Pour vérifier que Wasdo détecte les deux, touche « Test des appareils » ci-dessous. Les Chromebooks ne sont pas pris en charge."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Mon mappage ne fonctionne pas. Que dois-je vérifier ?",
           "a": [
-            "1. Vérifie que le service d'accessibilité est activé (Paramètres → Accessibilité → Wasdo).",
-            "2. Vérifie que le mappage est activé (non en pause).",
+            "1. Vérifie que le service d'accessibilité est activé (Paramètres → Accessibilité → Wasdo). Sans lui, tes touches n'ont aucun effet dans le jeu.",
+            "2. Vérifie que le mappage n'est pas en pause. Touche la bulle flottante et choisis « Reprendre le mappage », ou réactive-le depuis l'écran d'accueil de Wasdo ou la tuile des réglages rapides.",
             "3. Vérifie que le clavier apparaît comme connecté sur l'écran d'accueil.",
-            "4. Si ça marchait avant et s'est arrêté, vérifie les réglages de batterie/arrière-plan (voir la question suivante)."
+            "4. Si des touches se relâchent toutes seules, retire tes doigts de l'écran : un vrai contact annule les appuis que Wasdo maintient.",
+            "5. Si ça marchait avant et s'est arrêté, vérifie les réglages de batterie et d'arrière-plan (voir « Ça s'arrête après un moment en arrière-plan. Comment corriger ? »)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Non, et ce ne sera jamais le cas. Le contrôle du recul, l'aide à la visée et tout ce qui agit dans le jeu à ta place sont considérés comme de la triche par la plupart des jeux et peuvent entraîner le bannissement des comptes. Wasdo se contente de transformer tes propres appuis sur les touches et mouvements de souris en appuis et balayages."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Existe-t-il une disposition toute prête pour mon jeu ?",
+          "a": [
+            "Ouvre la page de ton jeu et touche « Nouvelle disposition ». Si Wasdo propose une disposition prédéfinie pour ce jeu, elle apparaît sous « Pour ce jeu » ; choisis-la et tout l'ensemble est ajouté. Il existe des dispositions prédéfinies pour des jeux comme Free Fire, PUBG MOBILE et Call of Duty: Mobile, et elles couvrent aussi les versions régionales comme Free Fire MAX, Free Fire India et BGMI. D'autres jeux s'ajoutent au fil du temps.",
+            "Les dispositions prédéfinies suivent la disposition par défaut des boutons du jeu. Si une touche est décalée par rapport à son bouton, touche la bulle flottante en jeu, choisis « Modifier les touches » et fais-la glisser à sa place. Si tu as réorganisé les boutons dans le jeu, le plus rapide est de remettre le jeu sur sa disposition par défaut.",
+            "Pas de disposition prédéfinie pour ton jeu ? Pars d'un modèle par genre, et dis-nous quel jeu tu aimerais voir."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Un jeu ne réagit plus à ma souris ni à mes touches quand le mappage est actif. Que faire ?",
+          "a": [
+            "Certains jeux ignorent tous les appuis tant qu'une autre fenêtre détient le focus de saisie de l'écran, or c'est ainsi que Wasdo verrouille normalement la souris. Standoff 2 en fait partie. Pour ces jeux, Wasdo utilise le mode de compatibilité : il lit la souris via son propre service de clavier, le jeu garde le focus et réagit de nouveau.",
+            "• Pour les jeux dont on sait qu'ils en ont besoin, le mode de compatibilité s'active tout seul et te prévient une fois.",
+            "• Pour tout autre jeu qui ne réagit plus quand le mappage est actif, ouvre le jeu, touche la bulle flottante et active « Mode de compatibilité ». Tu peux le désactiver au même endroit.",
+            "Pendant que tu joues, ton clavier passe sur Wasdo, puis revient quand tu tapes du texte, suspends le mappage ou quittes le jeu. Le clavier Wasdo n'a pas d'écran de saisie et ne lit pas ce que tu tapes. Tout le reste fonctionne comme d'habitude : Esc bascule toujours entre le mode caméra et le mode curseur. La souris n'arrive à Wasdo qu'une fois que le jeu lui-même l'a verrouillée, en général au début d'une partie ; dans les menus du jeu, tu cliques avec le pointeur normal du système.",
+            "Sur Android 13 et versions ultérieures, il n'y a rien à configurer. Sur Android 11 et 12, active une fois le clavier Wasdo dans les paramètres système quand on te le demande. Le mode de compatibilité n'est pas disponible sur Android 10 et versions antérieures."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Comment connecter un clavier et une souris ?",
           "a": [
-            "Branche-les en USB (un adaptateur ou un hub USB-C fonctionne) ou associe-les en Bluetooth dans les paramètres de ton téléphone. Une fois connectés, ils apparaissent sur l'écran d'accueil. Un pavé tactile ne permet pas de regarder autour de soi (voir plus bas) : utilise une souris classique pour la caméra."
+            "Branche-les en USB (un adaptateur ou un hub USB-C fonctionne) ou associe-les en Bluetooth dans les paramètres de ton téléphone. Une fois connectés, ils apparaissent sur l'écran d'accueil. Un pavé tactile ne permet pas de regarder autour de soi : utilise une souris classique pour la caméra (voir « Pourquoi ne puis-je pas utiliser mon pavé tactile pour regarder autour de moi ? »). Connecte-les avant d'ouvrir le jeu : certains jeux se rechargent quand on branche un clavier."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Comment écrire dans un jeu ?",
           "a": [
-            "Appuie sur Enter pour passer en mode saisie : ton clavier est envoyé directement au jeu pour que tu puisses discuter, et la souris passe en mode curseur. Appuie de nouveau sur Enter pour envoyer et revenir à tes mappages, ou sur Esc pour revenir sans envoyer. Tu peux aussi appuyer sur la touche du mode saisie (Ctrl droite par défaut), ou toucher la bulle flottante et choisir Mode saisie. Si un de tes mappages utilise déjà Enter, Enter continue de faire ce que tu lui as attribué : utilise alors la touche du mode saisie. Pour désactiver Enter ou changer de touche, va dans Paramètres → Clavier et souris."
+            "Appuie sur Enter pour passer en mode saisie : ton clavier est envoyé directement au jeu pour que tu puisses discuter, et la souris passe en mode curseur. En mode curseur, tu peux aussi cliquer sur la zone de chat du jeu : Wasdo passe tout seul en mode saisie. Appuie de nouveau sur Enter pour envoyer et revenir à tes mappages, ou sur Esc pour revenir sans envoyer. Tu peux aussi appuyer sur la touche du mode saisie (Ctrl droite par défaut), ou toucher la bulle flottante et choisir Mode saisie. Si un de tes mappages utilise déjà Enter, Enter continue de faire ce que tu lui as attribué : utilise alors la touche du mode saisie. Pour désactiver Enter ou changer de touche, va dans Paramètres → Clavier et souris."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Oui. Le clavier et la souris de ton ordinateur n'apparaissent pas comme des appareils connectés sur ton téléphone, l'écran d'accueil peut donc afficher « Aucun clavier ». Appuie sur n'importe quelle touche de lettre dans Wasdo et il reconnaîtra ton clavier ; ajoute ensuite ton jeu et lance le mappage comme d'habitude. Le mode caméra a besoin d'une souris qui envoie des mouvements relatifs. Dans le mode par défaut de scrcpy, la souris utilise des coordonnées absolues : le mode caméra risque donc de ne pas pouvoir la verrouiller. Lance scrcpy avec --mouse=uhid (ou -M) pour simuler une souris physique. D'autres outils de recopie d'écran peuvent fonctionner différemment."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Comment configurer le tir rapide, le changement rapide ou une macro ?",
+          "a": [
+            "Tout se règle dans l'éditeur de disposition :",
+            "• Tir rapide (appuis en rafale) : sélectionne une touche et choisis « Utiliser la rafale ». Tant que tu maintiens la touche, elle appuie en boucle.",
+            "• Un appui pour activer, un autre pour arrêter (s'accroupir, sprinter) : sélectionne une touche, ouvre ses réglages et active « Bascule ».",
+            "• Changement rapide ou combo : sélectionne une touche et choisis « Convertir en macro » : un seul appui joue alors toute la suite de touchers et de balayages. Pour que chaque appui ne touche que le point suivant, touche + et ajoute une touche « Séquence ».",
+            "• Une touche qui passe à une autre disposition du même jeu, par exemple pour conduire : touche + et ajoute une touche « Scène ».",
+            "Wasdo ne fait que répéter ce que tu as configuré. Il ne contrôle pas le recul et ne vise pas à ta place."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Vérifie que le Play Store du nouveau téléphone est connecté avec le même compte Google que celui utilisé pour acheter Pro, puis ouvre Wasdo et va dans Paramètres → Restaurer l'achat. Si tu l'as acheté avec un autre compte, passe d'abord sur ce compte dans le Play Store. Dans les régions où Google Play ne vend pas Pro, les fonctions Pro te sont ouvertes, et tout ce que tu as déjà enregistré continue de fonctionner même si Pro y est mis en vente plus tard."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Pro est-il un achat unique ? Est-ce que je le garde après les mises à jour ?",
+          "a": [
+            "Oui. Pro est un achat unique, pas un abonnement. Il est lié au compte Google avec lequel tu l'as acheté, reste actif à chaque mise à jour, y compris quand Wasdo sortira de l'accès anticipé, et comprend toutes les fonctionnalités Pro, y compris celles ajoutées plus tard. Sur un nouveau téléphone, connecte-toi au Play Store avec le même compte et Pro revient tout seul ; sinon, touche « Restaurer l'achat » ci-dessous.",
+            "Le paiement passe par Google Play : les moyens de paiement disponibles (cartes, cartes cadeaux, facturation par l'opérateur, etc.) dépendent de ton pays et de ton compte Google. Nous ne pouvons pas accepter d'autre mode de paiement.",
+            "Tu as un code promo ? Utilise-le dans le Play Store (icône de profil → Paiements et abonnements → Utiliser un code), puis ouvre Wasdo et Pro s'active."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

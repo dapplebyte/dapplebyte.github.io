@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Berhenti jalan setelah beberapa saat di latar belakang. Bagaimana cara memperbaikinya?",
           "a": [
-            "Android bisa menutup aplikasi di latar belakang untuk menghemat daya. Izinkan Wasdo berjalan di latar belakang dengan mematikan optimalisasi baterai. Beberapa merek (misalnya MIUI atau Samsung) punya aturan hemat daya tambahan — panduan di dontkillmyapp.com menjelaskan cara mematikannya untuk perangkatmu."
+            "Android bisa menutup aplikasi di latar belakang untuk menghemat daya. Ketuk tombol di bawah dan ikuti langkahnya supaya Wasdo bisa berjalan tanpa batasan baterai. Beberapa merek menambahkan batasan sendiri:",
+            "• Xiaomi, Redmi, POCO: nyalakan “Mulai otomatis” untuk Wasdo dan atur penghemat baterainya ke “Tanpa batasan”.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: di setelan baterai, izinkan Wasdo mulai otomatis dan berjalan di latar belakang.",
+            "• Samsung: di Setelan → Baterai → batas penggunaan latar belakang, masukkan Wasdo ke daftar aplikasi yang tidak pernah tidur.",
+            "Nama menu bisa berbeda di tiap versi Android; dontkillmyapp.com punya langkah untuk tiap merek. Mengunci Wasdo di layar aplikasi terbaru juga membantu."
           ]
         },
         {
           "id": "q06",
-          "q": "Apakah Wasdo butuh akses root?",
+          "q": "Apakah Wasdo butuh root, PC, atau aktivasi?",
           "a": [
-            "Tidak. Wasdo bekerja lewat Layanan Aksesibilitas dan tidak butuh root atau aplikasi bantu lainnya."
+            "Tidak. Wasdo bekerja lewat Layanan Aksesibilitas Android. Tanpa root, tanpa komputer, tanpa ADB atau proses debug nirkabel, dan tanpa aplikasi bantu. Kamu cukup menyalakan layanannya sekali; tidak ada langkah aktivasi yang harus diulang setelah HP dinyalakan ulang."
           ]
         },
         {
           "id": "q18",
           "q": "Apakah Wasdo mendukung kontroler?",
           "a": [
-            "Tidak. Wasdo dibuat khusus untuk keyboard dan mouse. Untuk kontroler, pakai aplikasi saudara kami, Gamepad Pro, yang memang dibuat untuk itu dan bisa berjalan berdampingan dengan Wasdo: kalau keduanya terinstal dan Gamepad Pro sedang berjalan, input kontroler otomatis diteruskan ke Gamepad Pro."
+            "Tidak. Wasdo dibuat khusus untuk keyboard dan mouse. Untuk kontroler, pakai aplikasi saudara kami, JoyMapper, yang bisa berjalan berdampingan dengan Wasdo: aplikasi yang lebih dulu membuka game akan menanganinya, dan kalau kamu memulai game dari dalam salah satu aplikasi, aplikasi itulah yang mengambil alih."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Apa saja yang kubutuhkan untuk main dengan Wasdo?",
+          "a": [
+            "Keyboard fisik dan mouse fisik. Hubungkan lewat adaptor USB-C atau hub, receiver 2,4 GHz, atau Bluetooth. Keyboard di layar tidak dihitung, dan touchpad tidak bisa memutar kamera. Hubungkan dulu sebelum membuka game, karena beberapa game memuat ulang saat keyboard dicolokkan. Untuk mengecek apakah Wasdo mendeteksi keduanya, ketuk “Tes perangkat” di bawah. Chromebook tidak didukung."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Pemetaan tombolku tidak jalan. Apa yang perlu dicek?",
           "a": [
-            "1. Pastikan Layanan Aksesibilitas aktif (Setelan → Aksesibilitas → Wasdo).",
-            "2. Pastikan pemetaan menyala (tidak dijeda).",
+            "1. Pastikan Layanan Aksesibilitas aktif (Setelan → Aksesibilitas → Wasdo). Tanpa layanan ini, tombolmu tidak berpengaruh apa-apa di game.",
+            "2. Pastikan pemetaan tidak dijeda. Ketuk pengalih melayang lalu pilih “Lanjutkan pemetaan”, atau nyalakan lagi dari Beranda Wasdo atau dari Tile Setelan Cepat.",
             "3. Cek apakah keyboard tampil sebagai terhubung di Beranda.",
-            "4. Kalau sebelumnya jalan lalu berhenti, cek setelan baterai / latar belakang (lihat pertanyaan berikutnya)."
+            "4. Kalau tombol terlepas sendiri, jauhkan jarimu dari layar: sentuhan sungguhan membatalkan sentuhan yang sedang ditahan Wasdo.",
+            "5. Kalau sebelumnya jalan lalu berhenti, cek setelan baterai dan latar belakang (lihat “Berhenti jalan setelah beberapa saat di latar belakang. Bagaimana cara memperbaikinya?”)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Tidak, dan tidak akan pernah. Kontrol recoil, aim assist, dan apa pun yang menjalankan aksi di game untukmu dianggap curang oleh sebagian besar game dan bisa membuat akun diblokir. Wasdo hanya mengubah tekanan tombol dan gerakan mouse-mu sendiri jadi tap dan swipe."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Apakah ada layout siap pakai untuk game-ku?",
+          "a": [
+            "Buka halaman game-mu lalu ketuk “Layout baru”. Kalau Wasdo punya preset untuk game itu, preset tersebut ada di bagian “Khusus game ini”; pilih, dan seluruh set langsung ditambahkan. Ada preset untuk game seperti Free Fire, PUBG MOBILE, dan Call of Duty: Mobile, dan preset itu juga berlaku untuk versi regional seperti Free Fire MAX, Free Fire India, dan BGMI. Game lain akan terus ditambahkan.",
+            "Preset mengikuti tata letak tombol default game. Kalau ada tombol yang meleset dari tombol layarnya, ketuk pengalih melayang di dalam game, pilih “Edit tombol”, lalu seret ke posisinya. Kalau kamu sudah mengubah posisi tombol di dalam game, cara tercepat adalah mengembalikan game ke tata letak default-nya.",
+            "Belum ada preset untuk game-mu? Mulai dari template genre, dan beri tahu kami game mana yang kamu mau."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Game tidak merespons mouse dan keyboard-ku saat pemetaan aktif. Apa yang bisa kulakukan?",
+          "a": [
+            "Beberapa game mengabaikan semua sentuhan selama ada jendela lain yang memegang fokus input layar, padahal begitulah cara Wasdo biasanya mengunci mouse. Standoff 2 salah satunya. Untuk game seperti ini, Wasdo memakai mode kompatibilitas: mouse dibaca lewat layanan keyboard milik Wasdo sendiri, jadi game tetap memegang fokus dan kembali merespons.",
+            "• Untuk game yang sudah kami ketahui membutuhkannya, mode kompatibilitas aktif sendiri dan kamu akan diberi tahu sekali.",
+            "• Untuk game lain yang berhenti merespons saat pemetaan aktif, buka game-nya, ketuk pengalih melayang, lalu nyalakan Mode kompatibilitas. Cara mematikannya juga sama.",
+            "Selama kamu main, keyboard-mu dialihkan ke Wasdo dan dikembalikan saat kamu mengetik, menjeda pemetaan, atau keluar dari game. Keyboard Wasdo tidak punya layar ketik dan tidak membaca apa yang kamu ketik. Selebihnya tetap berjalan seperti biasa: Esc tetap beralih antara Mode kamera dan Mode kursor. Mouse baru sampai ke Wasdo setelah game sendiri menguncinya, biasanya saat pertandingan dimulai; di menu game, kamu mengklik dengan penunjuk sistem biasa.",
+            "Di Android 13 ke atas, tidak ada yang perlu diatur. Di Android 11 dan 12, kamu perlu mengaktifkan keyboard Wasdo sekali di setelan sistem saat diminta. Mode kompatibilitas tidak tersedia di Android 10 ke bawah."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Bagaimana cara menghubungkan keyboard dan mouse?",
           "a": [
-            "Colok lewat USB (adaptor USB-C atau hub juga bisa) atau pasangkan lewat Bluetooth di setelan HP-mu. Setelah terhubung, Beranda akan menampilkannya. Touchpad tidak bisa dipakai untuk melihat sekeliling (lihat di bawah), jadi pakai mouse biasa untuk kamera."
+            "Colok lewat USB (adaptor USB-C atau hub juga bisa) atau pasangkan lewat Bluetooth di setelan HP-mu. Setelah terhubung, Beranda akan menampilkannya. Touchpad tidak bisa dipakai untuk melihat sekeliling, jadi pakai mouse biasa untuk kamera (lihat “Kenapa touchpad tidak bisa dipakai untuk melihat sekeliling?”). Hubungkan dulu sebelum membuka game: beberapa game memuat ulang saat keyboard dicolokkan."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Bagaimana cara mengetik di dalam game?",
           "a": [
-            "Tekan Enter untuk masuk ke Mode mengetik: keyboard langsung diteruskan ke game supaya kamu bisa chat, dan mouse beralih ke Mode kursor. Tekan Enter sekali lagi untuk mengirim dan kembali ke pemetaan, atau tekan Esc untuk kembali tanpa mengirim. Kamu juga bisa menekan Tombol ganti mode mengetik (default-nya Ctrl kanan), atau mengetuk pengalih melayang lalu memilih Mode mengetik. Kalau salah satu pemetaanmu sudah memakai Enter, Enter tetap bekerja sesuai pemetaan itu, jadi pakai Tombol ganti mode mengetik. Untuk mematikan Enter atau mengganti tombolnya, buka Setelan → Keyboard & mouse."
+            "Tekan Enter untuk masuk ke Mode mengetik: keyboard langsung diteruskan ke game supaya kamu bisa chat, dan mouse beralih ke Mode kursor. Di Mode kursor, kamu juga bisa mengklik kotak chat game, dan Wasdo akan beralih ke Mode mengetik dengan sendirinya. Tekan Enter sekali lagi untuk mengirim dan kembali ke pemetaan, atau tekan Esc untuk kembali tanpa mengirim. Kamu juga bisa menekan Tombol ganti mode mengetik (default-nya Ctrl kanan), atau mengetuk pengalih melayang lalu memilih Mode mengetik. Kalau salah satu pemetaanmu sudah memakai Enter, Enter tetap bekerja sesuai pemetaan itu, jadi pakai Tombol ganti mode mengetik. Untuk mematikan Enter atau mengganti tombolnya, buka Setelan → Keyboard & mouse."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Bisa. Keyboard dan mouse di komputermu tidak muncul sebagai perangkat yang terhubung di HP, jadi Beranda mungkin menampilkan “Tidak ada keyboard”. Tekan tombol huruf apa saja di dalam Wasdo, nanti Wasdo akan mengenali keyboard-mu, lalu tambahkan game-mu dan mulai pemetaan seperti biasa. Mode kamera butuh mouse yang mengirim gerakan relatif. Di mode default scrcpy, mouse memakai koordinat absolut, jadi mode kamera mungkin tidak bisa mengunci mouse. Jalankan scrcpy dengan --mouse=uhid (atau -M) supaya mouse disimulasikan sebagai mouse fisik. Aplikasi mirroring lain mungkin bekerja dengan cara yang berbeda."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Bagaimana cara mengatur auto tap, quick switch, atau makro?",
+          "a": [
+            "Semua ini diatur di editor layout:",
+            "• Auto tap (rapid fire): ketuk sebuah tombol lalu pilih “Pakai turbo”. Tahan tombolnya dan tombol itu akan mengetuk berulang-ulang.",
+            "• Tekan sekali untuk tetap aktif, tekan lagi untuk berhenti (jongkok, lari): ketuk sebuah tombol, buka setelannya, lalu nyalakan “Toggle”.",
+            "• Quick switch atau kombo: ketuk sebuah tombol lalu pilih “Jadikan makro”, dan sekali tekan menjalankan seluruh rangkaian tap dan swipe. Kalau mau satu titik per tekanan, ketuk + lalu tambahkan tombol “Sequence”.",
+            "• Tombol untuk beralih ke layout lain dari game yang sama, misalnya saat menyetir: ketuk + lalu tambahkan tombol “Scene”.",
+            "Wasdo hanya mengulang apa yang kamu atur. Wasdo tidak mengontrol recoil atau membidik untukmu."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Pastikan Play Store di HP baru masuk dengan akun Google yang sama dengan yang kamu pakai untuk membeli Pro, lalu buka Wasdo dan pilih Setelan → Pulihkan pembelian. Kalau kamu membelinya dengan akun lain, ganti dulu ke akun itu di Play Store. Di wilayah tempat Google Play tidak menjual Pro, fitur Pro terbuka untukmu, dan semua yang sudah kamu simpan tetap berfungsi meski nanti Pro mulai dijual di sana."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Apakah Pro cukup sekali beli? Apakah tetap ada setelah pembaruan?",
+          "a": [
+            "Ya. Pro adalah pembelian sekali bayar, bukan langganan. Pro terikat ke akun Google yang kamu pakai untuk membelinya, tetap ada di setiap pembaruan, termasuk saat Wasdo keluar dari akses awal, dan mencakup semua fitur Pro, termasuk yang ditambahkan nanti. Di HP baru, masuk ke Play Store dengan akun yang sama dan Pro akan kembali dengan sendirinya; kalau tidak, ketuk “Pulihkan pembelian” di bawah.",
+            "Pembayaran diproses lewat Google Play, jadi metode yang bisa kamu pakai (kartu, kartu hadiah, potong pulsa, dan lainnya) tergantung negara dan akun Google-mu. Kami tidak bisa menerima pembayaran dengan cara lain.",
+            "Punya kode promo? Tukarkan di Play Store (ikon profil → Pembayaran & langganan → Tukarkan kode), lalu buka Wasdo dan Pro akan aktif."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

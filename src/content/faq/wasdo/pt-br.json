@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Ele para de funcionar depois de um tempo em segundo plano. Como resolver?",
           "a": [
-            "O Android pode fechar apps em segundo plano para economizar energia. Permita que o Wasdo rode em segundo plano desativando a otimização da bateria. Algumas marcas (como MIUI ou Samsung) adicionam regras extras de economia de energia — o guia em dontkillmyapp.com mostra como desativá-las no seu aparelho."
+            "O Android pode fechar apps em segundo plano para economizar energia. Toque no botão abaixo e siga os passos para deixar o Wasdo rodar sem limites de bateria. Algumas marcas ainda adicionam limites próprios:",
+            "• Xiaomi, Redmi, POCO: ative a inicialização automática do Wasdo e defina a economia de bateria dele como «Sem restrições».",
+            "• vivo, iQOO, OPPO, realme, OnePlus: nas configurações de bateria, permita que o Wasdo inicie automaticamente e rode em segundo plano.",
+            "• Samsung: em Configurações → Bateria → Limites de uso em segundo plano, adicione o Wasdo aos apps que nunca entram em suspensão.",
+            "Os nomes dos menus mudam entre versões do Android; o dontkillmyapp.com tem o passo a passo para cada marca. Fixar o Wasdo na tela de apps recentes também ajuda."
           ]
         },
         {
           "id": "q06",
-          "q": "O Wasdo precisa de acesso root?",
+          "q": "O Wasdo precisa de root, PC ou ativação?",
           "a": [
-            "Não. O Wasdo funciona pelo serviço de acessibilidade e não exige root nem nenhum outro app auxiliar."
+            "Não. O Wasdo funciona pelo serviço de acessibilidade do Android. Sem root, sem computador, sem ADB ou depuração por Wi-Fi e sem app auxiliar. Você ativa o serviço uma vez só; não há nenhuma etapa de ativação para repetir depois de reiniciar."
           ]
         },
         {
           "id": "q18",
           "q": "O Wasdo é compatível com controles?",
           "a": [
-            "Não. O Wasdo foi feito só para teclado e mouse. Para controles, use nosso app irmão Gamepad Pro, criado para isso e que funciona junto com o Wasdo: quando os dois estão instalados e o Gamepad Pro está em execução, a entrada do controle vai automaticamente para o Gamepad Pro."
+            "Não. O Wasdo foi feito só para teclado e mouse. Para controles, use nosso app irmão JoyMapper, que funciona junto com o Wasdo: o app que abrir um jogo primeiro assume o controle, e, se você iniciar um jogo de dentro de um app, é esse app que assume."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Do que eu preciso para jogar com o Wasdo?",
+          "a": [
+            "Um teclado físico e um mouse físico. Conecte com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. O teclado da tela não conta, e um touchpad não consegue girar a câmera. Conecte antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado. Para conferir se o Wasdo reconhece os dois, toque em Teste de dispositivos aqui embaixo. Chromebooks não são compatíveis."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Meu mapeamento não funciona. O que devo verificar?",
           "a": [
-            "1. Verifique se o serviço de acessibilidade está ativado (Configurações → Acessibilidade → Wasdo).",
-            "2. Verifique se o mapeamento está ligado (não pausado).",
+            "1. Verifique se o serviço de acessibilidade está ativado (Configurações → Acessibilidade → Wasdo). Sem ele, suas teclas não fazem nada no jogo.",
+            "2. Verifique se o mapeamento não está pausado. Toque no botão flutuante e escolha Retomar mapeamento, ou ligue-o de novo pela tela inicial do Wasdo ou pelo bloco de Configurações rápidas.",
             "3. Confira se o teclado aparece como conectado na tela inicial.",
-            "4. Se funcionava antes e parou, verifique as configurações de bateria / segundo plano (veja a próxima pergunta)."
+            "4. Se as teclas soltarem sozinhas, tire os dedos da tela: um toque de verdade cancela os toques que o Wasdo está segurando.",
+            "5. Se funcionava antes e parou, verifique as configurações de bateria e de segundo plano (veja «Ele para de funcionar depois de um tempo em segundo plano. Como resolver?»)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Não, e nunca vai. Controle de recuo, assistência de mira e qualquer coisa que jogue por você são considerados trapaça pela maioria dos jogos e podem levar ao banimento da conta. O Wasdo só transforma os seus próprios toques de tecla e movimentos do mouse em toques e deslizes na tela."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Tem um esquema pronto para o meu jogo?",
+          "a": [
+            "Abra a página do seu jogo e toque em “Novo esquema”. Se o Wasdo tiver um esquema predefinido para esse jogo, ele aparece em “Para este jogo”; escolha-o e o conjunto inteiro é adicionado. Há esquemas predefinidos para jogos como Free Fire, PUBG MOBILE e Call of Duty: Mobile, e eles também valem para versões regionais como Free Fire MAX, Free Fire India e BGMI. Novos jogos vão sendo adicionados com o tempo.",
+            "Os esquemas predefinidos seguem o layout padrão de botões do jogo. Se uma tecla ficar fora do botão, toque no botão flutuante dentro do jogo, escolha Editar teclas e arraste-a para o lugar certo. Se você reorganizou os botões dentro do jogo, o jeito mais rápido é voltar o jogo para o layout padrão.",
+            "Seu jogo não tem esquema predefinido? Comece por um modelo de gênero e conte para a gente qual jogo você quer."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Um jogo para de responder ao mouse e às teclas com o mapeamento ativado. O que posso fazer?",
+          "a": [
+            "Alguns jogos ignoram todos os toques enquanto outra janela está com o foco de entrada da tela, e é assim que o Wasdo normalmente trava o mouse. Standoff 2 é um deles. Nesses jogos, o Wasdo usa o modo de compatibilidade: ele passa a ler o mouse pelo próprio serviço de teclado, assim o jogo mantém o foco e volta a responder.",
+            "• Nos jogos que sabemos que precisam dele, o modo de compatibilidade é ativado automaticamente e avisa você uma vez.",
+            "• Em qualquer outro jogo que pare de responder com o mapeamento ativado, abra o jogo, toque no botão flutuante e ative o “Modo de compatibilidade”. Para desativar, é no mesmo lugar.",
+            "Enquanto você joga, seu teclado muda para o Wasdo e volta ao normal quando você digita, pausa o mapeamento ou sai do jogo. O teclado do Wasdo não tem tela de digitação e não lê o que você digita. Todo o resto funciona normalmente: o Esc continua alternando entre o modo câmera e o modo cursor. O mouse chega ao Wasdo quando o próprio jogo o trava, geralmente quando a partida começa; nos menus do jogo, você clica com o ponteiro normal do sistema.",
+            "No Android 13 ou mais recente não é preciso configurar nada. No Android 11 e 12, você ativa o teclado do Wasdo uma vez nas configurações do sistema quando for solicitado. O modo de compatibilidade não está disponível no Android 10 ou anterior."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Como conecto um teclado e um mouse?",
           "a": [
-            "Conecte por USB (um adaptador ou hub USB-C funciona) ou pareie por Bluetooth nas configurações do celular. Depois de conectados, eles aparecem na tela inicial. O touchpad não serve para olhar ao redor (veja abaixo), então use um mouse comum para a câmera."
+            "Conecte por USB (um adaptador ou hub USB-C funciona) ou pareie por Bluetooth nas configurações do celular. Depois de conectados, eles aparecem na tela inicial. O touchpad não serve para olhar ao redor, então use um mouse comum para a câmera (veja «Por que não consigo usar o touchpad para olhar ao redor?»). Conecte antes de abrir o jogo: alguns jogos recarregam quando um teclado é conectado."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Como digito dentro de um jogo?",
           "a": [
-            "Pressione Enter para entrar no modo digitação: o teclado vai direto para o jogo para você digitar no chat, e o mouse muda para o modo cursor. Pressione Enter de novo para enviar e voltar aos seus mapeamentos, ou Esc para voltar sem enviar. Você também pode pressionar a tecla do modo digitação (Ctrl direito por padrão) ou tocar no botão flutuante e escolher Modo digitação. Se algum dos seus mapeamentos já usa Enter, o Enter continua fazendo o que você mapeou; nesse caso, use a tecla do modo digitação. Para desativar o Enter ou trocar a tecla, vá em Configurações → Teclado e mouse."
+            "Pressione Enter para entrar no modo digitação: o teclado vai direto para o jogo para você digitar no chat, e o mouse muda para o modo cursor. No modo cursor, você também pode clicar na caixa de chat do jogo, e o Wasdo muda sozinho para o modo digitação. Pressione Enter de novo para enviar e voltar aos seus mapeamentos, ou Esc para voltar sem enviar. Você também pode pressionar a tecla do modo digitação (Ctrl direito por padrão) ou tocar no botão flutuante e escolher Modo digitação. Se algum dos seus mapeamentos já usa Enter, o Enter continua fazendo o que você mapeou; nesse caso, use a tecla do modo digitação. Para desativar o Enter ou trocar a tecla, vá em Configurações → Teclado e mouse."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Sim. O teclado e o mouse do computador não aparecem como dispositivos conectados no celular, então a tela inicial pode mostrar “Nenhum teclado”. Pressione qualquer tecla de letra dentro do Wasdo para ele reconhecer seu teclado; depois adicione seu jogo e crie o mapeamento como sempre. O modo câmera precisa de um mouse que envie movimento relativo. No modo padrão do scrcpy, o mouse usa coordenadas absolutas, então o modo câmera pode não conseguir travá-lo. Inicie o scrcpy com --mouse=uhid (ou -M) para simular um mouse físico. Outras ferramentas de espelhamento podem funcionar de outro jeito."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Como configuro tiro rápido (turbo), troca rápida ou macro?",
+          "a": [
+            "Tudo isso é configurado no editor de esquemas:",
+            "• Tiro rápido (turbo): toque em uma tecla e escolha Usar toque rápido. Segure a tecla e ela toca sem parar.",
+            "• Apertar uma vez para manter ligado e de novo para parar (agachar, correr): toque em uma tecla, abra as configurações dela e ative Toggle.",
+            "• Troca rápida ou combo: toque em uma tecla e escolha Transformar em macro; um único aperto executa toda a série de toques e deslizes. Para tocar um ponto por aperto, toque em + e adicione uma tecla de Sequência.",
+            "• Uma tecla que muda para outro esquema do mesmo jogo, como para dirigir: toque em + e adicione uma tecla de Cena.",
+            "O Wasdo só repete o que você configurou. Ele não controla o recuo nem mira por você."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Verifique se a Play Store do celular novo está conectada com a mesma conta do Google usada para comprar o Pro. Depois, abra o Wasdo e vá em Configurações → Restaurar compra. Se você comprou com outra conta, troque para ela na Play Store primeiro. Nas regiões onde o Google Play não vende o Pro, os recursos Pro ficam liberados para você, e tudo o que você já salvou continua funcionando mesmo que o Pro passe a ser vendido lá depois."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "O Pro é uma compra única? Continuo com ele depois das atualizações?",
+          "a": [
+            "Sim. O Pro é uma compra única, não uma assinatura. Ele fica vinculado à conta do Google usada na compra, continua com você em todas as atualizações, inclusive quando o Wasdo sair do acesso antecipado, e inclui todos os recursos Pro, inclusive os que forem adicionados depois. Em um celular novo, entre na Play Store com a mesma conta e o Pro volta sozinho; se não voltar, toque em Restaurar compra aqui embaixo.",
+            "O pagamento é feito pelo Google Play, então as formas que você pode usar (cartões, cartões-presente, cobrança na conta da operadora etc.) dependem do seu país e da sua conta do Google. Não conseguimos receber pagamento de nenhuma outra forma.",
+            "Tem um código promocional? Resgate na Play Store (ícone do perfil → Pagamentos e assinaturas → Resgatar código), depois abra o Wasdo e o Pro será ativado."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

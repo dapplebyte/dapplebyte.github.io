@@ -3,6 +3,18 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Nieuwe compatibiliteitsmodus voor games die aanraking negeren zolang Wasdo de muis vergrendelt. Aanzetten via de zwevende wisselaar",
+        "Nog vier populaire games in de presetbibliotheek (Pro)",
+        "De startcontrole kijkt of toegankelijkheid aan staat en start daarna je game",
+        "FAQ en hulp opnieuw ingedeeld, met directe links vanuit de instelling",
+        "Crashes opgelost bij dubbele indelingsnamen of een extern scherm"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

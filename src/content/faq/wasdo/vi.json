@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Chạy nền một lúc thì ngừng hoạt động. Khắc phục thế nào?",
           "a": [
-            "Android có thể đóng ứng dụng chạy nền để tiết kiệm pin. Hãy cho phép Wasdo chạy nền bằng cách tắt tối ưu hóa pin. Một số hãng (như MIUI hay Samsung) có thêm quy tắc tiết kiệm pin riêng — hướng dẫn trên dontkillmyapp.com chỉ cách tắt chúng cho máy của bạn."
+            "Android có thể đóng ứng dụng chạy nền để tiết kiệm pin. Hãy chạm nút bên dưới và làm theo các bước để Wasdo chạy mà không bị giới hạn pin. Một số hãng còn có giới hạn riêng:",
+            "• Xiaomi, Redmi, POCO: bật Tự khởi động cho Wasdo và đặt Trình tiết kiệm pin của ứng dụng thành “Không hạn chế”.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: trong cài đặt pin, cho phép Wasdo tự khởi động và chạy nền.",
+            "• Samsung: vào Cài đặt → Pin → Giới hạn sử dụng nền, rồi thêm Wasdo vào Ứng dụng không bao giờ ngủ.",
+            "Tên menu có thể khác nhau tùy phiên bản Android; dontkillmyapp.com có hướng dẫn cho từng hãng. Khóa Wasdo trong màn hình ứng dụng gần đây cũng có ích."
           ]
         },
         {
           "id": "q06",
-          "q": "Wasdo có cần root không?",
+          "q": "Wasdo có cần root, máy tính hay kích hoạt gì không?",
           "a": [
-            "Không. Wasdo hoạt động qua Dịch vụ Trợ năng và không cần root hay bất kỳ ứng dụng hỗ trợ nào khác."
+            "Không. Wasdo hoạt động qua Dịch vụ Trợ năng của Android. Không cần root, không cần máy tính, không cần ADB hay gỡ lỗi không dây, cũng không cần ứng dụng hỗ trợ nào. Bạn chỉ cần bật dịch vụ một lần; khởi động lại máy cũng không phải kích hoạt lại."
           ]
         },
         {
           "id": "q18",
           "q": "Wasdo có hỗ trợ tay cầm không?",
           "a": [
-            "Không. Wasdo chỉ được làm cho bàn phím và chuột. Với tay cầm, hãy dùng ứng dụng anh em Gamepad Pro của chúng tôi, được làm riêng cho tay cầm và chạy song song được với Wasdo: khi cài cả hai và Gamepad Pro đang chạy, tín hiệu từ tay cầm sẽ tự động chuyển cho Gamepad Pro."
+            "Không. Wasdo chỉ được làm cho bàn phím và chuột. Với tay cầm, hãy dùng ứng dụng anh em JoyMapper của chúng tôi, chạy song song được với Wasdo: ứng dụng nào mở game trước thì ứng dụng đó xử lý, và khi bạn mở game từ bên trong một ứng dụng, ứng dụng đó sẽ tiếp quản."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Cần chuẩn bị gì để chơi bằng Wasdo?",
+          "a": [
+            "Một bàn phím thật và một con chuột thật. Kết nối bằng bộ chuyển USB-C hoặc hub, đầu thu 2.4 GHz hoặc Bluetooth. Bàn phím ảo trên màn hình không tính, còn bàn di chuột thì không xoay được góc nhìn. Hãy kết nối trước khi mở game, vì một số game sẽ tải lại khi cắm bàn phím vào. Muốn kiểm tra Wasdo đã nhận cả hai chưa, hãy chạm “Kiểm tra thiết bị” bên dưới. Không hỗ trợ Chromebook."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Ánh xạ phím không hoạt động. Tôi nên kiểm tra gì?",
           "a": [
-            "1. Kiểm tra Dịch vụ Trợ năng đã bật (Cài đặt → Trợ năng → Wasdo).",
-            "2. Kiểm tra ánh xạ đang bật (không bị tạm dừng).",
+            "1. Kiểm tra Dịch vụ Trợ năng đã bật (Cài đặt → Trợ năng → Wasdo). Nếu chưa bật, phím bạn bấm sẽ không có tác dụng gì trong game.",
+            "2. Kiểm tra ánh xạ không bị tạm dừng. Chạm nút nổi rồi chọn “Tiếp tục ánh xạ”, hoặc bật lại từ màn hình chính của Wasdo hay từ Ô Cài đặt nhanh.",
             "3. Kiểm tra màn hình chính có hiện bàn phím đã kết nối.",
-            "4. Nếu trước đó chạy được rồi bỗng ngừng, hãy kiểm tra cài đặt pin / chạy nền (xem câu hỏi tiếp theo)."
+            "4. Nếu phím tự nhả ra, đừng chạm tay vào màn hình khi chơi: một lần chạm thật sẽ hủy các điểm chạm mà Wasdo đang giữ.",
+            "5. Nếu trước đó chạy được rồi bỗng ngừng, hãy kiểm tra cài đặt pin và chạy nền (xem “Chạy nền một lúc thì ngừng hoạt động. Khắc phục thế nào?”)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Không, và sẽ không bao giờ có. Giảm giật, hỗ trợ ngắm và mọi tính năng tự thao tác game thay bạn đều bị hầu hết game coi là gian lận và có thể khiến tài khoản bị khóa. Wasdo chỉ biến chính những lần bấm phím và chuyển động chuột của bạn thành thao tác chạm và vuốt."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Đã có layout dựng sẵn cho game của tôi chưa?",
+          "a": [
+            "Mở trang game của bạn và chạm “Layout mới”. Nếu Wasdo có layout dựng sẵn cho game đó, nó sẽ nằm trong mục “Dành cho game này”; chọn nó là cả bộ được thêm vào. Hiện đã có layout dựng sẵn cho nhiều game như Free Fire, PUBG MOBILE và Call of Duty: Mobile, dùng được cho cả các bản khu vực như Free Fire MAX, Free Fire India và BGMI. Chúng tôi sẽ bổ sung thêm game theo thời gian.",
+            "Layout dựng sẵn khớp với bố cục nút mặc định của game. Nếu có phím bị lệch khỏi nút, hãy chạm nút nổi trong game, chọn “Sửa phím” rồi kéo phím về đúng chỗ. Nếu bạn đã sắp xếp lại các nút ngay trong game, cách nhanh nhất là đưa game về bố cục mặc định.",
+            "Game của bạn chưa có layout dựng sẵn? Hãy bắt đầu từ mẫu theo thể loại, và cho chúng tôi biết bạn muốn game nào."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Khi bật ánh xạ, game không còn phản hồi chuột và phím của tôi. Tôi nên làm gì?",
+          "a": [
+            "Một số game sẽ bỏ qua mọi thao tác chạm khi có cửa sổ khác giữ tiêu điểm nhập của màn hình, mà Wasdo thường khóa chuột theo cách này. Standoff 2 là một trong số đó. Với những game này, Wasdo dùng chế độ tương thích: chuột được đọc qua dịch vụ bàn phím của riêng Wasdo, nên game vẫn giữ được tiêu điểm và phản hồi trở lại.",
+            "• Với những game mà chúng tôi biết là cần, chế độ tương thích sẽ tự bật và báo cho bạn một lần.",
+            "• Với các game khác bị mất phản hồi khi đang bật ánh xạ, hãy mở game, chạm nút nổi rồi bật Chế độ tương thích. Muốn tắt thì làm tương tự.",
+            "Trong lúc chơi, bàn phím của bạn được chuyển sang Wasdo và trở lại như cũ khi bạn gõ chữ, tạm dừng ánh xạ hoặc thoát game. Bàn phím Wasdo không có giao diện gõ chữ và không đọc nội dung bạn nhập. Mọi thứ khác vẫn hoạt động như bình thường: Esc vẫn chuyển qua lại giữa Chế độ góc nhìn và Chế độ con trỏ. Chuột chỉ đến được Wasdo khi chính game khóa chuột, thường là lúc trận đấu bắt đầu; trong menu của game, bạn nhấp bằng con trỏ hệ thống như bình thường.",
+            "Từ Android 13 trở lên, bạn không cần cài đặt gì. Trên Android 11 và 12, bạn cần bật bàn phím Wasdo một lần trong cài đặt hệ thống khi được hỏi. Chế độ tương thích không có trên Android 10 trở xuống."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Làm sao để kết nối bàn phím và chuột?",
           "a": [
-            "Cắm qua USB (dùng bộ chuyển USB-C hoặc hub đều được) hoặc ghép nối qua Bluetooth trong cài đặt của điện thoại. Khi đã kết nối, màn hình chính sẽ hiện chúng. Bàn di chuột không dùng để xoay góc nhìn được (xem bên dưới), nên hãy dùng chuột thường để điều khiển góc nhìn."
+            "Cắm qua USB (dùng bộ chuyển USB-C hoặc hub đều được) hoặc ghép nối qua Bluetooth trong cài đặt của điện thoại. Khi đã kết nối, màn hình chính sẽ hiện chúng. Bàn di chuột không dùng để xoay góc nhìn được, nên hãy dùng chuột thường để điều khiển góc nhìn (xem “Vì sao không dùng bàn di chuột để xoay góc nhìn được?”). Hãy kết nối trước khi mở game: một số game sẽ tải lại khi cắm bàn phím vào."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Làm sao để gõ chữ trong game?",
           "a": [
-            "Bấm Enter để vào Chế độ gõ chữ: bàn phím sẽ đi thẳng vào game để bạn chat, còn chuột chuyển sang Chế độ con trỏ. Bấm Enter lần nữa để gửi và quay về ánh xạ, hoặc bấm Esc để quay về mà không gửi. Bạn cũng có thể bấm Phím chuyển chế độ gõ chữ (mặc định là Ctrl phải), hoặc chạm nút nổi rồi chọn Chế độ gõ chữ. Nếu một ánh xạ của bạn đã dùng Enter thì Enter vẫn hoạt động theo ánh xạ đó, lúc này hãy dùng Phím chuyển chế độ gõ chữ. Muốn tắt Enter hoặc đổi phím, hãy vào Cài đặt → Bàn phím và chuột."
+            "Bấm Enter để vào Chế độ gõ chữ: bàn phím sẽ đi thẳng vào game để bạn chat, còn chuột chuyển sang Chế độ con trỏ. Ở Chế độ con trỏ, bạn cũng có thể nhấp vào ô chat của game, Wasdo sẽ tự chuyển sang Chế độ gõ chữ. Bấm Enter lần nữa để gửi và quay về ánh xạ, hoặc bấm Esc để quay về mà không gửi. Bạn cũng có thể bấm Phím chuyển chế độ gõ chữ (mặc định là Ctrl phải), hoặc chạm nút nổi rồi chọn Chế độ gõ chữ. Nếu một ánh xạ của bạn đã dùng Enter thì Enter vẫn hoạt động theo ánh xạ đó, lúc này hãy dùng Phím chuyển chế độ gõ chữ. Muốn tắt Enter hoặc đổi phím, hãy vào Cài đặt → Bàn phím và chuột."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Được. Bàn phím và chuột của máy tính không hiện là thiết bị đã kết nối trên điện thoại, nên màn hình chính có thể báo “Chưa có bàn phím”. Hãy bấm một phím chữ bất kỳ trong Wasdo để Wasdo nhận ra bàn phím của bạn, rồi thêm game và bắt đầu ánh xạ phím như bình thường. Chế độ góc nhìn cần chuột gửi chuyển động tương đối. Ở chế độ mặc định của scrcpy, chuột dùng tọa độ tuyệt đối, nên chế độ góc nhìn có thể không khóa được chuột. Hãy khởi động scrcpy với --mouse=uhid (hoặc -M) để giả lập chuột vật lý. Các công cụ chiếu màn hình khác có thể hoạt động theo cách khác."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Làm sao để cài nhấn liên tục, đổi súng nhanh hoặc macro?",
+          "a": [
+            "Tất cả đều được cài trong trình chỉnh sửa layout:",
+            "• Nhấn liên tục (bắn liên thanh): chạm vào một phím rồi chọn “Dùng turbo”. Giữ phím là nó tự nhấn liên tục.",
+            "• Nhấn một lần để bật, nhấn lần nữa để tắt (ngồi, chạy nhanh): chạm vào một phím, mở phần cài đặt của phím đó rồi bật Toggle.",
+            "• Đổi súng nhanh hoặc combo: chạm vào một phím rồi chọn “Chuyển thành macro”, một lần nhấn sẽ chạy cả chuỗi thao tác chạm và vuốt. Nếu muốn mỗi lần nhấn chỉ chạm một điểm, hãy chạm + rồi thêm phím Chuỗi.",
+            "• Phím chuyển sang một layout khác của cùng game, ví dụ khi lái xe: chạm + rồi thêm phím Cảnh.",
+            "Wasdo chỉ lặp lại những gì bạn đã cài. Ứng dụng không giảm giật hay ngắm hộ bạn."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Hãy đảm bảo Play Store trên điện thoại mới đăng nhập cùng tài khoản Google bạn đã dùng để mua Pro, rồi mở Wasdo và vào Cài đặt → Khôi phục giao dịch mua. Nếu bạn mua bằng tài khoản khác, hãy chuyển sang tài khoản đó trong Play Store trước. Ở những khu vực Google Play không bán Pro, bạn dùng được các tính năng Pro, và những gì đã lưu vẫn hoạt động bình thường kể cả khi sau này Pro được bán ở đó."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Pro có phải mua một lần không? Cập nhật rồi có còn không?",
+          "a": [
+            "Đúng vậy. Pro là giao dịch mua một lần, không phải gói đăng ký. Pro gắn với tài khoản Google bạn dùng để mua, vẫn giữ nguyên qua mọi bản cập nhật, kể cả khi Wasdo kết thúc giai đoạn truy cập sớm, và bao gồm mọi tính năng Pro, kể cả những tính năng được thêm sau này. Trên điện thoại mới, hãy đăng nhập Play Store bằng cùng tài khoản và Pro sẽ tự quay lại; nếu không, hãy chạm “Khôi phục giao dịch mua” bên dưới.",
+            "Việc thanh toán đi qua Google Play, nên các phương thức bạn dùng được (thẻ, thẻ quà tặng, thanh toán qua nhà mạng, v.v.) tùy thuộc vào quốc gia và tài khoản Google của bạn. Chúng tôi không thể nhận thanh toán theo cách nào khác.",
+            "Có mã khuyến mãi? Hãy đổi mã trong Play Store (biểu tượng hồ sơ → Thanh toán và gói thuê bao → Đổi mã), rồi mở Wasdo là Pro sẽ được bật."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

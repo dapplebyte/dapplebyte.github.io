@@ -3,6 +3,18 @@
   "locale": "it",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Nuova modalità compatibilità per i giochi che ignorano il tocco mentre Wasdo blocca il mouse. Attivala dal pulsante mobile",
+        "Altri quattro giochi popolari nella libreria degli schemi predefiniti (Pro)",
+        "Il controllo all'avvio verifica che l'accessibilità sia attiva, poi apre il gioco",
+        "FAQ e aiuto riorganizzati, con link diretti dalla configurazione",
+        "Risolti arresti anomali con nomi doppi o con display esterno"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

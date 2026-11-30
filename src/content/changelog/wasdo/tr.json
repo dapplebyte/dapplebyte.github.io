@@ -3,6 +3,18 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Yeni uyumluluk modu: Wasdo fareyi kilitlerken dokunmaya yanıt vermeyen oyunlar için. Yüzen düğmeden açabilirsiniz",
+        "Hazır düzen kütüphanesine dört popüler oyun daha eklendi (Pro)",
+        "Başlatma kontrolü erişilebilirliğin açık olduğundan emin olur, ardından oyununuzu başlatır",
+        "SSS ve Yardım yeniden düzenlendi, kurulum ekranlarından doğrudan bağlantılar var",
+        "Aynı adlı düzenlerde veya harici ekranla yaşanan çökmeler giderildi"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

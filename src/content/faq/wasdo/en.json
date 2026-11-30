@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "It stops working after a while in the background. How do I fix it?",
           "a": [
-            "Android may close apps in the background to save power. Allow Wasdo to run in the background by disabling battery optimisation. Some brands (such as MIUI or Samsung) add extra power-saving rules \\u2014 the guide at dontkillmyapp.com shows how to turn those off for your device."
+            "Android may close apps in the background to save power. Tap the button below and follow the steps to let Wasdo run without battery limits. Some brands add their own limits on top:",
+            "• Xiaomi, Redmi, POCO: turn on Autostart for Wasdo and set its battery saver to No restrictions.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: in the battery settings, allow Wasdo to start automatically and to run in the background.",
+            "• Samsung: in Settings → Battery → Background usage limits, add Wasdo to Never sleeping apps.",
+            "Menu names change between Android versions; dontkillmyapp.com has steps for each brand. Locking Wasdo in the recent apps screen also helps."
           ]
         },
         {
           "id": "q06",
-          "q": "Does Wasdo need root access?",
+          "q": "Does Wasdo need root, a PC or activation?",
           "a": [
-            "No. Wasdo works through the accessibility service and doesn't need root or any other helper app."
+            "No. Wasdo works through Android's accessibility service. No root, no computer, no ADB or wireless debugging, and no helper app. You turn the service on once; there's no activation step to repeat after a restart."
           ]
         },
         {
           "id": "q18",
           "q": "Does Wasdo support gamepads?",
           "a": [
-            "No. Wasdo is built for keyboard and mouse only. For controllers, use our sister app Gamepad Pro, which is made for that and works alongside Wasdo: when both are installed and Gamepad Pro is running, controller input goes to Gamepad Pro automatically."
+            "No. Wasdo is built for keyboard and mouse only. For controllers, use our sister app JoyMapper, which works alongside Wasdo: whichever app opens a game first handles it, and starting a game from inside an app lets that app take over."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "What do I need to play with Wasdo?",
+          "a": [
+            "A physical keyboard and a physical mouse. Connect them with a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth. The on-screen keyboard doesn't count, and a touchpad can't turn the camera. Connect them before you open the game, because some games reload when a keyboard is plugged in. To check that Wasdo sees both, tap Device test below. Chromebooks aren't supported."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "My mapping doesn't work. What should I check?",
           "a": [
-            "1. Make sure the Accessibility service is enabled (Settings → Accessibility → Wasdo).",
-            "2. Make sure mapping is turned on (not paused).",
+            "1. Make sure the Accessibility service is on (Settings → Accessibility → Wasdo). Without it, your keys do nothing in the game.",
+            "2. Make sure mapping isn't paused. Tap the floating pill and choose Resume mapping, or turn it back on from Wasdo's home screen or the Quick Settings tile.",
             "3. Check that the keyboard shows as connected on the home screen.",
-            "4. If it worked before but stopped, check the battery / background settings (see the next question)."
+            "4. If keys let go by themselves, keep your fingers off the screen: a real touch cancels the touches Wasdo is holding.",
+            "5. If it worked before but stopped, check the battery and background settings (see “It stops working after a while in the background. How do I fix it?”)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "No, and it never will. Recoil control, aim assist and anything that acts on the game for you are treated as cheating by most games and can get accounts banned. Wasdo only turns your own key presses and mouse movement into taps and swipes."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Is there a ready-made layout for my game?",
+          "a": [
+            "Open your game's page and tap New layout. If Wasdo has a preset for that game, it's listed under Made for this game; pick it and the whole set is added. There are presets for games including Free Fire, PUBG MOBILE and Call of Duty: Mobile, and they also cover regional versions such as Free Fire MAX, Free Fire India and BGMI. More games are added over time.",
+            "Presets match the game's default button layout. If a key sits off its button, tap the floating pill in the game, choose Edit keys and drag it into place. If you've rearranged the buttons inside the game, switching the game back to its default layout is the quickest fix.",
+            "No preset for your game? Start from a genre template, and tell us which game you want."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "A game stops responding to my mouse and keys when mapping is on. What can I do?",
+          "a": [
+            "A few games ignore every touch while another window holds the screen's input focus, and that is how Wasdo normally locks the mouse. Standoff 2 is one of them. For these games Wasdo uses compatibility mode: it reads the mouse through its own keyboard service instead, so the game keeps its focus and responds again.",
+            "• For games we know need it, compatibility mode turns on by itself and tells you once.",
+            "• For any other game that stops responding while mapping is on, open the game, tap the floating pill and turn on Compatibility mode. You can turn it off the same way.",
+            "While you play, your keyboard is switched to Wasdo and switched back when you type, pause mapping or leave the game. The Wasdo keyboard has no typing screen and doesn't read what you type. Everything else works as usual: Esc still switches between camera and cursor mode. The mouse reaches Wasdo once the game itself locks it, usually when a match starts; in the game's menus you click with the normal system pointer.",
+            "On Android 13 and later there is nothing to set up. On Android 11 and 12 you turn on the Wasdo keyboard once in system settings when asked. Compatibility mode isn't available on Android 10 and earlier."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "How do I connect a keyboard and mouse?",
           "a": [
-            "Plug them in over USB (a USB-C adapter or hub works) or pair them over Bluetooth in your phone's settings. Once they're connected, the home screen shows them. A touchpad can't be used to look around (see below), so use a regular mouse for the camera."
+            "Plug them in over USB (a USB-C adapter or hub works) or pair them over Bluetooth in your phone's settings. Once they're connected, the home screen shows them. A touchpad can't be used to look around, so use a regular mouse for the camera (see “Why can't I use my touchpad to look around?”). Connect them before you open the game: some games reload when a keyboard is plugged in."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "How do I type in a game?",
           "a": [
-            "Press Enter to go into typing mode: your keyboard goes straight to the game so you can chat, and the mouse switches to cursor mode. Press Enter again to send and go back to your mappings, or press Esc to go back without sending. You can also press the typing toggle key (Right Ctrl by default), or tap the floating pill and choose Typing mode. If one of your mappings already uses Enter, Enter keeps doing that, so use the typing toggle key instead. To turn Enter off or change the toggle key, go to Settings → Keyboard & mouse."
+            "Press Enter to go into typing mode: your keyboard goes straight to the game so you can chat, and the mouse switches to cursor mode. In cursor mode you can also click the game's chat box, and Wasdo switches to typing mode by itself. Press Enter again to send and go back to your mappings, or press Esc to go back without sending. You can also press the typing toggle key (Right Ctrl by default), or tap the floating pill and choose Typing mode. If one of your mappings already uses Enter, Enter keeps doing that, so use the typing toggle key instead. To turn Enter off or change the toggle key, go to Settings → Keyboard & mouse."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Yes. The keyboard and mouse on your computer don't show up as connected devices on your phone, so the home screen may say No keyboard. Press any letter key inside Wasdo and it will recognize your keyboard, then add your game and start mapping as usual. Camera mode needs a mouse that sends relative movement. In scrcpy's default mode the mouse uses absolute coordinates, so camera mode may not be able to lock it. Start scrcpy with --mouse=uhid (or -M) to simulate a physical mouse. Other mirroring tools may work differently."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "How do I set up rapid tap, quick switch or a macro?",
+          "a": [
+            "All of these are set in the layout editor:",
+            "• Rapid tap (turbo fire): tap a key and choose Use turbo. Hold the key and it taps over and over.",
+            "• Press once to keep it on, press again to stop (crouch, sprint): tap a key, open its settings and turn on Toggle.",
+            "• Quick switch or a combo: tap a key and choose Make a macro, and one press plays the whole string of taps and swipes. To tap one point per press instead, tap + and add a Sequence key.",
+            "• A key that swaps to another layout of the same game, such as driving: tap + and add a Scene key.",
+            "Wasdo only repeats what you set up. It doesn't control recoil or aim for you."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Make sure the Play Store on the new phone is signed in with the same Google account you used to buy Pro, then open Wasdo and go to Settings → Restore purchase. If you bought it with another account, switch to that account in the Play Store first. In regions where Google Play doesn't sell Pro, Pro features are open to you, and anything you've already saved keeps working even if Pro goes on sale there later."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Is Pro a one-time purchase? Will I keep it after updates?",
+          "a": [
+            "Yes. Pro is a one-time purchase, not a subscription. It's tied to the Google account you bought it with, stays through every update, including when Wasdo leaves early access, and covers all Pro features, including ones added later. On a new phone, sign in to the Play Store with the same account and Pro comes back by itself; if it doesn't, tap Restore purchase below.",
+            "Payment goes through Google Play, so the methods you can use (cards, gift cards, carrier billing and so on) depend on your country and your Google account. We can't take payment any other way.",
+            "Have a promo code? Redeem it in the Play Store (profile icon → Payments & subscriptions → Redeem code), then open Wasdo and Pro turns on."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

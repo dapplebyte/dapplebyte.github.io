@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Przestaje działać po chwili w tle. Jak to naprawić?",
           "a": [
-            "Android może zamykać aplikacje w tle, aby oszczędzać energię. Zezwól Wasdo na działanie w tle, wyłączając optymalizację baterii. Niektóre marki (np. MIUI lub Samsung) dodają własne reguły oszczędzania energii — przewodnik na dontkillmyapp.com pokazuje, jak je wyłączyć na Twoim urządzeniu."
+            "Android może zamykać aplikacje w tle, aby oszczędzać energię. Dotknij przycisku poniżej i wykonaj kroki, aby Wasdo działało bez ograniczeń baterii. Niektóre marki dodają jeszcze własne ograniczenia:",
+            "• Xiaomi, Redmi, POCO: włącz Autostart dla Wasdo i ustaw jego oszczędzanie baterii na „Bez ograniczeń”.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: w ustawieniach baterii zezwól Wasdo na automatyczne uruchamianie i działanie w tle.",
+            "• Samsung: w ustawieniach baterii, w limitach użycia w tle, dodaj Wasdo do aplikacji, które nigdy nie są usypiane.",
+            "Nazwy menu różnią się w zależności od wersji Androida; na dontkillmyapp.com są instrukcje dla każdej marki. Pomaga też zablokowanie Wasdo na ekranie ostatnich aplikacji."
           ]
         },
         {
           "id": "q06",
-          "q": "Czy Wasdo wymaga dostępu root?",
+          "q": "Czy Wasdo wymaga roota, komputera lub aktywacji?",
           "a": [
-            "Nie. Wasdo działa przez usługę ułatwień dostępu i nie wymaga roota ani żadnej innej aplikacji pomocniczej."
+            "Nie. Wasdo działa przez usługę ułatwień dostępu Androida. Bez roota, bez komputera, bez ADB czy debugowania bezprzewodowego i bez aplikacji pomocniczych. Usługę włączasz raz; po ponownym uruchomieniu telefonu nie trzeba niczego aktywować od nowa."
           ]
         },
         {
           "id": "q18",
           "q": "Czy Wasdo obsługuje kontrolery?",
           "a": [
-            "Nie. Wasdo jest przeznaczone wyłącznie do klawiatury i myszy. Do kontrolerów użyj naszej siostrzanej aplikacji Gamepad Pro, stworzonej właśnie do tego i działającej razem z Wasdo: gdy obie są zainstalowane, a Gamepad Pro działa, sygnał z kontrolera automatycznie trafia do Gamepad Pro."
+            "Nie. Wasdo jest przeznaczone wyłącznie do klawiatury i myszy. Do kontrolerów użyj naszej siostrzanej aplikacji JoyMapper, która działa razem z Wasdo: grę obsługuje ta aplikacja, która pierwsza ją otworzy, a jeśli uruchomisz grę z poziomu aplikacji, przejmuje ją właśnie ta aplikacja."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Czego potrzebuję, żeby grać z Wasdo?",
+          "a": [
+            "Fizyczna klawiatura i fizyczna mysz. Podłącz je przez przejściówkę USB-C lub hub, odbiornik 2,4 GHz albo Bluetooth. Klawiatura ekranowa się nie liczy, a touchpadem nie obrócisz kamery. Podłącz je przed uruchomieniem gry, bo niektóre gry przeładowują się po podłączeniu klawiatury. Aby sprawdzić, czy Wasdo widzi oba urządzenia, dotknij przycisku „Test urządzeń” poniżej. Chromebooki nie są obsługiwane."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Moje mapowanie nie działa. Co sprawdzić?",
           "a": [
-            "1. Upewnij się, że usługa ułatwień dostępu jest włączona (Ustawienia → Ułatwienia dostępu → Wasdo).",
-            "2. Upewnij się, że mapowanie jest włączone (nie wstrzymane).",
+            "1. Upewnij się, że usługa ułatwień dostępu jest włączona (Ustawienia → Ułatwienia dostępu → Wasdo). Bez niej klawisze nic nie robią w grze.",
+            "2. Upewnij się, że mapowanie nie jest wstrzymane. Dotknij pływającego przełącznika i wybierz „Wznów mapowanie” albo włącz je ponownie na ekranie głównym Wasdo lub kafelkiem Szybkich ustawień.",
             "3. Sprawdź, czy na ekranie głównym klawiatura jest widoczna jako podłączona.",
-            "4. Jeśli wcześniej działało, a przestało, sprawdź ustawienia baterii/tła (zobacz następne pytanie)."
+            "4. Jeśli klawisze same się puszczają, trzymaj palce z dala od ekranu: prawdziwy dotyk anuluje dotknięcia, które przytrzymuje Wasdo.",
+            "5. Jeśli wcześniej działało, a przestało, sprawdź ustawienia baterii i działania w tle (zobacz „Przestaje działać po chwili w tle. Jak to naprawić?”)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Nie i nigdy nie będzie. Kompensację odrzutu, wspomaganie celowania i wszystko, co wykonuje akcje w grze za Ciebie, większość gier traktuje jako oszukiwanie, co może skończyć się blokadą konta. Wasdo zamienia na dotknięcia i przesunięcia wyłącznie Twoje własne naciśnięcia klawiszy i ruchy myszy."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Czy jest gotowy układ do mojej gry?",
+          "a": [
+            "Otwórz stronę gry i dotknij „Nowy układ”. Jeśli Wasdo ma gotowy układ do tej gry, znajdziesz go w sekcji „Dla tej gry”: wybierz go, a dodany zostanie cały zestaw. Gotowe układy są m.in. do Free Fire, PUBG MOBILE i Call of Duty: Mobile i pasują też do wersji regionalnych, takich jak Free Fire MAX, Free Fire India i BGMI. Z czasem dochodzą kolejne gry.",
+            "Gotowe układy odpowiadają domyślnemu rozmieszczeniu przycisków w grze. Jeśli któryś klawisz nie trafia w swój przycisk, dotknij pływającego przełącznika w grze, wybierz „Edytuj klawisze” i przeciągnij go na miejsce. Jeśli przyciski w samej grze są poprzestawiane, najszybciej będzie przywrócić w grze ich domyślne rozmieszczenie.",
+            "Nie ma gotowego układu do Twojej gry? Zacznij od szablonu gatunku i napisz nam, której gry potrzebujesz."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Gra przestaje reagować na mysz i klawisze, gdy mapowanie jest włączone. Co mogę zrobić?",
+          "a": [
+            "Niektóre gry ignorują każde dotknięcie, gdy inne okno trzyma fokus wprowadzania na ekranie, a właśnie w ten sposób Wasdo zwykle blokuje mysz. Jedną z nich jest Standoff 2. W takich grach Wasdo używa trybu zgodności: odczytuje wtedy mysz przez własną usługę klawiatury, więc gra zachowuje fokus i znów reaguje.",
+            "• W grach, o których wiemy, że go potrzebują, tryb zgodności włącza się sam i raz o tym informuje.",
+            "• Jeśli inna gra przestaje reagować przy włączonym mapowaniu, otwórz grę, dotknij pływającego przełącznika i włącz Tryb zgodności. Wyłącza się go w ten sam sposób.",
+            "Podczas gry klawiatura przełącza się na Wasdo, a wraca do poprzedniej, gdy piszesz, wstrzymujesz mapowanie lub wychodzisz z gry. Klawiatura Wasdo nie wyświetla klawiszy na ekranie i nie odczytuje tego, co wpisujesz. Wszystko inne działa jak zwykle: Esc nadal przełącza między trybem kamery a trybem kursora. Mysz trafia do Wasdo dopiero wtedy, gdy gra sama ją zablokuje, zwykle na początku meczu; w menu gry klikasz zwykłym kursorem systemowym.",
+            "Na Androidzie 13 i nowszych nie trzeba niczego ustawiać. Na Androidzie 11 i 12 przy pierwszym użyciu trzeba raz włączyć klawiaturę Wasdo w ustawieniach systemu. Tryb zgodności nie jest dostępny na Androidzie 10 i starszych."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Jak podłączyć klawiaturę i mysz?",
           "a": [
-            "Podłącz je przez USB (zadziała też przejściówka USB-C lub hub) albo sparuj przez Bluetooth w ustawieniach telefonu. Po połączeniu pojawią się na ekranie głównym. Touchpada nie można używać do rozglądania się (zobacz niżej), więc do sterowania kamerą użyj zwykłej myszy."
+            "Podłącz je przez USB (zadziała też przejściówka USB-C lub hub) albo sparuj przez Bluetooth w ustawieniach telefonu. Po połączeniu pojawią się na ekranie głównym. Touchpada nie można używać do rozglądania się, więc do sterowania kamerą użyj zwykłej myszy (zobacz „Dlaczego nie mogę rozglądać się touchpadem?”). Podłącz je przed uruchomieniem gry: niektóre gry przeładowują się po podłączeniu klawiatury."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Jak pisać w grze?",
           "a": [
-            "Naciśnij Enter, aby włączyć tryb pisania: klawiatura trafia wtedy prosto do gry, więc możesz pisać na czacie, a mysz przełącza się na tryb kursora. Naciśnij Enter ponownie, aby wysłać wiadomość i wrócić do mapowań, albo Esc, aby wrócić bez wysyłania. Możesz też nacisnąć „Klawisz trybu pisania” (domyślnie prawy Ctrl) albo dotknąć pływającego przełącznika i wybrać „Tryb pisania”. Jeśli któreś z Twoich mapowań używa już klawisza Enter, Enter działa zgodnie z tym mapowaniem, więc użyj wtedy klawisza trybu pisania. Aby wyłączyć Enter lub zmienić klawisz, otwórz Ustawienia → Klawiatura i mysz."
+            "Naciśnij Enter, aby włączyć tryb pisania: klawiatura trafia wtedy prosto do gry, więc możesz pisać na czacie, a mysz przełącza się na tryb kursora. W trybie kursora możesz też po prostu kliknąć pole czatu w grze, a Wasdo samo przełączy się na tryb pisania. Naciśnij Enter ponownie, aby wysłać wiadomość i wrócić do mapowań, albo Esc, aby wrócić bez wysyłania. Możesz też nacisnąć „Klawisz trybu pisania” (domyślnie prawy Ctrl) albo dotknąć pływającego przełącznika i wybrać „Tryb pisania”. Jeśli któreś z Twoich mapowań używa już klawisza Enter, Enter działa zgodnie z tym mapowaniem, więc użyj wtedy klawisza trybu pisania. Aby wyłączyć Enter lub zmienić klawisz, otwórz Ustawienia → Klawiatura i mysz."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Tak. Klawiatura i mysz komputera nie są widoczne w telefonie jako podłączone urządzenia, więc na ekranie głównym może się pojawić „Brak klawiatury”. Naciśnij w Wasdo dowolny klawisz z literą, a aplikacja rozpozna klawiaturę. Potem jak zwykle dodaj grę i ustaw mapowanie. Tryb kamery wymaga myszy, która wysyła ruch względny. W domyślnym trybie scrcpy mysz używa współrzędnych bezwzględnych, więc tryb kamery może nie zablokować myszy. Uruchom scrcpy z opcją --mouse=uhid (lub -M), aby zasymulować fizyczną mysz. Inne narzędzia do dublowania ekranu mogą działać inaczej."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Jak ustawić szybkie klikanie, szybką zmianę broni lub makro?",
+          "a": [
+            "Wszystko to ustawisz w edytorze układu:",
+            "• Szybkie klikanie (turbo, autoklik): dotknij klawisza i wybierz „Użyj szybkiego klikania”. Przytrzymaj klawisz, a dotknięcia będą się powtarzać bez przerwy.",
+            "• Naciśnij raz, aby włączyć, i jeszcze raz, aby wyłączyć (kucanie, sprint): dotknij klawisza, otwórz jego ustawienia i włącz „Tryb przełączania”.",
+            "• Szybka zmiana broni lub kombo: dotknij klawisza i wybierz „Zmień w makro”, a jedno naciśnięcie odtworzy cały ciąg dotknięć i przesunięć. Jeśli każde naciśnięcie ma dotykać tylko kolejnego punktu, dotknij + i dodaj klawisz „Sekwencja”.",
+            "• Klawisz przełączający na inny układ tej samej gry, np. do jazdy: dotknij + i dodaj klawisz „Scena”.",
+            "Wasdo powtarza tylko to, co ustawisz. Nie kontroluje odrzutu i nie celuje za Ciebie."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Upewnij się, że Sklep Google Play na nowym telefonie jest zalogowany na to samo konto Google, na którym kupiono Pro, a potem otwórz Wasdo i przejdź do Ustawienia → Przywróć zakup. Jeśli Pro kupiono na innym koncie, najpierw przełącz się na nie w Sklepie Google Play. W regionach, w których Google Play nie sprzedaje Pro, funkcje Pro są dla Ciebie dostępne, a wszystko, co już zapisano, będzie działać dalej, nawet jeśli Pro trafi tam później do sprzedaży."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Czy Pro to jednorazowy zakup? Czy zostanie po aktualizacjach?",
+          "a": [
+            "Tak. Pro to jednorazowy zakup, a nie subskrypcja. Jest przypisane do konta Google, na którym je kupiono, zostaje po każdej aktualizacji, także gdy Wasdo wyjdzie z wczesnego dostępu, i obejmuje wszystkie funkcje Pro, również te dodane później. Na nowym telefonie zaloguj się w Sklepie Google Play na to samo konto, a Pro wróci samo; jeśli nie, dotknij „Przywróć zakup” poniżej.",
+            "Płatności obsługuje Google Play, więc dostępne metody (karty, karty podarunkowe, płatności przez operatora itp.) zależą od Twojego kraju i konta Google. Nie możemy przyjmować płatności w inny sposób.",
+            "Masz kod promocyjny? Zrealizuj go w Sklepie Google Play (ikona profilu → Płatności i subskrypcje → Wykorzystaj kod), a potem otwórz Wasdo i Pro się włączy."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

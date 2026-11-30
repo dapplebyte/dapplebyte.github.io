@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Arka planda bir süre sonra duruyor. Nasıl düzeltirim?",
           "a": [
-            "Android, güç tasarrufu için arka plandaki uygulamaları kapatabilir. Pil optimizasyonunu kapatarak Wasdo'nun arka planda çalışmasına izin verin. Bazı markalar (MIUI veya Samsung gibi) ek güç tasarrufu kuralları ekler – dontkillmyapp.com'daki kılavuz bunları cihazınızda nasıl kapatacağınızı gösterir."
+            "Android, güç tasarrufu için arka plandaki uygulamaları kapatabilir. Aşağıdaki düğmeye dokunun ve Wasdo'nun pil kısıtlaması olmadan çalışması için adımları izleyin. Bazı markalar bunun üzerine kendi kısıtlamalarını da ekler:",
+            "• Xiaomi, Redmi, POCO: Wasdo için «Otomatik başlatma» seçeneğini açın ve pil tasarrufunu «Kısıtlama yok» olarak ayarlayın.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: pil ayarlarında Wasdo'nun otomatik başlamasına ve arka planda çalışmasına izin verin.",
+            "• Samsung: Ayarlar → Pil bölümünde arka plan kullanım sınırlarını açın ve Wasdo'yu hiçbir zaman uyku moduna alınmayan uygulamalar arasına ekleyin.",
+            "Menü adları Android sürümüne göre değişir; dontkillmyapp.com'da her marka için adımlar bulunur. Wasdo'yu son uygulamalar ekranında kilitlemek de işe yarar."
           ]
         },
         {
           "id": "q06",
-          "q": "Wasdo root erişimi gerektirir mi?",
+          "q": "Wasdo için root, bilgisayar veya etkinleştirme gerekir mi?",
           "a": [
-            "Hayır. Wasdo erişilebilirlik hizmeti üzerinden çalışır; root ya da başka bir yardımcı uygulama gerektirmez."
+            "Hayır. Wasdo, Android'in erişilebilirlik hizmeti üzerinden çalışır. Root, bilgisayar, ADB, kablosuz hata ayıklama ya da yardımcı uygulama gerekmez. Hizmeti bir kez açarsınız; yeniden başlattıktan sonra tekrarlamanız gereken bir etkinleştirme adımı yoktur."
           ]
         },
         {
           "id": "q18",
           "q": "Wasdo oyun kumandalarını destekliyor mu?",
           "a": [
-            "Hayır. Wasdo yalnızca klavye ve fare için tasarlandı. Oyun kumandaları için tam da bu iş için geliştirilen kardeş uygulamamız Gamepad Pro'yu kullanın; Wasdo ile birlikte çalışır: ikisi de yüklüyken ve Gamepad Pro çalışırken kumanda girişi otomatik olarak Gamepad Pro'ya gider."
+            "Hayır. Wasdo yalnızca klavye ve fare için tasarlandı. Oyun kumandaları için kardeş uygulamamız JoyMapper'ı kullanın; Wasdo ile birlikte çalışır: bir oyunu ilk hangi uygulama açarsa onu o yönetir, bir oyunu uygulamanın içinden başlatırsanız kontrolü o uygulama devralır."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Wasdo ile oynamak için neye ihtiyacım var?",
+          "a": [
+            "Fiziksel bir klavye ve fiziksel bir fare. Bunları USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayabilirsiniz. Ekran klavyesi sayılmaz, dokunmatik yüzeyle de kamera çevrilemez. Bazı oyunlar klavye takıldığında yeniden yüklendiği için bunları oyunu açmadan önce bağlayın. Wasdo'nun ikisini de görüp görmediğini kontrol etmek için aşağıdaki «Cihaz testi» düğmesine dokunun. Chromebook'lar desteklenmez."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Tuş eşlemem çalışmıyor. Neyi kontrol etmeliyim?",
           "a": [
-            "1. Erişilebilirlik hizmetinin açık olduğundan emin olun (Ayarlar → Erişilebilirlik → Wasdo).",
-            "2. Eşlemenin açık (duraklatılmamış) olduğundan emin olun.",
+            "1. Erişilebilirlik hizmetinin açık olduğundan emin olun (Ayarlar → Erişilebilirlik → Wasdo). Bu hizmet olmadan tuşlarınız oyunda hiçbir şey yapmaz.",
+            "2. Eşlemenin duraklatılmadığından emin olun. Yüzen düğmeye dokunup «Eşlemeyi sürdür» seçeneğini seçin ya da eşlemeyi Wasdo ana ekranından veya Hızlı Ayarlar kutucuğundan yeniden açın.",
             "3. Ana ekranda klavyenin bağlı göründüğünü kontrol edin.",
-            "4. Önce çalışıp sonra durduysa pil/arka plan ayarlarını kontrol edin (bir sonraki soruya bakın)."
+            "4. Tuşlar kendiliğinden bırakılıyorsa parmaklarınızı ekrandan uzak tutun: gerçek bir dokunuş, Wasdo'nun basılı tuttuğu dokunuşları iptal eder.",
+            "5. Önce çalışıp sonra durduysa pil ve arka plan ayarlarını kontrol edin (bkz. «Arka planda bir süre sonra duruyor. Nasıl düzeltirim?»)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Hayır, hiçbir zaman da yapmayacak. Sekme kontrolü, nişan yardımı ve oyunda sizin yerinize işlem yapan her şey çoğu oyunda hile sayılır ve hesapların yasaklanmasına yol açabilir. Wasdo yalnızca kendi tuş basışlarınızı ve fare hareketlerinizi dokunuşlara ve kaydırmalara dönüştürür."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Oyunum için hazır bir düzen var mı?",
+          "a": [
+            "Oyununuzun sayfasını açın ve «Yeni düzen» seçeneğine dokunun. Wasdo'da o oyun için hazır bir düzen varsa «Bu oyuna özel» bölümünde listelenir; onu seçtiğinizde setin tamamı eklenir. Free Fire, PUBG MOBILE ve Call of Duty: Mobile gibi oyunlar için hazır düzenler var; bunlar Free Fire MAX, Free Fire India ve BGMI gibi bölgesel sürümleri de kapsar. Zamanla yeni oyunlar eklenir.",
+            "Hazır düzenler, oyunun varsayılan düğme yerleşimine göre hazırlanır. Bir tuş kendi düğmesinin üzerinde değilse oyunda yüzen düğmeye dokunun, «Tuşları düzenle» seçeneğini seçin ve tuşu yerine sürükleyin. Düğmelerin yerini oyunun içinde değiştirdiyseniz en hızlı çözüm, oyunu varsayılan düzenine geri döndürmektir.",
+            "Oyununuz için hazır düzen yok mu? Bir tür şablonuyla başlayın ve hangi oyunu istediğinizi bize yazın."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Eşleme açıkken oyun fareme ve tuşlarıma tepki vermiyor. Ne yapabilirim?",
+          "a": [
+            "Bazı oyunlar, ekranın giriş odağı başka bir penceredeyken hiçbir dokunuşa tepki vermez; Wasdo ise fareyi normalde tam olarak bu yolla kilitler. Standoff 2 bunlardan biridir. Bu oyunlarda Wasdo uyumluluk modunu kullanır: fareyi kendi klavye hizmeti üzerinden okur, böylece oyun odağını korur ve yeniden tepki verir.",
+            "• Buna ihtiyaç duyduğunu bildiğimiz oyunlarda uyumluluk modu kendiliğinden açılır ve sizi bir kez bilgilendirir.",
+            "• Eşleme açıkken tepki vermeyen başka bir oyunda oyunu açın, yüzen düğmeye dokunun ve «Uyumluluk modu» seçeneğini açın. Aynı yerden kapatabilirsiniz.",
+            "Oynarken klavyeniz Wasdo'ya geçer; yazı yazdığınızda, eşlemeyi duraklattığınızda veya oyundan çıktığınızda eski klavyenize döner. Wasdo klavyesinin yazma ekranı yoktur ve yazdıklarınızı okumaz. Diğer her şey her zamanki gibi çalışır: Esc yine kamera modu ile imleç modu arasında geçiş yapar. Fare, oyun onu kendisi kilitledikten sonra Wasdo'ya ulaşır; bu genellikle maç başladığında olur. Oyunun menülerinde normal sistem imleciyle tıklarsınız.",
+            "Android 13 ve sonrasında hiçbir ayar gerekmez. Android 11 ve 12'de istendiğinde Wasdo klavyesini sistem ayarlarından bir kez açmanız yeterlidir. Uyumluluk modu Android 10 ve önceki sürümlerde kullanılamaz."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Klavye ve fareyi nasıl bağlarım?",
           "a": [
-            "USB ile takın (USB-C adaptör veya hub da olur) ya da telefonunuzun ayarlarından Bluetooth ile eşleştirin. Bağlandıktan sonra ana ekranda görünürler. Dokunmatik yüzeyle etrafa bakılamaz (aşağıya bakın), bu yüzden kamera için normal bir fare kullanın."
+            "USB ile takın (USB-C adaptör veya hub da olur) ya da telefonunuzun ayarlarından Bluetooth ile eşleştirin. Bağlandıktan sonra ana ekranda görünürler. Dokunmatik yüzeyle etrafa bakılamaz, bu yüzden kamera için normal bir fare kullanın (bkz. «Etrafa bakmak için neden dokunmatik yüzeyimi kullanamıyorum?»). Bunları oyunu açmadan önce bağlayın: bazı oyunlar klavye takıldığında yeniden yüklenir."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Oyunda nasıl yazı yazarım?",
           "a": [
-            "Yazma moduna geçmek için Enter tuşuna basın: klavyeniz doğrudan oyuna gider, böylece sohbete yazabilirsiniz; fare de imleç moduna geçer. Göndermek ve eşlemelerinize dönmek için Enter tuşuna tekrar basın, göndermeden dönmek için Esc tuşuna basın. Yazma modu tuşuna (varsayılan olarak sağ Ctrl) da basabilir veya yüzen düğmeye dokunup «Yazma modu» seçeneğini seçebilirsiniz. Eşlemelerinizden biri Enter tuşunu zaten kullanıyorsa Enter o eşlemeye göre çalışmaya devam eder; bu durumda yazma modu tuşunu kullanın. Enter tuşunu kapatmak veya tuşu değiştirmek için Ayarlar → Klavye ve fare bölümüne gidin."
+            "Yazma moduna geçmek için Enter tuşuna basın: klavyeniz doğrudan oyuna gider, böylece sohbete yazabilirsiniz; fare de imleç moduna geçer. İmleç modunda oyunun sohbet kutusuna da tıklayabilirsiniz; Wasdo kendiliğinden yazma moduna geçer. Göndermek ve eşlemelerinize dönmek için Enter tuşuna tekrar basın, göndermeden dönmek için Esc tuşuna basın. Yazma modu tuşuna (varsayılan olarak sağ Ctrl) da basabilir veya yüzen düğmeye dokunup «Yazma modu» seçeneğini seçebilirsiniz. Eşlemelerinizden biri Enter tuşunu zaten kullanıyorsa Enter o eşlemeye göre çalışmaya devam eder; bu durumda yazma modu tuşunu kullanın. Enter tuşunu kapatmak veya tuşu değiştirmek için Ayarlar → Klavye ve fare bölümüne gidin."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Evet. Bilgisayarınızdaki klavye ve fare, telefonunuzda bağlı cihaz olarak görünmez; bu yüzden ana ekranda «Klavye yok» yazabilir. Wasdo'da herhangi bir harf tuşuna basın, Wasdo klavyenizi tanır; ardından her zamanki gibi oyununuzu ekleyip eşlemeye başlayın. Kamera modu, göreli hareket gönderen bir fare gerektirir. scrcpy'nin varsayılan modunda fare mutlak koordinatlar kullanır, bu yüzden kamera modu fareyi kilitleyemeyebilir. Fiziksel bir fareyi taklit etmek için scrcpy'yi --mouse=uhid (veya -M) ile başlatın. Diğer ekran yansıtma araçları farklı çalışabilir."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Seri dokunma (turbo), hızlı geçiş veya makro nasıl ayarlanır?",
+          "a": [
+            "Bunların hepsi düzen düzenleyicisinde ayarlanır:",
+            "• Seri dokunma (turbo, otomatik tıklama): bir tuşa dokunun ve «Seri dokunma kullan» seçeneğini seçin. Tuşu basılı tuttuğunuzda art arda dokunur.",
+            "• Bir kez basınca açık kalsın, tekrar basınca dursun (eğilme, koşma): bir tuşa dokunun, ayarlarını açın ve «Aç/kapat» seçeneğini etkinleştirin.",
+            "• Hızlı geçiş veya kombo: bir tuşa dokunun ve «Makroya dönüştür» seçeneğini seçin; böylece tek basış tüm dokunma ve kaydırma zincirini oynatır. Bunun yerine her basışta yalnızca bir sonraki noktaya dokunmak istiyorsanız + simgesine dokunup bir «Dizi» tuşu ekleyin.",
+            "• Araç kullanma gibi, aynı oyunun başka bir düzenine geçiren bir tuş: + simgesine dokunup bir «Sahne» tuşu ekleyin.",
+            "Wasdo yalnızca sizin ayarladığınızı tekrarlar. Sekmeyi sizin yerinize kontrol etmez, sizin yerinize nişan da almaz."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Yeni telefondaki Play Store'da Pro'yu satın aldığınız Google hesabıyla oturum açtığınızdan emin olun, ardından Wasdo'yu açıp Ayarlar → Satın alımı geri yükle bölümüne gidin. Başka bir hesapla satın aldıysanız önce Play Store'da o hesaba geçin. Google Play'in Pro satmadığı bölgelerde Pro özellikleri sizin için açıktır ve Pro daha sonra orada satışa çıksa bile kaydettiğiniz her şey çalışmaya devam eder."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Pro tek seferlik bir satın alım mı? Güncellemelerden sonra da kalır mı?",
+          "a": [
+            "Evet. Pro tek seferlik bir satın alımdır, abonelik değildir. Satın aldığınız Google hesabına bağlıdır, Wasdo erken erişimden çıktığında da dahil olmak üzere her güncellemede kalır ve daha sonra eklenenler dahil tüm Pro özelliklerini kapsar. Yeni bir telefonda Play Store'da aynı hesapla oturum açtığınızda Pro kendiliğinden geri gelir; gelmezse aşağıdaki «Satın alımı geri yükle» düğmesine dokunun.",
+            "Ödeme Google Play üzerinden yapılır; bu yüzden kullanabileceğiniz yöntemler (kartlar, hediye kartları, operatör faturası vb.) ülkenize ve Google hesabınıza bağlıdır. Başka bir yolla ödeme alamıyoruz.",
+            "Promosyon kodunuz mu var? Kodu Play Store'da kullanın (profil simgesi → Ödemeler ve abonelikler → Kodu kullan), ardından Wasdo'yu açın; Pro etkinleşir."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

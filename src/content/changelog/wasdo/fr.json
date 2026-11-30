@@ -3,6 +3,18 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Nouveau mode de compatibilité pour les jeux qui ignorent le tactile quand Wasdo verrouille la souris. À activer depuis la bulle flottante",
+        "Quatre jeux populaires de plus dans la bibliothèque prédéfinie (Pro)",
+        "La vérification au lancement s'assure que l'accessibilité est activée, puis lance le jeu",
+        "FAQ et aide réorganisées, avec des liens directs depuis la configuration",
+        "Correction de plantages avec des noms en double ou un écran externe"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

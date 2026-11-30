@@ -3,6 +3,18 @@
   "locale": "de",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Neuer Kompatibilitätsmodus für Spiele, die Touch ignorieren, solange Wasdo die Maus sperrt. Einschalten über den schwebenden Umschalter",
+        "Vier weitere beliebte Spiele in der Preset-Bibliothek (Pro)",
+        "Der Startcheck prüft, ob die Bedienungshilfe an ist, und startet dann dein Spiel",
+        "FAQ & Hilfe neu sortiert, mit direkten Links aus der Einrichtung",
+        "Abstürze bei doppelten Layoutnamen oder externem Display behoben"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

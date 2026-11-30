@@ -3,6 +3,18 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 200,
+      "name": "1.0.3",
+      "date": "2026-11-30",
+      "items": [
+        "Nowy tryb zgodności dla gier, które ignorują dotyk, gdy Wasdo blokuje mysz. Włączysz go z pływającego przełącznika",
+        "Cztery kolejne popularne gry w bibliotece gotowych układów (Pro)",
+        "Kontrola przed startem sprawdza, czy ułatwienia dostępu są włączone, i uruchamia grę",
+        "Uporządkowane FAQ i pomoc, z linkami prosto z konfiguracji",
+        "Naprawiono awarie przy powtórzonych nazwach układów lub z zewnętrznym ekranem"
+      ]
+    },
+    {
       "code": 3,
       "name": "1.0.2",
       "date": "2026-11-24",
@@ -31,5 +43,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }

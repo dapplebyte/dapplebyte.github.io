@@ -29,21 +29,32 @@
           "id": "q04",
           "q": "Het stopt na een tijdje op de achtergrond. Hoe los ik dit op?",
           "a": [
-            "Android kan apps op de achtergrond sluiten om energie te besparen. Sta Wasdo toe op de achtergrond te draaien door de batterijoptimalisatie uit te zetten. Sommige merken (zoals MIUI of Samsung) voegen extra energiebesparingsregels toe — de gids op dontkillmyapp.com toont hoe je die voor jouw toestel uitzet."
+            "Android kan apps op de achtergrond sluiten om energie te besparen. Tik op de knop hieronder en volg de stappen, zodat Wasdo zonder batterijbeperkingen kan draaien. Sommige merken voegen daar nog eigen beperkingen aan toe:",
+            "• Xiaomi, Redmi, POCO: zet Autostart aan voor Wasdo en zet de batterijbesparing op “Geen beperkingen”.",
+            "• vivo, iQOO, OPPO, realme, OnePlus: sta Wasdo in de batterij-instellingen toe om automatisch te starten en op de achtergrond te draaien.",
+            "• Samsung: voeg Wasdo in Instellingen → Batterij, bij de limieten voor achtergrondgebruik, toe aan de apps die nooit in de slaapstand gaan.",
+            "Menunamen verschillen per Android-versie; op dontkillmyapp.com staan de stappen voor elk merk. Het helpt ook om Wasdo vast te zetten in het overzicht met recente apps."
           ]
         },
         {
           "id": "q06",
-          "q": "Heeft Wasdo root-toegang nodig?",
+          "q": "Heeft Wasdo root, een pc of activering nodig?",
           "a": [
-            "Nee. Wasdo werkt via de toegankelijkheidsdienst en heeft geen root of andere hulp-app nodig."
+            "Nee. Wasdo werkt via de toegankelijkheidsdienst van Android. Geen root, geen computer, geen ADB of draadloze foutopsporing en geen hulp-app. Je zet de dienst één keer aan; na een herstart hoef je niets opnieuw te activeren."
           ]
         },
         {
           "id": "q18",
           "q": "Ondersteunt Wasdo controllers?",
           "a": [
-            "Nee. Wasdo is alleen gemaakt voor toetsenbord en muis. Gebruik voor controllers onze zusterapp Gamepad Pro, die daar speciaal voor gemaakt is en samen met Wasdo werkt: als beide geïnstalleerd zijn en Gamepad Pro actief is, gaat controllerinvoer automatisch naar Gamepad Pro."
+            "Nee. Wasdo is alleen gemaakt voor toetsenbord en muis. Gebruik voor controllers onze zusterapp JoyMapper, die samen met Wasdo werkt: de app die een game als eerste opent, neemt hem over, en als je een game vanuit een app start, neemt die app het over."
+          ]
+        },
+        {
+          "id": "q25",
+          "q": "Wat heb ik nodig om met Wasdo te spelen?",
+          "a": [
+            "Een echt toetsenbord en een echte muis. Sluit ze aan met een USB-C-adapter of hub, een 2,4GHz-ontvanger of via Bluetooth. Het schermtoetsenbord telt niet mee, en met een touchpad kun je de camera niet draaien. Sluit ze aan voordat je de game opent, want sommige games laden opnieuw als er een toetsenbord wordt aangesloten. Wil je controleren of Wasdo ze allebei ziet, tik dan hieronder op “Apparaattest”. Chromebooks worden niet ondersteund."
           ]
         }
       ]
@@ -56,10 +67,11 @@
           "id": "q03",
           "q": "Mijn toewijzing werkt niet. Wat moet ik controleren?",
           "a": [
-            "1. Zorg dat de toegankelijkheidsdienst is ingeschakeld (Instellingen → Toegankelijkheid → Wasdo).",
-            "2. Zorg dat de toewijzing aan staat (niet gepauzeerd).",
+            "1. Zorg dat de toegankelijkheidsdienst is ingeschakeld (Instellingen → Toegankelijkheid → Wasdo). Zonder die dienst doen je toetsen niets in de game.",
+            "2. Zorg dat de toewijzing niet is gepauzeerd. Tik op de zwevende wisselaar en kies “Toewijzing hervatten”, of zet de toewijzing weer aan via het startscherm van Wasdo of de tegel in Snelle instellingen.",
             "3. Controleer of het toetsenbord op het startscherm als verbonden wordt weergegeven.",
-            "4. Werkte het eerder en stopte het, controleer dan de batterij-/achtergrondinstellingen (zie de volgende vraag)."
+            "4. Laten toetsen vanzelf los, houd je vingers dan van het scherm: een echte aanraking annuleert de aanrakingen die Wasdo vasthoudt.",
+            "5. Werkte het eerder en stopte het, controleer dan de batterij- en achtergrondinstellingen (zie “Het stopt na een tijdje op de achtergrond. Hoe los ik dit op?”)."
           ],
           "video": "wZu3W6-XkFk",
           "tiktok": "7708358334658645279"
@@ -96,6 +108,26 @@
           "a": [
             "Nee, en dat komt er ook nooit. Terugslagcompensatie, richthulp en alles wat in de game voor je handelt, wordt door de meeste games als valsspelen gezien en kan tot een ban van je account leiden. Wasdo zet alleen je eigen toetsaanslagen en muisbewegingen om in tikken en vegen."
           ]
+        },
+        {
+          "id": "q26",
+          "q": "Is er een kant-en-klare indeling voor mijn game?",
+          "a": [
+            "Open de pagina van je game en tik op “Nieuwe indeling”. Heeft Wasdo een preset voor die game, dan staat die onder “Voor deze game”. Kies hem en de hele set wordt toegevoegd. Er zijn presets voor onder meer Free Fire, PUBG MOBILE en Call of Duty: Mobile, en ze werken ook voor regionale versies zoals Free Fire MAX, Free Fire India en BGMI. Er komen geleidelijk meer games bij.",
+            "Presets volgen de standaard knopindeling van de game. Staat een toets naast zijn knop, tik dan in de game op de zwevende wisselaar, kies “Toetsen bewerken” en sleep hem op zijn plek. Heb je de knoppen in de game zelf verplaatst, zet de game dan terug op de standaardindeling; dat is de snelste oplossing.",
+            "Geen preset voor je game? Begin met een genresjabloon en laat ons weten welke game je wilt."
+          ]
+        },
+        {
+          "id": "q29",
+          "q": "Een game reageert niet meer op mijn muis en toetsen als de toewijzing aan staat. Wat kan ik doen?",
+          "a": [
+            "Sommige games negeren elke aanraking zolang een ander venster de invoerfocus van het scherm vasthoudt, en juist zo vergrendelt Wasdo normaal de muis. Standoff 2 is er een van. Voor deze games gebruikt Wasdo de compatibiliteitsmodus: de muis wordt dan via een eigen toetsenbordservice gelezen, zodat de game de focus houdt en weer reageert.",
+            "• Voor games waarvan we weten dat ze hem nodig hebben, gaat de compatibiliteitsmodus vanzelf aan en krijg je daar één keer een melding van.",
+            "• Reageert een andere game niet meer zodra de toewijzing aan staat, open dan de game, tik op de zwevende wisselaar en zet Compatibiliteitsmodus aan. Uitzetten gaat op dezelfde manier.",
+            "Tijdens het spelen schakelt je toetsenbord over naar Wasdo, en weer terug als je typt, de toewijzing pauzeert of de game verlaat. Het Wasdo-toetsenbord toont geen toetsen op het scherm en leest niet mee met wat je typt. Verder werkt alles zoals altijd: met Esc wissel je nog steeds tussen cameramodus en cursormodus. De muis komt pas bij Wasdo aan als de game hem zelf vergrendelt, meestal als een potje begint; in de menu's van de game klik je met de gewone systeemcursor.",
+            "Op Android 13 en hoger hoef je niets in te stellen. Op Android 11 en 12 zet je het Wasdo-toetsenbord één keer aan in de systeeminstellingen als daarom gevraagd wordt. De compatibiliteitsmodus is niet beschikbaar op Android 10 en ouder."
+          ]
         }
       ]
     },
@@ -107,7 +139,7 @@
           "id": "q08",
           "q": "Hoe verbind ik een toetsenbord en muis?",
           "a": [
-            "Sluit ze aan via USB (een USB-C-adapter of hub werkt ook) of koppel ze via Bluetooth in de instellingen van je telefoon. Zodra ze verbonden zijn, zie je ze op het startscherm. Met een touchpad kun je niet rondkijken (zie hieronder), dus gebruik voor de camera een gewone muis."
+            "Sluit ze aan via USB (een USB-C-adapter of hub werkt ook) of koppel ze via Bluetooth in de instellingen van je telefoon. Zodra ze verbonden zijn, zie je ze op het startscherm. Met een touchpad kun je niet rondkijken, dus gebruik voor de camera een gewone muis (zie “Waarom kan ik niet rondkijken met mijn touchpad?”). Sluit ze aan voordat je de game opent: sommige games laden opnieuw als er een toetsenbord wordt aangesloten."
           ]
         },
         {
@@ -123,7 +155,7 @@
           "id": "q10",
           "q": "Hoe typ ik in een game?",
           "a": [
-            "Druk op Enter om naar typmodus te gaan: je toetsenbord gaat dan rechtstreeks naar de game zodat je kunt chatten, en de muis schakelt naar cursormodus. Druk nog een keer op Enter om te verzenden en terug te gaan naar je toewijzingen, of druk op Esc om terug te gaan zonder te verzenden. Je kunt ook op de “Toets voor typmodus” drukken (standaard de rechter Ctrl), of op de zwevende wisselaar tikken en “Typmodus” kiezen. Gebruikt een van je toewijzingen Enter al, dan blijft Enter doen wat je daar hebt ingesteld; gebruik in dat geval de toets voor typmodus. Wil je Enter uitzetten of een andere toets kiezen, ga dan naar Instellingen → Toetsenbord en muis."
+            "Druk op Enter om naar typmodus te gaan: je toetsenbord gaat dan rechtstreeks naar de game zodat je kunt chatten, en de muis schakelt naar cursormodus. In cursormodus kun je ook op het chatvak van de game klikken; Wasdo schakelt dan vanzelf naar typmodus. Druk nog een keer op Enter om te verzenden en terug te gaan naar je toewijzingen, of druk op Esc om terug te gaan zonder te verzenden. Je kunt ook op de “Toets voor typmodus” drukken (standaard de rechter Ctrl), of op de zwevende wisselaar tikken en “Typmodus” kiezen. Gebruikt een van je toewijzingen Enter al, dan blijft Enter doen wat je daar hebt ingesteld; gebruik in dat geval de toets voor typmodus. Wil je Enter uitzetten of een andere toets kiezen, ga dan naar Instellingen → Toetsenbord en muis."
           ],
           "video": "ZtQ9YGi0tJI",
           "tiktok": "7708358689702432031"
@@ -192,6 +224,18 @@
           "a": [
             "Ja. Het toetsenbord en de muis van je computer verschijnen op je telefoon niet als verbonden apparaten, dus op het startscherm kan “Geen toetsenbord” staan. Druk in Wasdo op een willekeurige lettertoets, dan herkent Wasdo je toetsenbord. Daarna voeg je zoals altijd je game toe en stel je de toewijzing in. Cameramodus heeft een muis nodig die relatieve bewegingen doorgeeft. In de standaardmodus van scrcpy gebruikt de muis absolute coördinaten, waardoor cameramodus de muis misschien niet kan vergrendelen. Start scrcpy met --mouse=uhid (of -M) om een fysieke muis te simuleren. Andere tools voor schermspiegeling werken mogelijk anders."
           ]
+        },
+        {
+          "id": "q27",
+          "q": "Hoe stel ik snelvuur, snel wisselen of een macro in?",
+          "a": [
+            "Dit stel je allemaal in de indelingseditor in:",
+            "• Snel tikken (snelvuur): tik op een toets en kies “Snelvuur gebruiken”. Zolang je de toets ingedrukt houdt, tikt hij steeds opnieuw.",
+            "• Eén keer drukken om aan te zetten, nog een keer om te stoppen (bukken, sprinten): tik op een toets, open de instellingen ervan en zet “Toggle” aan.",
+            "• Snel wisselen of een combo: tik op een toets en kies “Omzetten in macro”; één druk speelt dan de hele serie tikken en vegen af. Wil je liever dat elke druk alleen op het volgende punt tikt, tik dan op + en voeg een “Reeks”-toets toe.",
+            "• Een toets die naar een andere indeling van dezelfde game wisselt, bijvoorbeeld voor rijden: tik op + en voeg een “Scène”-toets toe.",
+            "Wasdo herhaalt alleen wat jij hebt ingesteld. Het compenseert geen terugslag en mikt niet voor je."
+          ]
         }
       ]
     },
@@ -212,9 +256,18 @@
           "a": [
             "Zorg dat je in de Play Store op de nieuwe telefoon bent ingelogd met hetzelfde Google-account waarmee je Pro hebt gekocht. Open daarna Wasdo en ga naar Instellingen → Aankoop herstellen. Heb je het met een ander account gekocht, schakel dan eerst in de Play Store over naar dat account. In regio's waar Google Play Pro niet verkoopt, zijn de Pro-functies voor je beschikbaar, en alles wat je al hebt opgeslagen blijft werken, ook als Pro daar later in de verkoop gaat."
           ]
+        },
+        {
+          "id": "q28",
+          "q": "Is Pro een eenmalige aankoop? Blijft het na updates behouden?",
+          "a": [
+            "Ja. Pro is een eenmalige aankoop, geen abonnement. Het is gekoppeld aan het Google-account waarmee je het hebt gekocht, blijft bij elke update behouden, ook wanneer Wasdo uit de vroege toegang komt, en omvat alle Pro-functies, ook functies die later worden toegevoegd. Log op een nieuwe telefoon in de Play Store in met hetzelfde account, dan komt Pro vanzelf terug; gebeurt dat niet, tik dan hieronder op “Aankoop herstellen”.",
+            "De betaling loopt via Google Play, dus welke betaalmethoden je kunt gebruiken (kaarten, cadeaukaarten, betalen via je provider enzovoort) hangt af van je land en je Google-account. Op een andere manier betalen is niet mogelijk.",
+            "Heb je een promotiecode? Wissel die in de Play Store in (profielicoon → Betalingen en abonnementen → Code inwisselen), open daarna Wasdo en Pro wordt ingeschakeld."
+          ]
         }
       ]
     }
   ],
-  "extractedAt": "2026-11-24"
+  "extractedAt": "2026-11-30"
 }
