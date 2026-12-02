@@ -3,6 +3,17 @@
   "locale": "en",
   "entries": [
     {
+      "code": 2020,
+      "name": "2.0.2",
+      "date": "2026-12-02",
+      "items": [
+        "New: Settings → In-game panel → Hide while paused keeps the floating button and key hints off screen while mapping is paused.",
+        "Compatibility mode now turns on by itself for games that need it, such as Standoff 2 (Android 13–15).",
+        "Easier setup steps for Xiaomi, Redmi and POCO, and a new FAQ on Android's \"full access\" reminder.",
+        "With Wasdo also installed, the app you started first keeps control."
+      ]
+    },
+    {
       "code": 2010,
       "name": "2.0.1",
       "date": "2026-11-28",
@@ -162,5 +173,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-28"
+  "extractedAt": "2026-12-02"
 }

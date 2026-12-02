@@ -3,6 +3,17 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 2020,
+      "name": "2.0.2",
+      "date": "2026-12-02",
+      "items": [
+        "Nowość: Ustawienia → Panel w grze → „Ukryj po wstrzymaniu” chowa pływający przycisk i podpowiedzi, gdy mapowanie jest wstrzymane.",
+        "Tryb zgodności włącza się teraz sam w grach, które go potrzebują, np. w Standoff 2 (Android 13–15).",
+        "Prostsza konfiguracja na Xiaomi, Redmi i POCO oraz nowe pytanie w FAQ: dlaczego Android przypomina o „pełnym dostępie”.",
+        "Gdy masz też zainstalowane Wasdo, kontrolę zachowuje aplikacja uruchomiona jako pierwsza."
+      ]
+    },
+    {
       "code": 2010,
       "name": "2.0.1",
       "date": "2026-11-28",
@@ -162,5 +173,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-28"
+  "extractedAt": "2026-12-02"
 }

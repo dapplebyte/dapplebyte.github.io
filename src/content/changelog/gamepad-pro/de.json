@@ -3,6 +3,17 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2020,
+      "name": "2.0.2",
+      "date": "2026-12-02",
+      "items": [
+        "Neu: Einstellungen → In-Game-Panel → „Bei Pause ausblenden“ blendet die schwebende Schaltfläche und die Tastenhinweise aus, solange die Zuordnung pausiert ist.",
+        "Der Kompatibilitätsmodus schaltet sich bei Spielen, die ihn brauchen, jetzt selbst ein, etwa bei Standoff 2 (Android 13–15).",
+        "Einfachere Einrichtung auf Xiaomi, Redmi und POCO und eine neue FAQ zum Android-Hinweis auf „vollen Zugriff“.",
+        "Ist auch Wasdo installiert, behält die zuerst gestartete App die Kontrolle."
+      ]
+    },
+    {
       "code": 2010,
       "name": "2.0.1",
       "date": "2026-11-28",
@@ -162,5 +173,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-28"
+  "extractedAt": "2026-12-02"
 }

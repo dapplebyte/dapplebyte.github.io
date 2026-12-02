@@ -3,6 +3,17 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 2020,
+      "name": "2.0.2",
+      "date": "2026-12-02",
+      "items": [
+        "Nouveau : Paramètres → Panneau en jeu → « Masquer en pause » cache le bouton flottant et les repères de boutons pendant la pause du mappage.",
+        "Le Mode de compatibilité s'active désormais tout seul pour les jeux qui en ont besoin, comme Standoff 2 (Android 13 à 15).",
+        "Configuration simplifiée sur Xiaomi, Redmi et POCO, et nouvelle question de FAQ sur le rappel d'« accès complet » d'Android.",
+        "Si Wasdo est aussi installé, l'app lancée en premier garde le contrôle."
+      ]
+    },
+    {
       "code": 2010,
       "name": "2.0.1",
       "date": "2026-11-28",
@@ -161,5 +172,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-28"
+  "extractedAt": "2026-12-02"
 }
