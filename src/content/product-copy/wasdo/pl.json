@@ -16,9 +16,7 @@
     {
       "id": "no-root",
       "title": "Bez Root, ADB i aktywacji",
-      "paragraphs": [
-        "Wiele aplikacji do klawiatury i myszy wymaga parowania debugowania bezprzewodowego, ADB z komputera albo aktywacji po każdym restarcie. Wasdo nie."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Tylko ułatwienia dostępu, bez Shizuku i aplikacji pomocniczych",
         "Bez kodów parowania, debugowania USB i komputera",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Jak gracze używają Wasdo",
-      "paragraphs": [],
+      "title": "Testowane na prawdziwych urządzeniach: Free Fire, PUBG MOBILE, CODM i inne",
+      "paragraphs": [
+        "Gotowe układy (Pro) robiliśmy i testowaliśmy na prawdziwych telefonach i tabletach. Dopasowują się do ekranu, a cały zestaw dodasz jednym dotknięciem:"
+      ],
       "bullets": [
-        "Strzelanki na tablecie: WASD, rozglądanie myszą, klawisze przeładowania i kucania",
-        "Gry MOBA z klawiszami umiejętności i Smart Cast w Pro",
-        "RPG akcji z unikami i kombosami umiejętności na klawiaturze",
-        "Tablet w etui z klawiaturą albo telefon z hubem USB"
+        "Free Fire i Free Fire MAX: pieszo, jazda, pasażer i samolot; rozglądanie myszą działa też przy strzelaniu",
+        "PUBG MOBILE: sześć układów, m.in. pieszo, jazda i pływanie, przełączane klawiszami F1–F6",
+        "Call of Duty: Mobile: Wieloosobowy i Battle Royale",
+        "Standoff 2: w trybie zgodności mysz działa, nawet gdy gra traci fokus",
+        "eFootball, EA SPORTS FC Mobile i Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Wyzwalanie przy naciśnięciu, długim lub podwójnym naciśnięciu albo puszczeniu",
         "Joystick WASD w ośmiu kierunkach i klawisz sprintu",
         "Lewy, prawy, środkowy i boczne przyciski myszy",
-        "Kliknięcie w miejscu kursora w menu, na mapie i w ekwipunku"
+        "Kliknięcie w miejscu kursora w menu i w ekwipunku"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Gotowe układy i szablony do FPS, MOBA i RPG",
+      "title": "Szablony układów do FPS, MOBA i RPG",
       "paragraphs": [],
       "bullets": [
-        "Pro: gotowe układy gier pod proporcje ekranu",
         "Szablony FPS, MOBA, Akcja z otwartym światem i Ogólny",
         "Edytor „przeciągnij i upuść”, rozmiar i przezroczystość klawiszy",
         "Jeden klawisz dotyka naraz kilku punktów",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: zaawansowane sterowanie myszą i makra",
       "paragraphs": [
-        "Na start za darmo, bez reklam. Wasdo Pro dodaje nieograniczone gry i układy, gotowe układy, kombinacje z modyfikatorami (Shift, Ctrl lub Alt + klawisz), krzywe czułości z osobną osią X i Y, wygładzanie i czułość przy zbliżeniu celownika, klawisze kółka myszy, makra jednym klawiszem, przełączanie scen, klawisze przełączające i sekwencje oraz Smart Cast w grach MOBA. Zapisane układy nadal działają."
+        "Na start za darmo, bez reklam. Wasdo Pro dodaje nieograniczone gry i układy, gotowe układy, kombinacje z modyfikatorami, krzywe czułości z osobną osią X i Y, wygładzanie, czułość przy zbliżeniu celownika, klawisze kółka myszy, makra jednym klawiszem, przełączanie scen, klawisze przełączające i sekwencje oraz Smart Cast w grach MOBA. Zapisane układy nadal działają."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Bez kontroli odrzutu i wspomagania celowania. Wasdo zamienia na dotknięcia tylko Twoje ruchy.",
         "Touchpad nie obraca kamery. Użyj zwykłej myszy.",
         "Zewnętrzny ekran działa w trybie dublowania, nie w trybie pulpitu Samsung DeX.",
-        "Do pada wypróbuj naszą siostrzaną aplikację Gamepad Pro.",
         "Nazwy gier należą do ich właścicieli. Wasdo nie jest powiązane z żadnym wydawcą."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Coś nie działa?",
       "paragraphs": [
-        "Najpierw otwórz Ustawienia → Pomoc i wsparcie → Pomocnik połączenia. Nadal nic? Zanim wystawisz opinię, napisz na feedback@dapplebyte.com i podaj model telefonu oraz grę. Czytamy każdą wiadomość."
+        "Najpierw otwórz Ustawienia → Pomoc i wsparcie → Pomocnik połączenia. Nadal nic? Zanim wystawisz opinię, napisz na feedback@dapplebyte.com i podaj model telefonu oraz grę."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

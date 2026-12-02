@@ -9,16 +9,14 @@
       "id": "intro",
       "title": "Handyspiele mit Tastatur und Maus spielen: ohne Root, ohne ADB",
       "paragraphs": [
-        "Mit dem Keyboard-Mouse-Mapper Wasdo spielst du am Android-Handy oder -Tablet mit Tastatur und Maus. USB- oder Bluetooth-Tastatur und -Maus anschließen, Tasten auf die Spielbuttons legen und wie am PC steuern: WASD zum Laufen, die Maus für die Kamera, Tasten für Skills und Waffen. Ohne Root, ADB oder PC und ohne Kopplung per kabellosem Debugging. Eine Bedienungshilfe-Berechtigung einschalten, fertig."
+        "Mit dem Keyboard-Mouse-Mapper Wasdo spielst du am Android-Handy oder -Tablet mit Tastatur und Maus. USB- oder Bluetooth-Tastatur und -Maus anschließen, Tasten auf die Spielbuttons legen und wie am PC steuern: WASD zum Laufen, die Maus für die Kamera, Tasten für Skills und Waffen. Eine Bedienungshilfe-Berechtigung einschalten, fertig."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
       "title": "Ohne Root, ohne ADB, ohne Aktivierung",
-      "paragraphs": [
-        "Viele Apps dieser Art verlangen kabelloses Debugging, ADB am Computer oder nach jedem Neustart eine neue Aktivierung. Wasdo nicht."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Nur die Bedienungshilfe, kein Shizuku, keine Hilfs-App",
         "Keine Kopplungscodes, kein USB-Debugging, kein PC",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "So spielen andere mit Wasdo",
-      "paragraphs": [],
+      "title": "Auf echten Geräten getestet: Free Fire, PUBG MOBILE, CODM und mehr",
+      "paragraphs": [
+        "Presets (Pro), auf echten Handys und Tablets erstellt und getestet: Sie passen sich ans Bildschirmformat an und lassen sich mit einem Fingertipp komplett hinzufügen:"
+      ],
       "bullets": [
-        "Shooter auf dem Tablet: WASD, Umsehen mit der Maus, Tasten zum Nachladen und Ducken",
-        "MOBA-Spiele mit Skill-Tasten, Smart Cast mit Pro",
-        "Action-RPGs mit Ausweichen und Skill-Kombos auf der Tastatur",
-        "Tablet mit Tastatur-Hülle oder Handy am USB-Hub"
+        "Free Fire und Free Fire MAX: Zu Fuß, Fahren, Beifahrer, Flugzeug; die Maus dreht die Kamera auch beim Schießen",
+        "PUBG MOBILE: sechs Layouts, z. B. Zu Fuß, Fahren, Schwimmen; Wechsel per F1–F6",
+        "Call of Duty: Mobile (Mehrspieler, Battle Royale)",
+        "Standoff 2: Der Kompatibilitätsmodus hält die Maus aktiv, wenn das Spiel den Fokus verliert",
+        "eFootball, EA SPORTS FC Mobile und Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Auslösen beim Drücken, langen Drücken, Doppeltippen oder Loslassen",
         "WASD-Joystick mit acht Richtungen und Sprint-Taste",
         "Linke, rechte, mittlere und Seitentasten der Maus belegen",
-        "Klick an der Cursorposition für Menüs, Karte und Inventar"
+        "Klick an der Cursorposition für Menüs und Inventar"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Presets und Vorlagen für FPS, MOBA und RPG",
+      "title": "Vorlagen für FPS, MOBA und RPG, Drag-and-drop-Editor",
       "paragraphs": [],
       "bullets": [
-        "Fertige Presets mit Pro, passend zum Bildschirmformat",
         "Vorlagen: FPS, MOBA, Open-World-Action und Allgemein",
         "Drag-and-drop-Editor, Tastengröße und Deckkraft einstellbar",
         "Eine Taste tippt mehrere Stellen zugleich an",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: erweiterte Maussteuerung und Makros",
       "paragraphs": [
-        "Kostenlos starten, keine Werbung. Wasdo Pro bringt unbegrenzte Spiele und Layouts, fertige Presets, Modifikator-Kombis (Shift, Ctrl oder Alt + Taste), Empfindlichkeitskurven mit X und Y getrennt, Glättung und Zielfernrohr-Empfindlichkeit, Mausrad-Tasten, Ein-Tasten-Makros, Szenenwechsel, Toggle- und Sequenztasten sowie MOBA-Smart-Cast. Gespeicherte Layouts funktionieren weiter."
+        "Kostenlos starten, keine Werbung. Wasdo Pro bringt unbegrenzte Spiele und Layouts, fertige Presets, Modifikator-Kombis, Empfindlichkeitskurven mit X und Y getrennt, Glättung, Zielfernrohr-Empfindlichkeit, Mausrad-Tasten, Ein-Tasten-Makros, Szenenwechsel, Toggle- und Sequenztasten sowie MOBA-Smart-Cast. Gespeicherte Layouts funktionieren weiter."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Kein Rückstoßausgleich, keine Zielhilfe. Wasdo macht nur aus deinen Eingaben Berührungen.",
         "Touchpads können die Kamera nicht drehen. Nimm eine normale Maus.",
         "Externe Displays laufen im Spiegelungsmodus, nicht im Desktopmodus von Samsung DeX.",
-        "Für Controller: unsere Schwester-App Gamepad Pro.",
         "Spielnamen gehören ihren Inhabern. Wasdo ist mit keinem Publisher verbunden."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Funktioniert etwas nicht?",
       "paragraphs": [
-        "Öffne zuerst Einstellungen → Hilfe und Support → Verbindungshilfe. Klappt es nicht? Schreib vor einer Bewertung an feedback@dapplebyte.com, mit Handymodell und Spiel. Wir lesen jede Nachricht."
+        "Öffne zuerst Einstellungen → Hilfe und Support → Verbindungshilfe. Klappt es nicht? Schreib vor einer Bewertung an feedback@dapplebyte.com, mit Handymodell und Spiel."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

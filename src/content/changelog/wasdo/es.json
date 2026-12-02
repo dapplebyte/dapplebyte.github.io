@@ -3,6 +3,17 @@
   "locale": "es",
   "entries": [
     {
+      "code": 202,
+      "name": "2.0.2",
+      "date": "2026-12-01",
+      "items": [
+        "Cámara más fluida: el movimiento del mouse llega antes al juego y los giros rápidos pierden menos recorrido",
+        "Nuevas teclas de velocidad de cámara: en modo cámara, presiona [ para hacerla más lenta o ] para hacerla más rápida",
+        "Las instalaciones nuevas empiezan con una cámara más suave; tus esquemas actuales se sienten igual",
+        "Menos congelamientos y avisos de \"no responde\" mientras juegas"
+      ]
+    },
+    {
       "code": 200,
       "name": "1.0.3",
       "date": "2026-11-30",
@@ -43,5 +54,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

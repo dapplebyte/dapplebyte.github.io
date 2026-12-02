@@ -3,6 +3,17 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 202,
+      "name": "2.0.2",
+      "date": "2026-12-01",
+      "items": [
+        "Góc nhìn mượt hơn: chuyển động chuột tới game nhanh hơn, khi vẩy tâm nhanh cũng ít bị hụt quãng đường hơn",
+        "Thêm phím chỉnh tốc độ góc nhìn: ở chế độ góc nhìn, bấm [ để chậm lại hoặc ] để nhanh hơn",
+        "Bản cài mới bắt đầu với tốc độ góc nhìn dịu hơn; layout hiện có của bạn vẫn giữ cảm giác cũ",
+        "Giảm tình trạng đứng hình và \"không phản hồi\" khi đang chơi"
+      ]
+    },
+    {
       "code": 200,
       "name": "1.0.3",
       "date": "2026-11-30",
@@ -43,5 +54,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

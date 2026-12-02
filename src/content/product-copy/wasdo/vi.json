@@ -9,7 +9,7 @@
       "id": "intro",
       "title": "Chơi game bằng bàn phím và chuột trên điện thoại: không cần root, không cần ADB",
       "paragraphs": [
-        "Wasdo là ứng dụng map bàn phím chuột giúp bạn chơi game bằng bàn phím và chuột trên điện thoại và máy tính bảng Android. Kết nối bàn phím và chuột USB hoặc Bluetooth, đặt phím lên các nút trong game và chơi như trên PC: WASD để di chuyển, chuột để xoay góc nhìn, phím để tung kỹ năng và đổi súng. Không cần root, không cần ADB, không cần PC và không cần ghép nối gỡ lỗi không dây. Chỉ cần bật một quyền Trợ năng là chơi được."
+        "Wasdo là ứng dụng map bàn phím chuột giúp bạn chơi game bằng bàn phím và chuột trên điện thoại và máy tính bảng Android. Kết nối bàn phím và chuột USB hoặc Bluetooth, đặt phím lên các nút trong game và chơi như trên PC: WASD để di chuyển, chuột để xoay góc nhìn, phím để tung kỹ năng và đổi súng. Chỉ cần bật một quyền Trợ năng là chơi được."
       ],
       "bullets": []
     },
@@ -27,13 +27,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Mọi người thường dùng Wasdo thế nào",
-      "paragraphs": [],
+      "title": "Tinh chỉnh trên máy thật: Free Fire, PUBG MOBILE, CODM v.v.",
+      "paragraphs": [
+        "Dựng và thử trên điện thoại, máy tính bảng thật, tự khớp tỉ lệ màn hình, một chạm thêm cả bộ (Pro):"
+      ],
       "bullets": [
-        "Game bắn súng trên máy tính bảng: WASD di chuyển, chuột xoay góc nhìn, phím để nạp đạn và ngồi",
-        "Game MOBA với phím kỹ năng, Smart Cast khi có Pro",
-        "Game nhập vai hành động: né đòn và combo kỹ năng bằng bàn phím",
-        "Máy tính bảng có bao da bàn phím, hoặc điện thoại cắm hub USB"
+        "Free Fire, Free Fire MAX: bốn bộ Đi bộ, Lái xe, Hành khách, Máy bay; vừa bắn vừa xoay góc nhìn bằng chuột",
+        "PUBG MOBILE: sáu bộ như Đi bộ, Lái xe, Bơi, đổi bằng F1–F6",
+        "Call of Duty: Mobile: Nhiều người chơi, Sinh tồn",
+        "Standoff 2: Chế độ tương thích giữ chuột chạy khi game mất tiêu điểm",
+        "eFootball, EA SPORTS FC Mobile, Brawl Stars"
       ]
     },
     {
@@ -45,7 +48,7 @@
         "Kích hoạt khi nhấn, nhấn giữ, nhấn đúp hoặc khi thả",
         "Joystick WASD tám hướng kèm phím chạy nhanh",
         "Gán chuột trái, chuột phải, chuột giữa và nút bên",
-        "Nhấp tại vị trí con trỏ để mở menu, bản đồ, túi đồ"
+        "Nhấp tại vị trí con trỏ để mở menu và túi đồ"
       ]
     },
     {
@@ -61,10 +64,9 @@
     },
     {
       "id": "presets",
-      "title": "Layout có sẵn và mẫu cho FPS, MOBA, RPG",
+      "title": "Mẫu cho FPS, MOBA, RPG và trình chỉnh sửa",
       "paragraphs": [],
       "bullets": [
-        "Layout có sẵn cho game với Pro, tự khớp tỉ lệ màn hình của bạn",
         "Mẫu theo thể loại: FPS, MOBA, Hành động thế giới mở và Chung",
         "Trình chỉnh sửa kéo thả, chỉnh được cỡ phím và độ trong suốt",
         "Một phím chạm nhiều điểm cùng lúc",
@@ -85,7 +87,7 @@
       "id": "pro",
       "title": "Wasdo Pro: tính năng chuột và macro nâng cao",
       "paragraphs": [
-        "Bắt đầu miễn phí, không quảng cáo. Wasdo Pro mở thêm game và layout không giới hạn, layout có sẵn, tổ hợp phím bổ trợ (Shift, Ctrl hoặc Alt cộng một phím), đường cong độ nhạy chuột, độ nhạy riêng cho trục X và Y, làm mượt và độ nhạy ống ngắm tùy chỉnh, phím con lăn chuột, macro một phím, chuyển cảnh, phím Toggle và phím chuỗi, cùng Smart Cast cho MOBA. Các layout bạn đã lưu vẫn dùng bình thường."
+        "Bắt đầu miễn phí, không quảng cáo. Wasdo Pro mở thêm game và layout không giới hạn, layout có sẵn, tổ hợp phím bổ trợ, đường cong độ nhạy chuột, độ nhạy riêng cho trục X và Y, làm mượt, độ nhạy ống ngắm tùy chỉnh, phím con lăn chuột, macro một phím, chuyển cảnh, phím Toggle và phím chuỗi, cùng Smart Cast cho MOBA. Các layout bạn đã lưu vẫn dùng bình thường."
       ],
       "bullets": []
     },
@@ -114,10 +116,10 @@
       "id": "support",
       "title": "Gặp sự cố?",
       "paragraphs": [
-        "Hãy mở Cài đặt → Trợ giúp và hỗ trợ → Trợ lý kết nối. Vẫn chưa được? Gửi email tới feedback@dapplebyte.com kèm dòng máy và tên game trước khi để lại đánh giá. Chúng tôi đọc mọi tin nhắn."
+        "Hãy mở Cài đặt → Trợ giúp và hỗ trợ → Trợ lý kết nối. Vẫn chưa được? Gửi email tới feedback@dapplebyte.com kèm dòng máy và tên game trước khi để lại đánh giá."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

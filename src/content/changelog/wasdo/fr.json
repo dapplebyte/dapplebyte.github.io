@@ -3,6 +3,17 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 202,
+      "name": "2.0.2",
+      "date": "2026-12-01",
+      "items": [
+        "Caméra plus fluide : les mouvements de la souris arrivent plus vite dans le jeu, et les flicks rapides perdent moins de distance",
+        "Nouvelles touches de vitesse de la caméra : en mode caméra, appuyez sur [ pour la ralentir ou sur ] pour l'accélérer",
+        "Les nouvelles installations démarrent avec une caméra plus douce ; vos dispositions existantes ne changent pas",
+        "Moins de blocages et de messages « ne répond pas » en jeu"
+      ]
+    },
+    {
       "code": 200,
       "name": "1.0.3",
       "date": "2026-11-30",
@@ -43,5 +54,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

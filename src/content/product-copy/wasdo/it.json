@@ -16,9 +16,7 @@
     {
       "id": "no-root",
       "title": "Senza root, senza ADB, senza attivazione",
-      "paragraphs": [
-        "Molte app simili chiedono il debug wireless, ADB da un computer o una nuova attivazione dopo ogni riavvio. Wasdo no."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Solo il servizio di accessibilità, niente Shizuku né app di supporto",
         "Niente codici di associazione, debug USB o PC",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Come usano Wasdo i giocatori",
-      "paragraphs": [],
+      "title": "Testati su dispositivi reali: Free Fire, PUBG MOBILE, CODM e altri",
+      "paragraphs": [
+        "Schemi predefiniti (Pro) creati e provati su smartphone e tablet reali: si adattano al tuo schermo e si aggiungono in blocco con un tocco:"
+      ],
       "bullets": [
-        "Sparatutto su tablet: WASD, visuale col mouse, tasti per ricaricare e accovacciarsi",
-        "MOBA con tasti abilità e Smart Cast con Pro",
-        "RPG d'azione con schivate e combo sulla tastiera",
-        "Tablet con custodia tastiera, o smartphone su un hub USB"
+        "Free Fire e Free Fire MAX: A piedi, Guida, Passeggero, Aereo; la visuale col mouse resta attiva mentre spari",
+        "PUBG MOBILE: sei schemi, tra cui A piedi, Guida, Nuoto, da cambiare con F1–F6",
+        "Call of Duty: Mobile (Multigiocatore, Battle Royale)",
+        "Standoff 2: la modalità compatibilità tiene attivo il mouse quando il gioco perde il focus",
+        "eFootball, EA SPORTS FC Mobile e Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Attivazione alla pressione, pressione lunga, doppio tocco o rilascio",
         "Joystick WASD a otto direzioni con tasto scatto",
         "Mappa i tasti sinistro, destro, centrale e laterali del mouse",
-        "Clic sotto il cursore per menu, mappa e inventario"
+        "Clic sotto il cursore per menu e inventario"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Schemi predefiniti e modelli per FPS, MOBA e RPG",
+      "title": "Modelli per FPS, MOBA e RPG ed editor drag and drop",
       "paragraphs": [],
       "bullets": [
-        "Schemi predefiniti con Pro, adattati al tuo schermo",
         "Modelli FPS, MOBA, Azione open world e Generale",
         "Editor drag and drop, dimensione e opacità dei tasti regolabili",
         "Un tasto tocca più punti insieme",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: mouse avanzato e macro",
       "paragraphs": [
-        "Gratis per iniziare, senza pubblicità. Wasdo Pro aggiunge giochi e schemi illimitati, schemi predefiniti, combinazioni con modificatori (Shift, Ctrl o Alt + tasto), curve di sensibilità con X e Y separate, smussatura e sensibilità del mirino, tasti della rotellina, macro a un tasto, cambio scena, tasti Toggle e sequenza, e Smart Cast per MOBA. Gli schemi già salvati continuano a funzionare."
+        "Gratis per iniziare, senza pubblicità. Wasdo Pro aggiunge giochi e schemi illimitati, schemi predefiniti, combinazioni con modificatori, curve di sensibilità con X e Y separate, smussatura, sensibilità del mirino, tasti della rotellina, macro a un tasto, cambio scena, tasti Toggle e sequenza, e Smart Cast per MOBA. Gli schemi già salvati continuano a funzionare."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Niente controllo del rinculo né mira assistita: Wasdo trasforma solo i tuoi comandi in tocchi.",
         "Il touchpad non ruota la visuale. Usa un mouse normale.",
         "Display esterni: modalità mirroring, non la modalità desktop di Samsung DeX.",
-        "Per i controller, prova la nostra app gemella Gamepad Pro.",
         "I nomi dei giochi appartengono ai rispettivi proprietari. Wasdo non è affiliato ad alcun publisher."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Qualcosa non funziona?",
       "paragraphs": [
-        "Apri prima Impostazioni → Guida e supporto → Assistente di connessione. Ancora problemi? Prima di recensire scrivi a feedback@dapplebyte.com con modello di telefono e gioco. Leggiamo ogni messaggio."
+        "Apri prima Impostazioni → Guida e supporto → Assistente di connessione. Ancora problemi? Prima di recensire scrivi a feedback@dapplebyte.com con modello di telefono e gioco."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

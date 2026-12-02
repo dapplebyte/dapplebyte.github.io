@@ -16,9 +16,7 @@
     {
       "id": "no-root",
       "title": "Root, ADB ve Etkinleştirme Gerekmez",
-      "paragraphs": [
-        "Birçok klavye ve fare uygulaması kablosuz hata ayıklama eşleştirmesi, bilgisayardan ADB ya da her yeniden başlatmada tekrar etkinleştirme ister. Wasdo istemez."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Yalnızca Erişilebilirlik hizmeti; Shizuku ya da yardımcı uygulama yok",
         "Eşleştirme kodu, USB hata ayıklama, bilgisayar yok",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Oyuncular Wasdo'yu Nasıl Kullanıyor",
-      "paragraphs": [],
+      "title": "Gerçek Cihazlarda Ayarlandı: Free Fire, PUBG MOBILE, CODM ve Fazlası",
+      "paragraphs": [
+        "Hazır düzenler (Pro) gerçek telefon ve tabletlerde hazırlanıp test edildi: ekranınıza uyum sağlar, tek dokunuşla tam set olarak eklenir:"
+      ],
       "bullets": [
-        "Tablette nişancı oyunları: WASD ile hareket, fareyle bakış, şarjör ve eğilme tuşları",
-        "Yetenek tuşlarıyla MOBA oyunları, Pro ile Smart Cast",
-        "Klavyeden kaçış ve yetenek kombolarıyla aksiyon RPG'ler",
-        "Klavyeli kılıflı bir tablet ya da USB hub'a bağlı bir telefon"
+        "Free Fire ve Free Fire MAX: Yaya, Sürüş, Yolcu, Uçak; ateş ederken de fareyle bakış çalışır",
+        "PUBG MOBILE: Yaya, Sürüş, Yolcu, Planör, Yüzme ve Uçak olmak üzere altı düzen, F1–F6 ile geçiş",
+        "Call of Duty: Mobile: Çok oyunculu ve Battle Royale",
+        "Standoff 2: Uyumluluk modu, oyun odağı kaybettiğinde bile fareyi çalışır tutar",
+        "eFootball, EA SPORTS FC Mobile, Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Basma, uzun basma, çift basma veya bırakmada tetikleme",
         "Sekiz yönlü WASD joystick ve koşma tuşu",
         "Farenin sol, sağ, orta ve yan tuşlarını atayın",
-        "Menü, harita ve envanter için imlecin olduğu yere tıklama"
+        "Menü ve envanter için imlecin olduğu yere tıklama"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "FPS, MOBA ve RPG için Hazır Düzenler ve Şablonlar",
+      "title": "FPS, MOBA ve RPG Şablonları, Sürükle-Bırak Düzenleyici",
       "paragraphs": [],
       "bullets": [
-        "Pro ile ekran oranınıza uyarlanan hazır oyun düzenleri",
         "FPS, MOBA, Açık dünya aksiyon ve Genel şablonları",
         "Sürükle-bırak düzenleyici, tuş boyutu ve opaklık ayarı",
         "Tek tuşla birkaç noktaya birden dokunma",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: Gelişmiş Fare ve Makro Kontrolleri",
       "paragraphs": [
-        "Ücretsiz başlayın, reklam yok. Wasdo Pro; sınırsız oyun ve düzen, hazır düzenler, değiştirici tuş kombinasyonları (Shift, Ctrl veya Alt + tuş), ayrı X ve Y hassasiyet eğrileri, yumuşatma ve dürbün yakınlaştırma hassasiyeti, tekerlek tuşları, tek tuş makroları, sahne değiştirme, aç/kapat ve dizi tuşları ile MOBA için Smart Cast ekler. Kaydettiğiniz düzenler çalışmaya devam eder."
+        "Ücretsiz başlayın, reklam yok. Wasdo Pro; sınırsız oyun ve düzen, hazır düzenler, değiştirici tuş kombinasyonları, ayrı X ve Y hassasiyet eğrileri, yumuşatma, dürbün yakınlaştırma hassasiyeti, tekerlek tuşları, tek tuş makroları, sahne değiştirme, aç/kapat ve dizi tuşları ile MOBA için Smart Cast ekler. Kaydettiğiniz düzenler çalışmaya devam eder."
       ],
       "bullets": []
     },
@@ -114,10 +114,10 @@
       "id": "support",
       "title": "Bir Sorun mu Var?",
       "paragraphs": [
-        "Önce Ayarlar → Yardım ve destek → Bağlantı yardımcısı'nı açın. Sorun sürerse, yorum yazmadan önce telefon modeli ve oyunla birlikte feedback@dapplebyte.com adresine yazın. Her mesajı okuyoruz."
+        "Önce Ayarlar → Yardım ve destek → Bağlantı yardımcısı'nı açın. Sorun sürerse, yorum yazmadan önce telefon modeli ve oyunla birlikte feedback@dapplebyte.com adresine yazın."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

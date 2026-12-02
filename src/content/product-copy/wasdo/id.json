@@ -16,9 +16,7 @@
     {
       "id": "no-root",
       "title": "Tanpa Root, Tanpa ADB, Tanpa Aktivasi",
-      "paragraphs": [
-        "Banyak aplikasi keyboard mouse minta pairing wireless debugging, ADB dari komputer, atau aktivasi ulang tiap HP restart. Wasdo tidak."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Cuma Layanan Aksesibilitas, tanpa Shizuku atau aplikasi pendamping",
         "Tanpa kode pairing, tanpa USB debugging, tanpa PC",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Cara Populer Pakai Wasdo",
-      "paragraphs": [],
+      "title": "Teruji di Perangkat Asli: Free Fire, PUBG MOBILE, CODM, dan Lainnya",
+      "paragraphs": [
+        "Preset dibuat dan diuji di HP dan tablet asli, menyesuaikan rasio layarmu, dan satu set langsung terpasang sekali tap (Pro):"
+      ],
       "bullets": [
-        "Game shooter di tablet: WASD jalan, mouse untuk kamera, tombol reload dan jongkok",
-        "Game MOBA dengan tombol skill dan Smart Cast di Pro",
-        "Game RPG aksi dengan dodge dan kombo skill di keyboard",
-        "Tablet dengan keyboard case, atau HP lewat USB hub"
+        "Free Fire dan Free Fire MAX: Jalan kaki, Mengemudi, Penumpang, Pesawat; mouse tetap putar kamera saat menembak",
+        "PUBG MOBILE: enam layout, termasuk Jalan kaki, Mengemudi, dan Berenang; ganti dengan F1–F6",
+        "Call of Duty: Mobile: Multiplayer dan Battle Royale",
+        "Standoff 2: Mode kompatibilitas, mouse tetap jalan saat game hilang fokus",
+        "eFootball, EA SPORTS FC Mobile, dan Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Aktif saat ditekan, ditekan lama, diketuk dua kali, atau dilepas",
         "Joystick WASD delapan arah dengan tombol sprint",
         "Mapping tombol kiri, kanan, tengah, dan samping mouse",
-        "Klik di posisi kursor untuk menu, peta, dan inventaris"
+        "Klik di posisi kursor untuk menu dan inventaris"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Preset dan Template untuk FPS, MOBA, dan RPG",
+      "title": "Template untuk FPS, MOBA, dan RPG",
       "paragraphs": [],
       "bullets": [
-        "Pro: preset siap pakai, pas dengan rasio layarmu",
         "Template FPS, MOBA, Aksi open world, dan Umum",
         "Editor drag-and-drop, ukuran dan transparansi tombol bisa diubah",
         "Satu tombol tap beberapa titik sekaligus",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: Kontrol Mouse dan Makro Lanjutan",
       "paragraphs": [
-        "Gratis untuk mulai, tanpa iklan. Wasdo Pro menambahkan game dan layout tanpa batas, preset, kombo modifier (Shift, Ctrl, atau Alt + satu tombol), kurva sensitivitas mouse, sensitivitas X dan Y terpisah, penghalusan dan sensitivitas scope, tombol roda scroll, makro satu tombol, ganti scene, tombol toggle dan sequence, serta Smart Cast untuk MOBA. Layout yang sudah kamu simpan tetap bisa dipakai."
+        "Gratis untuk mulai, tanpa iklan. Wasdo Pro menambahkan game dan layout tanpa batas, preset, kombo modifier, kurva sensitivitas mouse, sensitivitas X dan Y terpisah, penghalusan, sensitivitas scope, tombol roda scroll, makro satu tombol, ganti scene, tombol toggle dan sequence, serta Smart Cast untuk MOBA. Layout yang sudah kamu simpan tetap bisa dipakai."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Tidak ada kontrol recoil atau aim assist. Wasdo hanya mengubah input kamu sendiri jadi sentuhan.",
         "Touchpad tidak bisa memutar kamera. Gunakan mouse biasa.",
         "Layar eksternal bisa dipakai di mode mirroring, bukan mode desktop Samsung DeX.",
-        "Untuk controller, coba aplikasi saudara kami, Gamepad Pro.",
         "Nama game milik pemiliknya masing-masing. Wasdo tidak berafiliasi dengan penerbit mana pun."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Ada yang Tidak Berfungsi?",
       "paragraphs": [
-        "Buka dulu Setelan → Bantuan dan dukungan → Asisten koneksi. Masih gagal? Kirim email ke feedback@dapplebyte.com dengan model HP dan nama game sebelum memberi ulasan. Kami membaca setiap pesan."
+        "Buka dulu Setelan → Bantuan dan dukungan → Asisten koneksi. Masih gagal? Kirim email ke feedback@dapplebyte.com dengan model HP dan nama game sebelum memberi ulasan."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

@@ -3,6 +3,17 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 202,
+      "name": "2.0.2",
+      "date": "2026-12-01",
+      "items": [
+        "Płynniejsza kamera: ruch myszy szybciej trafia do gry, a przy szybkich flickach ginie mniej dystansu",
+        "Nowe klawisze szybkości kamery: w trybie kamery [ ją spowalnia, a ] przyspiesza",
+        "Nowe instalacje startują z łagodniejszą szybkością kamery; twoje obecne układy działają tak jak dotąd",
+        "Mniej zawieszeń i komunikatów „nie odpowiada” podczas gry"
+      ]
+    },
+    {
       "code": 200,
       "name": "1.0.3",
       "date": "2026-11-30",
@@ -43,5 +54,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

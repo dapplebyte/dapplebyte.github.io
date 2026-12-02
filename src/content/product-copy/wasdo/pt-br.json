@@ -9,16 +9,14 @@
       "id": "intro",
       "title": "Mapeador de teclado e mouse para jogos no celular: sem root, sem ADB",
       "paragraphs": [
-        "O Wasdo é um mapeador de teclado e mouse para jogar com teclado e mouse no celular e no tablet Android. Conecte teclado e mouse USB ou Bluetooth, posicione as teclas nos botões do jogo e jogue do jeito do PC: WASD para andar, o mouse para girar a câmera, teclas para habilidades e armas. Sem root, ADB ou PC e sem parear a depuração sem fio. Ative uma permissão de acessibilidade e pronto."
+        "O Wasdo é um mapeador de teclado e mouse para jogar com teclado e mouse no celular e no tablet Android. Conecte teclado e mouse USB ou Bluetooth, posicione as teclas nos botões do jogo e jogue do jeito do PC: WASD para andar, o mouse para girar a câmera, teclas para habilidades e armas. Ative uma permissão de acessibilidade e pronto."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
       "title": "Sem root, sem ADB, sem ativação",
-      "paragraphs": [
-        "Muitos apps do tipo pedem depuração sem fio, ADB pelo computador ou nova ativação a cada reinício. O Wasdo não."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Só o serviço de acessibilidade, sem Shizuku nem app auxiliar",
         "Sem código de pareamento, sem depuração USB, sem PC",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Como a galera usa o Wasdo",
-      "paragraphs": [],
+      "title": "Testado em aparelhos reais: Free Fire, PUBG MOBILE, CODM e mais",
+      "paragraphs": [
+        "Os esquemas predefinidos (Pro) foram criados e testados em celulares e tablets reais, se ajustam à tela e entram completos com um toque:"
+      ],
       "bullets": [
-        "Jogos de tiro no tablet: WASD, câmera no mouse, teclas para recarregar e agachar",
-        "Jogos MOBA com teclas de habilidade e Smart Cast com Pro",
-        "RPGs de ação com esquiva e combos no teclado",
-        "Tablet com capa teclado, ou celular num hub USB"
+        "Free Fire e Free Fire MAX: a pé, dirigir, passageiro e avião; dá para girar a câmera com o mouse mesmo atirando",
+        "PUBG MOBILE: seis esquemas, como a pé, dirigir e nadar, com troca por F1–F6",
+        "Call of Duty: Mobile: Multijogador e Battle Royale",
+        "Standoff 2: o modo de compatibilidade mantém o mouse ativo quando o jogo perde o foco",
+        "eFootball, EA SPORTS FC Mobile e Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Aciona ao pressionar, pressionar longo, toque duplo ou soltar",
         "Joystick WASD com oito direções e tecla de corrida",
         "Mapeie os botões esquerdo, direito, do meio e laterais do mouse",
-        "Clique na posição do cursor para menus, mapa e inventário"
+        "Clique na posição do cursor para menus e inventário"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Esquemas predefinidos e modelos para FPS, MOBA e RPG",
+      "title": "Modelos de esquema para FPS, MOBA e RPG",
       "paragraphs": [],
       "bullets": [
-        "Esquemas predefinidos com Pro, ajustados à sua tela",
         "Modelos FPS, MOBA, Ação em mundo aberto e Geral",
         "Editor de arrastar e soltar, tamanho e opacidade das teclas ajustáveis",
         "Uma tecla toca vários pontos de uma vez",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro: mouse avançado e macros",
       "paragraphs": [
-        "Grátis para começar, sem anúncios. O Wasdo Pro adiciona jogos e esquemas ilimitados, esquemas predefinidos, combinações com modificadores (Shift, Ctrl ou Alt + tecla), curvas de sensibilidade com X e Y separados, suavização e sensibilidade da mira, teclas da roda do mouse, macros de uma tecla, troca de cena, teclas Toggle e de sequência, e Smart Cast para MOBA. Esquemas já salvos seguem funcionando."
+        "Grátis para começar, sem anúncios. O Wasdo Pro adiciona jogos e esquemas ilimitados, esquemas predefinidos, combinações com modificadores, curvas de sensibilidade com X e Y separados, suavização, sensibilidade da luneta, teclas da roda do mouse, macros de uma tecla, troca de cena, teclas Toggle e de sequência, e Smart Cast para MOBA. Esquemas já salvos seguem funcionando."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Sem controle de recuo nem mira assistida: o Wasdo só transforma os seus comandos em toques.",
         "Touchpad não gira a câmera. Use um mouse comum.",
         "Telas externas funcionam no modo espelhamento, não no modo desktop do Samsung DeX.",
-        "Para controles, experimente nosso app irmão Gamepad Pro.",
         "Os nomes dos jogos pertencem aos seus donos. O Wasdo não tem vínculo com nenhuma publicadora."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Algo não está funcionando?",
       "paragraphs": [
-        "Abra primeiro Configurações → Ajuda e suporte → Assistente de conexão. Ainda com problema? Antes de avaliar, mande um e-mail para feedback@dapplebyte.com com o modelo do celular e o jogo. Lemos todas as mensagens."
+        "Abra primeiro Configurações → Ajuda e suporte → Assistente de conexão. Ainda com problema? Antes de avaliar, mande um e-mail para feedback@dapplebyte.com com o modelo do celular e o jogo."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }

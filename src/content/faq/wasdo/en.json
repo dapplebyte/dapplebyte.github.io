@@ -194,7 +194,7 @@
           "id": "q20",
           "q": "How do I change mouse sensitivity in a game?",
           "a": [
-            "Start with a one-time mouse calibration (Settings → Keyboard & mouse → Mouse sensitivity & crosshair → Mouse calibration) so Wasdo knows how fast your mouse is. If the camera still turns too fast or too slow in a game, tap the floating pill, choose Mouse sensitivity and tap Slower or Faster. That changes this game only, and the same value shows on that settings page; cursor speed is in both places too. To change every game at once, use Overall multiplier under Advanced on that settings page; for exact numbers, open Numbers in the panel or bind the Sensitivity +5% and −5% keys. Preset layouts are tuned for each game's default sensitivity, so if you changed the sensitivity inside the game itself, use Slower or Faster to make up for it."
+            "Start with a one-time mouse calibration (Settings → Keyboard & mouse → Mouse sensitivity & crosshair → Mouse calibration) so Wasdo knows how fast your mouse is. If the camera still turns too fast or too slow in a game, press [ to slow it down or ] to speed it up while you're in camera mode. You can also tap the floating pill, choose Mouse sensitivity and tap Slower or Faster. Either way changes this game only, and the same value shows on that settings page; cursor speed is in both places too. The [ and ] keys can be changed or cleared on that settings page, and they do nothing if your layout already uses them. To change every game at once, use Overall multiplier under Advanced on that settings page; for exact numbers, open Numbers in the panel or bind the Sensitivity +5% and −5% keys. Preset layouts are tuned for each game's default sensitivity, so if you changed the sensitivity inside the game itself, use Slower or Faster to make up for it."
           ]
         },
         {
@@ -269,5 +269,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

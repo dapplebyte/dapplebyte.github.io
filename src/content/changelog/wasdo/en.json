@@ -3,6 +3,17 @@
   "locale": "en",
   "entries": [
     {
+      "code": 202,
+      "name": "2.0.2",
+      "date": "2026-12-01",
+      "items": [
+        "Smoother camera: mouse movement reaches the game sooner, and fast flicks keep more of their distance",
+        "New camera speed keys: in camera mode, press [ to slow the camera down or ] to speed it up",
+        "New installs start with a gentler camera speed; your existing layouts feel the same",
+        "Fewer freezes and \"not responding\" pauses while you play"
+      ]
+    },
+    {
       "code": 200,
       "name": "1.0.3",
       "date": "2026-11-30",
@@ -43,5 +54,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-30"
+  "extractedAt": "2026-12-02"
 }

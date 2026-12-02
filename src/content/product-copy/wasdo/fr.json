@@ -9,16 +9,14 @@
       "id": "intro",
       "title": "Clavier souris pour jeux mobiles : sans root, sans ADB",
       "paragraphs": [
-        "Wasdo est un mappeur clavier souris pour jouer au clavier et à la souris sur téléphone et tablette Android. Branche un clavier et une souris USB ou Bluetooth, place des touches sur les boutons du jeu et joue comme sur PC : WASD pour bouger, la souris pour la caméra, des touches pour les compétences et les armes. Sans root, ADB ni PC, sans associer le débogage sans fil. Une seule autorisation d'accessibilité et c'est parti."
+        "Wasdo est un mappeur clavier souris pour jouer au clavier et à la souris sur téléphone et tablette Android. Branche un clavier et une souris USB ou Bluetooth, place des touches sur les boutons du jeu et joue comme sur PC : WASD pour bouger, la souris pour la caméra, des touches pour les compétences et les armes. Une seule autorisation d'accessibilité et c'est parti."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
       "title": "Sans root, sans ADB, sans activation",
-      "paragraphs": [
-        "Beaucoup d'applis exigent le débogage sans fil, ADB depuis un ordinateur ou une réactivation à chaque redémarrage. Pas Wasdo."
-      ],
+      "paragraphs": [],
       "bullets": [
         "Juste le service d'accessibilité, ni Shizuku ni appli tierce",
         "Ni code d'association, ni débogage USB, ni PC",
@@ -27,13 +25,16 @@
     },
     {
       "id": "use-cases",
-      "title": "Comment les joueurs utilisent Wasdo",
-      "paragraphs": [],
+      "title": "Testé sur de vrais appareils : Free Fire, PUBG MOBILE, CODM et plus",
+      "paragraphs": [
+        "Dispositions prédéfinies (Pro) conçues et testées sur de vrais téléphones et tablettes : elles s'adaptent à ton écran et s'ajoutent en bloc d'un seul appui :"
+      ],
       "bullets": [
-        "Jeux de tir sur tablette : WASD, caméra à la souris, touches pour recharger et s'accroupir",
-        "MOBA avec touches de compétences, Smart Cast avec Pro",
-        "RPG d'action : esquives et combos au clavier",
-        "Tablette avec étui clavier, ou téléphone sur un hub USB"
+        "Free Fire et Free Fire MAX : À pied, Conduite, Passager, Avion ; la caméra à la souris reste active quand tu tires",
+        "PUBG MOBILE : six dispositions (dont À pied, Conduite, Nage), à changer avec F1–F6",
+        "Call of Duty: Mobile (Multijoueur, Battle Royale)",
+        "Standoff 2 : le mode de compatibilité garde la souris active même quand le jeu n'est plus au premier plan",
+        "eFootball, EA SPORTS FC Mobile et Brawl Stars"
       ]
     },
     {
@@ -45,7 +46,7 @@
         "Déclenchement à l'appui, appui long, double appui ou relâchement",
         "Joystick WASD huit directions avec touche de sprint",
         "Boutons gauche, droit, central et latéraux de la souris",
-        "Clic sous le curseur pour menus, carte et inventaire"
+        "Clic sous le curseur pour les menus et l'inventaire"
       ]
     },
     {
@@ -61,10 +62,9 @@
     },
     {
       "id": "presets",
-      "title": "Dispositions prédéfinies et modèles FPS, MOBA, RPG",
+      "title": "Modèles FPS, MOBA et RPG",
       "paragraphs": [],
       "bullets": [
-        "Dispositions prédéfinies avec Pro, adaptées à ton écran",
         "Modèles FPS, MOBA, Action en monde ouvert et Général",
         "Éditeur glisser-déposer, taille et opacité des touches réglables",
         "Une touche appuie sur plusieurs points d'un coup",
@@ -85,7 +85,7 @@
       "id": "pro",
       "title": "Wasdo Pro : souris avancée et macros",
       "paragraphs": [
-        "Gratuit pour commencer, sans pub. Wasdo Pro ajoute jeux et dispositions illimités, dispositions prédéfinies, combinaisons de touches (Shift, Ctrl ou Alt + touche), courbes de sensibilité X et Y séparées, lissage et sensibilité en visée, touches de molette, macros en une touche, changement de scène, touches bascule et séquence, et Smart Cast pour MOBA. Tes dispositions enregistrées restent utilisables."
+        "Gratuit pour commencer, sans pub. Wasdo Pro ajoute jeux et dispositions illimités, dispositions prédéfinies, combinaisons de touches, courbes de sensibilité X et Y séparées, lissage, sensibilité en visée, touches de molette, macros en une touche, changement de scène, touches bascule et séquence, et Smart Cast pour MOBA. Tes dispositions enregistrées restent utilisables."
       ],
       "bullets": []
     },
@@ -106,7 +106,6 @@
         "Ni contrôle du recul ni aide à la visée : Wasdo convertit seulement tes actions en appuis.",
         "Un pavé tactile ne tourne pas la caméra. Prends une vraie souris.",
         "Écran externe : mode recopie, pas le mode bureau Samsung DeX.",
-        "Pour les manettes, essaie notre appli sœur Gamepad Pro.",
         "Les noms de jeux appartiennent à leurs propriétaires. Wasdo n'est affilié à aucun éditeur."
       ]
     },
@@ -114,10 +113,10 @@
       "id": "support",
       "title": "Un problème ?",
       "paragraphs": [
-        "Ouvre d'abord Paramètres → Aide et assistance → Assistant de connexion. Toujours bloqué ? Avant de laisser un avis, écris à feedback@dapplebyte.com (modèle de téléphone et jeu). Nous lisons chaque message."
+        "Ouvre d'abord Paramètres → Aide et assistance → Assistant de connexion. Toujours bloqué ? Avant de laisser un avis, écris à feedback@dapplebyte.com (modèle de téléphone et jeu)."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-17"
+  "extractedAt": "2026-12-02"
 }
