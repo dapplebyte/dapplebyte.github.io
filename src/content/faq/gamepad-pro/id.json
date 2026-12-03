@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Gamepad Pro itu untuk apa?",
+          "q": "JoyMapper itu untuk apa?",
           "a": [
-            "Gamepad Pro memetakan kontroler, keyboard, atau tombol eksternal apa pun ke tap dan swipe di layar, jadi kamu bisa main game sentuh dan mengontrol aplikasi pakai tombol fisik."
+            "JoyMapper Gamepad Pro memetakan kontroler, keyboard, atau tombol eksternal apa pun ke tap dan swipe di layar, jadi kamu bisa main game sentuh dan mengontrol aplikasi pakai tombol fisik."
           ]
         },
         {
           "id": "q02",
           "q": "Kenapa butuh izin Aksesibilitas? Apakah aman?",
           "a": [
-            "Layanan Aksesibilitas memungkinkan Gamepad Pro mengubah tekanan tombol jadi tap dan swipe, bahkan di luar aplikasi. Pemetaan tombolmu baru jalan setelah layanan ini diaktifkan. Gamepad Pro hanya memakainya untuk menjalankan aksi yang kamu atur — tidak mengumpulkan atau mengunggah data pribadimu."
+            "Layanan Aksesibilitas memungkinkan JoyMapper mengubah tekanan tombol jadi tap dan swipe, bahkan di luar aplikasi. Pemetaan tombolmu baru jalan setelah layanan ini diaktifkan. JoyMapper hanya memakainya untuk menjalankan aksi yang kamu atur — tidak mengumpulkan atau mengunggah data pribadimu."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Berhenti jalan setelah beberapa saat di latar belakang. Bagaimana cara memperbaikinya?",
           "a": [
-            "Android bisa menutup aplikasi di latar belakang untuk menghemat daya. Izinkan Gamepad Pro berjalan di latar belakang dengan mematikan optimalisasi baterai. Beberapa merek (misalnya MIUI atau Samsung) punya aturan hemat daya tambahan — panduan di dontkillmyapp.com menjelaskan cara mematikannya untuk perangkatmu."
+            "Android bisa menutup aplikasi di latar belakang untuk menghemat daya. Izinkan JoyMapper berjalan di latar belakang dengan mematikan optimalisasi baterai. Beberapa merek (misalnya MIUI atau Samsung) punya aturan hemat daya tambahan — panduan di dontkillmyapp.com menjelaskan cara mematikannya untuk perangkatmu."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Kenapa aku harus mengaktifkan keyboard Gamepad Pro?",
-          "a": [
-            "Terutama supaya stik analog dan trigger L2/R2 kontrolermu bisa dipetakan. Layanan Aksesibilitas Android bisa membaca tekanan tombol biasa, tapi tidak bisa membaca gerakan stik analog atau trigger — hanya keyboard Gamepad Pro yang bisa menangkapnya. Keyboard ini juga dibutuhkan untuk aksi seperti mengetik teks. Aktifkan dan ganti ke keyboard ini saat diminta agar pemetaan dan aksi tersebut bisa jalan."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Apakah Gamepad Pro butuh akses root?",
+          "q": "Apakah JoyMapper butuh akses root?",
           "a": [
-            "Tidak. Gamepad Pro bekerja lewat Layanan Aksesibilitas dan tidak butuh root. Root atau Shizuku hanya diperlukan untuk beberapa fitur lanjutan yang opsional."
+            "Tidak. JoyMapper bekerja lewat Layanan Aksesibilitas dan tidak butuh root. Root atau Shizuku hanya diperlukan untuk beberapa fitur lanjutan yang opsional."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "Keyboard Gamepad Pro mengambil alih. Bagaimana cara mengetik sekarang?",
-          "a": [
-            "Keyboard Gamepad Pro tidak punya tampilan untuk mengetik — keyboard ini hanya membaca stik dan trigger, jadi tidak ada yang muncul saat kamu mengetuk kolom teks. Ketuk ikon globe di kanan bawah untuk kembali ke keyboard-mu sendiri. Lebih praktis lagi, nyalakan \"Ganti metode input otomatis\" — Gamepad Pro hanya memakai keyboard-nya sendiri saat pemetaan berjalan, lalu mengembalikan keyboard-mu setelahnya."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Kenapa Android memperingatkan bahwa Gamepad Pro bisa membaca sandi?",
+          "q": "Kenapa Android memperingatkan bahwa JoyMapper bisa membaca sandi?",
           "a": [
-            "Android menampilkan peringatan yang sama untuk setiap aplikasi aksesibilitas. Gamepad Pro hanya memakainya untuk membaca kontrolermu dan aplikasi yang sedang dibuka, serta untuk menempatkan sentuhan. Gamepad Pro tidak pernah membaca, menyimpan, atau mengunggah isi layarmu atau apa yang kamu ketik."
+            "Android menampilkan peringatan yang sama untuk setiap aplikasi aksesibilitas. JoyMapper hanya memakainya untuk membaca kontrolermu dan aplikasi yang sedang dibuka, serta untuk menempatkan sentuhan. JoyMapper tidak pernah membaca, menyimpan, atau mengunggah isi layarmu atau apa yang kamu ketik."
           ]
         },
         {
           "id": "q29",
           "q": "Kenapa notifikasi jeda / lanjutkan tidak muncul?",
           "a": [
-            "Gamepad Pro tidak pernah meminta izin notifikasi dengan sendirinya. Untuk mendapatkan notifikasi jeda / lanjutkan, nyalakan \"Notifikasi status\" di Setelan → Pemetaan, atau ketuk tombol di bawah. Di Android 13 ke atas, langkah ini akan meminta izin notifikasi; kalau sebelumnya kamu menolak, setelan notifikasi sistem akan terbuka agar kamu bisa mengizinkannya di sana. Kalau notifikasinya terasa tidak perlu, cukup matikan lagi setelannya. Semua fitur lain tetap jalan tanpanya."
+            "JoyMapper tidak pernah meminta izin notifikasi dengan sendirinya. Untuk mendapatkan notifikasi jeda / lanjutkan, nyalakan \"Notifikasi status\" di Setelan → Pemetaan, atau ketuk tombol di bawah. Di Android 13 ke atas, langkah ini akan meminta izin notifikasi; kalau sebelumnya kamu menolak, setelan notifikasi sistem akan terbuka agar kamu bisa mengizinkannya di sana. Kalau notifikasinya terasa tidak perlu, cukup matikan lagi setelannya. Semua fitur lain tetap jalan tanpanya."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Apakah Gamepad Pro ganti nama?",
+          "a": [
+            "Ya. Sekarang nama aplikasinya JoyMapper Gamepad Pro, dan di layar utama HP-mu namanya tampil sebagai JoyMapper. Fitur, pemetaanmu, dan pembelian Pro-mu tetap sama, jadi kamu tidak perlu mengatur apa pun dari awal."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Kenapa Android mengingatkan bahwa JoyMapper punya akses penuh ke perangkatku?",
+          "a": [
+            "Mulai Android 12, sistem akan mengingatkanmu satu kali untuk setiap layanan aksesibilitas yang kamu nyalakan, sekitar sehari setelah diaktifkan. Pengingat ini muncul sebagai notifikasi. Di HP Pixel, notifikasi ini membuka Setelan → Keamanan & privasi, yang punya tombol \"Hapus akses\"; di HP lain, notifikasi ini membuka setelan aksesibilitas. JoyMapper hanya memakai layanan ini untuk membaca kontrolermu dan aplikasi yang sedang dibuka, serta untuk menempatkan sentuhan. JoyMapper tidak pernah membaca, menyimpan, atau mengunggah isi layarmu atau apa yang kamu ketik. Pengingat ini tidak bisa dimatikan, dan akan muncul lagi satu kali setiap kali kamu menyalakan layanannya lagi. Kalau kamu sudah mengetuk \"Hapus akses\", layanannya jadi mati. Ketuk tombol di bawah, atau buka JoyMapper dan nyalakan lagi."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Pemetaan tombolku tidak jalan. Apa yang perlu dicek?",
           "a": [
-            "1. Pastikan Layanan Aksesibilitas aktif (Setelan → Aksesibilitas → Gamepad Pro).",
+            "1. Pastikan Layanan Aksesibilitas aktif (Setelan → Aksesibilitas → JoyMapper Gamepad Pro).",
             "2. Pastikan pemetaan menyala (tidak dijeda).",
-            "3. Untuk aksi teks, ganti ke keyboard Gamepad Pro.",
-            "4. Kalau sebelumnya jalan lalu berhenti, cek setelan baterai / latar belakang (lihat pertanyaan berikutnya)."
+            "3. Kalau sebelumnya jalan lalu berhenti, cek setelan baterai / latar belakang (lihat pertanyaan berikutnya)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Bagaimana cara memetakan stik analog atau trigger L2/R2?",
           "a": [
-            "Kamu tidak perlu merekamnya — kedua stik dan kedua trigger sudah ada di setiap layout baru. Tinggal seret ke titik yang mau dikontrol, lalu ketuk salah satunya untuk membuka setelannya: stik kanan bisa jadi swipe kamera (default) atau dial gerak, dan sensitivitas serta kurva respons juga diatur di sana. Keyboard Gamepad Pro tetap perlu diaktifkan, karena Layanan Aksesibilitas Android tidak bisa membaca gerakan stik analog atau trigger."
+            "Kamu tidak perlu merekamnya — kedua stik dan kedua trigger sudah ada di setiap layout baru. Tinggal seret ke titik yang mau dikontrol, lalu ketuk salah satunya untuk membuka setelannya: stik kanan bisa jadi swipe kamera (default) atau dial gerak, dan sensitivitas serta kurva respons juga diatur di sana. Di ponsel ini, Layanan Aksesibilitas Android membacanya langsung, jadi tidak perlu mengaktifkan keyboard tambahan."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Ada tombol yang posisinya salah. Bisakah diperbaiki tanpa keluar dari game?",
           "a": [
-            "Bisa. Ketuk tombol melayang saat main, dan layout-mu muncul di atas game — seret tombol ke posisi yang benar, lalu ketuk tombol melayang lagi untuk menerapkannya. Tekan lama tombol melayang untuk ganti ke layout lain tanpa keluar dari game (butuh minimal dua layout tersimpan)."
+            "Bisa. Ketuk tombol melayang saat main, lalu ketuk Edit tombol — layout-mu muncul di atas game. Seret tombol ke posisi yang benar, lalu ketuk tombol melayang lagi untuk menerapkannya. Untuk ganti ke layout lain tanpa keluar dari game, pilih dari daftar di bagian atas panel (butuh minimal dua layout tersimpan)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Bagaimana cara kerja Phase?",
           "a": [
-            "Setiap game bisa punya beberapa Phase: satu untuk tempur, satu untuk menyetir, satu untuk menu, dan seterusnya. Phase 1 dipakai saat game dijalankan. Ganti Phase di dalam game dengan kombo pengganti yang kamu atur di profil, atau lewat pil pengalih melayang."
+            "Setiap game bisa punya beberapa Phase: satu untuk tempur, satu untuk menyetir, satu untuk menu, dan seterusnya. Phase 1 dipakai saat game dijalankan. Ganti Phase di dalam game dengan kombo pengganti yang kamu atur di profil, atau dari daftar di panel dalam game (ketuk tombol melayang)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Aku tidak bisa mengetik di game saat pemetaan aktif. Harus bagaimana?",
           "a": [
-            "Di ponsel ini, Gamepad Pro memegang fokus input game selama pemetaan berjalan, jadi stik dan trigger-mu bisa dibaca tanpa keyboard. Saat kamu mengetuk kotak teks di game, fokusnya dikembalikan supaya keyboard-mu bisa muncul — kalau keyboard tidak muncul, ketuk kotak teksnya sekali lagi. Masih tidak bisa mengetik? Ketuk tombol jeda di tombol melayang (\"Jeda pemetaan\"), ketik pesanmu, lalu ketuk lagi untuk melanjutkan."
+            "Di ponsel ini, JoyMapper memegang fokus input game selama pemetaan berjalan, jadi stik dan trigger-mu bisa dibaca tanpa keyboard. Saat kamu mengetuk kotak teks di game, fokusnya dikembalikan supaya keyboard-mu bisa muncul — kalau keyboard tidak muncul, ketuk kotak teksnya sekali lagi. Masih tidak bisa mengetik? Ketuk tombol melayang, lalu Jeda pemetaan, ketik pesanmu, dan lanjutkan dengan cara yang sama."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Kamera berputar terlalu cepat atau terlalu lambat. Bagaimana cara memperbaikinya?",
+          "a": [
+            "1. Di game: ketuk tombol melayang → Rasa kamera → Lebih lambat / Lebih cepat.",
+            "2. Untuk semua game sekaligus: Setelan → Rasa kamera.",
+            "3. Mau angka yang pasti? Setelan → Rasa kamera → Lanjutan.",
+            "4. Preset game disetel dengan sensitivitas default game. Kalau kamu mengubah sensitivitas di setelan game itu sendiri, pakai Lebih lambat / Lebih cepat untuk mengimbanginya.",
+            "5. Masih terasa kurang pas? Kirim email ke kami lewat tombol di bawah — data Kalibrasi stik dan setelan kamera-mu otomatis disertakan."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Bisakah aku mengetuk menu game tanpa menyentuh layar?",
+          "a": [
+            "Bisa, dengan mode kursor (Pro). Di game, ketuk tombol melayang lalu pilih Kursor, atau tahan L3 + R3 (tekan kedua stik ke dalam) sebentar. Dorong stik untuk menggerakkan kursor, lalu tekan A atau R2 untuk mengetuk titik yang ditunjuk. Tahan tombolnya untuk tekan lama, atau tahan sambil menggerakkan stik untuk menyeret dan menggulir. Tombol lainnya tetap berfungsi. Untuk keluar, pilih Pemetaan di panel atau tahan kombonya lagi. Kamu bisa mengubah kombo, tombol ketuk, stik, dan kecepatan di Setelan → Panel dalam game → Mode kursor."
           ]
         },
         {
           "id": "shizuku",
           "q": "Apa itu Shizuku, dan apakah aku butuh?",
           "a": [
-            "Shizuku adalah peningkatan opsional. Dengan Shizuku, Gamepad Pro bisa menyuntikkan sentuhan lebih langsung dibanding jalur aksesibilitas: latensi input lebih rendah, dan saat kamu sendiri menyentuh layar, kontrol yang dipetakan tidak lagi terganggu, jadi layar sentuh dan kontroler bisa dipakai bersamaan. Multi-sentuh sendiri tetap jalan tanpanya. Shizuku tidak menggantikan Layanan Aksesibilitas. Di Android 11 ke atas, Shizuku bisa dijalankan lewat debugging nirkabel, tapi biasanya perlu dijalankan ulang setelah perangkat di-reboot."
+            "Shizuku adalah peningkatan opsional. Dengan Shizuku, JoyMapper bisa menyuntikkan sentuhan lebih langsung dibanding jalur aksesibilitas: latensi input lebih rendah, dan saat kamu sendiri menyentuh layar, kontrol yang dipetakan tidak lagi terganggu, jadi layar sentuh dan kontroler bisa dipakai bersamaan. Multi-sentuh sendiri tetap jalan tanpanya. Shizuku tidak menggantikan Layanan Aksesibilitas. Di Android 11 ke atas, Shizuku bisa dijalankan lewat debugging nirkabel, tapi biasanya perlu dijalankan ulang setelah perangkat di-reboot."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Stik kiriku menggerakkan mouse yang tidak kelihatan. Bagaimana cara menghentikannya?",
           "a": [
-            "Beberapa game dan launcher punya dukungan kontroler bawaan dan mengubah stik kiri jadi pointer. Kalau game-nya sudah bisa dipakai dengan kontrolermu, buka profilnya dan matikan pemetaan untuk game itu, atau hapus pemetaan stik kiri. Kalau mau Gamepad Pro yang menanganinya, buka Phase-nya, ketuk keycap stik kiri, lalu pilih Dial gerak."
+            "Beberapa game dan launcher punya dukungan kontroler bawaan dan mengubah stik kiri jadi pointer. Kalau game-nya sudah bisa dipakai dengan kontrolermu, buka profilnya dan matikan pemetaan untuk game itu, atau hapus pemetaan stik kiri. Kalau mau JoyMapper yang menanganinya, buka Phase-nya, ketuk keycap stik kiri, lalu pilih Dial gerak."
           ]
         },
         {
           "id": "q28",
           "q": "Bisakah aku main game PS5 atau PS4-ku di HP ini?",
           "a": [
-            "Gamepad Pro tidak bisa melakukannya: aplikasi ini memetakan kontroler fisik ke game layar sentuh, jadi tidak bisa streaming konsol. Untuk itu kami membuat aplikasi terpisah, Relaypad. Relaypad melakukan streaming PS5 atau PS4-mu ke HP ini, tablet, atau TV, di rumah maupun lewat data seluler, dan kamu main pakai gamepad virtual di layar atau kontroler Bluetooth atau USB yang diteruskan ke konsol. Kamu perlu punya konsol sendiri dengan Remote Play yang sudah diaktifkan di pengaturannya. Relaypad gratis diunduh, tanpa iklan, dan tanpa langganan."
+            "JoyMapper tidak bisa melakukannya: aplikasi ini memetakan kontroler fisik ke game layar sentuh, jadi tidak bisa streaming konsol. Untuk itu kami membuat aplikasi terpisah, Relaypad. Relaypad melakukan streaming PS5 atau PS4-mu ke HP ini, tablet, atau TV, di rumah maupun lewat data seluler, dan kamu main pakai gamepad virtual di layar atau kontroler Bluetooth atau USB yang diteruskan ke konsol. Kamu perlu punya konsol sendiri dengan Remote Play yang sudah diaktifkan di pengaturannya. Relaypad gratis diunduh, tanpa iklan, dan tanpa langganan."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Stikku drift atau tidak bisa membidik dengan presisi. Apa yang bisa kulakukan?",
+          "a": [
+            "Kontroler pihak ketiga sering tidak bisa didorong sampai ke tepi, atau sedikit drift saat di tengah. Jalankan Kalibrasi stik sekali (sekitar 30 detik), dan zona mati serta kompensasi jangkauan akan diatur otomatis untukmu. Kalau stik bergeser sendiri lebih dari sepertiga jalannya, itu masalah hardware — kalibrasi akan memperingatkanmu, dan kamu bisa menjalankan tes drift untuk memastikannya."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Stik tidak bergerak di dalam game. Apa yang bisa saya lakukan?",
+          "a": [
+            "Di Android 9 sampai 15, JoyMapper membaca stik dan trigger lewat jendela tak terlihat yang butuh fokus input layar. Beberapa game, jendela mengambang game booster atau asisten game, dan layar sistem bisa menahan fokus itu, sehingga stik tidak merespons walaupun tombol mungkin masih berfungsi.",
+            "1. Tutup game sepenuhnya (geser keluar dari aplikasi terbaru) lalu buka lagi.",
+            "2. Matikan lalu nyalakan lagi Layanan Aksesibilitas JoyMapper (Setelan → Aksesibilitas → JoyMapper Gamepad Pro).",
+            "3. Kalau ponselmu punya asisten game mengambang atau game booster, matikan untuk game ini.",
+            "4. Di Android 11 sampai 15, ketuk tombol melayang di dalam game lalu aktifkan Mode kompatibilitas.",
+            "5. Masih terjadi? Kirim email ke kami lewat tombol di bawah dan beri tahu di game mana masalahnya muncul."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Game langsung terjeda atau tidak merespons saat pemetaan dimulai. Apa yang bisa kulakukan?",
+          "a": [
+            "Beberapa game akan terjeda, atau berhenti merespons sentuhan, saat ada jendela lain yang mengambil fokus input layar, padahal begitulah cara JoyMapper biasanya membaca stik di Android 9 sampai 15. Di Android 11 sampai 15, game seperti ini bisa dijalankan dalam mode kompatibilitas: JoyMapper membaca stik lewat layanan keyboard miliknya sendiri, jadi game tetap memegang fokus. Untuk game yang sudah kami ketahui membutuhkannya, mode kompatibilitas aktif sendiri di Android 13 sampai 15 dan kamu akan diberi tahu sekali. Untuk game lain, buka game-nya, ketuk tombol melayang, pilih Mode kompatibilitas, lalu nyalakan; cara mematikannya juga sama. Selama kamu main, keyboard-mu dialihkan ke JoyMapper dan dikembalikan saat kamu berhenti atau menjeda pemetaan.",
+            "Di Android 13 ke atas, tidak ada lagi yang perlu diatur. Di Android 11 dan 12, kamu perlu mengaktifkan keyboard JoyMapper sekali di setelan sistem saat diminta. Mode kompatibilitas tidak tersedia di Android 9 dan 10, dan Android 16 ke atas tidak membutuhkannya."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Game-ku mendukung kontroler, tapi kontrolernya berhenti berfungsi begitu pemetaan aktif. Kenapa?",
+          "a": [
+            "Selama pemetaan aktif, JoyMapper secara default mengambil alih seluruh kontroler, jadi game tidak melihat tombol apa pun yang belum kamu petakan. Ini mencegah game beralih ke tampilan kontrolernya sendiri di tengah pertandingan. Kalau kamu ingin game tetap menerima tombol dan stik yang belum dipetakan, misalnya di cloud gaming atau game dengan dukungan kontroler bawaan, nyalakan \"Teruskan kontrol yang tidak dipetakan ke game\" di Setelan → Pemetaan, atau ketuk tombol di bawah. Ini hanya berlaku untuk layout yang cuma memakai tombol: layout yang memakai stik, LT/RT, atau D-pad selalu memegang seluruh kontroler. Untuk mengembalikan kontroler ke game sementara, ketuk tombol melayang lalu jeda pemetaan."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Game tiba-tiba menampilkan \"Controller connected\" dan tombol di layar berubah. Apa yang terjadi?",
+          "a": [
+            "Beberapa game langsung beralih ke tampilan kontrolernya sendiri begitu menerima satu tekanan saja dari kontroler, sering kali karena stik ditekan ke dalam (L3 / R3). Akibatnya tombol di layar bergeser atau hilang, sehingga ketukan JoyMapper meleset. Pastikan \"Teruskan kontrol yang tidak dipetakan ke game\" di Setelan → Pemetaan dalam keadaan mati (ketuk tombol di bawah). Dengan begitu, JoyMapper tidak meneruskan satu pun tombol kontroler ke game selama pemetaan berjalan. Kalau tampilannya tidak kembali seperti semula, mulai ulang game-nya. Masih terjadi? Kirim email ke kami lewat tombol di bawah dan beri tahu game serta kontroler yang kamu pakai."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

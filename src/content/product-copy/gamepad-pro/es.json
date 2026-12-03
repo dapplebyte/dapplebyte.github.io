@@ -3,14 +3,15 @@
   "locale": "es",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Mapear control o mando: juegos táctiles sin root, ADB ni PC. Shizuku opcional.",
-  "tagline": "Gamepad Pro es un mapeador de control para Android: mapea tu control a toques y juega títulos solo táctiles con botones reales. Sin root, sin ADB, sin PC y sin clonar el juego: Shizuku es opcional.",
+  "tagline": "JoyMapper Gamepad Pro es un mapeador de control para Android: mapea tu control a toques y juega títulos solo táctiles con botones reales. Sin root, sin ADB, sin PC y sin clonar el juego: Shizuku es opcional.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro es un mapeador de control para Android: mapea tu control a toques y juega títulos solo táctiles con botones reales. Sin root, sin ADB, sin PC y sin clonar el juego: Shizuku es opcional.",
-        "Funciona con cualquier control Bluetooth o USB que reconozca Android. Asigna botones, ambas palancas analógicas y los gatillos L2/R2 a toques, pulsaciones y deslizamientos; arma un mapeo de botones por juego, cambia de configuración en plena partida y agrega macros, turbo y combinaciones."
+        "JoyMapper Gamepad Pro es un mapeador de control para Android: mapea tu control a toques y juega títulos solo táctiles con botones reales. Sin root, sin ADB, sin PC y sin clonar el juego: Shizuku es opcional.",
+        "JoyMapper es Gamepad Pro con un nombre más fácil de reconocer: la misma app, con tus juegos y configuración. Búscala como JoyMapper en la pantalla de inicio.",
+        "Funciona con cualquier control Bluetooth o USB que reconozca Android."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Mapea tu control a toques en minutos",
       "paragraphs": [
-        "Agrega un juego, abre el editor de mapeo y arrastra cada control hasta su lugar en la pantalla. Guarda y lanza el juego desde Gamepad Pro."
+        "Para mapear tu control, agrega un juego, abre el editor y arrastra cada botón a su lugar en la pantalla. O parte de una plantilla de Disparos, Fútbol o Doble stick y mueve lo que no coincida. Guarda y abre el juego."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Sin root, sin ADB y sin pc: Shizuku opcional",
+      "title": "Sin root, sin ADB y sin PC: Shizuku opcional",
       "paragraphs": [
-        "Todo se configura en el mismo celular: sin root, sin comandos ADB, sin computadora y sin clonar tu juego. Una vez activado el Servicio de Accesibilidad, no hay nada que volver a activar después de reiniciar. Shizuku es un extra opcional para un toque con menos latencia; todo el mapeo funciona sin él."
+        "Todo se configura en el celular. Activa el servicio de accesibilidad una vez; en la mayoría de los celulares sigue activo después de reiniciar. Shizuku es opcional y baja la latencia del toque; todo el mapeo funciona sin él."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Mapeo de botones, palancas y gatillos",
       "paragraphs": [
-        "Asigna botones, ambas palancas, la cruceta y los gatillos a toques, pulsaciones y deslizamientos, con sensibilidad ajustable."
+        "Asigna botones, ambas palancas, la cruceta y los gatillos analógicos a toques, pulsaciones largas y deslizamientos. Muévete, apunta y actúa al mismo tiempo."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Varios botones a la vez",
+      "id": "stick-feel",
+      "title": "Calibración de sticks y sensación de cámara",
       "paragraphs": [
-        "Muévete, apunta y actúa al mismo tiempo: ideal para juegos con varias entradas simultáneas."
+        "“Calibración de sticks” corrige un drift leve y las palancas que no llegan al borde. “Sensación de cámara” ajusta la velocidad de giro de la cámara, en general o por juego: lenta para apuntar con calma, rápida para girar de golpe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Apunta mientras disparas",
+      "paragraphs": [
+        "Algunos juegos no giran la vista mientras mantienes el disparo. Activa “Apuntar con este botón mientras lo mantienes” en el botón de disparo: la palanca de cámara lo arrastra para girar la vista y sigues apuntando al disparar. El juego debe permitir arrastrar el botón de disparo para apuntar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Probado en equipos reales: Free Fire, PUBG Mobile, CODM y más",
+      "paragraphs": [
+        "Ajustamos y probamos JoyMapper Gamepad Pro en celulares y tablets reales con Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball y Brawl Stars. También funciona con Genshin Impact, Mobile Legends, Wild Rift y la mayoría de los juegos táctiles, desde MOBA y carreras hasta RPG y emuladores."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Un perfil para cada juego",
+      "title": "Un perfil y esquemas para cada juego",
       "paragraphs": [
-        "Guarda un mapeo independiente por juego y vuelve siempre a la configuración correcta."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Esquemas: varias configuraciones en un juego",
-      "paragraphs": [
-        "Crea varios Esquemas para distintas partes del mismo juego, como Movimiento, Conducción, Paracaidismo, Combate o Menús."
+        "Guarda un mapeo por juego y divídelo en esquemas para cada parte de la partida: movimiento, conducción, paracaidismo, combate o menús."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Cambia de esquema mientras juegas",
       "paragraphs": [
-        "Elige otro Esquema desde el control flotante sin salir del juego, o asigna un botón para alternar configuraciones."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Combinaciones de botones",
-      "paragraphs": [
-        "Usa una combinación de botones como un solo activador y suma atajos sin perder los controles que ya tienes."
+        "Elige otro esquema desde el botón flotante sin salir del juego, o asigna un botón para recorrerlos."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Macros de un solo activador",
+      "title": "Macros, turbo y combinaciones de botones",
       "paragraphs": [
-        "Arma una secuencia de toques y ejecútala con una sola entrada del control: ideal para rutinas repetitivas."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Acciones turbo",
-      "paragraphs": [
-        "Mantén presionado un botón para repetir una acción táctil a la velocidad que definas en cada acción."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Vibración",
-      "paragraphs": [
-        "Siente una vibración al activar un control asignado: ligera, media o fuerte."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Hecho para juegos táctiles: BGMI, Free Fire, Genshin y más",
-      "paragraphs": [
-        "Para juegos táctiles sin soporte para control: BGMI / PUBG Mobile, Free Fire, Genshin Impact, Mobile Legends, League of Legends: Wild Rift, además de shooters, MOBA, carreras, RPG y emuladores retro: si acepta entrada táctil, puedes mapearle un control."
+        "Lanza una secuencia de toques con una sola entrada, repite una acción al ritmo que elijas mientras mantienes un botón o usa una combinación de botones como activador extra."
       ],
       "bullets": []
     },
@@ -114,27 +91,26 @@
       "id": "controllers",
       "title": "Distribuciones Xbox, PlayStation y Nintendo",
       "paragraphs": [
-        "Funciona cualquier control con cable o inalámbrico compatible con Android, por Bluetooth o USB. Las etiquetas de los botones cambian a la distribución Xbox, PlayStation o Nintendo de tu control."
+        "Las etiquetas de los botones cambian a Xbox, PlayStation o Nintendo según tu control, con cable o inalámbrico."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Cómo empezar",
+      "title": "Empieza en cuatro pasos",
       "paragraphs": [],
       "bullets": [
-        "Abre Gamepad Pro y sigue la configuración guiada.",
-        "Habilita el Servicio de Accesibilidad y conecta tu control.",
-        "Toca Añadir, elige tu juego y arrastra los controles a su lugar.",
-        "Guarda, inicia el juego y juega."
+        "Abre JoyMapper desde la pantalla de inicio y sigue la configuración guiada.",
+        "Habilita el servicio de accesibilidad y conecta tu control.",
+        "Toca “Añadir juego”, elige el juego, toca “Nuevo esquema” y arrastra los botones a su lugar.",
+        "Guarda, abre el juego y a jugar."
       ]
     },
     {
       "id": "permissions",
       "title": "Permisos",
       "paragraphs": [
-        "Servicio de Accesibilidad:",
-        "Gamepad Pro usa la AccessibilityService API de Android para convertir las acciones que configuras en toques y deslizamientos. Es necesaria para que el mapeo funcione fuera de la app, solo ejecuta las acciones que creas y nunca recopila ni sube tus datos personales."
+        "JoyMapper Gamepad Pro usa la AccessibilityService API de Android para convertir las acciones de tu control en toques y deslizamientos; sin ella, el mapeo no funciona fuera de la app. El servicio solo ejecuta las acciones que creas y no recopila datos personales."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Compatibilidad",
       "paragraphs": [
-        "La compatibilidad puede variar según tu celular, la versión de Android, el control y cómo cada juego maneja el toque o las superposiciones."
+        "Requiere Android 9 o posterior. Los resultados varían según el equipo, el control y cómo cada juego maneja el toque o las superposiciones. Los nombres de juegos y marcas son de sus dueños; no tenemos relación ni afiliación con ellos."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "¿Necesitas ayuda?",
       "paragraphs": [
-        "Las opiniones en Play Store no nos dan detalles para investigar problemas técnicos. Si algo no funciona, abre Gamepad Pro y ve a Ajustes > Enviar comentarios."
+        "Una reseña no basta para resolver fallas técnicas. Si algo no funciona, abre JoyMapper y ve a Ajustes > Enviar comentarios."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

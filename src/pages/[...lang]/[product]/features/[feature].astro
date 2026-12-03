@@ -15,12 +15,20 @@ import { screenshot } from '../../../../lib/screenshots';
 export async function getStaticPaths() {
   const out = [];
   for (const base of await productLangPaths()) {
-    const features = (await getEntry('features', base.props.slug))?.data.items ?? [];
-    for (const f of features) {
+    const data = (await getEntry('features', base.props.slug))?.data;
+    for (const f of data?.items ?? []) {
       out.push({ params: { ...base.params, feature: f.id }, props: { ...base.props, feature: f } });
+    }
+    // Retired feature pages: keep the URL, send visitors (and crawlers) on to the page that covers it now.
+    for (const [from, to] of Object.entries(data?.redirects ?? {})) {
+      out.push({ params: { ...base.params, feature: from }, props: { ...base.props, redirectTo: to } });
     }
   }
   return out;
+}
+
+if (Astro.props.redirectTo) {
+  return Astro.redirect(localePath(Astro.props.locale, `/${Astro.props.slug}/features/${Astro.props.redirectTo}/`), 301);
 }
 
 const { locale, slug, alternates, feature } = Astro.props;

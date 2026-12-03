@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "¿Qué hace Gamepad Pro?",
+          "q": "¿Qué hace JoyMapper?",
           "a": [
-            "Gamepad Pro asigna tu mando, teclado o cualquier botón externo a toques y deslizamientos en la pantalla, para jugar a juegos táctiles y controlar apps con botones físicos."
+            "JoyMapper Gamepad Pro asigna tu mando, teclado o cualquier botón externo a toques y deslizamientos en la pantalla, para jugar a juegos táctiles y controlar apps con botones físicos."
           ]
         },
         {
           "id": "q02",
           "q": "¿Por qué necesita el permiso de accesibilidad? ¿Es seguro?",
           "a": [
-            "El servicio de accesibilidad permite a Gamepad Pro convertir tus pulsaciones en toques y deslizamientos, incluso fuera de la app. Tus asignaciones solo funcionan tras activarlo. Gamepad Pro solo lo usa para realizar tus acciones y no recopila datos personales."
+            "El servicio de accesibilidad permite a JoyMapper convertir tus pulsaciones en toques y deslizamientos, incluso fuera de la app. Tus asignaciones solo funcionan tras activarlo. JoyMapper solo lo usa para realizar tus acciones y no recopila datos personales."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Deja de funcionar tras un rato en segundo plano. ¿Cómo lo soluciono?",
           "a": [
-            "Android puede cerrar apps en segundo plano para ahorrar batería. Permite que Gamepad Pro se ejecute en segundo plano desactivando la optimización de batería. Algunas marcas (como MIUI o Samsung) añaden reglas extra; la guía de dontkillmyapp.com explica cómo desactivarlas en tu dispositivo."
+            "Android puede cerrar apps en segundo plano para ahorrar batería. Permite que JoyMapper se ejecute en segundo plano desactivando la optimización de batería. Algunas marcas (como MIUI o Samsung) añaden reglas extra; la guía de dontkillmyapp.com explica cómo desactivarlas en tu dispositivo."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "¿Por qué tengo que activar el teclado Gamepad Pro?",
-          "a": [
-            "Sobre todo para poder asignar los sticks analógicos y los gatillos L2/R2 de tu mando. El servicio de accesibilidad de Android puede leer las pulsaciones normales de los botones, pero no puede leer el movimiento de sticks ni gatillos: solo el teclado Gamepad Pro puede captarlo. También hace falta para acciones como escribir texto. Actívalo y cambia a él cuando se te indique para que esas asignaciones y acciones funcionen."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "¿Gamepad Pro necesita acceso root?",
+          "q": "¿JoyMapper necesita acceso root?",
           "a": [
-            "No. Gamepad Pro funciona mediante el servicio de accesibilidad y no requiere root. Root o Shizuku solo se necesita para algunas funciones avanzadas opcionales."
+            "No. JoyMapper funciona mediante el servicio de accesibilidad y no requiere root. Root o Shizuku solo se necesita para algunas funciones avanzadas opcionales."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "El teclado Gamepad Pro ha tomado el control. ¿Cómo escribo ahora?",
-          "a": [
-            "El teclado Gamepad Pro no tiene interfaz de escritura: solo lee los sticks y los gatillos, por eso no aparece nada al tocar un campo de texto. Toca el globo terráqueo de abajo a la derecha para volver a tu propio teclado. Mejor aún, activa «Cambiar automáticamente el método de entrada»: así Gamepad Pro solo usa su teclado mientras las asignaciones están en marcha y luego te devuelve el tuyo."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "¿Por qué Android avisa de que Gamepad Pro puede leer contraseñas?",
+          "q": "¿Por qué Android avisa de que JoyMapper puede leer contraseñas?",
           "a": [
-            "Android muestra la misma advertencia con todas las apps de accesibilidad. Gamepad Pro solo la usa para leer tu mando y la app en primer plano, y para colocar los toques. Nunca lee, guarda ni sube lo que hay en tu pantalla ni lo que escribes."
+            "Android muestra la misma advertencia con todas las apps de accesibilidad. JoyMapper solo la usa para leer tu mando y la app en primer plano, y para colocar los toques. Nunca lee, guarda ni sube lo que hay en tu pantalla ni lo que escribes."
           ]
         },
         {
           "id": "q29",
           "q": "¿Por qué no veo la notificación para pausar y reanudar?",
           "a": [
-            "Gamepad Pro nunca pide el permiso de notificaciones por su cuenta. Para tener la notificación para pausar y reanudar, activa «Notificación de estado» en Ajustes → Asignación o toca el botón de abajo. En Android 13 y versiones posteriores, se te pedirá el permiso de notificaciones; si lo rechazaste antes, se abrirán los ajustes de notificaciones del sistema para que lo permitas ahí. Si la notificación te parece innecesaria, simplemente vuelve a desactivar el ajuste. Todo lo demás funciona sin ella."
+            "JoyMapper nunca pide el permiso de notificaciones por su cuenta. Para tener la notificación para pausar y reanudar, activa «Notificación de estado» en Ajustes → Asignación o toca el botón de abajo. En Android 13 y versiones posteriores, se te pedirá el permiso de notificaciones; si lo rechazaste antes, se abrirán los ajustes de notificaciones del sistema para que lo permitas ahí. Si la notificación te parece innecesaria, simplemente vuelve a desactivar el ajuste. Todo lo demás funciona sin ella."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "¿Gamepad Pro cambió de nombre?",
+          "a": [
+            "Sí. La app ahora se llama JoyMapper Gamepad Pro y en tu pantalla de inicio aparece como JoyMapper. Las funciones, tus asignaciones y tu compra de Pro siguen igual, y no tienes que volver a configurar nada."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "¿Por qué Android me recuerda que JoyMapper tiene acceso completo a mi dispositivo?",
+          "a": [
+            "Desde Android 12, el sistema te avisa una vez por cada servicio de accesibilidad que activas, más o menos un día después de activarlo. Llega como notificación. En los teléfonos Pixel abre Ajustes → Seguridad y privacidad, donde hay un botón «Quitar acceso»; en otros teléfonos abre los ajustes de accesibilidad. JoyMapper solo usa el servicio para leer tu mando y la app en primer plano, y para colocar los toques. Nunca lee, guarda ni sube lo que hay en tu pantalla ni lo que escribes. Este aviso no se puede desactivar y vuelve a aparecer cada vez que activas de nuevo el servicio. Si tocaste «Quitar acceso», el servicio se desactivó. Toca el botón de abajo o abre JoyMapper y actívalo de nuevo."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Mi asignación no funciona. ¿Qué debo revisar?",
           "a": [
-            "1. Asegúrate de que el servicio de accesibilidad está activado (Ajustes → Accesibilidad → Gamepad Pro).",
+            "1. Asegúrate de que el servicio de accesibilidad está activado (Ajustes → Accesibilidad → JoyMapper Gamepad Pro).",
             "2. Asegúrate de que la asignación está activada (no en pausa).",
-            "3. Para acciones de texto, cambia al teclado Gamepad Pro.",
-            "4. Si antes funcionaba y se detuvo, revisa los ajustes de batería/segundo plano (ver la siguiente pregunta)."
+            "3. Si antes funcionaba y se detuvo, revisa los ajustes de batería/segundo plano (ver la siguiente pregunta)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "¿Cómo asigno los sticks analógicos o los gatillos L2/R2?",
           "a": [
-            "No hace falta grabarlos: los dos sticks y los dos gatillos ya vienen en cada diseño nuevo. Solo tienes que arrastrarlos a los puntos que deben controlar y tocar uno para abrir sus ajustes: el stick derecho puede ser un deslizamiento de cámara (la opción predeterminada) o un disco de movimiento, y ahí mismo están la sensibilidad y la curva de respuesta. Eso sí, necesitan el teclado Gamepad Pro activado, porque el servicio de accesibilidad de Android no puede leer el movimiento de sticks ni gatillos."
+            "No hace falta grabarlos: los dos sticks y los dos gatillos ya vienen en cada diseño nuevo. Solo tienes que arrastrarlos a los puntos que deben controlar y tocar uno para abrir sus ajustes: el stick derecho puede ser un deslizamiento de cámara (la opción predeterminada) o un disco de movimiento, y ahí mismo están la sensibilidad y la curva de respuesta. En este teléfono, el servicio de accesibilidad de Android los lee directamente, así que no hace falta activar ningún teclado."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Un botón está en el lugar equivocado. ¿Puedo corregirlo sin salir del juego?",
           "a": [
-            "Sí. Toca el botón flotante mientras juegas y tu diseño aparecerá sobre el juego: arrastra el botón al punto correcto y vuelve a tocar el botón flotante para aplicarlo. Mantén pulsado el botón flotante para cambiar a otro diseño sin salir del juego (necesitas al menos dos diseños guardados)."
+            "Sí. Toca el botón flotante mientras juegas y luego Editar botones: tu diseño aparecerá sobre el juego. Arrastra un botón al punto correcto y vuelve a tocar el botón flotante para aplicarlo. Para cambiar a otro diseño sin salir del juego, elígelo en la lista de la parte superior del panel (necesitas al menos dos diseños guardados)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "¿Cómo funcionan los esquemas?",
           "a": [
-            "Cada juego puede tener varios esquemas: uno para combatir, otro para conducir, otro para los menús, etc. El esquema 1 se usa al iniciar el juego. Cambia de esquema durante la partida con la combinación que configuraste en el perfil o con la etiqueta del selector flotante."
+            "Cada juego puede tener varios esquemas: uno para combatir, otro para conducir, otro para los menús, etc. El esquema 1 se usa al iniciar el juego. Cambia de esquema durante la partida con la combinación que configuraste en el perfil o desde la lista del panel en juego (toca el botón flotante)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "No puedo escribir en un juego mientras la asignación está activa. ¿Qué puedo hacer?",
           "a": [
-            "En este teléfono, Gamepad Pro mantiene el foco de entrada del juego mientras la asignación está en marcha, para poder leer tus sticks y gatillos sin teclado. Cuando tocas un campo de texto en el juego, devuelve el foco para que se abra tu teclado; si el teclado no aparece, vuelve a tocar el campo de texto. ¿Sigues sin poder escribir? Toca el botón de pausa del botón flotante («Pausar asignación»), escribe tu mensaje y vuelve a tocarlo para reanudar."
+            "En este teléfono, JoyMapper mantiene el foco de entrada del juego mientras la asignación está en marcha, para poder leer tus sticks y gatillos sin teclado. Cuando tocas un campo de texto en el juego, devuelve el foco para que se abra tu teclado; si el teclado no aparece, vuelve a tocar el campo de texto. ¿Sigues sin poder escribir? Toca el botón flotante y luego «Pausar asignación», escribe tu mensaje y reanuda de la misma forma."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "¿La cámara gira muy rápido o muy lento? ¿Cómo lo arreglo?",
+          "a": [
+            "1. En el juego: toca el botón flotante → Sensación de cámara → Más lento / Más rápido.",
+            "2. Para todos tus juegos a la vez: Ajustes → Sensación de cámara.",
+            "3. ¿Quieres valores exactos? Ajustes → Sensación de cámara → Avanzado.",
+            "4. Los esquemas predefinidos están ajustados con la sensibilidad predeterminada del juego. Si cambiaste la sensibilidad en los ajustes del propio juego, usa Más lento / Más rápido para compensarlo.",
+            "5. ¿Todavía no se siente bien? Escríbenos con el botón de abajo: tu calibración de sticks y tus ajustes de cámara se añaden automáticamente."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "¿Puedo usar los menús del juego sin tocar la pantalla?",
+          "a": [
+            "Sí, con el modo cursor (Pro). En el juego, toca el botón flotante y elige Cursor, o mantén pulsados L3 + R3 (presiona los dos sticks hacia dentro) un momento. Mueve un stick para desplazar el cursor y pulsa A o R2 para tocar donde apunta. Mantén pulsado el botón para hacer una pulsación larga, o mantenlo y mueve el stick para arrastrar y desplazarte. Tus demás botones siguen funcionando. Para salir, elige Asignación en el panel o vuelve a mantener la combinación. Puedes cambiar la combinación, los botones de toque, el stick y la velocidad en Ajustes → Panel en juego → Modo cursor."
           ]
         },
         {
           "id": "shizuku",
           "q": "¿Qué es Shizuku y lo necesito?",
           "a": [
-            "Shizuku es una mejora opcional. Permite que Gamepad Pro inyecte los toques de forma más directa que la vía de accesibilidad: la latencia de entrada es menor y, si tocas tú la pantalla, los botones asignados ya no se interrumpen, así que puedes usar la pantalla táctil y el mando a la vez. El multitáctil en sí funciona sin él. No sustituye al servicio de accesibilidad. En Android 11 o superior puede iniciarse con la depuración inalámbrica, pero normalmente hay que volver a iniciarlo tras reiniciar el dispositivo."
+            "Shizuku es una mejora opcional. Permite que JoyMapper inyecte los toques de forma más directa que la vía de accesibilidad: la latencia de entrada es menor y, si tocas tú la pantalla, los botones asignados ya no se interrumpen, así que puedes usar la pantalla táctil y el mando a la vez. El multitáctil en sí funciona sin él. No sustituye al servicio de accesibilidad. En Android 11 o superior puede iniciarse con la depuración inalámbrica, pero normalmente hay que volver a iniciarlo tras reiniciar el dispositivo."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Mi stick izquierdo mueve un ratón invisible. ¿Cómo lo evito?",
           "a": [
-            "Algunos juegos y launchers son compatibles con mando de serie y convierten el stick izquierdo en un puntero. Si el juego ya funciona con tu mando, abre su perfil y desactiva la asignación para ese juego, o elimina la asignación del stick izquierdo. Si prefieres que lo gestione Gamepad Pro, abre el esquema, toca la tecla del stick izquierdo y elige Disco de movimiento."
+            "Algunos juegos y launchers son compatibles con mando de serie y convierten el stick izquierdo en un puntero. Si el juego ya funciona con tu mando, abre su perfil y desactiva la asignación para ese juego, o elimina la asignación del stick izquierdo. Si prefieres que lo gestione JoyMapper, abre el esquema, toca la tecla del stick izquierdo y elige Disco de movimiento."
           ]
         },
         {
           "id": "q28",
           "q": "¿Puedo jugar a mis juegos de PS5 o PS4 en este móvil?",
           "a": [
-            "Con Gamepad Pro, no: asigna un mando físico a juegos táctiles y no puede transmitir una consola. Para eso hicimos una app aparte, Relaypad. Transmite tu PS5 o PS4 a este móvil, tablet o TV, en casa o con datos móviles, y juegas con el mando en pantalla o con un mando Bluetooth o USB reenviado a la consola. Necesitas tu propia consola con el Uso a distancia activado en sus ajustes. Relaypad se descarga gratis, sin anuncios ni suscripciones."
+            "Con JoyMapper, no: asigna un mando físico a juegos táctiles y no puede transmitir una consola. Para eso hicimos una app aparte, Relaypad. Transmite tu PS5 o PS4 a este móvil, tablet o TV, en casa o con datos móviles, y juegas con el mando en pantalla o con un mando Bluetooth o USB reenviado a la consola. Necesitas tu propia consola con el Uso a distancia activado en sus ajustes. Relaypad se descarga gratis, sin anuncios ni suscripciones."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mi stick tiene deriva o no apunta con precisión. ¿Qué puedo hacer?",
+          "a": [
+            "Los mandos de terceros a menudo no llegan hasta el borde o tienen algo de deriva en el centro. Haz la Calibración de sticks una vez (unos 30 segundos) y ajustará por ti la zona muerta y la ampliación de recorrido. Si el stick se desvía por sí solo más de un tercio, es un problema de hardware: la calibración te avisará y podrás hacer la prueba de deriva para confirmarlo."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Los sticks no se mueven en el juego. ¿Qué puedo hacer?",
+          "a": [
+            "En Android 9 a 15, JoyMapper lee los sticks y gatillos a través de una ventana invisible que necesita el foco de entrada de la pantalla. Algunos juegos, las ventanas flotantes de potenciadores o asistentes de juego y las pantallas del sistema pueden quedarse con ese foco; entonces los sticks dejan de responder, aunque los botones sigan funcionando.",
+            "1. Cierra el juego por completo (deslízalo fuera de las apps recientes) y ábrelo de nuevo.",
+            "2. Desactiva y vuelve a activar el servicio de accesibilidad de JoyMapper (Ajustes → Accesibilidad → JoyMapper Gamepad Pro).",
+            "3. Si tu teléfono tiene un asistente de juegos flotante o un potenciador de juegos, desactívalo para este juego.",
+            "4. En Android 11 a 15, toca el botón flotante en el juego y activa el «Modo de compatibilidad».",
+            "5. ¿Sigue pasando? Escríbenos con el botón de abajo y dinos en qué juego ocurre."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "El juego se pausa o deja de responder al iniciar la asignación. ¿Qué puedo hacer?",
+          "a": [
+            "Algunos juegos se pausan, o dejan de responder a los toques, cuando otra ventana toma el foco de entrada de la pantalla, que es como JoyMapper lee normalmente los sticks en Android 9 a 15. En Android 11 a 15 estos juegos pueden usar el modo de compatibilidad: JoyMapper lee los sticks con su propio servicio de teclado y así el juego conserva el foco. En los juegos que sabemos que lo necesitan, el modo de compatibilidad se activa solo en Android 13 a 15 y te avisa una vez. En cualquier otro juego, abre el juego, toca el botón flotante, elige «Modo de compatibilidad» y actívalo; para desactivarlo, sigue los mismos pasos. Mientras juegas, tu teclado cambia a JoyMapper y vuelve al tuyo cuando paras o pausas la asignación.",
+            "En Android 13 y versiones posteriores no hay que configurar nada más. En Android 11 y 12 tendrás que activar el teclado de JoyMapper una vez en los ajustes del sistema cuando se te pida. El modo de compatibilidad no está disponible en Android 9 y 10, y Android 16 y versiones posteriores no lo necesitan."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Mi juego es compatible con mando, pero el mando deja de funcionar al activar la asignación. ¿Por qué?",
+          "a": [
+            "Mientras la asignación está activa, JoyMapper se queda por defecto con todo el mando, así que el juego no ve ningún botón que no hayas asignado. Así se evita que los juegos cambien a su propia interfaz de mando en mitad de una partida. Si quieres que el juego siga recibiendo los botones y sticks sin asignar, por ejemplo en el juego en la nube o en un juego compatible con mando, activa «Enviar al juego los controles sin asignar» en Ajustes → Asignación o toca el botón de abajo. Solo funciona con diseños que usan únicamente botones: un diseño que usa un stick, LT/RT o la cruceta siempre se queda con todo el mando. Para devolverle el mando al juego durante un rato, toca el botón flotante y pausa la asignación."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "De repente el juego muestra «Controller connected» y cambian los botones en pantalla. ¿Qué ha pasado?",
+          "a": [
+            "Algunos juegos cambian a su propia interfaz de mando en cuanto reciben una sola pulsación del mando, muchas veces al presionar un stick hacia dentro (L3 / R3). Entonces los botones en pantalla se mueven o desaparecen, y los toques de JoyMapper no dan en el sitio. Comprueba que «Enviar al juego los controles sin asignar» en Ajustes → Asignación esté desactivado (toca el botón de abajo). Así JoyMapper no deja pasar ningún botón del mando al juego mientras la asignación esté activa. Si la interfaz no vuelve a cambiar, reinicia el juego. ¿Sigue pasando? Escríbenos con el botón de abajo y dinos qué juego y qué mando usas."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

@@ -3,30 +3,31 @@
   "locale": "nl",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Speel touchgames met een gamepad. Zonder root, ADB of pc. Shizuku optioneel.",
-  "tagline": "Gamepad Pro is een controller-mapper voor Android: wijs je gamepad toe aan touch en speel touchgames met echte knoppen. Geen root, geen ADB, geen pc, geen gekloonde game — Shizuku is optioneel.",
+  "tagline": "JoyMapper Gamepad Pro is een controller-mapper voor Android: map je gamepad naar touch en speel touchgames met echte knoppen. Geen root, geen ADB, geen pc, geen gekloonde game — Shizuku is optioneel.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro is een controller-mapper voor Android: wijs je gamepad toe aan touch en speel touchgames met echte knoppen. Geen root, geen ADB, geen pc, geen gekloonde game — Shizuku is optioneel.",
-        "Werkt met elke Bluetooth- of USB-controller die Android herkent. Wijs knoppen, analoge sticks en L2/R2-triggers toe aan tikken, vasthouden en vegen, maak per game een knoptoewijzing, wissel midden in een match van indeling en voeg macro’s, turbo en combinaties toe."
+        "JoyMapper Gamepad Pro is een controller-mapper voor Android: map je gamepad naar touch en speel touchgames met echte knoppen. Geen root, geen ADB, geen pc, geen gekloonde game — Shizuku is optioneel.",
+        "JoyMapper is Gamepad Pro met een beter herkenbare naam: dezelfde app, dezelfde games en instellingen. Zoek op je startscherm naar JoyMapper.",
+        "Werkt met elke Bluetooth- of USB-controller die Android herkent."
       ],
       "bullets": []
     },
     {
       "id": "drag-map-play",
-      "title": "Wijs je gamepad in minuten toe aan touch",
+      "title": "Map je gamepad in enkele minuten naar touch",
       "paragraphs": [
-        "Voeg een game toe, open de mapping-editor en sleep elke knop naar de juiste plek op het scherm. Sla op en start de game vanuit Gamepad Pro."
+        "Voeg een game toe, open de mapping-editor en sleep elke knop naar de juiste plek. Of begin met het sjabloon Shooter, Voetbal of Twin-stick en versleep alleen wat niet goed staat. Sla op en start de game."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Geen root, geen ADB, geen pc — Shizuku optioneel",
+      "title": "Geen root, geen ADB, geen PC — Shizuku optioneel",
       "paragraphs": [
-        "Alles stel je in op de telefoon zelf: geen root, geen ADB-commando’s, geen computer en geen gekloonde kopie van je game. Staat de toegankelijkheidsservice eenmaal aan, dan hoef je na een herstart niets opnieuw te activeren. Shizuku is een optionele extra voor touch met minder vertraging; elke toewijzing werkt ook zonder."
+        "Alles stel je in op de telefoon. Zet de toegankelijkheidsservice één keer aan; op de meeste telefoons blijft die ook na een herstart aan. Shizuku is optioneel en verlaagt de touchvertraging; elke toewijzing werkt ook zonder."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Knoppen, sticks en triggers toewijzen",
       "paragraphs": [
-        "Wijs knoppen, beide analoge sticks, de D-pad en analoge triggers toe aan tikken, vasthouden en vegen, met instelbare stickgevoeligheid."
+        "Wijs controllerknoppen, beide analoge sticks, de D-pad en analoge triggers toe aan tikken, vasthouden en vegen. Beweeg, richt en val tegelijk aan."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Meerdere knoppen tegelijk",
+      "id": "stick-feel",
+      "title": "Stickkalibratie en camerabesturing",
       "paragraphs": [
-        "Bewegen, richten en aanvallen tegelijk: voor games die meerdere invoeren tegelijk vragen."
+        "Stickkalibratie corrigeert lichte stickdrift en sticks die de rand niet halen. Camerabesturing bepaalt hoe snel de camera draait, voor alle games of per game: langzamer voor rustig richten, sneller om je razendsnel om te draaien."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Richten terwijl je vuurt",
+      "paragraphs": [
+        "In sommige games draait het beeld niet zolang je de vuurknop ingedrukt houdt. Zet “Richten met deze knop terwijl je hem ingedrukt houdt” aan voor je vuurknop: de camerastick sleept die knop dan, zodat je blijft richten terwijl je schiet. Voorwaarde: in de game kun je richten door de vuurknop te verslepen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Op echte toestellen afgestemd en getest: Free Fire, PUBG Mobile, CODM en meer",
+      "paragraphs": [
+        "We stemmen JoyMapper Gamepad Pro af op echte telefoons en tablets en testen met Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball en Brawl Stars. Ook Genshin Impact, Mobile Legends, Wild Rift en de meeste andere games met touchbediening werken, van MOBA tot emulator."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Een profiel voor elke game",
+      "title": "Een profiel en indelingen voor elke game",
       "paragraphs": [
-        "Bewaar per game een eigen mapping: je komt altijd terug bij de juiste indeling."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Indelingen — meerdere configuraties voor één game",
-      "paragraphs": [
-        "Maak meerdere Indelingen voor verschillende delen van dezelfde game, zoals Bewegen, Rijden, Parachutespringen, Gevechten of Menu’s."
+        "Bewaar per game een eigen mapping en verdeel die in indelingen, zoals Bewegen, Rijden, Parachutespringen, Vechten of Menu’s."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Wissel van indeling tijdens het spelen",
       "paragraphs": [
-        "Kies een andere Indeling via het zwevende bedieningselement zonder de game te verlaten, of wissel met één knop naar de volgende."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Knopcombinaties",
-      "paragraphs": [
-        "Gebruik meerdere knoppen samen als één trigger: extra snelkoppelingen zonder bestaande bediening op te geven."
+        "Kies een andere indeling via de zwevende knop zonder de game te verlaten, of schakel met een knop naar de volgende."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Macro’s met één trigger",
+      "title": "Macro’s, turbo en knopcombinaties",
       "paragraphs": [
-        "Bouw een reeks touchacties en voer die uit met één controllerinvoer — ideaal voor vaste routines."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Turbo-acties",
-      "paragraphs": [
-        "Houd een knop ingedrukt om een touchactie te herhalen, met een snelheid die je per actie kiest."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Trilfeedback",
-      "paragraphs": [
-        "Voel een trilling zodra een toegewezen knop afgaat: licht, gemiddeld of krachtig."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Gemaakt voor touchgames: BGMI, Free Fire, Genshin en meer",
-      "paragraphs": [
-        "Voor games die touchinvoer gebruiken maar geen controller ondersteunen: BGMI / PUBG Mobile, Free Fire, Genshin Impact, Mobile Legends, League of Legends: Wild Rift, plus shooters, MOBA, racegames, RPG en retro-emulators. Werkt een game op touch, dan kun je er een gamepad aan toewijzen."
+        "Start met één knopdruk een reeks touchacties, herhaal een actie in je eigen tempo zolang je een knop vasthoudt, of maak van een knopcombinatie een extra trigger."
       ],
       "bullets": []
     },
@@ -114,18 +91,18 @@
       "id": "controllers",
       "title": "Xbox-, PlayStation- en Nintendo-layouts",
       "paragraphs": [
-        "Elke bedrade of draadloze gamepad die Android ondersteunt werkt, via Bluetooth of USB. Knoplabels volgen de Xbox-, PlayStation- of Nintendo-layout van je controller."
+        "Knoplabels schakelen naar de Xbox-, PlayStation- of Nintendo-layout van je bedrade of draadloze controller."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Aan de slag",
+      "title": "In vier stappen aan de slag",
       "paragraphs": [],
       "bullets": [
-        "Open Gamepad Pro en volg de begeleide installatie.",
+        "Open JoyMapper op je startscherm en volg de begeleide setup.",
         "Schakel de toegankelijkheidsservice in en koppel je controller.",
-        "Tik op Toevoegen, kies je game en sleep de bediening op zijn plek.",
+        "Tik op “Game toevoegen”, kies je game, voeg een indeling toe en sleep de knoppen op hun plek.",
         "Sla op, start de game en speel."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "Machtigingen",
       "paragraphs": [
-        "Toegankelijkheidsservice:",
-        "Gamepad Pro gebruikt de AccessibilityService-API van Android om je controlleracties om te zetten in tikken en vegen. De service is nodig om buiten de app te kunnen toewijzen, voert alleen jouw acties uit en verzamelt of uploadt nooit je persoonlijke gegevens."
+        "JoyMapper Gamepad Pro gebruikt de AccessibilityService-API van Android om controlleracties om te zetten in tikken en vegen; zonder deze service werkt toewijzen buiten de app niet. De service voert alleen de acties uit die jij maakt en verzamelt geen persoonlijke gegevens."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Compatibiliteit",
       "paragraphs": [
-        "De compatibiliteit kan variëren per apparaat, Android-versie, controller en hoe een game touchinvoer of overlays verwerkt."
+        "Vereist Android 9 of hoger. Het resultaat hangt af van je toestel, je controller en hoe een game met touch en overlays omgaat. Game- en merknamen zijn van hun eigenaren; we werken niet met hen samen en zijn er niet aan verbonden."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Hulp nodig?",
       "paragraphs": [
-        "Play Store-recensies geven ons te weinig details om technische problemen te onderzoeken. Werkt er iets niet? Open Gamepad Pro en ga naar Instellingen > Feedback sturen."
+        "Recensies geven te weinig details om technische problemen op te lossen. Werkt er iets niet? Open JoyMapper en ga naar Instellingen > Feedback sturen."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

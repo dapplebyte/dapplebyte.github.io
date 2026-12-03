@@ -124,22 +124,23 @@ const CONFIG = {
   },
   'gamepad-pro': {
     format: 'emoji',
-    /** Two intro paragraphs since the 2026-10-18 ASO rewrite (three before). 1.9.9: no-root moved up to 2nd, keyboard section dropped. */
-    introParagraphs: 2,
+    /**
+     * Three intro paragraphs since the 2026-12-02 rename step (JoyMapper bridge sentence added).
+     * Same release: multi-button folded into mapping, phases into profiles, combos and turbo into macros,
+     * vibration dropped; stick-feel and aim-while-firing added. features.json redirects the retired pages.
+     */
+    introParagraphs: 3,
     ids: [
       'intro',
       'drag-map-play',
       'no-root',
       'mapping',
-      'multi-button',
-      'profiles',
-      'phases',
-      'phase-switch',
-      'combos',
-      'macros',
-      'turbo',
-      'vibration',
+      'stick-feel',
+      'aim-while-firing',
       'any-game',
+      'profiles',
+      'phase-switch',
+      'macros',
       'controllers',
       'get-started',
       'permissions',
@@ -163,9 +164,11 @@ const stripEmoji = (s) => s.replace(LEADING_EMOJI, '').replace(TRAILING_EMOJI, '
 
 /** Words whose spelling must survive the sentence-case conversion. Matched case-insensitively. */
 const KEEP = [
-  'Gamepad Pro', 'Android', 'Shizuku', 'ADB', 'L2/R2', 'D-pad', 'USB', 'MOBA', 'MMORPG', 'RPG',
+  'JoyMapper Gamepad Pro', 'JoyMapper', 'Gamepad Pro', 'Android', 'Shizuku', 'ADB', 'L2/R2', 'D-pad', 'USB', 'MOBA', 'MMORPG', 'RPG',
   // Brands and game names in the 2026-10-18 Gamepad Pro headings
   'Xbox', 'PlayStation', 'Nintendo', 'BGMI', 'PUBG Mobile', 'PUBG', 'Free Fire', 'Genshin Impact', 'Genshin', 'Mobile Legends', 'Wild Rift', 'Bluetooth',
+  // 2026-12-02 Gamepad Pro headings
+  'CODM',
 ];
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 // Longest first, so "PUBG Mobile" wins over "PUBG" and "Genshin Impact" over "Genshin".

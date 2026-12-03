@@ -3,14 +3,15 @@
   "locale": "pl",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Graj w gry dotykowe na padzie. Bez roota, bez ADB, bez PC. Shizuku opcjonalnie.",
-  "tagline": "Gamepad Pro to maper kontrolera na Androida: zmapuj pada na dotyk i graj w gry tylko dotykowe na prawdziwych przyciskach. Bez roota, bez ADB, bez PC, bez klonowania gry — Shizuku jest opcjonalne.",
+  "tagline": "JoyMapper Gamepad Pro to aplikacja do mapowania kontrolera na Androida: zmapuj pad na dotyk i graj w gry dotykowe na prawdziwych przyciskach. Bez roota, bez ADB, bez PC, bez klonowania gry — Shizuku jest opcjonalne.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro to maper kontrolera na Androida: zmapuj pada na dotyk i graj w gry tylko dotykowe na prawdziwych przyciskach. Bez roota, bez ADB, bez PC, bez klonowania gry — Shizuku jest opcjonalne.",
-        "Działa z każdym kontrolerem Bluetooth lub USB, który rozpoznaje Android. Mapuj przyciski, oba drążki analogowe i spusty L2/R2 na dotknięcia, przytrzymania i przeciągnięcia; twórz mapowanie przycisków do każdej gry, zmieniaj układy w trakcie meczu, dodawaj makra, turbo i kombinacje."
+        "JoyMapper Gamepad Pro to aplikacja do mapowania kontrolera na Androida: zmapuj pad na dotyk i graj w gry dotykowe na prawdziwych przyciskach. Bez roota, bez ADB, bez PC, bez klonowania gry — Shizuku jest opcjonalne.",
+        "JoyMapper to Gamepad Pro pod nową, bardziej rozpoznawalną nazwą: ta sama aplikacja, te same gry i ustawienia. Na ekranie głównym szukaj ikony JoyMapper.",
+        "Działa z każdym kontrolerem Bluetooth lub USB, który Android rozpoznaje."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Mapowanie pada na dotyk w kilka minut",
       "paragraphs": [
-        "Dodaj grę, otwórz edytor mapowania i przeciągnij każdy element sterujący na właściwe miejsce na ekranie. Zapisz układ i uruchom grę z Gamepad Pro."
+        "Dodaj grę, otwórz edytor mapowania i przeciągnij każdy element we właściwe miejsce. Możesz też zacząć od szablonu Strzelanka, Piłka nożna lub Dwa drążki i poprawić tylko to, co nie pasuje. Zapisz i uruchom grę."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Bez roota, bez ADB, bez pc — Shizuku opcjonalnie",
+      "title": "Bez roota, bez ADB, bez PC — Shizuku opcjonalnie",
       "paragraphs": [
-        "Wszystko ustawisz na samym telefonie: bez roota, bez poleceń ADB, bez komputera i bez sklonowanej kopii gry. Gdy usługa ułatwień dostępu jest włączona, po restarcie nie trzeba niczego aktywować ponownie. Shizuku to opcjonalny dodatek zmniejszający opóźnienie dotyku; każde mapowanie działa i bez niego."
+        "Wszystko ustawisz na samym telefonie. Usługę ułatwień dostępu włączasz raz; na większości telefonów pozostaje włączona także po restarcie. Shizuku to opcjonalny dodatek, który zmniejsza opóźnienie; każde mapowanie działa i bez niego."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Mapowanie przycisków, drążków i spustów",
       "paragraphs": [
-        "Mapuj przyciski, oba drążki, krzyżak i spusty analogowe na dotknięcia, przytrzymania i przeciągnięcia, z regulowaną czułością drążków."
+        "Mapuj przyciski, oba drążki analogowe, krzyżak i analogowe spusty na dotknięcia, przytrzymania i przeciągnięcia. Biegnij, celuj i działaj jednocześnie."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Wiele przycisków naraz",
+      "id": "stick-feel",
+      "title": "Kalibracja drążków i sterowanie kamerą",
       "paragraphs": [
-        "Biegnij, celuj i atakuj jednocześnie — z myślą o grach wymagających kilku sygnałów naraz."
+        "Kalibracja drążków koryguje lekki dryf i drążki niedochodzące do krawędzi. Opcja Sterowanie kamerą ustala tempo obrotu widoku — globalnie albo osobno dla każdej gry: wolniej, by celować stabilnie, szybciej, by błyskawicznie się obrócić."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Celowanie podczas strzelania",
+      "paragraphs": [
+        "Niektóre gry nie obracają widoku, gdy trzymasz przycisk strzału. Włącz dla przycisku strzału opcję „Celuj tym przyciskiem podczas przytrzymania”: drążek kamery przeciąga wtedy ten przycisk, więc celujesz, nie przerywając strzelania. Warunek: gra musi pozwalać celować przeciąganiem przycisku strzału."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Dostrajane i testowane na prawdziwych urządzeniach: Free Fire, PUBG Mobile, CODM i inne",
+      "paragraphs": [
+        "JoyMapper Gamepad Pro dostrajamy i testujemy na prawdziwych telefonach i tabletach w grach Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball i Brawl Stars. Działa też z Genshin Impact, Mobile Legends, Wild Rift i większością innych gier dotykowych, od MOBA po emulatory."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Profil dla każdej gry",
+      "title": "Profil i układy dla każdej gry",
       "paragraphs": [
-        "Zapisz osobne mapowanie dla każdej gry i zawsze wracaj do właściwego układu."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Układy — wiele konfiguracji w jednej grze",
-      "paragraphs": [
-        "Twórz kilka Układów na różne fragmenty tej samej gry: Poruszanie, Jazdę, Spadochron, Walkę czy Menu."
+        "Zapisz osobne mapowanie dla każdej gry i podziel je na układy, np. Poruszanie, Jazda, Spadochron, Walka lub Menu."
       ],
       "bullets": []
     },
@@ -66,66 +75,34 @@
       "id": "phase-switch",
       "title": "Zmiana układów w trakcie gry",
       "paragraphs": [
-        "Wybierz inny Układ z pływającego panelu bez wychodzenia z gry albo przypisz przycisk do przełączania kolejnych układów."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Kombinacje przycisków",
-      "paragraphs": [
-        "Kilka przycisków naraz działa jak jeden wyzwalacz — więcej skrótów bez rezygnacji z obecnego sterowania."
+        "Wybierz inny układ pływającym przyciskiem bez wychodzenia z gry albo przełączaj je przyciskiem."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Makra na jeden sygnał",
+      "title": "Makra, turbo i kombinacje przycisków",
       "paragraphs": [
-        "Ułóż sekwencję działań dotykowych i odpal ją jednym sygnałem z kontrolera — idealne przy powtarzalnych czynnościach."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Działania turbo",
-      "paragraphs": [
-        "Przytrzymaj przycisk, aby powtarzać zmapowane dotknięcie z częstotliwością ustawioną dla danego działania."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Wibracje",
-      "paragraphs": [
-        "Poczuj wibrację, gdy zmapowane sterowanie zadziała — słabą, średnią lub silną."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Do gier tylko dotykowych: BGMI, Free Fire, Genshin i inne",
-      "paragraphs": [
-        "Stworzony do gier, które obsługują dotyk, ale nie kontrolery: BGMI / PUBG Mobile, Free Fire, Genshin Impact, Mobile Legends, League of Legends: Wild Rift, a także strzelanki, MOBA, wyścigi, RPG i retro emulatory — jeśli gra przyjmuje dotyk, zmapujesz do niej pada."
+        "Uruchamiaj sekwencję dotknięć jednym naciśnięciem, powtarzaj działanie w wybranym tempie, gdy trzymasz przycisk, albo zrób z kombinacji przycisków dodatkowy wyzwalacz."
       ],
       "bullets": []
     },
     {
       "id": "controllers",
-      "title": "Układ przycisków Xbox, PlayStation i Nintendo",
+      "title": "Oznaczenia przycisków Xbox, PlayStation i Nintendo",
       "paragraphs": [
-        "Działa każdy przewodowy lub bezprzewodowy pad obsługiwany przez Androida, przez Bluetooth lub USB. Etykiety przycisków przełączają się na układ Xbox, PlayStation lub Nintendo, zgodnie z Twoim kontrolerem."
+        "Etykiety przycisków dopasowują się do Twojego kontrolera: Xbox, PlayStation lub Nintendo, przewodowego lub bezprzewodowego."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Jak zacząć",
+      "title": "Cztery kroki na start",
       "paragraphs": [],
       "bullets": [
-        "Otwórz Gamepad Pro i wykonaj konfigurację z przewodnikiem.",
+        "Otwórz JoyMapper na ekranie głównym i przejdź konfigurację z przewodnikiem.",
         "Włącz usługę ułatwień dostępu i podłącz kontroler.",
-        "Dotknij Dodaj, wybierz grę i przeciągnij elementy na miejsce.",
+        "Dotknij „Dodaj grę”, wybierz grę, dodaj układ i przeciągnij elementy na miejsce.",
         "Zapisz, uruchom grę i graj."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "Uprawnienia",
       "paragraphs": [
-        "Usługa ułatwień dostępu:",
-        "Gamepad Pro używa AccessibilityService API Androida, aby zamieniać skonfigurowane działania kontrolera w dotknięcia i przeciągnięcia. Jest wymagana, by mapowanie działało poza aplikacją, wykonuje wyłącznie utworzone przez Ciebie działania i nigdy nie zbiera ani nie przesyła Twoich danych osobowych."
+        "JoyMapper Gamepad Pro używa AccessibilityService API Androida, aby zamieniać działania kontrolera w dotknięcia i przeciągnięcia; bez tego mapowanie nie zadziała poza aplikacją. Usługa wykonuje wyłącznie utworzone przez Ciebie działania i nie zbiera danych osobowych."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Zgodność",
       "paragraphs": [
-        "Zgodność może się różnić zależnie od urządzenia, wersji Androida, kontrolera oraz tego, jak dana gra obsługuje dotyk i nakładki."
+        "Wymaga Androida 9 lub nowszego. Efekty zależą od urządzenia, kontrolera i tego, jak gra obsługuje dotyk i nakładki. Nazwy gier i marek należą do ich właścicieli; nie współpracujemy z nimi i nie jesteśmy z nimi powiązani."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Potrzebujesz pomocy?",
       "paragraphs": [
-        "Opinie w Play Store nie dają nam dość szczegółów, by zbadać problemy techniczne. Jeśli coś nie działa, otwórz Gamepad Pro i wybierz Ustawienia > Prześlij opinię."
+        "Z samych opinii nie zdiagnozujemy problemów technicznych. Jeśli coś nie działa, otwórz JoyMapper i wybierz Ustawienia > Prześlij opinię."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

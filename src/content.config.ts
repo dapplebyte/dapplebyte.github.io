@@ -176,6 +176,8 @@ const features = defineCollection({
         video: z.string().optional(),
       }),
     ),
+    /** Retired feature id → the feature that now covers it. The old URL stays alive as a redirect page. */
+    redirects: z.record(z.string(), z.string()).default({}),
   }),
 });
 

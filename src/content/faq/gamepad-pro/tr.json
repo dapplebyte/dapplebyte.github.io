@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Gamepad Pro ne yapar?",
+          "q": "JoyMapper ne yapar?",
           "a": [
-            "Gamepad Pro; kumandanızı, klavyenizi veya herhangi bir harici düğmeyi ekrandaki dokunuşlara ve kaydırmalara eşler; böylece dokunmatik oyunlar oynayabilir ve uygulamaları fiziksel düğmelerle kontrol edebilirsiniz."
+            "JoyMapper Gamepad Pro; kumandanızı, klavyenizi veya herhangi bir harici düğmeyi ekrandaki dokunuşlara ve kaydırmalara eşler; böylece dokunmatik oyunlar oynayabilir ve uygulamaları fiziksel düğmelerle kontrol edebilirsiniz."
           ]
         },
         {
           "id": "q02",
           "q": "Erişilebilirlik izni neden gerekli? Güvenli mi?",
           "a": [
-            "Erişilebilirlik hizmeti, Gamepad Pro'nun basışlarınızı dokunuşlara ve kaydırmalara dönüştürmesini sağlar – uygulama dışındayken bile. Eşlemeler yalnızca etkinleştirdikten sonra çalışır. Gamepad Pro bunu yalnızca işlemlerinizi gerçekleştirmek için kullanır ve kişisel veri toplamaz."
+            "Erişilebilirlik hizmeti, JoyMapper'ın basışlarınızı dokunuşlara ve kaydırmalara dönüştürmesini sağlar – uygulama dışındayken bile. Eşlemeler yalnızca etkinleştirdikten sonra çalışır. JoyMapper bunu yalnızca işlemlerinizi gerçekleştirmek için kullanır ve kişisel veri toplamaz."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Arka planda bir süre sonra duruyor. Nasıl düzeltirim?",
           "a": [
-            "Android, güç tasarrufu için arka plandaki uygulamaları kapatabilir. Pil optimizasyonunu kapatarak Gamepad Pro'nun arka planda çalışmasına izin verin. Bazı markalar (MIUI veya Samsung gibi) ek kurallar ekler – dontkillmyapp.com'daki kılavuz bunları cihazınızda nasıl kapatacağınızı gösterir."
+            "Android, güç tasarrufu için arka plandaki uygulamaları kapatabilir. Pil optimizasyonunu kapatarak JoyMapper'ın arka planda çalışmasına izin verin. Bazı markalar (MIUI veya Samsung gibi) ek kurallar ekler – dontkillmyapp.com'daki kılavuz bunları cihazınızda nasıl kapatacağınızı gösterir."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Gamepad Pro klavyesini neden etkinleştirmem gerekiyor?",
-          "a": [
-            "Başlıca nedeni, kumandanızın analog çubuklarının ve L2/R2 tetiklerinin eşlenebilmesidir. Android'in erişilebilirlik hizmeti normal düğme basışlarını okuyabilir, ama çubuk veya tetik hareketini okuyamaz; bunları yalnızca Gamepad Pro klavyesi yakalayabilir. Metin yazma gibi işlemler için de gerekir. Bu eşlemelerin ve işlemlerin çalışması için istendiğinde klavyeyi etkinleştirip ona geçin."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Gamepad Pro root erişimi gerektirir mi?",
+          "q": "JoyMapper root erişimi gerektirir mi?",
           "a": [
-            "Hayır. Gamepad Pro erişilebilirlik hizmetiyle çalışır ve root gerektirmez. Root veya Shizuku yalnızca birkaç isteğe bağlı gelişmiş özellik için gerekir."
+            "Hayır. JoyMapper erişilebilirlik hizmetiyle çalışır ve root gerektirmez. Root veya Shizuku yalnızca birkaç isteğe bağlı gelişmiş özellik için gerekir."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "Gamepad Pro klavyesi devraldı. Şimdi nasıl yazarım?",
-          "a": [
-            "Gamepad Pro klavyesinin yazma arayüzü yoktur — yalnızca çubukları ve tetikleri okur, bu yüzden bir metin alanına dokunduğunuzda hiçbir şey çıkmaz. Kendi klavyenize dönmek için sağ alttaki küre simgesine dokunun. Daha da iyisi, \"Giriş yöntemini otomatik değiştir\" seçeneğini açın — böylece Gamepad Pro kendi klavyesini yalnızca eşlemeler çalışırken kullanır, sonrasında sizinkini geri verir."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Android neden Gamepad Pro'nun şifreleri okuyabileceği konusunda uyarıyor?",
+          "q": "Android neden JoyMapper'ın şifreleri okuyabileceği konusunda uyarıyor?",
           "a": [
-            "Android her erişilebilirlik uygulaması için aynı uyarıyı gösterir. Gamepad Pro bunu yalnızca kumandanızı ve ön plandaki uygulamayı okumak ve dokunuşları yerleştirmek için kullanır. Ekranınızdakileri veya yazdıklarınızı asla okumaz, saklamaz ya da yüklemez."
+            "Android her erişilebilirlik uygulaması için aynı uyarıyı gösterir. JoyMapper bunu yalnızca kumandanızı ve ön plandaki uygulamayı okumak ve dokunuşları yerleştirmek için kullanır. Ekranınızdakileri veya yazdıklarınızı asla okumaz, saklamaz ya da yüklemez."
           ]
         },
         {
           "id": "q29",
           "q": "Duraklatma / sürdürme bildirimini neden göremiyorum?",
           "a": [
-            "Gamepad Pro bildirim iznini hiçbir zaman kendiliğinden istemez. Duraklatma / sürdürme bildirimini almak için Ayarlar → Eşleme bölümünde \"Durum bildirimi\" seçeneğini açın ya da aşağıdaki düğmeye dokunun. Android 13 ve sonrasında bu adımda bildirim izni istenir; daha önce reddettiyseniz bunun yerine sistemin bildirim ayarları açılır, izni oradan verebilirsiniz. Bildirimi gereksiz bulursanız ayarı yeniden kapatmanız yeterli. Diğer her şey onsuz da çalışır."
+            "JoyMapper bildirim iznini hiçbir zaman kendiliğinden istemez. Duraklatma / sürdürme bildirimini almak için Ayarlar → Eşleme bölümünde \"Durum bildirimi\" seçeneğini açın ya da aşağıdaki düğmeye dokunun. Android 13 ve sonrasında bu adımda bildirim izni istenir; daha önce reddettiyseniz bunun yerine sistemin bildirim ayarları açılır, izni oradan verebilirsiniz. Bildirimi gereksiz bulursanız ayarı yeniden kapatmanız yeterli. Diğer her şey onsuz da çalışır."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Gamepad Pro'nun adı değişti mi?",
+          "a": [
+            "Evet. Uygulamanın yeni adı JoyMapper Gamepad Pro; telefonunuzun ana ekranında JoyMapper olarak görünür. Özellikler, eşlemeleriniz ve Pro satın alımınız aynen kalır; hiçbir şeyi yeniden ayarlamanız gerekmez."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Android neden JoyMapper'ın cihazıma tam erişimi olduğunu hatırlatıyor?",
+          "a": [
+            "Android 12'den itibaren sistem, açtığınız her erişilebilirlik hizmeti için, açtıktan yaklaşık bir gün sonra bir kez hatırlatma yapar. Hatırlatma bildirim olarak gelir. Pixel telefonlarda Ayarlar → Güvenlik ve gizlilik sayfasını açar; orada \"Erişimi kaldırın\" düğmesi bulunur. Diğer telefonlarda erişilebilirlik ayarlarını açar. JoyMapper bu hizmeti yalnızca kumandanızı ve ön plandaki uygulamayı okumak ve dokunuşları yerleştirmek için kullanır. Ekranınızdakileri veya yazdıklarınızı asla okumaz, saklamaz ya da yüklemez. Bu hatırlatma kapatılamaz ve hizmeti her yeniden açtığınızda bir kez daha gelir. \"Erişimi kaldırın\" düğmesine dokunduysanız hizmet kapanmıştır. Aşağıdaki düğmeye dokunun veya JoyMapper'ı açıp hizmeti yeniden açın."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Tuş eşlemem çalışmıyor. Neyi kontrol etmeliyim?",
           "a": [
-            "1. Erişilebilirlik hizmetinin açık olduğundan emin olun (Ayarlar → Erişilebilirlik → Gamepad Pro).",
+            "1. Erişilebilirlik hizmetinin açık olduğundan emin olun (Ayarlar → Erişilebilirlik → JoyMapper Gamepad Pro).",
             "2. Eşlemenin açık (duraklatılmamış) olduğundan emin olun.",
-            "3. Metin işlemleri için Gamepad Pro klavyesine geçin.",
-            "4. Önce çalışıp sonra durduysa pil/arka plan ayarlarını kontrol edin (bir sonraki soruya bakın)."
+            "3. Önce çalışıp sonra durduysa pil/arka plan ayarlarını kontrol edin (bir sonraki soruya bakın)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Analog çubukları veya L2/R2 tetiklerini nasıl eşlerim?",
           "a": [
-            "Bunları kaydetmenize gerek yok — her yeni düzende iki çubuk da iki tetik de hazır gelir. Sadece kontrol etmelerini istediğiniz noktalara sürükleyin ve ayarlarını açmak için birine dokunun: sağ çubuk kamera kaydırma (varsayılan) ya da hareket diski olabilir, hassasiyet ve tepki eğrisi de oradadır. Bunlar için Gamepad Pro klavyesinin etkin olması gerekir; çünkü Android'in erişilebilirlik hizmeti çubuk veya tetik hareketini okuyamaz."
+            "Bunları kaydetmenize gerek yok — her yeni düzende iki çubuk da iki tetik de hazır gelir. Sadece kontrol etmelerini istediğiniz noktalara sürükleyin ve ayarlarını açmak için birine dokunun: sağ çubuk kamera kaydırma (varsayılan) ya da hareket diski olabilir, hassasiyet ve tepki eğrisi de oradadır. Bu telefonda Android'in erişilebilirlik hizmeti bunları doğrudan okur; ek bir klavye etkinleştirmenize gerek yoktur."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Bir düğme yanlış yerde. Oyundan çıkmadan düzeltebilir miyim?",
           "a": [
-            "Evet. Oynarken yüzen düğmeye dokunun, düzeniniz oyunun üzerinde belirir — düğmeyi doğru noktaya sürükleyin ve uygulamak için yüzen düğmeye tekrar dokunun. Oyundan çıkmadan başka bir düzene geçmek için yüzen düğmeyi basılı tutun (bunun için en az iki kayıtlı düzen gerekir)."
+            "Evet. Oynarken yüzen düğmeye, ardından \"Düğmeleri düzenle\" seçeneğine dokunun; düzeniniz oyunun üzerinde belirir. Bir düğmeyi doğru noktaya sürükleyin ve uygulamak için yüzen düğmeye tekrar dokunun. Oyundan çıkmadan başka bir düzene geçmek için onu panelin üst kısmındaki listeden seçin (bunun için en az iki kayıtlı düzen gerekir)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Düzenler nasıl çalışır?",
           "a": [
-            "Her oyunun birkaç düzeni olabilir: biri dövüş, biri sürüş, biri menüler için vb. Oyun başladığında Düzen 1 kullanılır. Oyun içinde düzenler arasında profilde ayarladığınız kombinasyonla veya yüzen düzen seçici etiketiyle geçiş yapın."
+            "Her oyunun birkaç düzeni olabilir: biri dövüş, biri sürüş, biri menüler için vb. Oyun başladığında Düzen 1 kullanılır. Oyun içinde düzenler arasında profilde ayarladığınız kombinasyonla veya oyun içi paneldeki listeden (yüzen düğmeye dokunun) geçiş yapın."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Eşleme açıkken oyunda yazı yazamıyorum. Ne yapabilirim?",
           "a": [
-            "Bu telefonda Gamepad Pro, eşleme çalışırken oyunun giriş odağını elinde tutar; böylece çubuklarınızı ve tetiklerinizi klavyeye gerek kalmadan okuyabilir. Oyunda bir metin kutusuna dokunduğunuzda odağı geri bırakır ve klavyeniz açılabilir — klavye görünmezse metin kutusuna bir kez daha dokunun. Hâlâ yazamıyor musunuz? Yüzen düğmedeki duraklatma düğmesine (\"Eşlemeyi duraklat\") dokunun, mesajınızı yazın, ardından devam etmek için ona tekrar dokunun."
+            "Bu telefonda JoyMapper, eşleme çalışırken oyunun giriş odağını elinde tutar; böylece çubuklarınızı ve tetiklerinizi klavyeye gerek kalmadan okuyabilir. Oyunda bir metin kutusuna dokunduğunuzda odağı geri bırakır ve klavyeniz açılabilir — klavye görünmezse metin kutusuna bir kez daha dokunun. Hâlâ yazamıyor musunuz? Yüzen düğmeye, ardından \"Eşlemeyi duraklat\" seçeneğine dokunun, mesajınızı yazın ve aynı şekilde sürdürün."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Kamera çok hızlı veya çok yavaş dönüyor. Nasıl düzeltirim?",
+          "a": [
+            "1. Oyunda: yüzen düğmeye dokunun → Kamera hissi → Daha yavaş / Daha hızlı.",
+            "2. Tüm oyunlarınız için aynı anda: Ayarlar → Kamera hissi.",
+            "3. Tam değerler mi istiyorsunuz? Ayarlar → Kamera hissi → Gelişmiş.",
+            "4. Hazır düzenler, oyunun varsayılan hassasiyetine göre ayarlanmıştır. Oyunun kendi ayarlarında hassasiyeti değiştirdiyseniz farkı Daha yavaş / Daha hızlı ile kapatın.",
+            "5. Hâlâ olmadı mı? Aşağıdaki düğmeyle bize e-posta gönderin — çubuk kalibrasyonunuz ve kamera ayarlarınız otomatik olarak eklenir."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Ekrana dokunmadan oyun menülerinde seçim yapabilir miyim?",
+          "a": [
+            "Evet, imleç moduyla (Pro). Oyunda yüzen düğmeye dokunup \"İmleç\" öğesini seçin veya L3 + R3'ü (iki çubuğa birden bastırarak) kısa bir süre basılı tutun. İmleci hareket ettirmek için bir çubuğu itin, ardından gösterdiği yere dokunmak için A veya R2'ye basın. Uzun basmak için düğmeyi basılı tutun; sürüklemek ve kaydırmak için basılı tutarken çubuğu hareket ettirin. Diğer düğmeleriniz çalışmaya devam eder. Çıkmak için paneldeki \"Eşleme\" öğesini seçin veya kombinasyonu yeniden basılı tutun. Kombinasyonu, dokunma tuşlarını, çubuğu ve hızı Ayarlar → Oyun içi panel → İmleç modu bölümünden değiştirebilirsiniz."
           ]
         },
         {
           "id": "shizuku",
           "q": "Shizuku nedir ve gerekli mi?",
           "a": [
-            "Shizuku isteğe bağlı bir iyileştirmedir. Gamepad Pro'nun dokunmaları erişilebilirlik yolundan daha doğrudan iletmesini sağlar: giriş gecikmesi daha düşüktür ve ekrana kendiniz dokunduğunuzda eşlenen kontroller artık kesintiye uğramaz; böylece dokunmatik ekranı ve kumandayı birlikte kullanabilirsiniz. Çoklu dokunmanın kendisi onsuz da çalışır. Erişilebilirlik hizmetinin yerini almaz. Android 11 ve üzeri sürümlerde kablosuz hata ayıklama ile başlatılabilir, ancak cihaz yeniden başlatıldıktan sonra genellikle yeniden başlatılması gerekir."
+            "Shizuku isteğe bağlı bir iyileştirmedir. JoyMapper'ın dokunmaları erişilebilirlik yolundan daha doğrudan iletmesini sağlar: giriş gecikmesi daha düşüktür ve ekrana kendiniz dokunduğunuzda eşlenen kontroller artık kesintiye uğramaz; böylece dokunmatik ekranı ve kumandayı birlikte kullanabilirsiniz. Çoklu dokunmanın kendisi onsuz da çalışır. Erişilebilirlik hizmetinin yerini almaz. Android 11 ve üzeri sürümlerde kablosuz hata ayıklama ile başlatılabilir, ancak cihaz yeniden başlatıldıktan sonra genellikle yeniden başlatılması gerekir."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Sol çubuğum görünmez bir fareyi hareket ettiriyor. Bunu nasıl durdururum?",
           "a": [
-            "Bazı oyunlar ve başlatıcılar yerleşik kumanda desteğine sahiptir ve sol çubuğu bir işaretçiye dönüştürür. Oyun kumandanızla zaten çalışıyorsa profilini açıp o oyun için eşlemeyi kapatın ya da sol çubuk eşlemesini silin. Bunu Gamepad Pro'nun yapmasını istiyorsanız düzeni açın, sol çubuk tuşuna dokunun ve Hareket diski'ni seçin."
+            "Bazı oyunlar ve başlatıcılar yerleşik kumanda desteğine sahiptir ve sol çubuğu bir işaretçiye dönüştürür. Oyun kumandanızla zaten çalışıyorsa profilini açıp o oyun için eşlemeyi kapatın ya da sol çubuk eşlemesini silin. Bunu JoyMapper'ın yapmasını istiyorsanız düzeni açın, sol çubuk tuşuna dokunun ve Hareket diski'ni seçin."
           ]
         },
         {
           "id": "q28",
           "q": "PS5 veya PS4 oyunlarımı bu telefonda oynayabilir miyim?",
           "a": [
-            "Gamepad Pro bunu yapamaz: fiziksel bir kumandayı dokunmatik oyunlara eşler, konsol görüntüsünü aktaramaz. Bunun için ayrı bir uygulama yaptık: Relaypad. PS5'inizi veya PS4'ünüzü evde ya da mobil veriyle bu telefona, tablete veya TV'ye aktarır; ekrandaki sanal kumandayla ya da konsola aktarılan bir Bluetooth veya USB kumandayla oynarsınız. Ayarlarında Uzaktan Oynatma açık olan kendi konsolunuz olmalı. Relaypad ücretsiz indirilir; reklam ve abonelik içermez."
+            "JoyMapper bunu yapamaz: fiziksel bir kumandayı dokunmatik oyunlara eşler, konsol görüntüsünü aktaramaz. Bunun için ayrı bir uygulama yaptık: Relaypad. PS5'inizi veya PS4'ünüzü evde ya da mobil veriyle bu telefona, tablete veya TV'ye aktarır; ekrandaki sanal kumandayla ya da konsola aktarılan bir Bluetooth veya USB kumandayla oynarsınız. Ayarlarında Uzaktan Oynatma açık olan kendi konsolunuz olmalı. Relaypad ücretsiz indirilir; reklam ve abonelik içermez."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Çubuğum kayıyor veya tam nişan almıyor. Ne yapabilirim?",
+          "a": [
+            "Üçüncü taraf kumandalar çoğu zaman kenara kadar gidemez veya ortadayken biraz kayar. Analog çubuk kalibrasyonu'nu bir kez çalıştırın (yaklaşık 30 saniye); ölü bölgeyi ve mesafe telafisini sizin için ayarlar. Çubuk kendi kendine üçte birden fazla kayıyorsa bu bir donanım sorunudur — kalibrasyon sizi uyarır, doğrulamak için kayma testini de çalıştırabilirsiniz."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Oyunda çubuklar hareket etmiyor. Ne yapabilirim?",
+          "a": [
+            "Android 9–15'te JoyMapper çubukları ve tetikleri, ekranın giriş odağına ihtiyaç duyan görünmez bir pencere üzerinden okur. Bazı oyunlar, oyun hızlandırıcı veya oyun asistanı uygulamalarının yüzen pencereleri ve sistem ekranları bu odağı tutabilir; bu durumda düğmeler çalışsa bile çubuklar tepki vermez.",
+            "1. Oyunu tamamen kapatın (son uygulamalardan kaydırarak kaldırın) ve yeniden açın.",
+            "2. JoyMapper'ın erişilebilirlik hizmetini kapatıp yeniden açın (Ayarlar → Erişilebilirlik → JoyMapper Gamepad Pro).",
+            "3. Telefonunuzda yüzen bir oyun asistanı veya oyun hızlandırıcı varsa, bu oyun için kapatın.",
+            "4. Android 11–15'te oyunda yüzen düğmeye dokunun ve \"Uyumluluk modu\" seçeneğini açın.",
+            "5. Hâlâ oluyor mu? Aşağıdaki düğmeyle bize e-posta gönderin ve hangi oyunda olduğunu yazın."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Eşleme başlayınca oyun duraklıyor veya tepki vermiyor. Ne yapabilirim?",
+          "a": [
+            "Bazı oyunlar, ekranın giriş odağını başka bir pencere aldığında duraklar veya dokunuşlara tepki vermez; JoyMapper ise Android 9–15'te çubuklarınızı normalde tam olarak bu yolla okur. Android 11–15'te bu oyunlar uyumluluk modunda çalışabilir: JoyMapper çubukları kendi klavye hizmeti üzerinden okur, böylece oyun odağını kaybetmez. Buna ihtiyaç duyduğunu bildiğimiz oyunlarda uyumluluk modu Android 13–15'te kendiliğinden açılır ve sizi bir kez bilgilendirir. Diğer oyunlarda oyunu açın, yüzen düğmeye dokunun, \"Uyumluluk modu\" seçeneğini seçip açın; kapatmak için de aynı yere gidin. Oynarken klavyeniz JoyMapper'a geçer; oyunu bitirdiğinizde veya eşlemeyi duraklattığınızda eski klavyenize döner.",
+            "Android 13 ve sonrasında başka bir ayar gerekmez. Android 11 ve 12'de istendiğinde JoyMapper klavyesini sistem ayarlarından bir kez açmanız yeterlidir. Uyumluluk modu Android 9 ve 10'da kullanılamaz; Android 16 ve sonrasında ise gerekmez."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Oyunum kumandayı destekliyor ama eşleme açılınca kumanda çalışmıyor. Neden?",
+          "a": [
+            "Eşleme açıkken JoyMapper varsayılan olarak kumandanın tamamını devralır, bu yüzden oyun eşlemediğiniz hiçbir tuşu görmez. Böylece oyunlar maçın ortasında kendi kumanda arayüzüne geçmez. Eşlemediğiniz tuşların ve çubukların yine de oyuna ulaşmasını istiyorsanız, örneğin bulut oyunlarında veya yerleşik kumanda desteği olan bir oyunda, Ayarlar → Eşleme bölümünde \"Eşlenmemiş kontrolleri oyuna ilet\" seçeneğini açın ya da aşağıdaki düğmeye dokunun. Bu yalnızca tuşlardan oluşan düzenlerde çalışır: çubuk, LT/RT veya yön tuşları kullanan bir düzen her zaman kumandanın tamamını elinde tutar. Kumandayı bir süreliğine oyuna geri vermek için yüzen düğmeye dokunup eşlemeyi duraklatın."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Oyun birden \"Controller connected\" diyor ve ekrandaki düğmeler değişiyor. Ne oldu?",
+          "a": [
+            "Bazı oyunlar kumandadan tek bir tuş basışı aldıkları anda kendi kumanda arayüzlerine geçer; bu çoğu zaman bir çubuğa bastırılmasıyla (L3 / R3) olur. Ardından ekrandaki düğmeler yer değiştirir veya kaybolur, bu yüzden JoyMapper'ın dokunuşları hedefi ıskalar. Ayarlar → Eşleme bölümündeki \"Eşlenmemiş kontrolleri oyuna ilet\" seçeneğinin kapalı olduğundan emin olun (aşağıdaki düğmeye dokunun). Bu durumda JoyMapper, eşleme çalıştığı sürece kumandanın hiçbir tuşunu oyuna iletmez. Arayüz eski hâline dönmezse oyunu yeniden başlatın. Hâlâ oluyor mu? Aşağıdaki düğmeyle bize e-posta gönderin ve hangi oyunu ve kumandayı kullandığınızı yazın."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

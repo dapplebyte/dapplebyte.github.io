@@ -3,14 +3,15 @@
   "locale": "zh-cn",
   "title": "Gamepad Pro: 手柄按键映射",
   "shortDescription": "用游戏控制器玩触屏手游，免 root、免 ADB、免电脑，Shizuku 可选。摇杆、扳机、宏全支持。",
-  "tagline": "Gamepad Pro 是 Android 上的手柄按键映射工具：把手柄映射成触屏操作，用实体按键玩只支持触控的游戏。免 root、免 ADB、免电脑，也不用克隆游戏，Shizuku 可选。",
+  "tagline": "JoyMapper Gamepad Pro 是 Android 上的手柄按键映射工具：把手柄映射成触屏操作，用实体按键玩只支持触控的游戏。免 root、免 ADB、免电脑，也不用克隆游戏，Shizuku 可选。",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: 手柄按键映射",
       "paragraphs": [
-        "Gamepad Pro 是 Android 上的手柄按键映射工具：把手柄映射成触屏操作，用实体按键玩只支持触控的游戏。免 root、免 ADB、免电脑，也不用克隆游戏，Shizuku 可选。",
-        "支持 Android 能识别的任何 蓝牙 或 USB 手柄。把按键、两根模拟摇杆和 L2/R2 扳机映射成点击、长按和滑动；为每款游戏单独建一套按键映射，对局中随时切换方案，还能加上宏、连发和组合键。"
+        "JoyMapper Gamepad Pro 是 Android 上的手柄按键映射工具：把手柄映射成触屏操作，用实体按键玩只支持触控的游戏。免 root、免 ADB、免电脑，也不用克隆游戏，Shizuku 可选。",
+        "JoyMapper 就是 Gamepad Pro，还是同一个 app。我们换了个辨识度更高的名字，在一众手柄 app 里更好认；手机桌面上显示的就是 JoyMapper，已添加的游戏和设置都不受影响。",
+        "支持 Android 能识别的任何蓝牙或 USB 手柄。"
       ],
       "bullets": []
     },
@@ -18,7 +19,7 @@
       "id": "drag-map-play",
       "title": "几分钟把手柄映射成触屏操作",
       "paragraphs": [
-        "添加游戏，打开映射编辑器，把每个控件拖到屏幕上对应的位置。保存后，直接从 Gamepad Pro 启动游戏。"
+        "添加游戏，打开映射编辑器，把每个控件拖到屏幕上对应的位置：摇杆拖到游戏的移动轮盘上，开火键拖到开火按钮上。也可以从“射击”“足球”“双摇杆”类型模板开始，按键会先摆在同类游戏的常见位置，没对上的键拖一下就行。保存后启动游戏即可。"
       ],
       "bullets": []
     },
@@ -26,7 +27,7 @@
       "id": "no-root",
       "title": "免 root、免 ADB、免电脑——Shizuku 可选",
       "paragraphs": [
-        "所有设置都在手机上完成：不用 root、不用敲 ADB 命令、不用连电脑，也不会创建游戏的克隆版本。无障碍服务开启后，重启手机也不用重新激活。Shizuku 只是降低触控延迟的可选增强，所有映射不装它也能用。"
+        "所有设置都在手机上完成，不用连电脑敲命令，也不用把游戏装成克隆版，游戏照常从桌面打开、照常更新。无障碍服务只需开启一次，多数手机重启后它会保持开启。Shizuku 只是降低触控延迟的可选增强，所有映射不装它也能用。"
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "按键、摇杆与扳机映射",
       "paragraphs": [
-        "把手柄按键、两根模拟摇杆、方向键和模拟扳机映射成点击、长按和滑动，摇杆灵敏度也能自己调。"
+        "把手柄按键、两根模拟摇杆、方向键和模拟扳机映射成点击、长按和滑动。左摇杆走位、右摇杆瞄准，R2 开火、A 跳跃，几个动作可以同时进行。"
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "多键同时操作",
+      "id": "stick-feel",
+      "title": "摇杆校准与视角手感",
       "paragraphs": [
-        "一边走位、一边瞄准、一边出招——专为需要多个输入同时进行的游戏而设计。"
+        "手柄用久了，松开摇杆后角色还会轻轻往一边挪；或者摇杆推到底，角色却跑不满速。“摇杆校准”可以修正这类轻微的摇杆漂移，以及推到底也够不到边缘的摇杆。“视角手感”用来调转视角的快慢，可以所有游戏统一调，也能单独调某一款：调慢了远距离瞄得稳，调快了被偷袭时转身快。"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "开火时照样转视角",
+      "paragraphs": [
+        "有些游戏按住开火键时视角就转不动。给开火键打开“按住时用这个键转视角”，视角摇杆会改为拖着这个键转视角，扫射时照样能推右摇杆跟枪，边开火边瞄准。前提是游戏里这个开火键本身就支持按住拖动转视角。"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "真机调校测试：Free Fire、PUBG Mobile、Call of Duty: Mobile 等",
+      "paragraphs": [
+        "我们在真实的手机和平板上，用 Free Fire、PUBG Mobile／BGMI、Call of Duty: Mobile（CODM）、EA SPORTS FC Mobile、eFootball 和荒野乱斗逐款调校、测试 JoyMapper Gamepad Pro。原神、Mobile Legends、League of Legends: Wild Rift 也都能用，从 MOBA、赛车、RPG 到模拟器，大多数用触控操作的游戏都能映射。"
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "每款游戏独立配置",
+      "title": "每款游戏一套映射，还能分方案",
       "paragraphs": [
-        "每款游戏各存一套独立的映射，下次打开总能回到正确的布局。"
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "方案——一款游戏，多套布局",
-      "paragraphs": [
-        "为同一款游戏的不同环节创建多个“方案”，比如移动、驾驶、跳伞、战斗或菜单操作。"
+        "每款游戏各存一套映射，再按游戏的不同环节拆成多个“方案”，比如移动、驾驶、跳伞、战斗或菜单操作。跳伞时用跳伞的键位，落地换回移动，上车再换驾驶，每个环节的按键都摆在最顺手的位置。"
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "游戏中即时切换方案",
       "paragraphs": [
-        "通过悬浮控件选择其他方案，不用退出游戏；也可以指定一个手柄按键，在几套布局之间循环切换。"
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "组合键",
-      "paragraphs": [
-        "把多个手柄按键的组合设成单一触发方式，不必牺牲已有映射就能多出几组快捷操作。"
+        "点悬浮球就能选择其他方案，不用退出游戏；也可以指定一个手柄按键，在几个方案之间循环切换，落地、上车时按一下就换好键位。"
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "一键宏",
+      "title": "宏、连发与组合键",
       "paragraphs": [
-        "编排一连串触控动作，用一次手柄输入整套执行——重复性的操作流程尤其好用。"
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "连发",
-      "paragraphs": [
-        "按住按键即可重复已映射的触控动作，连发间隔可以逐个动作分别设置。"
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "震动反馈",
-      "paragraphs": [
-        "映射触发时给你一下震动反馈，强度分为轻、中、强三挡。"
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "专为触屏游戏打造：BGMI、Free Fire、原神等",
-      "paragraphs": [
-        "专为支持触控、却不支持手柄的游戏打造：BGMI / PUBG Mobile、Free Fire、原神、Mobile Legends、League of Legends: Wild Rift，还有射击、MOBA、赛车、RPG 和复古模拟器——只要吃触控输入，就能映射手柄来玩。"
+        "一次输入执行一整串触控动作，重复的点按流程交给一个键；按住按键就按你设好的间隔重复动作；还能把多个按键的组合设成额外的触发方式，手柄按键不够用时多出几组操作。"
       ],
       "bullets": []
     },
@@ -114,27 +91,26 @@
       "id": "controllers",
       "title": "Xbox、PlayStation、Nintendo 按键布局",
       "paragraphs": [
-        "Android 支持的有线或无线手柄都能用，蓝牙 和 USB 连接皆可。按键标签会切换成 Xbox、PlayStation 或 Nintendo 布局，与你的手柄对应。"
+        "按键标签会自动切换成 Xbox、PlayStation 或 Nintendo 布局，与你的有线或无线手柄对应，编辑器里看到的按键名称就是手里那个键，不用对照着猜。"
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "如何开始",
+      "title": "四步上手",
       "paragraphs": [],
       "bullets": [
-        "打开 Gamepad Pro，按照引导完成设置。",
+        "打开桌面上的 JoyMapper，按照引导完成设置。",
         "开启无障碍服务并连接你的手柄。",
-        "点击“添加”选择游戏，把控件拖到位置上。",
-        "保存布局、启动游戏，开始畅玩。"
+        "点击“添加游戏”选好游戏，新建方案后把控件拖到位置上。",
+        "保存、启动游戏，开始畅玩。"
       ]
     },
     {
       "id": "permissions",
       "title": "权限",
       "paragraphs": [
-        "无障碍服务：",
-        "Gamepad Pro 使用 Android 的 AccessibilityService API，把你配置好的手柄操作转换成屏幕上的点击和滑动。映射要在应用之外生效就必须开启此服务；它只会执行你创建的操作，绝不会收集或上传你的个人数据。"
+        "JoyMapper Gamepad Pro 使用 Android 的 AccessibilityService API，把你配置好的手柄操作转换成屏幕上的点击和滑动。映射要在应用之外生效就必须开启此服务；这项服务只执行你创建的操作，不会收集个人数据。"
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "兼容性",
       "paragraphs": [
-        "兼容性可能因你的设备、Android 版本、手柄，以及各款游戏处理触控输入或悬浮窗的方式而有差异。"
+        "需要 Android 9 及以上版本。实际效果会因设备、手柄，以及各款游戏处理触控输入或悬浮窗的方式而有所不同。文中提到的游戏与品牌名称归各自权利人所有，我们与它们没有合作或隶属关系。"
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "需要帮助？",
       "paragraphs": [
-        "Play 商店评论提供的信息不足以让我们排查技术问题。如果遇到异常，请打开 Gamepad Pro，前往“设置”>“意见反馈”。"
+        "商店评论提供的信息不足以让我们排查技术问题。如果遇到异常，请打开 JoyMapper，前往“设置”>“意见反馈”，写上手机型号、手柄型号和出问题的游戏，我们能更快查到原因。"
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

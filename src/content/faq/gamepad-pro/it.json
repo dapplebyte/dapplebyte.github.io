@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Cosa fa Gamepad Pro?",
+          "q": "Cosa fa JoyMapper?",
           "a": [
-            "Gamepad Pro mappa controller, tastiera o qualsiasi pulsante esterno su tocchi e scorrimenti sullo schermo, così puoi giocare ai giochi touch e controllare le app con pulsanti fisici."
+            "JoyMapper Gamepad Pro mappa controller, tastiera o qualsiasi pulsante esterno su tocchi e scorrimenti sullo schermo, così puoi giocare ai giochi touch e controllare le app con pulsanti fisici."
           ]
         },
         {
           "id": "q02",
           "q": "Perché serve l'autorizzazione di accessibilità? È sicura?",
           "a": [
-            "Il servizio di accessibilità consente a Gamepad Pro di trasformare le pressioni in tocchi e scorrimenti, anche fuori dall'app. Le mappature funzionano solo dopo l'attivazione. Gamepad Pro lo usa solo per eseguire le tue azioni e non raccoglie dati personali."
+            "Il servizio di accessibilità consente a JoyMapper di trasformare le pressioni in tocchi e scorrimenti, anche fuori dall'app. Le mappature funzionano solo dopo l'attivazione. JoyMapper lo usa solo per eseguire le tue azioni e non raccoglie dati personali."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Smette di funzionare dopo un po' in background. Come risolvo?",
           "a": [
-            "Android può chiudere le app in background per risparmiare energia. Consenti a Gamepad Pro di funzionare in background disattivando l'ottimizzazione della batteria. Alcune marche (come MIUI o Samsung) aggiungono regole extra: la guida su dontkillmyapp.com spiega come disattivarle sul tuo dispositivo."
+            "Android può chiudere le app in background per risparmiare energia. Consenti a JoyMapper di funzionare in background disattivando l'ottimizzazione della batteria. Alcune marche (come MIUI o Samsung) aggiungono regole extra: la guida su dontkillmyapp.com spiega come disattivarle sul tuo dispositivo."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Perché devo attivare la tastiera Gamepad Pro?",
-          "a": [
-            "Soprattutto per poter mappare le levette analogiche e i grilletti L2/R2 del controller. Il servizio di accessibilità di Android legge le normali pressioni dei pulsanti, ma non il movimento di levette o grilletti: solo la tastiera Gamepad Pro riesce a rilevarlo. Serve anche per azioni come digitare testo. Attivala e passa a quella tastiera quando richiesto, perché queste mappature e azioni funzionino."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Gamepad Pro richiede l'accesso root?",
+          "q": "JoyMapper richiede l'accesso root?",
           "a": [
-            "No. Gamepad Pro funziona tramite il servizio di accessibilità e non richiede il root. Root o Shizuku serve solo per alcune funzioni avanzate facoltative."
+            "No. JoyMapper funziona tramite il servizio di accessibilità e non richiede il root. Root o Shizuku serve solo per alcune funzioni avanzate facoltative."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "La tastiera Gamepad Pro ha preso il sopravvento. Come faccio a scrivere adesso?",
-          "a": [
-            "La tastiera Gamepad Pro non ha un'interfaccia di scrittura: legge solo levette e grilletti, quindi non compare nulla quando tocchi un campo di testo. Tocca il mappamondo in basso a destra per tornare alla tua tastiera. Meglio ancora, attiva «Cambia automaticamente il metodo di immissione»: così Gamepad Pro usa la propria tastiera solo mentre le mappature sono in esecuzione e poi ti restituisce la tua."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Perché Android avvisa che Gamepad Pro può leggere le password?",
+          "q": "Perché Android avvisa che JoyMapper può leggere le password?",
           "a": [
-            "Android mostra lo stesso avviso per ogni app di accessibilità. Gamepad Pro lo usa solo per leggere il controller e l'app in primo piano e per posizionare i tocchi. Non legge, salva né carica mai ciò che c'è sullo schermo o ciò che scrivi."
+            "Android mostra lo stesso avviso per ogni app di accessibilità. JoyMapper lo usa solo per leggere il controller e l'app in primo piano e per posizionare i tocchi. Non legge, salva né carica mai ciò che c'è sullo schermo o ciò che scrivi."
           ]
         },
         {
           "id": "q29",
           "q": "Perché non vedo la notifica per mettere in pausa e riprendere?",
           "a": [
-            "Gamepad Pro non chiede mai di sua iniziativa il permesso di notifica. Per avere la notifica per mettere in pausa e riprendere, attiva «Notifica di stato» in Impostazioni → Mappatura, oppure tocca il pulsante qui sotto. Da Android 13 in poi ti verrà chiesto il permesso di notifica; se in passato l'hai rifiutato, si aprono invece le impostazioni di notifica di sistema, dove puoi consentirlo. Se la notifica ti sembra superflua, disattiva di nuovo l'opzione. Tutto il resto funziona anche senza."
+            "JoyMapper non chiede mai di sua iniziativa il permesso di notifica. Per avere la notifica per mettere in pausa e riprendere, attiva «Notifica di stato» in Impostazioni → Mappatura, oppure tocca il pulsante qui sotto. Da Android 13 in poi ti verrà chiesto il permesso di notifica; se in passato l'hai rifiutato, si aprono invece le impostazioni di notifica di sistema, dove puoi consentirlo. Se la notifica ti sembra superflua, disattiva di nuovo l'opzione. Tutto il resto funziona anche senza."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Gamepad Pro ha cambiato nome?",
+          "a": [
+            "Sì. L'app ora si chiama JoyMapper Gamepad Pro e nella schermata Home la trovi come JoyMapper. Le funzioni, le tue mappature e il tuo acquisto Pro restano gli stessi e non devi riconfigurare niente."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Perché Android mi ricorda che JoyMapper ha accesso completo al dispositivo?",
+          "a": [
+            "Da Android 12, il sistema ti avvisa una volta per ogni servizio di accessibilità che attivi, circa un giorno dopo l'attivazione. L'avviso arriva come notifica. Sui telefoni Pixel apre Impostazioni → Sicurezza e privacy, dove c'è il pulsante «Rimuovi accesso»; sugli altri telefoni apre le impostazioni di accessibilità. JoyMapper usa il servizio solo per leggere il controller e l'app in primo piano e per posizionare i tocchi. Non legge, salva né carica mai ciò che c'è sullo schermo o ciò che scrivi. Questo promemoria non si può disattivare e ricompare ogni volta che riattivi il servizio. Se hai toccato «Rimuovi accesso», il servizio è stato disattivato. Tocca il pulsante qui sotto oppure apri JoyMapper e riattivalo."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "La mia mappatura non funziona. Cosa devo controllare?",
           "a": [
-            "1. Verifica che il servizio di accessibilità sia attivo (Impostazioni → Accessibilità → Gamepad Pro).",
+            "1. Verifica che il servizio di accessibilità sia attivo (Impostazioni → Accessibilità → JoyMapper Gamepad Pro).",
             "2. Verifica che la mappatura sia attiva (non in pausa).",
-            "3. Per le azioni di testo, passa alla tastiera Gamepad Pro.",
-            "4. Se prima funzionava e si è fermata, controlla le impostazioni di batteria/background (vedi la domanda successiva)."
+            "3. Se prima funzionava e si è fermata, controlla le impostazioni di batteria/background (vedi la domanda successiva)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Come mappo le levette analogiche o i grilletti L2/R2?",
           "a": [
-            "Non devi registrarle: entrambe le levette ed entrambi i grilletti sono già presenti in ogni nuovo layout. Basta trascinarli sui punti che devono controllare e toccarne uno per aprire le sue impostazioni: la levetta destra può essere uno scorrimento camera (l'impostazione predefinita) o un disco di movimento, e lì trovi anche sensibilità e curva di risposta. Richiedono però la tastiera Gamepad Pro attiva, perché il servizio di accessibilità di Android non legge il movimento di levette o grilletti."
+            "Non devi registrarle: entrambe le levette ed entrambi i grilletti sono già presenti in ogni nuovo layout. Basta trascinarli sui punti che devono controllare e toccarne uno per aprire le sue impostazioni: la levetta destra può essere uno scorrimento camera (l'impostazione predefinita) o un disco di movimento, e lì trovi anche sensibilità e curva di risposta. Su questo telefono il servizio di accessibilità di Android li legge direttamente, quindi non serve attivare nessuna tastiera."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Un pulsante è nel punto sbagliato. Posso sistemarlo senza uscire dal gioco?",
           "a": [
-            "Sì. Tocca il pulsante flottante mentre giochi e il tuo layout compare sopra il gioco: trascina il pulsante nel punto giusto e tocca di nuovo il pulsante flottante per applicare la modifica. Tieni premuto il pulsante flottante per passare a un altro layout senza uscire dal gioco (servono almeno due layout salvati)."
+            "Sì. Tocca il pulsante flottante mentre giochi, poi tocca Modifica pulsanti: il tuo layout compare sopra il gioco. Trascina un pulsante nel punto giusto e tocca di nuovo il pulsante flottante per applicare la modifica. Per passare a un altro layout senza uscire dal gioco, sceglilo dall'elenco in cima al pannello (servono almeno due layout salvati)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Come funzionano gli schemi?",
           "a": [
-            "Ogni gioco può avere più schemi: uno per il combattimento, uno per la guida, uno per i menu e così via. Lo schema 1 viene usato all'avvio del gioco. Durante la partita cambia schema con la combinazione impostata nel profilo o con l'etichetta del selettore flottante."
+            "Ogni gioco può avere più schemi: uno per il combattimento, uno per la guida, uno per i menu e così via. Lo schema 1 viene usato all'avvio del gioco. Durante la partita cambia schema con la combinazione impostata nel profilo o dall'elenco nel pannello di gioco (tocca il pulsante flottante)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Non riesco a scrivere in un gioco mentre la mappatura è attiva. Cosa posso fare?",
           "a": [
-            "Su questo telefono, mentre la mappatura è attiva, Gamepad Pro tiene il focus di input del gioco, così può leggere levette e grilletti senza tastiera. Quando tocchi un campo di testo nel gioco, restituisce il focus per permettere alla tastiera di aprirsi; se la tastiera non compare, tocca di nuovo il campo di testo. Non riesci ancora a scrivere? Tocca il pulsante di pausa sul pulsante flottante («Metti in pausa la mappatura»), scrivi il messaggio e poi toccalo di nuovo per riprendere."
+            "Su questo telefono, mentre la mappatura è attiva, JoyMapper tiene il focus di input del gioco, così può leggere levette e grilletti senza tastiera. Quando tocchi un campo di testo nel gioco, restituisce il focus per permettere alla tastiera di aprirsi; se la tastiera non compare, tocca di nuovo il campo di testo. Non riesci ancora a scrivere? Tocca il pulsante flottante, poi «Metti in pausa la mappatura», scrivi il messaggio e riprendi allo stesso modo."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "La camera gira troppo veloce o troppo lenta. Come risolvo?",
+          "a": [
+            "1. In gioco: tocca il pulsante flottante → Movimento camera → Più lento / Più veloce.",
+            "2. Per tutti i giochi insieme: Impostazioni → Movimento camera.",
+            "3. Vuoi valori precisi? Impostazioni → Movimento camera → Avanzate.",
+            "4. Gli schemi predefiniti sono tarati sulla sensibilità predefinita del gioco. Se hai cambiato la sensibilità nelle impostazioni del gioco, usa Più lento / Più veloce per compensare.",
+            "5. Non va ancora bene? Scrivici con il pulsante qui sotto: la calibrazione degli stick e le impostazioni della camera vengono aggiunte automaticamente."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Posso usare i menu del gioco senza toccare lo schermo?",
+          "a": [
+            "Sì, con la modalità cursore (Pro). In gioco, tocca il pulsante flottante e scegli Cursore, oppure tieni premuti L3 + R3 (premi a fondo entrambi gli stick) per un attimo. Muovi uno stick per spostare il cursore, poi premi A o R2 per toccare il punto indicato. Tieni premuto il pulsante per una pressione prolungata, oppure tienilo premuto e muovi lo stick per trascinare e scorrere. Gli altri pulsanti continuano a funzionare. Per uscire, scegli Mappatura nel pannello o tieni di nuovo premuta la combinazione. Puoi cambiare la combinazione, i pulsanti di tocco, lo stick e la velocità in Impostazioni → Pannello di gioco → Modalità cursore."
           ]
         },
         {
           "id": "shizuku",
           "q": "Cos’è Shizuku e mi serve?",
           "a": [
-            "Shizuku è un potenziamento facoltativo. Consente a Gamepad Pro di iniettare i tocchi in modo più diretto rispetto al percorso di accessibilità: la latenza di input è più bassa e, se tocchi tu lo schermo, i pulsanti mappati non si interrompono più, così puoi usare insieme touchscreen e controller. Il multi-touch in sé funziona anche senza. Non sostituisce il servizio di accessibilità. Su Android 11 e successivi può essere avviato con il debug wireless, ma di solito va avviato di nuovo dopo ogni riavvio del dispositivo."
+            "Shizuku è un potenziamento facoltativo. Consente a JoyMapper di iniettare i tocchi in modo più diretto rispetto al percorso di accessibilità: la latenza di input è più bassa e, se tocchi tu lo schermo, i pulsanti mappati non si interrompono più, così puoi usare insieme touchscreen e controller. Il multi-touch in sé funziona anche senza. Non sostituisce il servizio di accessibilità. Su Android 11 e successivi può essere avviato con il debug wireless, ma di solito va avviato di nuovo dopo ogni riavvio del dispositivo."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Lo stick sinistro muove un mouse invisibile. Come lo blocco?",
           "a": [
-            "Alcuni giochi e launcher supportano già i controller e trasformano lo stick sinistro in un puntatore. Se il gioco funziona già con il tuo controller, apri il suo profilo e disattiva la mappatura per quel gioco, oppure elimina la mappatura dello stick sinistro. Se preferisci che sia Gamepad Pro a gestirlo, apri lo schema, tocca il tasto dello stick sinistro e scegli Disco di movimento."
+            "Alcuni giochi e launcher supportano già i controller e trasformano lo stick sinistro in un puntatore. Se il gioco funziona già con il tuo controller, apri il suo profilo e disattiva la mappatura per quel gioco, oppure elimina la mappatura dello stick sinistro. Se preferisci che sia JoyMapper a gestirlo, apri lo schema, tocca il tasto dello stick sinistro e scegli Disco di movimento."
           ]
         },
         {
           "id": "q28",
           "q": "Posso giocare ai miei giochi PS5 o PS4 su questo telefono?",
           "a": [
-            "Non con Gamepad Pro: associa un controller fisico ai giochi touch e non può trasmettere una console. Per questo abbiamo fatto un'app a parte, Relaypad. Trasmette la tua PS5 o PS4 su questo telefono, tablet o TV, a casa o con i dati mobili, e giochi con il pad a schermo oppure con un gamepad Bluetooth o USB inoltrato alla console. Ti serve una console tua con la Riproduzione remota attivata nelle impostazioni. Relaypad si scarica gratis, senza pubblicità né abbonamenti."
+            "Non con JoyMapper: associa un controller fisico ai giochi touch e non può trasmettere una console. Per questo abbiamo fatto un'app a parte, Relaypad. Trasmette la tua PS5 o PS4 su questo telefono, tablet o TV, a casa o con i dati mobili, e giochi con il pad a schermo oppure con un gamepad Bluetooth o USB inoltrato alla console. Ti serve una console tua con la Riproduzione remota attivata nelle impostazioni. Relaypad si scarica gratis, senza pubblicità né abbonamenti."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Lo stick ha drift o non mira con precisione. Cosa posso fare?",
+          "a": [
+            "I controller di terze parti spesso non arrivano fino al bordo o hanno un leggero drift al centro. Esegui una volta la Calibrazione stick (circa 30 secondi) e imposterà per te la zona morta e l'amplificazione corsa. Se lo stick si sposta da solo di oltre un terzo, è un problema hardware: la calibrazione ti avviserà e potrai eseguire il test del drift per confermarlo."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Le levette non si muovono nel gioco. Cosa posso fare?",
+          "a": [
+            "Su Android da 9 a 15, JoyMapper legge levette e grilletti tramite una finestra invisibile che ha bisogno del focus di input dello schermo. Alcuni giochi, le finestre fluttuanti dei game booster o degli assistenti di gioco e alcune schermate di sistema possono tenersi quel focus: le levette smettono di rispondere, anche se i pulsanti possono continuare a funzionare.",
+            "1. Chiudi completamente il gioco (scorrilo via dalle app recenti) e riaprilo.",
+            "2. Disattiva e riattiva il servizio di accessibilità di JoyMapper (Impostazioni → Accessibilità → JoyMapper Gamepad Pro).",
+            "3. Se il tuo telefono ha un assistente di gioco fluttuante o un game booster, disattivalo per questo gioco.",
+            "4. Su Android da 11 a 15, tocca il pulsante flottante nel gioco e attiva «Modalità compatibilità».",
+            "5. Succede ancora? Scrivici con il pulsante qui sotto e dicci in quale gioco capita."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Il gioco va in pausa o smette di rispondere quando parte la mappatura. Cosa posso fare?",
+          "a": [
+            "Alcuni giochi vanno in pausa, o smettono di rispondere al tocco, quando un'altra finestra prende il focus di input dello schermo, ed è proprio così che JoyMapper legge normalmente le levette su Android da 9 a 15. Su Android da 11 a 15 questi giochi possono usare la modalità compatibilità: JoyMapper legge le levette tramite il proprio servizio di tastiera e il gioco mantiene il focus. Per i giochi che sappiamo averne bisogno, la modalità compatibilità si attiva da sola su Android da 13 a 15 e te lo segnala una volta. Per tutti gli altri giochi, apri il gioco, tocca il pulsante flottante, scegli «Modalità compatibilità» e attivala; per disattivarla, segui gli stessi passaggi. Mentre giochi, la tastiera passa a JoyMapper e torna quella di prima quando smetti o metti in pausa la mappatura.",
+            "Su Android 13 e versioni successive non serve configurare altro. Su Android 11 e 12 ti verrà chiesto di attivare una volta la tastiera JoyMapper nelle impostazioni di sistema. La modalità compatibilità non è disponibile su Android 9 e 10, e Android 16 e versioni successive non ne hanno bisogno."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Il mio gioco supporta i controller, ma appena attivo la mappatura il controller smette di funzionare. Perché?",
+          "a": [
+            "Mentre la mappatura è attiva, JoyMapper gestisce per impostazione predefinita l'intero controller, quindi il gioco non vede nessun pulsante che non hai mappato. Così i giochi non passano alla propria interfaccia per controller nel bel mezzo di una partita. Se vuoi che il gioco riceva comunque i pulsanti e gli stick non mappati, ad esempio nel cloud gaming o in un gioco con supporto controller integrato, attiva «Passa al gioco i comandi non mappati» in Impostazioni → Mappatura, oppure tocca il pulsante qui sotto. Funziona solo con i layout che usano soltanto pulsanti: un layout che usa uno stick, LT/RT o la croce direzionale gestisce sempre l'intero controller. Per restituire per un po' il controller al gioco, tocca il pulsante flottante e metti in pausa la mappatura."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Il gioco mostra all'improvviso «Controller connected» e i pulsanti sullo schermo cambiano. Cos'è successo?",
+          "a": [
+            "Alcuni giochi passano alla propria interfaccia per controller appena ricevono anche una sola pressione dal controller, spesso quando si preme a fondo uno stick (L3 / R3). A quel punto i pulsanti sullo schermo si spostano o spariscono e i tocchi di JoyMapper vanno a vuoto. Assicurati che «Passa al gioco i comandi non mappati» in Impostazioni → Mappatura sia disattivato (tocca il pulsante qui sotto). Così JoyMapper non lascia arrivare al gioco nessun pulsante del controller mentre la mappatura è attiva. Se l'interfaccia non torna com'era, riavvia il gioco. Succede ancora? Scrivici con il pulsante qui sotto e dicci quale gioco e quale controller usi."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Gamepad Pro dùng để làm gì?",
+          "q": "JoyMapper dùng để làm gì?",
           "a": [
-            "Gamepad Pro ánh xạ tay cầm, bàn phím hoặc bất kỳ nút ngoài nào thành thao tác chạm và vuốt trên màn hình, để bạn chơi game cảm ứng và điều khiển ứng dụng bằng nút bấm thật."
+            "JoyMapper Gamepad Pro ánh xạ tay cầm, bàn phím hoặc bất kỳ nút ngoài nào thành thao tác chạm và vuốt trên màn hình, để bạn chơi game cảm ứng và điều khiển ứng dụng bằng nút bấm thật."
           ]
         },
         {
           "id": "q02",
           "q": "Vì sao cần quyền Trợ năng? Có an toàn không?",
           "a": [
-            "Dịch vụ Trợ năng cho phép Gamepad Pro biến thao tác bấm nút của bạn thành chạm và vuốt, kể cả bên ngoài ứng dụng. Ánh xạ phím chỉ hoạt động sau khi bật dịch vụ này. Gamepad Pro chỉ dùng nó để thực hiện đúng thao tác bạn đã cài — không thu thập hay tải lên dữ liệu cá nhân của bạn."
+            "Dịch vụ Trợ năng cho phép JoyMapper biến thao tác bấm nút của bạn thành chạm và vuốt, kể cả bên ngoài ứng dụng. Ánh xạ phím chỉ hoạt động sau khi bật dịch vụ này. JoyMapper chỉ dùng nó để thực hiện đúng thao tác bạn đã cài — không thu thập hay tải lên dữ liệu cá nhân của bạn."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,55 +27,51 @@
           "id": "q04",
           "q": "Chạy nền một lúc thì ngừng hoạt động. Khắc phục thế nào?",
           "a": [
-            "Android có thể đóng ứng dụng chạy nền để tiết kiệm pin. Hãy cho phép Gamepad Pro chạy nền bằng cách tắt tối ưu hóa pin. Một số hãng (như MIUI hay Samsung) có thêm quy tắc tiết kiệm pin riêng — hướng dẫn trên dontkillmyapp.com chỉ cách tắt chúng cho máy của bạn."
+            "Android có thể đóng ứng dụng chạy nền để tiết kiệm pin. Hãy cho phép JoyMapper chạy nền bằng cách tắt tối ưu hóa pin. Một số hãng (như MIUI hay Samsung) có thêm quy tắc tiết kiệm pin riêng — hướng dẫn trên dontkillmyapp.com chỉ cách tắt chúng cho máy của bạn."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Vì sao phải bật bàn phím Gamepad Pro?",
-          "a": [
-            "Chủ yếu để ánh xạ được cần analog và cò L2/R2 của tay cầm. Dịch vụ Trợ năng của Android đọc được thao tác bấm nút thông thường, nhưng không đọc được chuyển động của cần analog hay cò — chỉ bàn phím Gamepad Pro mới thu được các tín hiệu này. Nó cũng cần cho những thao tác như nhập văn bản. Khi được nhắc, hãy bật và chuyển sang bàn phím này để các ánh xạ và thao tác đó hoạt động."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Gamepad Pro có cần root không?",
+          "q": "JoyMapper có cần root không?",
           "a": [
-            "Không. Gamepad Pro hoạt động qua Dịch vụ Trợ năng và không cần root. Root hoặc Shizuku chỉ cần cho vài tính năng nâng cao tùy chọn."
+            "Không. JoyMapper hoạt động qua Dịch vụ Trợ năng và không cần root. Root hoặc Shizuku chỉ cần cho vài tính năng nâng cao tùy chọn."
           ]
         },
         {
           "id": "q17",
           "q": "Có dùng được với mọi game không?",
           "a": [
-            "Gamepad Pro dùng được với hầu hết game cảm ứng. Một số game chặn thao tác chạm giả lập hoặc có hệ thống chống gian lận gây cản trở, nên không thể đảm bảo với mọi game. Nếu game không phản hồi, hãy báo cho chúng tôi qua Phản hồi."
+            "JoyMapper dùng được với hầu hết game cảm ứng. Một số game chặn thao tác chạm giả lập hoặc có hệ thống chống gian lận gây cản trở, nên không thể đảm bảo với mọi game. Nếu game không phản hồi, hãy báo cho chúng tôi qua Phản hồi."
           ]
         },
         {
-          "id": "q23",
-          "q": "Bàn phím Gamepad Pro chiếm mất bàn phím. Giờ gõ chữ thế nào?",
-          "a": [
-            "Bàn phím Gamepad Pro không có giao diện gõ chữ — nó chỉ đọc cần analog và cò, nên chạm vào ô nhập chữ sẽ không thấy gì hiện ra. Chạm vào biểu tượng quả địa cầu ở góc dưới bên phải để chuyển về bàn phím của bạn. Tốt hơn nữa, hãy bật \"Tự động chuyển phương thức nhập\" — khi đó Gamepad Pro chỉ dùng bàn phím của nó khi ánh xạ đang chạy, sau đó trả lại bàn phím của bạn."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Vì sao Android cảnh báo Gamepad Pro có thể đọc mật khẩu?",
+          "q": "Vì sao Android cảnh báo JoyMapper có thể đọc mật khẩu?",
           "a": [
-            "Android hiện cùng một cảnh báo cho mọi ứng dụng Trợ năng. Gamepad Pro chỉ dùng nó để đọc tay cầm và ứng dụng đang mở phía trước, và để thực hiện thao tác chạm. Ứng dụng không bao giờ đọc, lưu hay tải lên nội dung trên màn hình hoặc những gì bạn gõ."
+            "Android hiện cùng một cảnh báo cho mọi ứng dụng Trợ năng. JoyMapper chỉ dùng nó để đọc tay cầm và ứng dụng đang mở phía trước, và để thực hiện thao tác chạm. Ứng dụng không bao giờ đọc, lưu hay tải lên nội dung trên màn hình hoặc những gì bạn gõ."
           ]
         },
         {
           "id": "q29",
           "q": "Vì sao tôi không thấy thông báo tạm dừng / tiếp tục?",
           "a": [
-            "Gamepad Pro không bao giờ tự xin quyền thông báo. Để nhận thông báo tạm dừng / tiếp tục, hãy bật \"Thông báo trạng thái\" trong Cài đặt → Ánh xạ, hoặc chạm vào nút bên dưới. Từ Android 13 trở lên, lúc này hệ thống sẽ hỏi quyền thông báo; nếu trước đó bạn đã từ chối, cài đặt thông báo của hệ thống sẽ mở ra để bạn cho phép ở đó. Nếu thấy thông báo này không cần thiết, chỉ cần tắt lại cài đặt. Mọi tính năng khác vẫn chạy bình thường khi không có nó."
+            "JoyMapper không bao giờ tự xin quyền thông báo. Để nhận thông báo tạm dừng / tiếp tục, hãy bật \"Thông báo trạng thái\" trong Cài đặt → Ánh xạ, hoặc chạm vào nút bên dưới. Từ Android 13 trở lên, lúc này hệ thống sẽ hỏi quyền thông báo; nếu trước đó bạn đã từ chối, cài đặt thông báo của hệ thống sẽ mở ra để bạn cho phép ở đó. Nếu thấy thông báo này không cần thiết, chỉ cần tắt lại cài đặt. Mọi tính năng khác vẫn chạy bình thường khi không có nó."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Gamepad Pro đã đổi tên rồi phải không?",
+          "a": [
+            "Đúng vậy. Ứng dụng giờ có tên là JoyMapper Gamepad Pro, và trên màn hình chính của điện thoại sẽ hiện là JoyMapper. Các tính năng, ánh xạ của bạn và gói Pro bạn đã mua vẫn giữ nguyên, bạn không cần thiết lập lại gì cả."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Vì sao Android nhắc rằng JoyMapper có toàn quyền truy cập vào thiết bị của tôi?",
+          "a": [
+            "Từ Android 12, hệ thống sẽ nhắc bạn một lần về mỗi dịch vụ Trợ năng bạn bật, khoảng một ngày sau khi bật. Lời nhắc này đến dưới dạng thông báo. Trên điện thoại Pixel, thông báo sẽ mở Cài đặt → Bảo mật và quyền riêng tư, nơi có nút \"Xoá quyền truy cập\"; trên các điện thoại khác, nó mở cài đặt Trợ năng. JoyMapper chỉ dùng dịch vụ này để đọc tay cầm và ứng dụng đang mở phía trước, và để thực hiện thao tác chạm. Ứng dụng không bao giờ đọc, lưu hay tải lên nội dung trên màn hình hoặc những gì bạn gõ. Không thể tắt lời nhắc này, và nó sẽ xuất hiện lại một lần mỗi khi bạn bật lại dịch vụ. Nếu bạn đã chạm vào \"Xoá quyền truy cập\", dịch vụ sẽ bị tắt. Hãy chạm vào nút bên dưới, hoặc mở JoyMapper và bật lại."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Ánh xạ phím không hoạt động. Tôi nên kiểm tra gì?",
           "a": [
-            "1. Kiểm tra Dịch vụ Trợ năng đã bật (Cài đặt → Trợ năng → Gamepad Pro).",
+            "1. Kiểm tra Dịch vụ Trợ năng đã bật (Cài đặt → Trợ năng → JoyMapper Gamepad Pro).",
             "2. Kiểm tra ánh xạ đang bật (không bị tạm dừng).",
-            "3. Với thao tác nhập văn bản, hãy chuyển sang bàn phím Gamepad Pro.",
-            "4. Nếu trước đó chạy được rồi bỗng ngừng, hãy kiểm tra cài đặt pin / chạy nền (xem câu hỏi tiếp theo)."
+            "3. Nếu trước đó chạy được rồi bỗng ngừng, hãy kiểm tra cài đặt pin / chạy nền (xem câu hỏi tiếp theo)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Làm sao để ánh xạ cần analog hoặc cò L2/R2?",
           "a": [
-            "Bạn không cần ghi chúng — cả hai cần analog và hai cò đã có sẵn trong mọi layout mới. Chỉ cần kéo chúng đến chỗ cần điều khiển, rồi chạm vào một nút để mở cài đặt: cần phải có thể là Vuốt góc nhìn (mặc định) hoặc Vòng di chuyển, độ nhạy và đường cong phản hồi cũng chỉnh ở đó. Chúng cần bật bàn phím Gamepad Pro, vì Dịch vụ Trợ năng của Android không đọc được chuyển động của cần analog hay cò."
+            "Bạn không cần ghi chúng — cả hai cần analog và hai cò đã có sẵn trong mọi layout mới. Chỉ cần kéo chúng đến chỗ cần điều khiển, rồi chạm vào một nút để mở cài đặt: cần phải có thể là Vuốt góc nhìn (mặc định) hoặc Vòng di chuyển, độ nhạy và đường cong phản hồi cũng chỉnh ở đó. Trên điện thoại này, Dịch vụ Trợ năng của Android đọc trực tiếp chúng nên không cần bật thêm bàn phím nào."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Một nút bị đặt sai chỗ. Sửa được mà không cần thoát game không?",
           "a": [
-            "Được. Chạm vào nút nổi khi đang chơi, layout của bạn sẽ hiện lên trên game — kéo nút đến đúng chỗ rồi chạm nút nổi lần nữa để áp dụng. Nhấn giữ nút nổi để chuyển sang layout khác mà không cần thoát game (bạn cần có ít nhất hai layout đã lưu)."
+            "Được. Chạm vào nút nổi khi đang chơi, rồi chạm Sửa nút — layout của bạn sẽ hiện lên trên game. Kéo nút đến đúng chỗ rồi chạm nút nổi lần nữa để áp dụng. Muốn chuyển sang layout khác mà không cần thoát game, hãy chọn trong danh sách ở đầu bảng (bạn cần có ít nhất hai layout đã lưu)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Phase hoạt động thế nào?",
           "a": [
-            "Mỗi game có thể có nhiều Phase: một cho chiến đấu, một cho lái xe, một cho menu, v.v. Phase 1 được dùng khi mở game. Chuyển Phase trong game bằng tổ hợp chuyển vòng bạn đặt trong hồ sơ, hoặc bằng nút nổi chuyển Phase."
+            "Mỗi game có thể có nhiều Phase: một cho chiến đấu, một cho lái xe, một cho menu, v.v. Phase 1 được dùng khi mở game. Chuyển Phase trong game bằng tổ hợp chuyển vòng bạn đặt trong hồ sơ, hoặc chọn trong danh sách ở bảng trong game (chạm vào nút nổi)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Đang bật ánh xạ thì không gõ chữ được trong game. Phải làm sao?",
           "a": [
-            "Trên điện thoại này, khi ánh xạ đang chạy, Gamepad Pro giữ tiêu điểm nhập của game để đọc được cần analog và cò mà không cần bàn phím. Khi bạn chạm vào ô nhập chữ trong game, nó sẽ trả lại tiêu điểm để bàn phím của bạn hiện lên — nếu bàn phím không hiện, hãy chạm vào ô nhập chữ thêm lần nữa. Vẫn không gõ được? Chạm nút tạm dừng trên nút nổi (\"Tạm dừng ánh xạ\"), gõ tin nhắn, rồi chạm lại để tiếp tục."
+            "Trên điện thoại này, khi ánh xạ đang chạy, JoyMapper giữ tiêu điểm nhập của game để đọc được cần analog và cò mà không cần bàn phím. Khi bạn chạm vào ô nhập chữ trong game, nó sẽ trả lại tiêu điểm để bàn phím của bạn hiện lên — nếu bàn phím không hiện, hãy chạm vào ô nhập chữ thêm lần nữa. Vẫn không gõ được? Chạm vào nút nổi rồi chọn Tạm dừng ánh xạ, gõ tin nhắn, rồi tiếp tục ánh xạ theo cách tương tự."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Góc nhìn xoay quá nhanh hoặc quá chậm. Sửa thế nào?",
+          "a": [
+            "1. Trong game: chạm nút nổi → Cảm giác góc nhìn → Chậm hơn / Nhanh hơn.",
+            "2. Cho mọi game cùng lúc: Cài đặt → Cảm giác góc nhìn.",
+            "3. Muốn chỉnh bằng con số chính xác? Cài đặt → Cảm giác góc nhìn → Nâng cao.",
+            "4. Các phương án có sẵn được tinh chỉnh theo độ nhạy mặc định của game. Nếu bạn đã đổi độ nhạy trong cài đặt của chính game, hãy dùng Chậm hơn / Nhanh hơn để bù lại.",
+            "5. Vẫn thấy chưa ổn? Gửi email cho chúng tôi bằng nút bên dưới — thông tin Hiệu chỉnh cần analog và cài đặt góc nhìn của bạn sẽ được tự động đính kèm."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Có bấm chọn menu game mà không cần chạm màn hình được không?",
+          "a": [
+            "Được, với chế độ con trỏ (Pro). Trong game, chạm vào nút nổi rồi chọn Con trỏ, hoặc giữ L3 + R3 (nhấn cả hai cần xuống) một lúc. Gạt cần để di chuyển con trỏ, rồi bấm A hoặc R2 để chạm vào chỗ con trỏ đang chỉ. Giữ nút để nhấn giữ, hoặc vừa giữ vừa gạt cần để kéo và cuộn. Các nút khác vẫn hoạt động bình thường. Để thoát, chọn Ánh xạ trên bảng hoặc giữ lại tổ hợp. Bạn có thể đổi tổ hợp, nút chạm, cần và tốc độ trong Cài đặt → Bảng trong game → Chế độ con trỏ."
           ]
         },
         {
           "id": "shizuku",
           "q": "Shizuku là gì, tôi có cần không?",
           "a": [
-            "Shizuku là một tính năng tăng cường không bắt buộc. Nó cho phép Gamepad Pro gửi thao tác chạm trực tiếp hơn so với đường Trợ năng: độ trễ đầu vào thấp hơn, và khi bạn tự chạm vào màn hình, các nút đã ánh xạ không còn bị gián đoạn, nên bạn có thể dùng màn hình cảm ứng và tay cầm cùng lúc. Bản thân đa chạm vẫn hoạt động khi không có nó. Nó không thay thế Dịch vụ Trợ năng. Từ Android 11 trở lên có thể khởi động Shizuku bằng gỡ lỗi không dây, nhưng thường phải khởi động lại Shizuku sau mỗi lần máy khởi động lại."
+            "Shizuku là một tính năng tăng cường không bắt buộc. Nó cho phép JoyMapper gửi thao tác chạm trực tiếp hơn so với đường Trợ năng: độ trễ đầu vào thấp hơn, và khi bạn tự chạm vào màn hình, các nút đã ánh xạ không còn bị gián đoạn, nên bạn có thể dùng màn hình cảm ứng và tay cầm cùng lúc. Bản thân đa chạm vẫn hoạt động khi không có nó. Nó không thay thế Dịch vụ Trợ năng. Từ Android 11 trở lên có thể khởi động Shizuku bằng gỡ lỗi không dây, nhưng thường phải khởi động lại Shizuku sau mỗi lần máy khởi động lại."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Cần trái điều khiển một con trỏ chuột vô hình. Tắt thế nào?",
           "a": [
-            "Một số game và launcher có hỗ trợ tay cầm sẵn và biến cần trái thành con trỏ. Nếu game đã chạy được với tay cầm của bạn, hãy mở hồ sơ của game và tắt ánh xạ cho game đó, hoặc xóa ánh xạ cần trái. Nếu muốn Gamepad Pro xử lý thay, hãy mở Phase, chạm vào nhãn nút cần trái và chọn Vòng di chuyển."
+            "Một số game và launcher có hỗ trợ tay cầm sẵn và biến cần trái thành con trỏ. Nếu game đã chạy được với tay cầm của bạn, hãy mở hồ sơ của game và tắt ánh xạ cho game đó, hoặc xóa ánh xạ cần trái. Nếu muốn JoyMapper xử lý thay, hãy mở Phase, chạm vào nhãn nút cần trái và chọn Vòng di chuyển."
           ]
         },
         {
           "id": "q28",
           "q": "Tôi có thể chơi game PS5 hoặc PS4 trên điện thoại này không?",
           "a": [
-            "Gamepad Pro không làm được việc này: ứng dụng ánh xạ tay cầm thật sang game cảm ứng, nên không stream được máy chơi game. Để làm việc đó, chúng tôi có một ứng dụng riêng là Relaypad. Relaypad stream PS5 hoặc PS4 của bạn lên điện thoại này, máy tính bảng hoặc TV, ở nhà hay dùng dữ liệu di động đều được, và bạn chơi bằng tay cầm ảo trên màn hình hoặc bằng tay cầm Bluetooth hay USB được chuyển tiếp sang máy chơi game. Bạn cần có máy chơi game của riêng mình và đã bật Remote Play trong phần cài đặt của máy. Relaypad tải miễn phí, không quảng cáo, không thuê bao."
+            "JoyMapper không làm được việc này: ứng dụng ánh xạ tay cầm thật sang game cảm ứng, nên không stream được máy chơi game. Để làm việc đó, chúng tôi có một ứng dụng riêng là Relaypad. Relaypad stream PS5 hoặc PS4 của bạn lên điện thoại này, máy tính bảng hoặc TV, ở nhà hay dùng dữ liệu di động đều được, và bạn chơi bằng tay cầm ảo trên màn hình hoặc bằng tay cầm Bluetooth hay USB được chuyển tiếp sang máy chơi game. Bạn cần có máy chơi game của riêng mình và đã bật Remote Play trong phần cài đặt của máy. Relaypad tải miễn phí, không quảng cáo, không thuê bao."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Cần analog bị trôi hoặc ngắm không chính xác. Tôi có thể làm gì?",
+          "a": [
+            "Tay cầm bên thứ ba thường không gạt được hết cỡ tới mép, hoặc hơi trôi khi ở giữa. Hãy chạy Hiệu chỉnh cần analog một lần (khoảng 30 giây), ứng dụng sẽ tự đặt vùng chết và bù hành trình cho bạn. Nếu cần tự trôi quá một phần ba hành trình, đó là lỗi phần cứng — bước hiệu chỉnh sẽ cảnh báo bạn, và bạn có thể chạy kiểm tra trôi cần để xác nhận."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Cần analog không di chuyển trong game. Tôi nên làm gì?",
+          "a": [
+            "Trên Android 9 đến 15, JoyMapper đọc cần analog và cò qua một cửa sổ vô hình cần có tiêu điểm nhập của màn hình. Một số game, cửa sổ nổi của trình tăng tốc game hoặc trợ lý game, và màn hình hệ thống có thể giữ tiêu điểm này, khiến cần analog không phản hồi dù các nút có thể vẫn hoạt động.",
+            "1. Đóng hẳn game (vuốt khỏi danh sách ứng dụng gần đây) rồi mở lại.",
+            "2. Tắt rồi bật lại Dịch vụ Trợ năng của JoyMapper (Cài đặt → Trợ năng → JoyMapper Gamepad Pro).",
+            "3. Nếu điện thoại có trợ lý game dạng nổi hoặc trình tăng tốc game, hãy tắt nó cho game này.",
+            "4. Trên Android 11 đến 15, chạm vào nút nổi trong game rồi bật Chế độ tương thích.",
+            "5. Vẫn bị? Gửi email cho chúng tôi bằng nút bên dưới và cho biết lỗi xảy ra trong game nào."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Vừa bật ánh xạ là game tự tạm dừng hoặc không phản hồi. Phải làm sao?",
+          "a": [
+            "Một số game sẽ tự tạm dừng, hoặc không nhận thao tác chạm nữa, khi có cửa sổ khác lấy tiêu điểm nhập của màn hình, mà trên Android 9 đến 15, JoyMapper thường đọc cần analog theo cách này. Trên Android 11 đến 15, những game này có thể chạy ở chế độ tương thích: JoyMapper sẽ đọc cần analog qua dịch vụ bàn phím của riêng mình, nên game vẫn giữ được tiêu điểm. Với những game mà chúng tôi biết là cần, chế độ tương thích sẽ tự bật trên Android 13 đến 15 và báo cho bạn một lần. Với các game khác, hãy mở game, chạm vào nút nổi, chọn Chế độ tương thích rồi bật lên; muốn tắt thì làm tương tự. Trong lúc chơi, bàn phím của bạn được chuyển sang JoyMapper và trở lại như cũ khi bạn dừng hoặc tạm dừng ánh xạ.",
+            "Từ Android 13 trở lên, bạn không cần cài đặt gì thêm. Trên Android 11 và 12, bạn cần bật bàn phím JoyMapper một lần trong cài đặt hệ thống khi được hỏi. Chế độ tương thích không có trên Android 9 và 10, còn Android 16 trở lên thì không cần đến."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Game của tôi hỗ trợ tay cầm, nhưng vừa bật ánh xạ là tay cầm không dùng được nữa. Tại sao?",
+          "a": [
+            "Khi ánh xạ đang bật, mặc định JoyMapper sẽ tiếp quản toàn bộ tay cầm, nên game không nhận được nút nào mà bạn chưa ánh xạ. Nhờ vậy game không tự chuyển sang giao diện tay cầm riêng giữa trận. Nếu bạn muốn game vẫn nhận được các nút và cần analog chưa ánh xạ, ví dụ khi chơi game trên đám mây hoặc trong game hỗ trợ tay cầm sẵn, hãy bật \"Chuyển thao tác chưa ánh xạ cho game\" trong Cài đặt → Ánh xạ, hoặc chạm vào nút bên dưới. Tùy chọn này chỉ có tác dụng với layout chỉ dùng nút: layout dùng cần analog, LT/RT hoặc D-pad luôn giữ toàn bộ tay cầm. Để tạm trả tay cầm lại cho game, hãy chạm vào nút nổi rồi tạm dừng ánh xạ."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Game bỗng hiện \"Controller connected\" và các nút trên màn hình thay đổi. Chuyện gì đã xảy ra?",
+          "a": [
+            "Một số game sẽ chuyển ngay sang giao diện tay cầm riêng khi nhận được dù chỉ một lần bấm từ tay cầm, thường là do nhấn cần analog xuống (L3 / R3). Khi đó các nút trên màn hình bị dời chỗ hoặc biến mất, nên các lần chạm của JoyMapper bị trượt. Hãy kiểm tra xem \"Chuyển thao tác chưa ánh xạ cho game\" trong Cài đặt → Ánh xạ đã tắt chưa (chạm vào nút bên dưới). Khi tắt, JoyMapper sẽ không để bất kỳ nút nào của tay cầm đến được game trong lúc ánh xạ đang chạy. Nếu giao diện không tự trở lại như cũ, hãy khởi động lại game. Vẫn bị? Gửi email cho chúng tôi bằng nút bên dưới và cho biết bạn dùng game và tay cầm nào."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

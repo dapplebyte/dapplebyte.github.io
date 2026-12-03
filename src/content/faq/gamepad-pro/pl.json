@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Co robi Gamepad Pro?",
+          "q": "Co robi JoyMapper?",
           "a": [
-            "Gamepad Pro przypisuje kontroler, klawiaturę lub dowolne zewnętrzne przyciski do dotknięć i przesunięć na ekranie, abyś mógł grać w gry dotykowe i sterować aplikacjami fizycznymi przyciskami."
+            "JoyMapper Gamepad Pro przypisuje kontroler, klawiaturę lub dowolne zewnętrzne przyciski do dotknięć i przesunięć na ekranie, abyś mógł grać w gry dotykowe i sterować aplikacjami fizycznymi przyciskami."
           ]
         },
         {
           "id": "q02",
           "q": "Dlaczego potrzebne jest uprawnienie dostępności? Czy to bezpieczne?",
           "a": [
-            "Usługa dostępności pozwala Gamepad Pro zamieniać naciśnięcia na dotknięcia i przesunięcia, także poza aplikacją. Mapowania działają dopiero po jej włączeniu. Gamepad Pro używa jej tylko do wykonywania Twoich akcji i nie zbiera danych osobowych."
+            "Usługa dostępności pozwala JoyMapper zamieniać naciśnięcia na dotknięcia i przesunięcia, także poza aplikacją. Mapowania działają dopiero po jej włączeniu. JoyMapper używa jej tylko do wykonywania Twoich akcji i nie zbiera danych osobowych."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Przestaje działać po chwili w tle. Jak to naprawić?",
           "a": [
-            "Android może zamykać aplikacje w tle, aby oszczędzać energię. Zezwól Gamepad Pro na działanie w tle, wyłączając optymalizację baterii. Niektóre marki (np. MIUI lub Samsung) dodają dodatkowe reguły – przewodnik na dontkillmyapp.com pokazuje, jak je wyłączyć na Twoim urządzeniu."
+            "Android może zamykać aplikacje w tle, aby oszczędzać energię. Zezwól JoyMapper na działanie w tle, wyłączając optymalizację baterii. Niektóre marki (np. MIUI lub Samsung) dodają dodatkowe reguły – przewodnik na dontkillmyapp.com pokazuje, jak je wyłączyć na Twoim urządzeniu."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Dlaczego muszę włączyć klawiaturę Gamepad Pro?",
-          "a": [
-            "Przede wszystkim po to, aby dało się zmapować drążki analogowe i spusty L2/R2 kontrolera. Usługa dostępności Androida odczytuje zwykłe naciśnięcia przycisków, ale nie odczytuje ruchu drążków ani spustów — wychwycić go potrafi tylko klawiatura Gamepad Pro. Jest też potrzebna do akcji takich jak wpisywanie tekstu. Włącz ją i przełącz się na nią, gdy pojawi się monit, aby te mapowania i akcje działały."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Czy Gamepad Pro wymaga dostępu root?",
+          "q": "Czy JoyMapper wymaga dostępu root?",
           "a": [
-            "Nie. Gamepad Pro działa przez usługę dostępności i nie wymaga roota. Root lub Shizuku jest potrzebny tylko do kilku opcjonalnych funkcji zaawansowanych."
+            "Nie. JoyMapper działa przez usługę dostępności i nie wymaga roota. Root lub Shizuku jest potrzebny tylko do kilku opcjonalnych funkcji zaawansowanych."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "Klawiatura Gamepad Pro przejęła pisanie. Jak teraz pisać?",
-          "a": [
-            "Klawiatura Gamepad Pro nie ma klawiszy do pisania — odczytuje tylko drążki i spusty, więc po stuknięciu pola tekstowego nic się nie pojawia. Stuknij ikonę globusa w prawym dolnym rogu, aby wrócić do własnej klawiatury. Jeszcze lepiej włącz opcję \"Automatycznie przełączaj metodę wprowadzania\" — wtedy Gamepad Pro używa własnej klawiatury tylko wtedy, gdy mapowania są uruchomione, a potem oddaje Twoją."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Dlaczego Android ostrzega, że Gamepad Pro może odczytywać hasła?",
+          "q": "Dlaczego Android ostrzega, że JoyMapper może odczytywać hasła?",
           "a": [
-            "Android pokazuje to samo ostrzeżenie przy każdej aplikacji ułatwień dostępu. Gamepad Pro używa go tylko do odczytu kontrolera i aplikacji na pierwszym planie oraz do umieszczania dotknięć. Nigdy nie odczytuje, nie zapisuje ani nie przesyła tego, co jest na ekranie, ani tego, co wpisujesz."
+            "Android pokazuje to samo ostrzeżenie przy każdej aplikacji ułatwień dostępu. JoyMapper używa go tylko do odczytu kontrolera i aplikacji na pierwszym planie oraz do umieszczania dotknięć. Nigdy nie odczytuje, nie zapisuje ani nie przesyła tego, co jest na ekranie, ani tego, co wpisujesz."
           ]
         },
         {
           "id": "q29",
           "q": "Dlaczego nie widzę powiadomienia o wstrzymaniu i wznowieniu mapowania?",
           "a": [
-            "Gamepad Pro nigdy sam nie prosi o zgodę na powiadomienia. Aby dostawać powiadomienie o wstrzymaniu i wznowieniu mapowania, otwórz Ustawienia → Mapowanie i włącz \"Powiadomienie o stanie\" albo stuknij przycisk poniżej. Od Androida 13 pojawi się wtedy prośba o zgodę na powiadomienia; jeśli wcześniej została odrzucona, zamiast tego otworzą się systemowe ustawienia powiadomień, gdzie możesz na nie zezwolić. Jeśli powiadomienie jest Ci niepotrzebne, po prostu wyłącz to ustawienie. Wszystko inne działa bez niego."
+            "JoyMapper nigdy sam nie prosi o zgodę na powiadomienia. Aby dostawać powiadomienie o wstrzymaniu i wznowieniu mapowania, otwórz Ustawienia → Mapowanie i włącz \"Powiadomienie o stanie\" albo stuknij przycisk poniżej. Od Androida 13 pojawi się wtedy prośba o zgodę na powiadomienia; jeśli wcześniej została odrzucona, zamiast tego otworzą się systemowe ustawienia powiadomień, gdzie możesz na nie zezwolić. Jeśli powiadomienie jest Ci niepotrzebne, po prostu wyłącz to ustawienie. Wszystko inne działa bez niego."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Czy Gamepad Pro zmienił nazwę?",
+          "a": [
+            "Tak. Aplikacja nazywa się teraz JoyMapper Gamepad Pro, a na ekranie głównym telefonu widnieje jako JoyMapper. Funkcje, Twoje mapowania i zakup Pro pozostają bez zmian, więc nie musisz niczego konfigurować od nowa."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Dlaczego Android przypomina mi, że JoyMapper ma pełny dostęp do mojego urządzenia?",
+          "a": [
+            "Od Androida 12 system raz przypomina o każdej włączonej usłudze ułatwień dostępu, mniej więcej dzień po jej włączeniu. Przypomnienie przychodzi jako powiadomienie. Na telefonach Pixel otwiera Ustawienia → Bezpieczeństwo i prywatność, gdzie jest przycisk \"Anuluj dostęp\"; na innych telefonach otwiera ustawienia ułatwień dostępu. JoyMapper używa usługi tylko do odczytu kontrolera i aplikacji na pierwszym planie oraz do umieszczania dotknięć. Nigdy nie odczytuje, nie zapisuje ani nie przesyła tego, co jest na ekranie, ani tego, co wpisujesz. Przypomnienia nie da się wyłączyć i wraca ono raz za każdym razem, gdy ponownie włączysz usługę. Po stuknięciu \"Anuluj dostęp\" usługa jest wyłączona. Stuknij przycisk poniżej albo otwórz JoyMapper i włącz ją ponownie."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Moje mapowanie nie działa. Co sprawdzić?",
           "a": [
-            "1. Upewnij się, że usługa dostępności jest włączona (Ustawienia → Dostępność → Gamepad Pro).",
+            "1. Upewnij się, że usługa dostępności jest włączona (Ustawienia → Dostępność → JoyMapper Gamepad Pro).",
             "2. Upewnij się, że mapowanie jest włączone (nie wstrzymane).",
-            "3. Do akcji tekstowych przełącz się na klawiaturę Gamepad Pro.",
-            "4. Jeśli wcześniej działało, a przestało, sprawdź ustawienia baterii/tła (zobacz następne pytanie)."
+            "3. Jeśli wcześniej działało, a przestało, sprawdź ustawienia baterii/tła (zobacz następne pytanie)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Jak zmapować drążki analogowe lub spusty L2/R2?",
           "a": [
-            "Nie musisz ich nagrywać — oba drążki i oba spusty są już w każdej nowej konfiguracji. Wystarczy przeciągnąć je na miejsca, którymi mają sterować, i stuknąć jeden z nich, aby otworzyć jego ustawienia: prawy drążek może działać jako przesuwanie kamery (domyślnie) lub tarcza ruchu, a tam znajdziesz też czułość i krzywą reakcji. Wymagają one włączonej klawiatury Gamepad Pro, ponieważ usługa dostępności Androida nie odczytuje ruchu drążków ani spustów."
+            "Nie musisz ich nagrywać — oba drążki i oba spusty są już w każdej nowej konfiguracji. Wystarczy przeciągnąć je na miejsca, którymi mają sterować, i stuknąć jeden z nich, aby otworzyć jego ustawienia: prawy drążek może działać jako przesuwanie kamery (domyślnie) lub tarcza ruchu, a tam znajdziesz też czułość i krzywą reakcji. Na tym telefonie usługa dostępności Androida odczytuje je bezpośrednio, więc nie trzeba włączać żadnej dodatkowej klawiatury."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Przycisk jest w złym miejscu. Czy mogę to poprawić bez wychodzenia z gry?",
           "a": [
-            "Tak. Podczas gry stuknij pływający przycisk, a Twoja konfiguracja pojawi się na wierzchu gry — przeciągnij przycisk we właściwe miejsce i stuknij pływający przycisk ponownie, aby to zastosować. Przytrzymaj pływający przycisk, aby przełączyć się na inną konfigurację bez wychodzenia z gry (potrzebujesz do tego co najmniej dwóch zapisanych konfiguracji)."
+            "Tak. Podczas gry stuknij pływający przycisk, a potem Edytuj przyciski — Twoja konfiguracja pojawi się na wierzchu gry. Przeciągnij przycisk we właściwe miejsce i stuknij pływający przycisk ponownie, aby to zastosować. Aby przełączyć się na inną konfigurację bez wychodzenia z gry, wybierz ją z listy u góry panelu (potrzebujesz do tego co najmniej dwóch zapisanych konfiguracji)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Jak działają układy?",
           "a": [
-            "Każda gra może mieć kilka układów: jeden do walki, jeden do jazdy, jeden do menu i tak dalej. Układ 1 jest używany po uruchomieniu gry. W grze przełączaj układy kombinacją ustawioną w profilu albo pływającą etykietą przełącznika."
+            "Każda gra może mieć kilka układów: jeden do walki, jeden do jazdy, jeden do menu i tak dalej. Układ 1 jest używany po uruchomieniu gry. W grze przełączaj układy kombinacją ustawioną w profilu albo z listy w panelu w grze (stuknij pływający przycisk)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Nie mogę pisać w grze, gdy mapowanie jest włączone. Co zrobić?",
           "a": [
-            "Na tym telefonie podczas mapowania Gamepad Pro przejmuje fokus wprowadzania w grze, dzięki czemu odczytuje drążki i spusty bez klawiatury. Gdy stukniesz pole tekstowe w grze, oddaje fokus, aby mogła otworzyć się Twoja klawiatura — jeśli klawiatura się nie pojawi, stuknij pole tekstowe jeszcze raz. Nadal nie da się pisać? Stuknij przycisk pauzy na pływającym przycisku (\"Wstrzymaj mapowanie\"), napisz wiadomość, a potem stuknij go ponownie, aby wznowić."
+            "Na tym telefonie podczas mapowania JoyMapper przejmuje fokus wprowadzania w grze, dzięki czemu odczytuje drążki i spusty bez klawiatury. Gdy stukniesz pole tekstowe w grze, oddaje fokus, aby mogła otworzyć się Twoja klawiatura — jeśli klawiatura się nie pojawi, stuknij pole tekstowe jeszcze raz. Nadal nie da się pisać? Stuknij pływający przycisk, a potem \"Wstrzymaj mapowanie\", napisz wiadomość i wznów mapowanie w ten sam sposób."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Kamera obraca się za szybko lub za wolno. Jak to naprawić?",
+          "a": [
+            "1. W grze: stuknij pływający przycisk → Sterowanie kamerą → Wolniej / Szybciej.",
+            "2. Dla wszystkich gier naraz: Ustawienia → Sterowanie kamerą.",
+            "3. Chcesz dokładnych wartości? Ustawienia → Sterowanie kamerą → Zaawansowane.",
+            "4. Gotowe układy są dostrojone do domyślnej czułości gry. Jeśli czułość w ustawieniach samej gry jest zmieniona, wyrównaj to przyciskami Wolniej / Szybciej.",
+            "5. Nadal coś nie gra? Napisz do nas przyciskiem poniżej — kalibracja drążków i ustawienia kamery zostaną dołączone automatycznie."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Czy mogę stukać w menu gry bez dotykania ekranu?",
+          "a": [
+            "Tak, w trybie kursora (Pro). W grze stuknij pływający przycisk i wybierz Kursor albo przytrzymaj przez chwilę L3 + R3 (wciśnij oba drążki). Wychyl drążek, aby przesunąć kursor, a potem naciśnij A lub R2, aby stuknąć tam, gdzie wskazuje. Przytrzymaj przycisk, aby wykonać długie naciśnięcie, albo przytrzymaj go i poruszaj drążkiem, aby przeciągać i przewijać. Pozostałe przyciski działają dalej. Aby wyjść, wybierz Mapowanie w panelu albo ponownie przytrzymaj kombinację. Kombinację, przyciski dotyku, drążek i szybkość zmienisz w Ustawienia → Panel w grze → Tryb kursora."
           ]
         },
         {
           "id": "shizuku",
           "q": "Czym jest Shizuku i czy go potrzebuję?",
           "a": [
-            "Shizuku to opcjonalne ulepszenie. Pozwala Gamepad Pro wstrzykiwać dotyk bardziej bezpośrednio niż ścieżka ułatwień dostępu: opóźnienie wejścia jest mniejsze, a dotykanie ekranu palcem nie przerywa już zmapowanych przycisków, więc ekranu dotykowego i kontrolera można używać jednocześnie. Sam wielodotyk działa bez niego. Nie zastępuje usługi ułatwień dostępu. Na Androidzie 11 i nowszych można go uruchomić przez debugowanie bezprzewodowe, ale po ponownym uruchomieniu urządzenia zwykle trzeba go włączyć ponownie."
+            "Shizuku to opcjonalne ulepszenie. Pozwala JoyMapper wstrzykiwać dotyk bardziej bezpośrednio niż ścieżka ułatwień dostępu: opóźnienie wejścia jest mniejsze, a dotykanie ekranu palcem nie przerywa już zmapowanych przycisków, więc ekranu dotykowego i kontrolera można używać jednocześnie. Sam wielodotyk działa bez niego. Nie zastępuje usługi ułatwień dostępu. Na Androidzie 11 i nowszych można go uruchomić przez debugowanie bezprzewodowe, ale po ponownym uruchomieniu urządzenia zwykle trzeba go włączyć ponownie."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Lewy drążek porusza niewidzialną myszą. Jak to wyłączyć?",
           "a": [
-            "Niektóre gry i launchery mają wbudowaną obsługę kontrolerów i zamieniają lewy drążek we wskaźnik. Jeśli gra już działa z Twoim kontrolerem, otwórz jej profil i wyłącz mapowanie dla tej gry albo usuń mapowanie lewego drążka. Jeśli wolisz, żeby obsługiwał to Gamepad Pro, otwórz układ, dotknij przycisku lewego drążka i wybierz Tarcza ruchu."
+            "Niektóre gry i launchery mają wbudowaną obsługę kontrolerów i zamieniają lewy drążek we wskaźnik. Jeśli gra już działa z Twoim kontrolerem, otwórz jej profil i wyłącz mapowanie dla tej gry albo usuń mapowanie lewego drążka. Jeśli wolisz, żeby obsługiwał to JoyMapper, otwórz układ, dotknij przycisku lewego drążka i wybierz Tarcza ruchu."
           ]
         },
         {
           "id": "q28",
           "q": "Czy mogę grać w gry z PS5 lub PS4 na tym telefonie?",
           "a": [
-            "Nie z Gamepad Pro: ta aplikacja mapuje fizyczny kontroler na gry dotykowe, więc nie streamuje obrazu z konsoli. Do tego zrobiliśmy osobną aplikację: Relaypad. Przesyła obraz z Twojej PS5 lub PS4 na ten telefon, tablet lub telewizor, w domu lub przez dane mobilne, a grasz na wirtualnym padzie na ekranie albo kontrolerem Bluetooth lub USB przekazywanym do konsoli. Potrzebujesz własnej konsoli z włączoną w ustawieniach funkcją Remote Play. Relaypad można pobrać za darmo, bez reklam i bez subskrypcji."
+            "Nie z JoyMapper: ta aplikacja mapuje fizyczny kontroler na gry dotykowe, więc nie streamuje obrazu z konsoli. Do tego zrobiliśmy osobną aplikację: Relaypad. Przesyła obraz z Twojej PS5 lub PS4 na ten telefon, tablet lub telewizor, w domu lub przez dane mobilne, a grasz na wirtualnym padzie na ekranie albo kontrolerem Bluetooth lub USB przekazywanym do konsoli. Potrzebujesz własnej konsoli z włączoną w ustawieniach funkcją Remote Play. Relaypad można pobrać za darmo, bez reklam i bez subskrypcji."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mój drążek dryfuje lub nie celuje precyzyjnie. Co mogę zrobić?",
+          "a": [
+            "Kontrolery innych firm często nie dają się wychylić do samej krawędzi albo lekko dryfują w pozycji środkowej. Uruchom raz \"Kalibracja drążków\" (około 30 sekund) — sama ustawi za Ciebie dwie wartości: Martwa strefa i Wzmocnienie zasięgu. Jeśli drążek sam z siebie dryfuje o ponad jedną trzecią zakresu, to usterka sprzętowa — kalibracja Cię ostrzeże, a test dryfu pozwoli to potwierdzić."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Drążki nie działają w grze. Co mogę zrobić?",
+          "a": [
+            "Na Androidzie 9–15 JoyMapper odczytuje drążki i spusty przez niewidoczne okno, które potrzebuje fokusu wprowadzania na ekranie. Niektóre gry, pływające okna game boosterów lub asystentów gier oraz ekrany systemowe mogą przytrzymywać ten fokus – wtedy drążki przestają reagować, choć przyciski mogą nadal działać.",
+            "1. Całkowicie zamknij grę (przesuń ją z ostatnich aplikacji) i otwórz ją ponownie.",
+            "2. Wyłącz i ponownie włącz usługę dostępności JoyMapper (Ustawienia → Dostępność → JoyMapper Gamepad Pro).",
+            "3. Jeśli telefon ma pływającego asystenta gier lub game booster, wyłącz go dla tej gry.",
+            "4. Na Androidzie 11–15 stuknij w grze pływający przycisk i włącz Tryb zgodności.",
+            "5. Nadal się dzieje? Napisz do nas przyciskiem poniżej i podaj, w której grze to występuje."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Gra się zatrzymuje lub przestaje reagować po włączeniu mapowania. Co mogę zrobić?",
+          "a": [
+            "Niektóre gry zatrzymują się lub przestają reagować na dotyk, gdy inne okno przejmuje fokus wprowadzania na ekranie, a właśnie w ten sposób JoyMapper na Androidzie 9–15 zwykle odczytuje drążki. Na Androidzie 11–15 takie gry mogą działać w trybie zgodności: JoyMapper odczytuje wtedy drążki przez własną usługę klawiatury, więc gra nie traci fokusu. W grach, o których wiemy, że go potrzebują, tryb zgodności na Androidzie 13–15 włącza się sam i raz o tym informuje. W pozostałych grach otwórz grę, stuknij pływający przycisk, wybierz Tryb zgodności i go włącz; wyłącza się go w ten sam sposób. Podczas gry klawiatura przełącza się na JoyMapper, a po zakończeniu gry lub wstrzymaniu mapowania wraca do poprzedniej.",
+            "Na Androidzie 13 i nowszych nie trzeba niczego więcej ustawiać. Na Androidzie 11 i 12 przy pierwszym użyciu trzeba raz włączyć klawiaturę JoyMapper w ustawieniach systemu. Tryb zgodności nie jest dostępny na Androidzie 9 i 10, a Android 16 i nowsze go nie potrzebują."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Moja gra obsługuje kontroler, ale po włączeniu mapowania kontroler przestaje działać. Dlaczego?",
+          "a": [
+            "Gdy mapowanie jest włączone, JoyMapper domyślnie przejmuje cały kontroler, więc gra nie widzi żadnego przycisku, którego nie przypisano. Dzięki temu gry nie przełączają się w trakcie meczu na własny interfejs kontrolera. Jeśli gra ma nadal dostawać nieprzypisane przyciski i drążki, np. przy graniu w chmurze albo w grze z wbudowaną obsługą kontrolera, otwórz Ustawienia → Mapowanie i włącz \"Przekazuj grze nieprzypisane sterowanie\" albo stuknij przycisk poniżej. Działa to tylko z układami, które używają wyłącznie przycisków: układ z drążkiem, LT/RT lub krzyżakiem zawsze zatrzymuje cały kontroler. Aby na chwilę oddać kontroler grze, stuknij pływający przycisk i wstrzymaj mapowanie."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Gra nagle pokazuje \"Controller connected\", a przyciski na ekranie się zmieniają. Co się stało?",
+          "a": [
+            "Niektóre gry przełączają się na własny interfejs kontrolera, gdy tylko dostaną z kontrolera choćby jedno naciśnięcie, często po wciśnięciu drążka (L3 / R3). Przyciski na ekranie przesuwają się wtedy albo znikają i stuknięcia JoyMapper trafiają obok. Upewnij się, że opcja \"Przekazuj grze nieprzypisane sterowanie\" w Ustawienia → Mapowanie jest wyłączona (stuknij przycisk poniżej). JoyMapper nie przepuszcza wtedy do gry żadnego przycisku kontrolera, dopóki działa mapowanie. Jeśli interfejs nie wróci do poprzedniego, uruchom grę ponownie. Nadal się to zdarza? Napisz do nas przyciskiem poniżej i podaj, jakiej gry i jakiego kontrolera używasz."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

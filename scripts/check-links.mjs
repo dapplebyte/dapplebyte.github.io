@@ -44,7 +44,9 @@ for (const file of pages) {
   const route = '/' + relative(DIST, file).replace(/index\.html$/, '').replace(/\\/g, '/');
   const html = readFileSync(file, 'utf8');
   const h1s = (html.match(/<h1[\s>]/g) ?? []).length;
-  if (h1s !== 1) {
+  // Redirect pages (Astro.redirect in a static build) are a bare meta refresh with no <h1>.
+  const isRedirect = /<meta http-equiv="refresh"/.test(html);
+  if (h1s !== 1 && !isRedirect) {
     console.error(`[links] ${route}: ${h1s} <h1>`);
     errors++;
   }

@@ -3,14 +3,15 @@
   "locale": "vi",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Ánh xạ tay cầm sang cảm ứng: không root, không ADB, không PC. Shizuku tùy chọn.",
-  "tagline": "Gamepad Pro là ứng dụng ánh xạ phím tay cầm cho Android: ánh xạ gamepad sang thao tác chạm và chơi game chỉ hỗ trợ cảm ứng bằng nút bấm thật. Không root, không ADB, không cần PC, không clone game — Shizuku là tùy chọn.",
+  "tagline": "JoyMapper Gamepad Pro là ứng dụng ánh xạ phím tay cầm cho Android: ánh xạ gamepad sang thao tác chạm và chơi game chỉ hỗ trợ cảm ứng bằng nút bấm thật. Không root, không ADB, không cần PC, không clone game — Shizuku là tùy chọn.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro là ứng dụng ánh xạ phím tay cầm cho Android: ánh xạ gamepad sang thao tác chạm và chơi game chỉ hỗ trợ cảm ứng bằng nút bấm thật. Không root, không ADB, không cần PC, không clone game — Shizuku là tùy chọn.",
-        "Dùng được với mọi tay cầm Bluetooth hoặc USB mà Android nhận diện. Map nút, hai cần analog và cò L2/R2 thành chạm, giữ và vuốt; tạo bộ ánh xạ phím riêng cho từng game, đổi layout ngay giữa trận, thêm macro, turbo và tổ hợp phím."
+        "JoyMapper Gamepad Pro là ứng dụng ánh xạ phím tay cầm cho Android: ánh xạ gamepad sang thao tác chạm và chơi game chỉ hỗ trợ cảm ứng bằng nút bấm thật. Không root, không ADB, không cần PC, không clone game — Shizuku là tùy chọn.",
+        "JoyMapper chính là Gamepad Pro, chỉ đổi sang cái tên dễ nhận ra hơn: vẫn là ứng dụng đó, game và cài đặt của bạn giữ nguyên. Hãy tìm JoyMapper trên màn hình chính.",
+        "Dùng được với mọi tay cầm Bluetooth hoặc USB mà Android nhận diện."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Ánh xạ tay cầm sang cảm ứng chỉ trong vài phút",
       "paragraphs": [
-        "Thêm game, mở trình chỉnh sửa ánh xạ và kéo từng nút vào đúng vị trí trên màn hình. Lưu lại rồi mở game ngay từ Gamepad Pro."
+        "Thêm game, mở trình chỉnh sửa ánh xạ và kéo từng nút vào đúng vị trí trên màn hình. Hoặc bắt đầu từ mẫu “Bắn súng”, “Bóng đá” hay “Hai cần”, phím nào lệch thì kéo lại. Lưu lại rồi mở game."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Không root, không ADB, không cần pc — Shizuku tùy chọn",
+      "title": "Không root, không ADB, không cần PC — Shizuku tùy chọn",
       "paragraphs": [
-        "Mọi thứ đều thiết lập ngay trên điện thoại: không root, không gõ lệnh ADB, không cần máy tính và không tạo bản sao game. Chỉ cần bật Dịch vụ Trợ năng một lần, khởi động lại máy cũng không phải kích hoạt lại. Shizuku chỉ là tùy chọn thêm để giảm độ trễ cảm ứng; mọi ánh xạ vẫn chạy bình thường khi không có Shizuku."
+        "Mọi thứ đều thiết lập ngay trên điện thoại. Chỉ cần bật Dịch vụ Trợ năng một lần; trên hầu hết điện thoại, dịch vụ vẫn bật sau khi khởi động lại máy. Shizuku chỉ là tùy chọn thêm để giảm độ trễ cảm ứng; mọi ánh xạ vẫn chạy bình thường khi không có Shizuku."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Ánh xạ nút, cần analog & cò",
       "paragraphs": [
-        "Ánh xạ nút tay cầm, hai cần analog, D-pad và cò analog thành chạm, giữ và vuốt, độ nhạy cần analog chỉnh được theo ý bạn."
+        "Ánh xạ nút tay cầm, hai cần analog, D-pad và cò analog thành chạm, giữ và vuốt. Vừa di chuyển, vừa ngắm, vừa ra chiêu cùng lúc."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Điều khiển nhiều nút cùng lúc",
+      "id": "stick-feel",
+      "title": "Hiệu chỉnh cần analog & cảm giác góc nhìn",
       "paragraphs": [
-        "Vừa di chuyển, vừa ngắm, vừa ra chiêu — dành cho game cần nhiều thao tác cùng lúc."
+        "“Hiệu chỉnh cần analog” sửa drift nhẹ và cần analog đẩy hết cỡ mà không tới mép. “Cảm giác góc nhìn” chỉnh tốc độ xoay camera, cho mọi game hoặc riêng từng game: chậm hơn để ngắm chắc tay, nhanh hơn để quay người kịp."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Vừa bắn vừa ngắm",
+      "paragraphs": [
+        "Có game cứ giữ nút bắn là không xoay được góc nhìn. Bật “Dùng nút này để xoay góc nhìn khi giữ” cho nút bắn, cần xoay góc nhìn sẽ kéo chính nút đó để xoay, nên bạn vẫn ngắm được trong lúc bắn. Điều kiện là bản thân game phải cho kéo nút bắn để xoay góc nhìn."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Tinh chỉnh & kiểm thử trên máy thật: Free Fire, PUBG Mobile, CODM & nhiều game khác",
+      "paragraphs": [
+        "Chúng tôi tinh chỉnh và kiểm thử JoyMapper Gamepad Pro trên điện thoại và máy tính bảng thật với Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball và Brawl Stars. Ứng dụng cũng dùng được với Genshin Impact, Mobile Legends, Liên Minh Huyền Thoại: Tốc Chiến (Wild Rift) và phần lớn game nhận thao tác chạm khác, từ MOBA, đua xe đến RPG và giả lập."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Mỗi game một hồ sơ riêng",
+      "title": "Mỗi game một hồ sơ, chia theo phase",
       "paragraphs": [
-        "Lưu ánh xạ riêng cho từng game, lần sau mở lên luôn đúng layout."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Phase — nhiều layout cho một game",
-      "paragraphs": [
-        "Tạo nhiều Phase cho các phần khác nhau của cùng một game, ví dụ Di chuyển, Lái xe, Nhảy dù, Combat hay Menu."
+        "Lưu ánh xạ riêng cho từng game và chia thành nhiều Phase cho từng phần của game, ví dụ di chuyển, lái xe, nhảy dù, giao tranh hay menu."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Đổi phase ngay trong game",
       "paragraphs": [
-        "Chọn Phase khác từ nút nổi mà không cần thoát game, hoặc gán một nút để chuyển vòng qua các layout."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Tổ hợp nút",
-      "paragraphs": [
-        "Dùng tổ hợp nút tay cầm làm một lệnh duy nhất, có thêm phím tắt mà không phải bỏ ánh xạ sẵn có."
+        "Chọn Phase khác từ nút nổi mà không cần thoát game, hoặc gán một nút để chuyển vòng qua các Phase."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Macro một nút",
+      "title": "Macro, turbo & tổ hợp nút",
       "paragraphs": [
-        "Xếp sẵn chuỗi thao tác chạm và chạy toàn bộ chỉ bằng một lần bấm tay cầm — hợp với những thao tác lặp đi lặp lại."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Turbo",
-      "paragraphs": [
-        "Giữ nút để lặp lại thao tác chạm đã ánh xạ, tốc độ lặp chỉnh riêng cho từng thao tác."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Phản hồi rung",
-      "paragraphs": [
-        "Rung phản hồi mỗi khi ánh xạ được kích hoạt, ba mức nhẹ, vừa và mạnh."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Dành cho game cảm ứng: Free Fire, PUBG Mobile, Genshin & nhiều game khác",
-      "paragraphs": [
-        "Làm cho những game nhận thao tác chạm nhưng không hỗ trợ tay cầm: Free Fire, PUBG Mobile / BGMI, Genshin Impact, Mobile Legends, Liên Minh Huyền Thoại: Tốc Chiến (Wild Rift), cùng game bắn súng, MOBA, đua xe, RPG và giả lập retro — game nào nhận thao tác chạm là ánh xạ gamepad được."
+        "Chạy cả chuỗi thao tác chạm chỉ bằng một lần bấm, lặp lại một thao tác theo tốc độ bạn đặt khi giữ nút, hoặc gán thao tác riêng cho một tổ hợp nút bấm cùng lúc."
       ],
       "bullets": []
     },
@@ -114,18 +91,18 @@
       "id": "controllers",
       "title": "Layout Xbox, PlayStation & Nintendo",
       "paragraphs": [
-        "Mọi tay cầm có dây hoặc không dây được Android hỗ trợ đều dùng được, qua Bluetooth hoặc USB. Nhãn nút chuyển sang layout Xbox, PlayStation hoặc Nintendo cho khớp với tay cầm của bạn."
+        "Nhãn nút chuyển sang layout Xbox, PlayStation hoặc Nintendo cho khớp với tay cầm có dây hoặc không dây của bạn."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Bắt đầu thế nào",
+      "title": "Thiết lập trong bốn bước",
       "paragraphs": [],
       "bullets": [
-        "Mở Gamepad Pro và làm theo hướng dẫn thiết lập.",
+        "Mở JoyMapper trên màn hình chính và làm theo hướng dẫn thiết lập.",
         "Bật Dịch vụ Trợ năng và kết nối tay cầm.",
-        "Nhấn Thêm, chọn game, kéo các nút vào vị trí.",
+        "Nhấn “Thêm game”, chọn game, thêm Phase rồi kéo các nút vào vị trí.",
         "Lưu lại, mở game và chơi."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "Quyền",
       "paragraphs": [
-        "Dịch vụ Trợ năng:",
-        "Gamepad Pro dùng AccessibilityService API của Android để biến thao tác tay cầm bạn đã cài thành chạm và vuốt trên màn hình. Quyền này bắt buộc để ánh xạ chạy được bên ngoài ứng dụng; app chỉ thực hiện đúng thao tác bạn tạo, không bao giờ thu thập hay tải lên dữ liệu cá nhân của bạn."
+        "JoyMapper Gamepad Pro dùng AccessibilityService API của Android để biến thao tác tay cầm thành chạm và vuốt trên màn hình; thiếu dịch vụ này thì ánh xạ không chạy được bên ngoài ứng dụng. Dịch vụ chỉ thực hiện đúng thao tác bạn tạo và không thu thập dữ liệu cá nhân."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Tương thích",
       "paragraphs": [
-        "Mức tương thích có thể khác nhau tùy thiết bị, phiên bản Android, tay cầm và cách mỗi game xử lý thao tác chạm hoặc lớp phủ."
+        "Cần Android 9 trở lên. Kết quả có thể khác nhau tùy thiết bị, tay cầm và cách mỗi game xử lý thao tác chạm hoặc lớp phủ. Tên game và thương hiệu thuộc về chủ sở hữu tương ứng; chúng tôi không hợp tác hay liên kết với họ."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Cần hỗ trợ?",
       "paragraphs": [
-        "Đánh giá trên Play Store không đủ chi tiết để chúng tôi tìm ra lỗi kỹ thuật. Nếu có gì không chạy, hãy mở Gamepad Pro và vào Cài đặt > Phản hồi."
+        "Đánh giá trên cửa hàng không đủ chi tiết để chúng tôi xử lý lỗi kỹ thuật. Nếu có gì không chạy, hãy mở JoyMapper và vào Cài đặt > Phản hồi."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "What does Gamepad Pro do?",
+          "q": "What does JoyMapper do?",
           "a": [
-            "Gamepad Pro maps your controller, keyboard or any external buttons to taps and swipes on the screen, so you can play touch games and control apps with physical buttons."
+            "JoyMapper Gamepad Pro maps your controller, keyboard or any external buttons to taps and swipes on the screen, so you can play touch games and control apps with physical buttons."
           ]
         },
         {
           "id": "q02",
           "q": "Why does it need the Accessibility permission? Is it safe?",
           "a": [
-            "The accessibility service lets Gamepad Pro turn your button presses into taps and swipes, even outside the app. Your key maps only work after it is enabled. Gamepad Pro only uses it to perform the actions you set up — it does not collect or upload your personal data."
+            "The accessibility service lets JoyMapper turn your button presses into taps and swipes, even outside the app. Your key maps only work after it is enabled. JoyMapper only uses it to perform the actions you set up — it does not collect or upload your personal data."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "It stops working after a while in the background. How do I fix it?",
           "a": [
-            "Android may close apps in the background to save power. Allow Gamepad Pro to run in the background by disabling battery optimisation. Some brands (such as MIUI or Samsung) add extra power-saving rules — the guide at dontkillmyapp.com shows how to turn those off for your device."
+            "Android may close apps in the background to save power. Allow JoyMapper to run in the background by disabling battery optimisation. Some brands (such as MIUI or Samsung) add extra power-saving rules — the guide at dontkillmyapp.com shows how to turn those off for your device."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Why do I need to enable the Gamepad Pro keyboard?",
-          "a": [
-            "Mainly so your controller's analog sticks and L2/R2 triggers can be mapped. Android's accessibility service can read normal button presses, but it cannot read analog stick or trigger movement — only the Gamepad Pro keyboard can capture those. It is also needed for actions such as typing text. Enable and switch to it when prompted so these mappings and actions can work."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Does Gamepad Pro need root access?",
+          "q": "Does JoyMapper need root access?",
           "a": [
-            "No. Gamepad Pro works through the accessibility service and does not require root. Root or Shizuku is only needed for a few optional advanced features."
+            "No. JoyMapper works through the accessibility service and does not require root. Root or Shizuku is only needed for a few optional advanced features."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "The Gamepad Pro keyboard took over. How do I type now?",
-          "a": [
-            "The Gamepad Pro keyboard has no typing UI — it only reads sticks and triggers, so nothing appears when you tap a text field. Tap the globe at the bottom right to switch back to your own keyboard. Better still, turn on \"Automatically switch input methods\" — then Gamepad Pro only uses its own keyboard while mappings are running and hands yours back afterwards."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Why does Android warn that Gamepad Pro can read passwords?",
+          "q": "Why does Android warn that JoyMapper can read passwords?",
           "a": [
-            "Android shows the same warning for every accessibility app. Gamepad Pro only uses it to read your controller and the app in front, and to place touches. It never reads, stores or uploads what is on your screen or what you type."
+            "Android shows the same warning for every accessibility app. JoyMapper only uses it to read your controller and the app in front, and to place touches. It never reads, stores or uploads what is on your screen or what you type."
           ]
         },
         {
           "id": "q29",
           "q": "Why don't I see the pause / resume notification?",
           "a": [
-            "Gamepad Pro never asks for notification permission on its own. To get the pause / resume notification, turn on \"Status notification\" under Settings → Mapping, or tap the button below. On Android 13 and newer this asks for notification permission; if you declined it before, your system notification settings open instead so you can allow it there. If you find the notification unnecessary, just turn the setting off again. Everything else works without it."
+            "JoyMapper never asks for notification permission on its own. To get the pause / resume notification, turn on \"Status notification\" under Settings → Mapping, or tap the button below. On Android 13 and newer this asks for notification permission; if you declined it before, your system notification settings open instead so you can allow it there. If you find the notification unnecessary, just turn the setting off again. Everything else works without it."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Did Gamepad Pro change its name?",
+          "a": [
+            "Yes. The app is now called JoyMapper Gamepad Pro, and your home screen shows it as JoyMapper. The features, your mappings and your Pro purchase all stay the same, and you don't need to set anything up again."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Why does Android remind me that JoyMapper has full access to my device?",
+          "a": [
+            "From Android 12, the system reminds you once about each accessibility service you turn on, about a day after you enable it. It arrives as a notification. On Pixel phones it opens Settings → Security & privacy, which has a Remove access button; on other phones it opens the accessibility settings. JoyMapper only uses the service to read your controller and the app in front, and to place touches. It never reads, stores or uploads what is on your screen or what you type. The reminder can't be turned off, and it comes back once each time you turn the service on again. If you tapped Remove access, the service is turned off. Tap the button below, or open JoyMapper and turn it on again."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "My key mapping doesn't work. What should I check?",
           "a": [
-            "1. Make sure the Accessibility service is enabled (Settings → Accessibility → Gamepad Pro).",
+            "1. Make sure the Accessibility service is enabled (Settings → Accessibility → JoyMapper Gamepad Pro).",
             "2. Make sure mapping is turned on (not paused).",
-            "3. For text actions, switch to the Gamepad Pro keyboard.",
-            "4. If it worked before but stopped, check the battery / background settings (see the next question)."
+            "3. If it worked before but stopped, check the battery / background settings (see the next question)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "How do I map the analog sticks or L2/R2 triggers?",
           "a": [
-            "You don't have to record them — both sticks and both triggers are already in every new layout. Just drag them onto the spots they should control, and tap one to open its settings: the right stick can be a camera swipe (the default) or a movement dial, with sensitivity and response curve there too. They do need the Gamepad Pro keyboard to be enabled, because Android's accessibility service cannot read analog stick or trigger movement."
+            "You don't have to record them — both sticks and both triggers are already in every new layout. Just drag them onto the spots they should control, and tap one to open its settings: the right stick can be a camera swipe (the default) or a movement dial, with sensitivity and response curve there too. On this phone, Android's accessibility service reads them directly, so no extra keyboard is needed."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "A button is in the wrong place. Can I fix it without leaving the game?",
           "a": [
-            "Yes. Tap the floating button while you play and your layout appears on top of the game — drag the button to the right spot and tap the floating button again to apply it. Long-press the floating button to switch to another layout without leaving the game (you need at least two saved layouts for that)."
+            "Yes. Tap the floating button while you play, then tap Edit buttons — your layout appears on top of the game. Drag a button to the right spot, then tap the floating button again to apply it. To switch to another layout without leaving the game, pick it from the list at the top of the panel (you need at least two saved layouts for that)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "How do phases work?",
           "a": [
-            "Each game can have several phases: one for combat, one for driving, one for menus and so on. Phase 1 is used when the game launches. Switch phases in game with the cycle combo you set in the profile, or with the floating switcher pill."
+            "Each game can have several phases: one for combat, one for driving, one for menus and so on. Phase 1 is used when the game launches. Switch phases in game with the cycle combo you set in the profile, or from the list in the in-game panel (tap the floating button)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "I can't type in a game while mapping is on. What can I do?",
           "a": [
-            "On this phone, Gamepad Pro holds the game's input focus while mapping runs, so it can read your sticks and triggers without a keyboard. When you tap a text box in the game, it hands the focus back so your keyboard can open — if the keyboard doesn't show up, tap the text box once more. Still can't type? Tap the pause button on the floating button (\"Pause mapping\"), type your message, then tap it again to resume."
+            "On this phone, JoyMapper holds the game's input focus while mapping runs, so it can read your sticks and triggers without a keyboard. When you tap a text box in the game, it hands the focus back so your keyboard can open — if the keyboard doesn't show up, tap the text box once more. Still can't type? Tap the floating button, then Pause mapping, type your message, and resume the same way."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Camera turns too fast or too slow. How do I fix it?",
+          "a": [
+            "1. In game: tap the floating button → Look feel → Slower / Faster.",
+            "2. For all your games at once: Settings → Look feel.",
+            "3. Want exact numbers? Settings → Look feel → Advanced.",
+            "4. Preset layouts are tuned at the game's default sensitivity. If you changed the sensitivity in the game's own settings, use Slower / Faster to make up for it.",
+            "5. Still feels off? Email us with the button below — your stick calibration and look settings are added automatically."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Can I tap game menus without touching the screen?",
+          "a": [
+            "Yes, with cursor mode (Pro). In a game, tap the floating button and choose Cursor, or hold L3 + R3 (press both sticks in) for a moment. Push a stick to move the cursor, then press A or R2 to tap where it points. Hold the button to long-press, or hold it and move the stick to drag and scroll. Your other buttons keep working. To leave, choose Mapping in the panel or hold the combo again. You can change the combo, tap buttons, stick and speed in Settings → In-game panel → Cursor mode."
           ]
         },
         {
           "id": "shizuku",
           "q": "What is Shizuku, and do I need it?",
           "a": [
-            "Shizuku is an optional enhancement. It lets Gamepad Pro inject touches more directly than the accessibility path: input latency is lower, and touching the screen yourself no longer interrupts the mapped controls, so the touchscreen and the controller can be used together. Multi-touch itself works without it. It does not replace the Accessibility service. On Android 11 and later it can be started with wireless debugging, but usually needs to be started again after a device reboot."
+            "Shizuku is an optional enhancement. It lets JoyMapper inject touches more directly than the accessibility path: input latency is lower, and touching the screen yourself no longer interrupts the mapped controls, so the touchscreen and the controller can be used together. Multi-touch itself works without it. It does not replace the Accessibility service. On Android 11 and later it can be started with wireless debugging, but usually needs to be started again after a device reboot."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "My left stick moves an invisible mouse. How do I stop it?",
           "a": [
-            "Some games and launchers have built-in controller support and turn the left stick into a pointer. If the game already works with your controller, open its profile and turn mapping off for that game, or delete the left-stick mapping. If you want Gamepad Pro to handle it instead, open the phase, tap the left stick keycap and choose Movement dial."
+            "Some games and launchers have built-in controller support and turn the left stick into a pointer. If the game already works with your controller, open its profile and turn mapping off for that game, or delete the left-stick mapping. If you want JoyMapper to handle it instead, open the phase, tap the left stick keycap and choose Movement dial."
           ]
         },
         {
           "id": "q28",
           "q": "Can I play my PS5 or PS4 games on this phone?",
           "a": [
-            "Not with Gamepad Pro: it maps a physical controller to touch-screen games and can't stream a console. For that we made a separate app, Relaypad. It streams your PS5 or PS4 to this phone, tablet or TV, at home or over mobile data, and you play with the on-screen pad or with a Bluetooth or USB controller forwarded to the console. You need your own console with Remote Play turned on in its settings. Relaypad is free to download, with no ads and no subscription."
+            "Not with JoyMapper: it maps a physical controller to touch-screen games and can't stream a console. For that we made a separate app, Relaypad. It streams your PS5 or PS4 to this phone, tablet or TV, at home or over mobile data, and you play with the on-screen pad or with a Bluetooth or USB controller forwarded to the console. You need your own console with Remote Play turned on in its settings. Relaypad is free to download, with no ads and no subscription."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "My stick drifts or won't aim precisely. What can I do?",
+          "a": [
+            "Third-party controllers often can't push all the way to the edge, or drift a little when centered. Run Stick calibration once (about 30 seconds) and it sets the dead zone and reach boost for you. If the stick drifts more than a third of the way on its own, that's a hardware problem — calibration will warn you, and you can run the drift test to confirm."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Sticks don't move in a game. What can I do?",
+          "a": [
+            "On Android 9 to 15, JoyMapper reads your sticks and triggers through an invisible window that needs the screen's input focus. Some games, game booster or game assistant overlays, and system screens can keep that focus, so the sticks stop responding while buttons may still work.",
+            "1. Fully close the game (swipe it away from recent apps) and open it again.",
+            "2. Turn JoyMapper's accessibility service off and on again (Settings → Accessibility → JoyMapper Gamepad Pro).",
+            "3. If your phone has a floating game assistant or game booster, turn it off for this game.",
+            "4. On Android 11 to 15, tap the floating button in the game and turn on Compatibility mode.",
+            "5. Still happening? Email us with the button below and tell us which game it happens in."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "The game pauses or stops responding when mapping starts. What can I do?",
+          "a": [
+            "A few games pause, or stop responding to touches, when another window takes the screen's input focus, which is how JoyMapper normally reads your sticks on Android 9 to 15. On Android 11 to 15 these games can run in compatibility mode: JoyMapper reads the sticks through its own keyboard service instead, so the game keeps its focus. For games we know need it, compatibility mode turns on by itself on Android 13 to 15 and tells you once. For any other game, open the game, tap the floating button, choose Compatibility mode and turn it on; you can turn it off the same way. While you play, your keyboard is switched to JoyMapper, and switched back when you stop or pause mapping.",
+            "On Android 13 and later there is nothing else to set up. On Android 11 and 12 you turn on the JoyMapper keyboard once in system settings when asked. Compatibility mode isn't available on Android 9 and 10, and Android 16 and later don't need it."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "My game supports controllers, but the controller stops working once mapping is on. Why?",
+          "a": [
+            "While mapping is on, JoyMapper takes over the whole controller by default, so the game doesn't see any button you haven't mapped. This keeps games from switching to their own controller layout in the middle of a match. If the game should still get your unmapped buttons and sticks, for example in cloud gaming or a game with built-in controller support, turn on \"Pass unmapped controls to games\" under Settings → Mapping, or tap the button below. It only works with layouts that use buttons alone: a layout that uses a stick, LT/RT or the D-pad always keeps the whole controller. To give the controller back to the game for a while, tap the floating button and pause mapping."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "The game suddenly says \"Controller connected\" and the on-screen buttons change. What happened?",
+          "a": [
+            "Some games switch to their own controller layout as soon as they get a single press from a controller, often from pressing a stick in (L3 / R3). The on-screen buttons then move or disappear, so JoyMapper's taps miss. Make sure \"Pass unmapped controls to games\" under Settings → Mapping is off (tap the button below). JoyMapper then keeps every controller button away from the game while mapping runs. If the layout doesn't switch back, restart the game. Still happening? Email us with the button below and tell us which game and controller you use."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

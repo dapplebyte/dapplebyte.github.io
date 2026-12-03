@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Wat doet Gamepad Pro?",
+          "q": "Wat doet JoyMapper?",
           "a": [
-            "Gamepad Pro wijst je controller, toetsenbord of willekeurige externe knoppen toe aan tikken en vegen op het scherm, zodat je touchspellen kunt spelen en apps met fysieke knoppen kunt bedienen."
+            "JoyMapper Gamepad Pro wijst je controller, toetsenbord of willekeurige externe knoppen toe aan tikken en vegen op het scherm, zodat je touchspellen kunt spelen en apps met fysieke knoppen kunt bedienen."
           ]
         },
         {
           "id": "q02",
           "q": "Waarom is de toegankelijkheidsmachtiging nodig? Is het veilig?",
           "a": [
-            "De toegankelijkheidsdienst laat Gamepad Pro je knopdrukken omzetten in tikken en vegen, ook buiten de app. Je toewijzingen werken pas na inschakelen. Gamepad Pro gebruikt dit alleen om je acties uit te voeren en verzamelt geen persoonlijke gegevens."
+            "De toegankelijkheidsdienst laat JoyMapper je knopdrukken omzetten in tikken en vegen, ook buiten de app. Je toewijzingen werken pas na inschakelen. JoyMapper gebruikt dit alleen om je acties uit te voeren en verzamelt geen persoonlijke gegevens."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Het stopt na een tijdje op de achtergrond. Hoe los ik dit op?",
           "a": [
-            "Android kan apps op de achtergrond sluiten om energie te besparen. Sta Gamepad Pro toe op de achtergrond te draaien door de batterijoptimalisatie uit te zetten. Sommige merken (zoals MIUI of Samsung) voegen extra regels toe – de gids op dontkillmyapp.com toont hoe je die voor jouw toestel uitzet."
+            "Android kan apps op de achtergrond sluiten om energie te besparen. Sta JoyMapper toe op de achtergrond te draaien door de batterijoptimalisatie uit te zetten. Sommige merken (zoals MIUI of Samsung) voegen extra regels toe – de gids op dontkillmyapp.com toont hoe je die voor jouw toestel uitzet."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Waarom moet ik het Gamepad Pro-toetsenbord inschakelen?",
-          "a": [
-            "Vooral zodat de analoge sticks en de L2/R2-triggers van je controller toegewezen kunnen worden. De toegankelijkheidsdienst van Android kan gewone knopdrukken lezen, maar niet de beweging van sticks of triggers — alleen het Gamepad Pro-toetsenbord kan die opvangen. Het is ook nodig voor acties zoals tekst typen. Schakel het in en stel het in wanneer daarom wordt gevraagd, zodat deze toewijzingen en acties werken."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Heeft Gamepad Pro root-toegang nodig?",
+          "q": "Heeft JoyMapper root-toegang nodig?",
           "a": [
-            "Nee. Gamepad Pro werkt via de toegankelijkheidsdienst en heeft geen root nodig. Root of Shizuku is alleen nodig voor enkele optionele geavanceerde functies."
+            "Nee. JoyMapper werkt via de toegankelijkheidsdienst en heeft geen root nodig. Root of Shizuku is alleen nodig voor enkele optionele geavanceerde functies."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "Het Gamepad Pro-toetsenbord heeft het overgenomen. Hoe typ ik nu?",
-          "a": [
-            "Het Gamepad Pro-toetsenbord heeft geen toetsen om mee te typen — het leest alleen sticks en triggers, dus er verschijnt niets als je op een tekstveld tikt. Tik op de wereldbol rechtsonder om terug te gaan naar je eigen toetsenbord. Nog handiger: zet \"Invoermethode automatisch wisselen\" aan — dan gebruikt Gamepad Pro zijn eigen toetsenbord alleen zolang de toewijzingen actief zijn en geeft het daarna het jouwe weer terug."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Waarom waarschuwt Android dat Gamepad Pro wachtwoorden kan lezen?",
+          "q": "Waarom waarschuwt Android dat JoyMapper wachtwoorden kan lezen?",
           "a": [
-            "Android toont dezelfde waarschuwing voor elke toegankelijkheidsapp. Gamepad Pro gebruikt het alleen om je controller en de app op de voorgrond te lezen en om aanrakingen te plaatsen. Het leest, bewaart of uploadt nooit wat er op je scherm staat of wat je typt."
+            "Android toont dezelfde waarschuwing voor elke toegankelijkheidsapp. JoyMapper gebruikt het alleen om je controller en de app op de voorgrond te lezen en om aanrakingen te plaatsen. Het leest, bewaart of uploadt nooit wat er op je scherm staat of wat je typt."
           ]
         },
         {
           "id": "q29",
           "q": "Waarom zie ik de melding om te pauzeren en te hervatten niet?",
           "a": [
-            "Gamepad Pro vraagt nooit uit zichzelf om toestemming voor meldingen. Wil je de melding om te pauzeren en te hervatten, zet dan \"Statusmelding\" aan onder Instellingen → Toewijzing, of tik op de knop hieronder. Op Android 13 en nieuwer wordt dan om toestemming voor meldingen gevraagd; heb je die eerder geweigerd, dan openen in plaats daarvan de meldingsinstellingen van het systeem, zodat je het daar kunt toestaan. Vind je de melding overbodig, zet de instelling dan gewoon weer uit. Al het andere werkt ook zonder."
+            "JoyMapper vraagt nooit uit zichzelf om toestemming voor meldingen. Wil je de melding om te pauzeren en te hervatten, zet dan \"Statusmelding\" aan onder Instellingen → Toewijzing, of tik op de knop hieronder. Op Android 13 en nieuwer wordt dan om toestemming voor meldingen gevraagd; heb je die eerder geweigerd, dan openen in plaats daarvan de meldingsinstellingen van het systeem, zodat je het daar kunt toestaan. Vind je de melding overbodig, zet de instelling dan gewoon weer uit. Al het andere werkt ook zonder."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Heeft Gamepad Pro een nieuwe naam?",
+          "a": [
+            "Ja. De app heet nu JoyMapper Gamepad Pro en staat op je startscherm als JoyMapper. De functies, je toewijzingen en je Pro-aankoop blijven precies hetzelfde, en je hoeft niets opnieuw in te stellen."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Waarom herinnert Android me eraan dat JoyMapper volledige toegang tot mijn apparaat heeft?",
+          "a": [
+            "Vanaf Android 12 herinnert het systeem je één keer aan elke toegankelijkheidsdienst die je aanzet, ongeveer een dag nadat je hem hebt ingeschakeld. Die herinnering komt als melding. Op Pixel-telefoons opent de melding Instellingen → Beveiliging en privacy, met de knop \"Toegang intrekken\"; op andere telefoons opent ze de toegankelijkheidsinstellingen. JoyMapper gebruikt de dienst alleen om je controller en de app op de voorgrond te lezen en om aanrakingen te plaatsen. Het leest, bewaart of uploadt nooit wat er op je scherm staat of wat je typt. De herinnering kun je niet uitzetten, en ze komt elke keer dat je de dienst opnieuw aanzet één keer terug. Heb je op \"Toegang intrekken\" getikt, dan staat de dienst uit. Tik op de knop hieronder, of open JoyMapper en zet hem weer aan."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Mijn toewijzing werkt niet. Wat moet ik controleren?",
           "a": [
-            "1. Zorg dat de toegankelijkheidsdienst is ingeschakeld (Instellingen → Toegankelijkheid → Gamepad Pro).",
+            "1. Zorg dat de toegankelijkheidsdienst is ingeschakeld (Instellingen → Toegankelijkheid → JoyMapper Gamepad Pro).",
             "2. Zorg dat de toewijzing aan staat (niet gepauzeerd).",
-            "3. Schakel voor tekstacties over naar het Gamepad Pro-toetsenbord.",
-            "4. Werkte het eerder en stopte het, controleer dan de batterij-/achtergrondinstellingen (zie de volgende vraag)."
+            "3. Werkte het eerder en stopte het, controleer dan de batterij-/achtergrondinstellingen (zie de volgende vraag)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Hoe wijs ik de analoge sticks of L2/R2-triggers toe?",
           "a": [
-            "Je hoeft ze niet op te nemen — beide sticks en beide triggers zitten al in elke nieuwe configuratie. Sleep ze gewoon naar de plekken die ze moeten besturen en tik op één ervan om de instellingen te openen: de rechterstick kan een camera-veeg zijn (de standaard) of een bewegingsschijf, met daar ook de gevoeligheid en de responscurve. Wel moet het Gamepad Pro-toetsenbord ingeschakeld zijn, omdat de toegankelijkheidsdienst van Android de beweging van sticks of triggers niet kan lezen."
+            "Je hoeft ze niet op te nemen — beide sticks en beide triggers zitten al in elke nieuwe configuratie. Sleep ze gewoon naar de plekken die ze moeten besturen en tik op één ervan om de instellingen te openen: de rechterstick kan een camera-veeg zijn (de standaard) of een bewegingsschijf, met daar ook de gevoeligheid en de responscurve. Op deze telefoon leest de toegankelijkheidsdienst van Android ze rechtstreeks uit, dus een extra toetsenbord is niet nodig."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Een knop staat op de verkeerde plek. Kan ik dat oplossen zonder het spel te verlaten?",
           "a": [
-            "Ja. Tik tijdens het spelen op de zwevende knop en je configuratie verschijnt over het spel heen — sleep de knop naar de juiste plek en tik nogmaals op de zwevende knop om het toe te passen. Houd de zwevende knop ingedrukt om naar een andere configuratie te wisselen zonder het spel te verlaten (daarvoor heb je minstens twee opgeslagen configuraties nodig)."
+            "Ja. Tik tijdens het spelen op de zwevende knop en daarna op Knoppen bewerken — je configuratie verschijnt over het spel heen. Sleep een knop naar de juiste plek en tik nogmaals op de zwevende knop om het toe te passen. Wil je naar een andere configuratie wisselen zonder het spel te verlaten, kies die dan uit de lijst bovenaan het paneel (daarvoor heb je minstens twee opgeslagen configuraties nodig)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Hoe werken indelingen?",
           "a": [
-            "Elke game kan meerdere indelingen hebben: een voor gevechten, een voor rijden, een voor menu's enzovoort. Indeling 1 wordt gebruikt als de game start. Wissel in de game van indeling met de wisselcombinatie die je in het profiel instelt, of met het zwevende indelingslabel."
+            "Elke game kan meerdere indelingen hebben: een voor gevechten, een voor rijden, een voor menu's enzovoort. Indeling 1 wordt gebruikt als de game start. Wissel in de game van indeling met de wisselcombinatie die je in het profiel instelt, of via de lijst in het gamepaneel (tik op de zwevende knop)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Ik kan niet typen in een spel terwijl de toewijzing aanstaat. Wat kan ik doen?",
           "a": [
-            "Op deze telefoon houdt Gamepad Pro tijdens het toewijzen de invoerfocus van het spel vast, zodat het je sticks en triggers zonder toetsenbord kan uitlezen. Tik je in het spel op een tekstveld, dan geeft het de focus terug zodat je toetsenbord kan openen — verschijnt het toetsenbord niet, tik dan nog een keer op het tekstveld. Kun je nog steeds niet typen? Tik op de pauzeknop op de zwevende knop (\"Toewijzing pauzeren\"), typ je bericht en tik er daarna opnieuw op om verder te gaan."
+            "Op deze telefoon houdt JoyMapper tijdens het toewijzen de invoerfocus van het spel vast, zodat het je sticks en triggers zonder toetsenbord kan uitlezen. Tik je in het spel op een tekstveld, dan geeft het de focus terug zodat je toetsenbord kan openen — verschijnt het toetsenbord niet, tik dan nog een keer op het tekstveld. Kun je nog steeds niet typen? Tik op de zwevende knop en daarna op \"Toewijzing pauzeren\", typ je bericht en hervat de toewijzing op dezelfde manier."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "De camera draait te snel of te langzaam. Hoe los ik dat op?",
+          "a": [
+            "1. In de game: tik op de zwevende knop → Camerabesturing → Langzamer / Sneller.",
+            "2. Voor al je games tegelijk: Instellingen → Camerabesturing.",
+            "3. Wil je exacte waarden? Instellingen → Camerabesturing → Geavanceerd.",
+            "4. Presets zijn afgestemd op de standaardgevoeligheid van de game. Heb je de gevoeligheid in de instellingen van de game zelf aangepast, gebruik dan Langzamer / Sneller om dat te compenseren.",
+            "5. Voelt het nog steeds niet goed? Mail ons met de knop hieronder — je stickkalibratie en camera-instellingen worden automatisch toegevoegd."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Kan ik op gamemenu's tikken zonder het scherm aan te raken?",
+          "a": [
+            "Ja, met de cursormodus (Pro). Tik in een game op de zwevende knop en kies Cursor, of houd L3 + R3 even vast (druk beide sticks in). Beweeg een stick om de cursor te verplaatsen en druk op A of R2 om te tikken waar hij naar wijst. Houd de knop vast om lang in te drukken, of houd hem vast en beweeg de stick om te slepen en te scrollen. Je andere knoppen blijven werken. Om te stoppen kies je Toewijzing in het paneel of houd je de combinatie opnieuw vast. De combinatie, tikknoppen, stick en snelheid wijzig je onder Instellingen → Gamepaneel → Cursormodus."
           ]
         },
         {
           "id": "shizuku",
           "q": "Wat is Shizuku en heb ik het nodig?",
           "a": [
-            "Shizuku is een optionele verbetering. Hiermee injecteert Gamepad Pro aanrakingen directer dan via toegankelijkheid: de invoerlatentie is lager en als je zelf het scherm aanraakt, worden de toegewezen knoppen niet meer onderbroken, zodat je het touchscreen en de controller samen kunt gebruiken. Multi-touch zelf werkt ook zonder. Het vervangt de toegankelijkheidsservice niet. Op Android 11 en hoger kan het worden gestart via draadloze foutopsporing, maar na een herstart van het apparaat moet het meestal opnieuw worden gestart."
+            "Shizuku is een optionele verbetering. Hiermee injecteert JoyMapper aanrakingen directer dan via toegankelijkheid: de invoerlatentie is lager en als je zelf het scherm aanraakt, worden de toegewezen knoppen niet meer onderbroken, zodat je het touchscreen en de controller samen kunt gebruiken. Multi-touch zelf werkt ook zonder. Het vervangt de toegankelijkheidsservice niet. Op Android 11 en hoger kan het worden gestart via draadloze foutopsporing, maar na een herstart van het apparaat moet het meestal opnieuw worden gestart."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Mijn linkerstick beweegt een onzichtbare muis. Hoe stop ik dat?",
           "a": [
-            "Sommige games en launchers hebben ingebouwde controllerondersteuning en maken van de linkerstick een aanwijzer. Werkt de game al met je controller, open dan het profiel en zet de toewijzing voor die game uit, of verwijder de toewijzing van de linkerstick. Wil je dat Gamepad Pro het overneemt, open dan de indeling, tik op de toetskap van de linkerstick en kies Bewegingsschijf."
+            "Sommige games en launchers hebben ingebouwde controllerondersteuning en maken van de linkerstick een aanwijzer. Werkt de game al met je controller, open dan het profiel en zet de toewijzing voor die game uit, of verwijder de toewijzing van de linkerstick. Wil je dat JoyMapper het overneemt, open dan de indeling, tik op de toetskap van de linkerstick en kies Bewegingsschijf."
           ]
         },
         {
           "id": "q28",
           "q": "Kan ik mijn PS5- of PS4-games op deze telefoon spelen?",
           "a": [
-            "Niet met Gamepad Pro: het koppelt een fysieke controller aan touchgames, dus een console streamen kan het niet. Daarvoor maakten we een aparte app: Relaypad. Die streamt je PS5 of PS4 naar deze telefoon, een tablet of tv, thuis of via mobiele data, en je speelt met de gamepad op het scherm of met een Bluetooth- of USB-controller die je doorstuurt naar de console. Je hebt een eigen console nodig waarop Remote Play is ingeschakeld in de instellingen. Relaypad is gratis te downloaden, zonder advertenties en zonder abonnement."
+            "Niet met JoyMapper: het koppelt een fysieke controller aan touchgames, dus een console streamen kan het niet. Daarvoor maakten we een aparte app: Relaypad. Die streamt je PS5 of PS4 naar deze telefoon, een tablet of tv, thuis of via mobiele data, en je speelt met de gamepad op het scherm of met een Bluetooth- of USB-controller die je doorstuurt naar de console. Je hebt een eigen console nodig waarop Remote Play is ingeschakeld in de instellingen. Relaypad is gratis te downloaden, zonder advertenties en zonder abonnement."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mijn stick drift of richt niet nauwkeurig. Wat kan ik doen?",
+          "a": [
+            "Controllers van derden komen vaak niet helemaal tot de rand, of driften een beetje in de middenstand. Voer één keer Stickkalibratie uit (ongeveer 30 seconden), dan stelt die de Dode zone en de Bereikboost voor je in. Drift de stick vanzelf meer dan een derde van de weg, dan is dat een hardwareprobleem — de kalibratie waarschuwt je, en met de drifttest kun je het bevestigen."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Sticks bewegen niet in een game. Wat kan ik doen?",
+          "a": [
+            "Op Android 9 tot en met 15 leest JoyMapper je sticks en triggers via een onzichtbaar venster dat de invoerfocus van het scherm nodig heeft. Sommige games, zwevende vensters van gamebooster- of game-assistent-apps en systeemschermen kunnen die focus vasthouden; dan reageren de sticks niet meer, terwijl knoppen soms nog wel werken.",
+            "1. Sluit de game helemaal af (veeg hem weg uit recente apps) en open hem opnieuw.",
+            "2. Zet de toegankelijkheidsdienst van JoyMapper uit en weer aan (Instellingen → Toegankelijkheid → JoyMapper Gamepad Pro).",
+            "3. Heeft je telefoon een zwevende game-assistent of gamebooster? Zet die uit voor deze game.",
+            "4. Op Android 11 tot en met 15: tik in de game op de zwevende knop en zet Compatibiliteitsmodus aan.",
+            "5. Gebeurt het nog steeds? Mail ons met de knop hieronder en laat weten in welke game het gebeurt."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "De game pauzeert of reageert niet meer zodra de toewijzing start. Wat kan ik doen?",
+          "a": [
+            "Sommige games pauzeren of reageren niet meer op aanrakingen zodra een ander venster de invoerfocus van het scherm overneemt, en juist zo leest JoyMapper op Android 9 tot en met 15 normaal je sticks. Op Android 11 tot en met 15 kunnen deze games in de compatibiliteitsmodus draaien: JoyMapper leest de sticks dan via zijn eigen toetsenbordservice, zodat de game de focus houdt. Voor games waarvan we weten dat ze hem nodig hebben, gaat de compatibiliteitsmodus op Android 13 tot en met 15 vanzelf aan en krijg je daar één keer een melding van. Voor alle andere games open je de game, tik je op de zwevende knop, kies je Compatibiliteitsmodus en zet je hem aan; uitzetten gaat op dezelfde manier. Tijdens het spelen schakelt je toetsenbord over naar JoyMapper, en weer terug als je stopt of de toewijzing pauzeert.",
+            "Op Android 13 en hoger hoef je verder niets in te stellen. Op Android 11 en 12 zet je het JoyMapper-toetsenbord één keer aan in de systeeminstellingen als daarom gevraagd wordt. De compatibiliteitsmodus is niet beschikbaar op Android 9 en 10, en Android 16 en hoger heeft hem niet nodig."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Mijn game ondersteunt controllers, maar zodra de toewijzing aan staat, werkt de controller niet meer. Hoe kan dat?",
+          "a": [
+            "Zolang de toewijzing actief is, neemt JoyMapper standaard de hele controller over, dus de game ziet geen enkele knop die je niet hebt toegewezen. Zo schakelen games niet midden in een potje over naar hun eigen controllerweergave. Moet de game je niet-toegewezen knoppen en sticks toch krijgen, bijvoorbeeld bij cloudgaming of in een game met eigen controllerondersteuning, zet dan \"Niet-toegewezen bediening doorgeven aan games\" aan onder Instellingen → Toewijzing, of tik op de knop hieronder. Dit werkt alleen met indelingen die uitsluitend knoppen gebruiken: een indeling met een stick, LT/RT of de D-pad houdt altijd de hele controller. Wil je de controller even teruggeven aan de game, tik dan op de zwevende knop en pauzeer de toewijzing."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "De game meldt ineens \"Controller connected\" en de knoppen op het scherm veranderen. Wat is er gebeurd?",
+          "a": [
+            "Sommige games schakelen over naar hun eigen controllerweergave zodra ze ook maar één druk van een controller krijgen, vaak doordat je een stick indrukt (L3 / R3). De knoppen op het scherm verschuiven of verdwijnen dan, waardoor de tikken van JoyMapper missen. Controleer of \"Niet-toegewezen bediening doorgeven aan games\" onder Instellingen → Toewijzing uit staat (tik op de knop hieronder). JoyMapper houdt dan tijdens de toewijzing elke controllerknop bij de game weg. Schakelt de weergave niet terug, start de game dan opnieuw. Gebeurt het nog steeds? Mail ons met de knop hieronder en laat weten welke game en welke controller je gebruikt."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

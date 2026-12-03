@@ -28,6 +28,15 @@ function draftPaths() {
       if (!data.items || data.items.length === 0) out.push(`/${data.slug}/videos/`);
     }
   }
+  // Retired feature pages that only redirect (features.json `redirects`).
+  const featuresDir = new URL('./src/content/features/', import.meta.url);
+  if (existsSync(featuresDir)) {
+    for (const file of readdirSync(featuresDir)) {
+      if (!file.endsWith('.json')) continue;
+      const data = JSON.parse(readFileSync(new URL(file, featuresDir), 'utf8'));
+      for (const from of Object.keys(data.redirects ?? {})) out.push(`/${data.slug}/features/${from}/`);
+    }
+  }
   // Release notes of a product with no published release yet (no changelog entries): the page exists but is empty.
   const productsDir = new URL('./src/content/products/', import.meta.url);
   if (existsSync(productsDir)) {

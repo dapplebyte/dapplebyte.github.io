@@ -3,14 +3,15 @@
   "locale": "en",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Play touch-only games with a gamepad. No root, no ADB, no PC. Shizuku optional.",
-  "tagline": "Gamepad Pro is a controller mapper for Android: map your gamepad to touch and play touch-only games with real buttons. No root, no ADB, no PC, no cloned game — Shizuku is optional.",
+  "tagline": "JoyMapper Gamepad Pro is a controller mapper for Android: map your gamepad to touch and play touch-only games with real buttons. No root, no ADB, no PC, no cloned game — Shizuku is optional.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro is a controller mapper for Android: map your gamepad to touch and play touch-only games with real buttons. No root, no ADB, no PC, no cloned game — Shizuku is optional.",
-        "Works with any Bluetooth or USB controller Android recognises. Map buttons, both analog sticks and L2/R2 triggers to taps, holds and swipes; build a button mapping per game, switch layouts mid-match, and add macros, turbo and combos."
+        "JoyMapper Gamepad Pro is a controller mapper for Android: map your gamepad to touch and play touch-only games with real buttons. No root, no ADB, no PC, no cloned game — Shizuku is optional.",
+        "JoyMapper is Gamepad Pro with a more distinctive name: same app, same games and settings. Look for JoyMapper on your home screen.",
+        "Works with any Bluetooth or USB controller Android recognizes."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Map your gamepad to touch in minutes",
       "paragraphs": [
-        "Add a game, open the mapping editor, and drag each control onto the matching spot on screen. Save it and launch the game from Gamepad Pro."
+        "Add a game, open the mapping editor, and drag each control onto the matching spot on screen. Or start from a Shooter, Football or Twin-stick template and drag any key that doesn't line up. Save it and launch the game."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "No root, no ADB, no pc — Shizuku optional",
+      "title": "No root, no ADB, no PC — Shizuku optional",
       "paragraphs": [
-        "Everything is set up on the phone itself: no root, no ADB commands, no computer, and no cloned copy of your game. Once the Accessibility Service is on there is nothing to re-activate after a reboot. Shizuku is an optional extra for lower-latency touch; every mapping works without it."
+        "Everything is set up on the phone itself. Turn on the Accessibility Service once; on most phones it stays on after a reboot. Shizuku is an optional extra for lower-latency touch; every mapping works without it."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Button, stick & trigger mapping",
       "paragraphs": [
-        "Map controller buttons, both analog sticks, the D-pad and analog triggers to taps, holds and swipes, with adjustable stick sensitivity."
+        "Map controller buttons, both analog sticks, the D-pad and analog triggers to taps, holds and swipes. Move, aim and act at the same time."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Multi-button control",
+      "id": "stick-feel",
+      "title": "Stick calibration & look feel",
       "paragraphs": [
-        "Move, aim and act at the same time — built for games that need several simultaneous inputs."
+        "Stick calibration corrects slight stick drift and sticks that don't reach the edge. Look feel sets how fast the camera turns, globally or per game: slower for steady aim, faster for quick turns."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Aim while you fire",
+      "paragraphs": [
+        "Some games won't turn the view while you hold fire. Turn on \"Aim with this button while held\" for your fire button and the look stick drags that button to turn the view, so you keep aiming as you shoot. The game must let you drag its fire button to aim."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Tuned & tested on real devices: Free Fire, PUBG Mobile, CODM & more",
+      "paragraphs": [
+        "We tune and test JoyMapper Gamepad Pro on real phones and tablets with Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball and Brawl Stars. It also works with Genshin Impact, Mobile Legends, Wild Rift and most other games that take touch input, from MOBA and racing to RPGs and emulators."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "A profile for every game",
+      "title": "A profile and phases for every game",
       "paragraphs": [
-        "Save an independent mapping per game and always come back to the right layout."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Phases — multiple layouts for one game",
-      "paragraphs": [
-        "Create multiple Phases for different parts of the same game, such as Movement, Driving, Parachuting, Combat or Menus."
+        "Save a mapping per game and split it into Phases for different parts of the game, such as Movement, Driving, Parachuting, Combat or Menus."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Switch phases while you play",
       "paragraphs": [
-        "Pick another Phase from the floating control without leaving the game, or assign a button to cycle through layouts."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Combination buttons",
-      "paragraphs": [
-        "Use a combination of controller buttons as a single trigger, adding shortcuts without giving up existing controls."
+        "Pick another Phase from the floating control without leaving the game, or set a button to cycle through them."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "One-trigger macros",
+      "title": "Macros, turbo & combination buttons",
       "paragraphs": [
-        "Build a sequence of touch actions and run it from one controller input — ideal for repeated routines."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Turbo actions",
-      "paragraphs": [
-        "Hold a button to repeat a mapped touch action at a rate you set per action."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Vibration feedback",
-      "paragraphs": [
-        "Feel a haptic response when a mapped control fires, in light, medium or strong."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Built for touch-only games: BGMI, Free Fire, Genshin & more",
-      "paragraphs": [
-        "Made for games that take touch input but have no controller support: BGMI / PUBG Mobile, Free Fire, Genshin Impact, Mobile Legends, League of Legends: Wild Rift, plus shooters, MOBA, racing, RPG and retro emulators — if it takes touch input, you can map a gamepad to it."
+        "Run a sequence of touch actions from one input, repeat an action at a rate you set while a button is held, or turn a button combination into an extra trigger."
       ],
       "bullets": []
     },
@@ -114,18 +91,18 @@
       "id": "controllers",
       "title": "Xbox, PlayStation & Nintendo layouts",
       "paragraphs": [
-        "Any wired or wireless gamepad Android supports works, over Bluetooth or USB. Button labels switch to the Xbox, PlayStation or Nintendo layout to match your controller."
+        "Button labels switch to the Xbox, PlayStation or Nintendo layout to match your wired or wireless controller."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "How to get started",
+      "title": "Set up in four steps",
       "paragraphs": [],
       "bullets": [
-        "Open Gamepad Pro and follow the guided setup.",
+        "Open JoyMapper on your home screen and follow the guided setup.",
         "Enable the Accessibility Service and connect your controller.",
-        "Tap Add, pick your game, drag the controls into position.",
+        "Tap Add game, pick your game, add a phase and drag the controls into position.",
         "Save, launch the game, and play."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "Permissions",
       "paragraphs": [
-        "Accessibility Service:",
-        "Gamepad Pro uses Android’s AccessibilityService API to turn your configured controller actions into taps and swipes. It is required for mapping to work outside the app, only performs the actions you create, and never collects or uploads your personal data."
+        "JoyMapper Gamepad Pro uses Android's AccessibilityService API to turn your controller actions into taps and swipes; mapping can't work outside the app without it. The service only performs the actions you create and doesn't collect personal data."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Compatibility",
       "paragraphs": [
-        "Compatibility may vary with your device, Android version, controller, and how each game handles touch input or overlays."
+        "Requires Android 9 or later. Results vary by device, controller and how each game handles touch input or overlays. Game and brand names belong to their owners; we're not affiliated with them."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Need help?",
       "paragraphs": [
-        "Play Store reviews don’t give us enough detail to investigate technical problems. If something isn’t working, open Gamepad Pro and go to Settings > Feedback."
+        "Reviews don't give us enough detail to fix technical problems. If something isn't working, open JoyMapper and go to Settings > Feedback."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

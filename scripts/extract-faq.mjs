@@ -208,7 +208,11 @@ function extractArrays(slug, root, cfg) {
   const sectionIdx = (base.arrays.get('faq_sections') ?? []).map(Number);
   const videos = base.arrays.get('faq_video_ids') ?? [];
   const tiktoks = base.arrays.get('faq_tiktok_ids') ?? [];
-  const total = sectionIdx.length + cfg.extra.length;
+  // Retired questions stay in the app arrays as empty items so later positions (and qNN ids) don't shift;
+  // the app hides them. An item that is empty in the base language is such a tombstone: leave it out.
+  const baseQs = base.arrays.get('faq_questions') ?? [];
+  const tombstone = new Set(baseQs.map((q, i) => (q.trim() === '' ? i : -1)).filter((i) => i >= 0));
+  const total = sectionIdx.length - tombstone.size + cfg.extra.length;
   let written = 0;
   for (const locale of LOCALES) {
     const folder = androidValues(slug, locale);
@@ -236,7 +240,7 @@ function extractArrays(slug, root, cfg) {
       title: str(s.titleKey) ?? (missing++, ''),
       entries: sectionIdx
         .map((sec, i) => ({ sec, i }))
-        .filter((x) => x.sec === idx)
+        .filter((x) => x.sec === idx && !tombstone.has(x.i))
         .map(({ i }) => ({
           id: `q${String(i + 1).padStart(2, '0')}`,
           q: qs[i],

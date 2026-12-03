@@ -3,14 +3,15 @@
   "locale": "tr",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Gamepad tuş atama: kumandayla oyna. Root, ADB, PC yok; Shizuku isteğe bağlı.",
-  "tagline": "Gamepad Pro, Android için bir kumanda tuş eşleme uygulamasıdır: gamepad tuş atama ile kumandanızı dokunmaya eşleyin ve yalnızca dokunmatik oyunları gerçek tuşlarla oynayın. Root yok, ADB yok, PC yok, klon yok — Shizuku isteğe bağlı.",
+  "tagline": "JoyMapper Gamepad Pro, Android için bir kumanda tuş eşleme uygulamasıdır: kumandanızın tuşlarını ekran dokunuşlarına eşleyin, yalnızca dokunmatik kontrol sunan oyunları bile gerçek tuşlarla oynayın. Root yok, ADB yok, PC yok, klon yok — Shizuku isteğe bağlı.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro, Android için bir kumanda tuş eşleme uygulamasıdır: gamepad tuş atama ile kumandanızı dokunmaya eşleyin ve yalnızca dokunmatik oyunları gerçek tuşlarla oynayın. Root yok, ADB yok, PC yok, klon yok — Shizuku isteğe bağlı.",
-        "Android'in tanıdığı her Bluetooth veya USB kumandayla çalışır. Tuşları, iki analog çubuğu ve L2/R2 tetiklerini dokunma, basılı tutma ve kaydırmaya atayın; her oyuna ayrı bir tuş eşleme kurun, maç ortasında Düzen değiştirin; makro, turbo ve kombinasyon ekleyin."
+        "JoyMapper Gamepad Pro, Android için bir kumanda tuş eşleme uygulamasıdır: kumandanızın tuşlarını ekran dokunuşlarına eşleyin, yalnızca dokunmatik kontrol sunan oyunları bile gerçek tuşlarla oynayın. Root yok, ADB yok, PC yok, klon yok — Shizuku isteğe bağlı.",
+        "JoyMapper, daha akılda kalıcı yeni adıyla Gamepad Pro'nun ta kendisi: aynı uygulama, oyunlarınız ve ayarlarınız yerinde. Ana ekranınızda JoyMapper'ı arayın.",
+        "Android'in tanıdığı her Bluetooth veya USB kumandayla çalışır."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Dakikalar içinde gamepad tuş atama",
       "paragraphs": [
-        "Bir oyun ekleyin, eşleme düzenleyicisini açın ve her kontrolü ekrandaki doğru noktaya sürükleyin. Kaydedin ve oyunu Gamepad Pro'dan başlatın."
+        "Bir oyun ekleyin, eşleme düzenleyicisini açın ve her kontrolü ekranda yerine sürükleyin. Ya da “Nişancı”, “Futbol” veya “Çift analog” şablonuyla başlayıp tutmayan tuşları sürükleyin. Kaydedin ve oyunu başlatın."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Root yok, ADB yok, pc yok — Shizuku isteğe bağlı",
+      "title": "Root yok, ADB yok, PC yok — Shizuku isteğe bağlı",
       "paragraphs": [
-        "Her şey doğrudan telefonda kurulur: root yok, ADB komutu yok, bilgisayar yok, oyunun klon kopyası yok. Erişilebilirlik Hizmeti'ni bir kez açtıktan sonra, cihaz yeniden başladığında hiçbir şeyi tekrar etkinleştirmeniz gerekmez. Shizuku, daha düşük gecikmeli dokunma için isteğe bağlı bir ektir; tüm eşlemeler onsuz da çalışır."
+        "Her şey telefonda kurulur. Erişilebilirlik hizmetini bir kez açmanız yeterli; çoğu telefonda yeniden başlatmanın ardından da açık kalır. Shizuku, dokunma gecikmesini azaltan isteğe bağlı bir ektir; tüm eşlemeler onsuz da çalışır."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Tuş, çubuk ve tetik eşleme",
       "paragraphs": [
-        "Kumanda tuşlarını, iki analog çubuğu, yön tuşlarını ve analog tetikleri dokunma, basılı tutma ve kaydırmaya eşleyin; çubuk hassasiyeti ayarlanabilir."
+        "Kumanda tuşlarını, iki analog çubuğu, yön tuşlarını ve analog tetikleri dokunma, basılı tutma ve kaydırmaya eşleyin. Aynı anda hareket edin, nişan alın ve saldırın."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Çoklu tuş kontrolü",
+      "id": "stick-feel",
+      "title": "Analog çubuk kalibrasyonu ve kamera hissi",
       "paragraphs": [
-        "Aynı anda hareket edin, nişan alın ve saldırın — aynı anda birkaç giriş isteyen oyunlar için."
+        "“Analog çubuk kalibrasyonu” hafif kaymayı (drift) ve kenara ulaşmayan çubukları düzeltir. “Kamera hissi” kameranın dönüş hızını tüm oyunlar için ya da oyun başına ayarlar: sabit nişan için yavaş, hızlı dönüşler için hızlı."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Ateş ederken nişan alın",
+      "paragraphs": [
+        "Bazı oyunlarda ateş tuşu basılıyken görüş dönmez. Ateş tuşunuzda “Basılı tutarken bu düğmeyle nişan al” seçeneğini açın; kamera çubuğu bu tuşu sürükleyerek görüşü döndürür, ateş ederken nişan almayı sürdürürsünüz. Şart: oyunda ateş tuşu sürüklenerek görüş döndürülebilmeli."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Gerçek cihazlarda ayarlandı ve test edildi: Free Fire, PUBG Mobile, CODM ve dahası",
+      "paragraphs": [
+        "JoyMapper Gamepad Pro'yu gerçek telefon ve tabletlerde Free Fire, PUBG Mobile, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball ve Brawl Stars ile ayarlıyor ve test ediyoruz. Genshin Impact, Mobile Legends, Wild Rift ve MOBA'dan yarışa, RPG'den emülatörlere kadar dokunmatik oyunların çoğuyla da çalışır."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Her oyuna bir profil",
+      "title": "Her oyuna bir profil ve düzenler",
       "paragraphs": [
-        "Her oyun için ayrı eşleme kaydedin, hep doğru düzene dönün."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Düzenler — tek oyuna birden fazla yapılandırma",
-      "paragraphs": [
-        "Aynı oyunun farklı bölümleri için birden fazla Düzen oluşturun: Hareket, Sürüş, Paraşüt, Çatışma veya Menüler."
+        "Her oyuna ayrı eşleme kaydedin ve onu oyunun bölümlerine göre düzenlere ayırın: hareket, sürüş, paraşüt, çatışma veya menüler."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Oynarken düzen değiştirin",
       "paragraphs": [
-        "Oyundan çıkmadan kayan kontrolden başka bir Düzen seçin veya düzenler arasında geçiş için bir tuş atayın."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Tuş kombinasyonları",
-      "paragraphs": [
-        "Kumanda tuşlarının birleşimini tek tetikleyici olarak kullanın; mevcut kontrollerden vazgeçmeden kısayol ekleyin."
+        "Oyundan çıkmadan yüzen düğmeden başka bir düzen seçin veya düzenler arasında sırayla geçiş için tuş atayın."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Tek tuşla makrolar",
+      "title": "Makro, turbo ve tuş kombinasyonları",
       "paragraphs": [
-        "Bir dizi dokunma eylemi hazırlayın, tek kumanda girişiyle çalıştırın — tekrarlı işler için ideal."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Turbo eylemler (otomatik dokunma)",
-      "paragraphs": [
-        "Tuşu basılı tutun; eşlenen dokunma eylemi, her eylem için ayarladığınız hızda otomatik tekrarlansın."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Titreşimli geri bildirim",
-      "paragraphs": [
-        "Eşlenen kontrol çalıştığında hafif, orta veya güçlü titreşim hissedin."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Dokunmatik oyunlar için: BGMI, Free Fire, Genshin ve dahası",
-      "paragraphs": [
-        "Dokunmatik girişli ama kumanda desteği olmayan oyunlar için: BGMI / PUBG Mobile, Free Fire, Genshin Impact, Mobile Legends, League of Legends: Wild Rift, ayrıca nişancı, MOBA, yarış ve RPG oyunları ile retro emülatörler — dokunmatik giriş alan her oyuna gamepad eşleyebilirsiniz."
+        "Tek tuşla bir dokunma dizisi çalıştırın, tuş basılıyken eylemi ayarladığınız hızda tekrarlayın (seri dokunma) ya da tuş kombinasyonunu ek tetikleyici yapın."
       ],
       "bullets": []
     },
@@ -114,18 +91,18 @@
       "id": "controllers",
       "title": "Xbox, PlayStation ve Nintendo tuş dizilimleri",
       "paragraphs": [
-        "Android'in desteklediği her kablolu veya kablosuz gamepad, Bluetooth ya da USB üzerinden çalışır. Tuş etiketleri kumandanıza uygun olarak Xbox, PlayStation veya Nintendo dizilimine geçer."
+        "Tuş etiketleri, kumandanıza göre Xbox, PlayStation veya Nintendo dizilimine geçer."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Nasıl başlanır?",
+      "title": "Dört adımda kurulum",
       "paragraphs": [],
       "bullets": [
-        "Gamepad Pro'yu açın ve rehberli kurulumu izleyin.",
-        "Erişilebilirlik Hizmeti'ni etkinleştirin ve kumandanızı bağlayın.",
-        "Ekle'ye dokunun, oyununuzu seçin, kontrolleri yerine sürükleyin.",
+        "Ana ekranınızdaki JoyMapper'ı açın ve rehberli kurulumu izleyin.",
+        "Erişilebilirlik hizmetini etkinleştirin ve kumandanızı bağlayın.",
+        "“Oyun ekle”ye dokunun, oyununuzu seçin, bir düzen ekleyin ve kontrolleri yerine sürükleyin.",
         "Kaydedin, oyunu başlatın ve oynayın."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "İzinler",
       "paragraphs": [
-        "Erişilebilirlik Hizmeti:",
-        "Gamepad Pro, yapılandırdığınız kumanda eylemlerini ekranda dokunma ve kaydırmaya dönüştürmek için Android'in AccessibilityService API'sini kullanır. Eşlemenin uygulama dışında çalışması için gereklidir; yalnızca oluşturduğunuz eylemleri yapar, kişisel verilerinizi asla toplamaz veya yüklemez."
+        "JoyMapper Gamepad Pro, kumanda eylemlerinizi dokunma ve kaydırmaya dönüştürmek için Android'in AccessibilityService API'sini kullanır; bu hizmet olmadan eşleme uygulama dışında çalışamaz. Hizmet yalnızca oluşturduğunuz eylemleri yapar ve kişisel veri toplamaz."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Uyumluluk",
       "paragraphs": [
-        "Uyumluluk; cihazınıza, Android sürümüne, kumandaya ve her oyunun dokunmatik girişleri veya katmanları işleyişine göre değişebilir."
+        "Android 9 veya üzeri gerekir. Sonuç cihaza, kumandaya ve oyunun dokunmayı ve katmanları nasıl işlediğine göre değişir. Oyun ve marka adları sahiplerine aittir; onlarla iş birliğimiz veya bağlantımız yoktur."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Yardım mı gerekiyor?",
       "paragraphs": [
-        "Play Store yorumları, teknik sorunları incelememiz için yeterli ayrıntı vermiyor. Bir şey çalışmıyorsa Gamepad Pro'da Ayarlar > Geri bildirim gönder'e gidin."
+        "Yorumlardan teknik sorunu çözecek kadar ayrıntı alamıyoruz. Bir şey çalışmıyorsa JoyMapper'ı açın ve “Ayarlar” > “Geri bildirim gönder” bölümüne gidin."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

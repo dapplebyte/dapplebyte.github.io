@@ -3,14 +3,15 @@
   "locale": "id",
   "title": "Gamepad Pro: Controller Mapper",
   "shortDescription": "Mapping gamepad ke sentuhan: tanpa root, tanpa ADB, tanpa PC. Shizuku opsional.",
-  "tagline": "Gamepad Pro adalah aplikasi mapping kontroler untuk Android: petakan gamepad ke kontrol sentuh dan mainkan game touch-only pakai tombol asli. Tanpa root, tanpa ADB, tanpa PC, tanpa clone game — Shizuku opsional.",
+  "tagline": "JoyMapper Gamepad Pro adalah aplikasi mapping gamepad untuk Android: petakan gamepad ke kontrol sentuh dan mainkan game touch-only pakai tombol asli. Tanpa root, tanpa ADB, tanpa PC, tanpa clone game — Shizuku opsional.",
   "sections": [
     {
       "id": "intro",
       "title": "Gamepad Pro: Controller Mapper",
       "paragraphs": [
-        "Gamepad Pro adalah aplikasi mapping kontroler untuk Android: petakan gamepad ke kontrol sentuh dan mainkan game touch-only pakai tombol asli. Tanpa root, tanpa ADB, tanpa PC, tanpa clone game — Shizuku opsional.",
-        "Bisa dipakai dengan kontroler Bluetooth atau USB apa pun yang dikenali Android. Petakan tombol, kedua stik analog, dan trigger L2/R2 jadi tap, tahan, dan swipe; buat mapping tombol per game, ganti layout di tengah match, lalu tambahkan makro, turbo, dan kombo."
+        "JoyMapper Gamepad Pro adalah aplikasi mapping gamepad untuk Android: petakan gamepad ke kontrol sentuh dan mainkan game touch-only pakai tombol asli. Tanpa root, tanpa ADB, tanpa PC, tanpa clone game — Shizuku opsional.",
+        "JoyMapper adalah Gamepad Pro dengan nama yang lebih mudah dikenali: aplikasinya sama, game dan setelanmu tetap sama. Cari JoyMapper di layar utama.",
+        "Bisa dipakai dengan kontroler Bluetooth atau USB apa pun yang dikenali Android."
       ],
       "bullets": []
     },
@@ -18,15 +19,15 @@
       "id": "drag-map-play",
       "title": "Mapping gamepad ke sentuhan dalam hitungan menit",
       "paragraphs": [
-        "Tambahkan game, buka editor pemetaan, lalu seret tiap kontrol ke titik yang pas di layar. Simpan, lalu jalankan game langsung dari Gamepad Pro."
+        "Tambahkan game, buka editor pemetaan, lalu seret tiap kontrol ke posisinya di layar. Atau mulai dari template Shooter, Sepak bola, atau Dua stik, lalu geser tombol yang belum pas. Simpan dan jalankan game."
       ],
       "bullets": []
     },
     {
       "id": "no-root",
-      "title": "Tanpa root, tanpa ADB, tanpa pc — Shizuku opsional",
+      "title": "Tanpa root, tanpa ADB, tanpa PC — Shizuku opsional",
       "paragraphs": [
-        "Semua diatur langsung di ponsel: tanpa root, tanpa perintah ADB, tanpa komputer, dan tanpa salinan clone game. Setelah Layanan Aksesibilitas aktif, kamu tidak perlu mengaktifkannya lagi setiap kali ponsel di-restart. Shizuku hanya opsi tambahan agar sentuhan lebih responsif; semua pemetaan tetap jalan tanpa Shizuku."
+        "Semua diatur langsung di ponsel. Layanan Aksesibilitas cukup diaktifkan sekali; di sebagian besar ponsel, layanan ini tetap aktif setelah restart. Shizuku hanya tambahan opsional untuk latensi sentuh lebih rendah; semua pemetaan tetap jalan tanpanya."
       ],
       "bullets": []
     },
@@ -34,31 +35,39 @@
       "id": "mapping",
       "title": "Pemetaan tombol, stik & trigger",
       "paragraphs": [
-        "Petakan tombol kontroler, kedua stik analog, D-pad, dan trigger analog jadi tap, tahan, dan swipe, dengan sensitivitas stik yang bisa diatur."
+        "Petakan tombol kontroler, kedua stik analog, D-pad, dan trigger analog jadi tap, tahan, dan swipe. Gerak, bidik, dan menyerang sekaligus."
       ],
       "bullets": []
     },
     {
-      "id": "multi-button",
-      "title": "Kontrol multi-tombol",
+      "id": "stick-feel",
+      "title": "Kalibrasi stik & rasa kamera",
       "paragraphs": [
-        "Gerak, bidik, dan menyerang sekaligus — dibuat untuk game yang butuh beberapa input bersamaan."
+        "\"Kalibrasi stik\" memperbaiki stick drift ringan dan stik yang tidak sampai ke tepi. \"Rasa kamera\" mengatur kecepatan putar kamera, untuk semua game atau per game: lebih lambat agar bidikan stabil, lebih cepat untuk berbalik."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "aim-while-firing",
+      "title": "Tetap bidik sambil menembak",
+      "paragraphs": [
+        "Di beberapa game, kamera tidak bisa diputar selama tombol tembak ditahan. Aktifkan \"Bidik dengan tombol ini saat ditahan\" di tombol tembak, lalu stik kamera menyeret tombol itu untuk memutar pandangan sambil kamu menembak. Syaratnya, tombol tembak di game itu memang bisa diseret untuk membidik."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "any-game",
+      "title": "Disetel & diuji di perangkat asli: Free Fire, PUBG Mobile, CODM & lainnya",
+      "paragraphs": [
+        "Kami menyetel dan menguji JoyMapper Gamepad Pro di ponsel dan tablet asli dengan Free Fire, PUBG Mobile / BGMI, Call of Duty: Mobile, EA SPORTS FC Mobile, eFootball, dan Brawl Stars. Juga bisa dipakai di Genshin Impact, Mobile Legends, Wild Rift, dan sebagian besar game lain yang menerima input sentuh, dari MOBA dan balapan sampai RPG dan emulator."
       ],
       "bullets": []
     },
     {
       "id": "profiles",
-      "title": "Satu profil untuk tiap game",
+      "title": "Satu profil dan beberapa phase untuk tiap game",
       "paragraphs": [
-        "Simpan pemetaan terpisah per game, jadi kamu selalu kembali ke layout yang benar."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "phases",
-      "title": "Phase — banyak layout untuk satu game",
-      "paragraphs": [
-        "Buat beberapa Phase untuk bagian berbeda dalam game yang sama, misalnya Gerak, Nyetir, Terjun, Tempur, atau Menu."
+        "Simpan pemetaan per game, lalu bagi jadi beberapa Phase untuk tiap bagian game, misalnya Gerak, Nyetir, Terjun, Tempur, atau Menu."
       ],
       "bullets": []
     },
@@ -66,47 +75,15 @@
       "id": "phase-switch",
       "title": "Ganti phase saat main",
       "paragraphs": [
-        "Pilih Phase lain dari tombol melayang tanpa keluar dari game, atau set satu tombol untuk memutar layout."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "combos",
-      "title": "Tombol kombinasi",
-      "paragraphs": [
-        "Pakai kombinasi tombol kontroler sebagai satu pemicu, menambah shortcut tanpa mengorbankan kontrol yang ada."
+        "Pilih Phase lain dari tombol melayang tanpa keluar game, atau set satu tombol untuk menggilir Phase."
       ],
       "bullets": []
     },
     {
       "id": "macros",
-      "title": "Makro satu tombol",
+      "title": "Makro, turbo & tombol kombinasi",
       "paragraphs": [
-        "Susun rangkaian aksi sentuh dan jalankan semuanya dari satu input kontroler — pas untuk rutinitas yang berulang."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "turbo",
-      "title": "Aksi turbo",
-      "paragraphs": [
-        "Tahan tombol untuk mengulang aksi sentuh yang dipetakan, dengan kecepatan ulang yang kamu atur per aksi."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "vibration",
-      "title": "Umpan balik getaran",
-      "paragraphs": [
-        "Rasakan getaran tiap kali kontrol yang dipetakan aktif, dalam level ringan, sedang, atau kuat."
-      ],
-      "bullets": []
-    },
-    {
-      "id": "any-game",
-      "title": "Untuk game layar sentuh: Mobile Legends, Free Fire, Genshin & lainnya",
-      "paragraphs": [
-        "Dibuat untuk game yang menerima input sentuh tapi tidak mendukung kontroler: Mobile Legends, Free Fire, PUBG Mobile / BGMI, Genshin Impact, League of Legends: Wild Rift, plus shooter, MOBA, balapan, RPG, dan emulator retro — selama game-nya menerima input sentuh, kamu bisa memetakan gamepad ke sana."
+        "Jalankan rangkaian aksi sentuh dari satu input, ulangi aksi selama tombol ditahan dengan kecepatan pilihanmu, atau jadikan kombinasi tombol pemicu tambahan."
       ],
       "bullets": []
     },
@@ -114,18 +91,18 @@
       "id": "controllers",
       "title": "Layout Xbox, PlayStation & Nintendo",
       "paragraphs": [
-        "Gamepad kabel atau nirkabel apa pun yang didukung Android bisa dipakai, lewat Bluetooth atau USB. Label tombol bisa diganti ke layout Xbox, PlayStation, atau Nintendo sesuai kontrolermu."
+        "Label tombol otomatis berganti ke layout Xbox, PlayStation, atau Nintendo sesuai kontroler kabel atau nirkabelmu."
       ],
       "bullets": []
     },
     {
       "id": "get-started",
-      "title": "Cara memulai",
+      "title": "Mulai dalam empat langkah",
       "paragraphs": [],
       "bullets": [
-        "Buka Gamepad Pro dan ikuti panduan setup.",
+        "Buka JoyMapper di layar utama dan ikuti panduan setup.",
         "Aktifkan Layanan Aksesibilitas dan hubungkan kontrolermu.",
-        "Ketuk Tambah, pilih game, seret kontrol ke posisinya.",
+        "Ketuk \"Tambah game\", pilih game, tambahkan Phase, lalu seret kontrol ke posisinya.",
         "Simpan, jalankan game, dan main."
       ]
     },
@@ -133,8 +110,7 @@
       "id": "permissions",
       "title": "Izin",
       "paragraphs": [
-        "Layanan Aksesibilitas:",
-        "Gamepad Pro memakai AccessibilityService API milik Android untuk mengubah aksi kontroler yang kamu atur jadi tap dan swipe. Izin ini wajib agar pemetaan jalan di luar aplikasi, hanya menjalankan aksi yang kamu buat, dan tidak pernah mengumpulkan atau mengunggah data pribadimu."
+        "JoyMapper Gamepad Pro memakai AccessibilityService API Android untuk mengubah aksi kontrolermu jadi tap dan swipe; tanpanya, pemetaan tidak bisa jalan di luar aplikasi. Layanan ini hanya menjalankan aksi yang kamu buat dan tidak mengumpulkan data pribadi."
       ],
       "bullets": []
     },
@@ -142,7 +118,7 @@
       "id": "compatibility",
       "title": "Kompatibilitas",
       "paragraphs": [
-        "Kompatibilitas bisa berbeda tergantung perangkat, versi Android, kontroler, dan cara tiap game menangani input sentuh atau overlay."
+        "Butuh Android 9 ke atas. Hasil bisa berbeda tergantung perangkat, kontroler, dan cara tiap game menangani input sentuh atau overlay. Nama game dan merek milik pemiliknya masing-masing; kami tidak berafiliasi dengan mereka."
       ],
       "bullets": []
     },
@@ -150,10 +126,10 @@
       "id": "help",
       "title": "Butuh bantuan?",
       "paragraphs": [
-        "Ulasan di Play Store tidak memberi kami detail yang cukup untuk menelusuri masalah teknis. Kalau ada yang tidak jalan, buka Gamepad Pro lalu ke Setelan > Masukan."
+        "Dari ulasan saja, kami tidak mendapat cukup detail untuk memperbaiki masalah teknis. Kalau ada yang tidak jalan, buka JoyMapper lalu ke Setelan > Masukan."
       ],
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }

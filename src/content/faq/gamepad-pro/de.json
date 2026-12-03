@@ -9,16 +9,16 @@
       "entries": [
         {
           "id": "q01",
-          "q": "Was macht Gamepad Pro?",
+          "q": "Was macht JoyMapper?",
           "a": [
-            "Gamepad Pro ordnet Controller, Tastatur oder beliebige externe Tasten Tipp- und Wischgesten auf dem Bildschirm zu, sodass du Touch-Spiele spielen und Apps mit physischen Tasten steuern kannst."
+            "JoyMapper Gamepad Pro ordnet Controller, Tastatur oder beliebige externe Tasten Tipp- und Wischgesten auf dem Bildschirm zu, sodass du Touch-Spiele spielen und Apps mit physischen Tasten steuern kannst."
           ]
         },
         {
           "id": "q02",
           "q": "Warum wird die Bedienungshilfe-Berechtigung benötigt? Ist das sicher?",
           "a": [
-            "Die Bedienungshilfe ermöglicht Gamepad Pro, deine Tastendrücke in Tipp- und Wischgesten umzuwandeln – auch außerhalb der App. Deine Zuordnungen funktionieren erst nach der Aktivierung. Gamepad Pro nutzt sie nur, um deine eingerichteten Aktionen auszuführen, und sammelt keine persönlichen Daten."
+            "Die Bedienungshilfe ermöglicht JoyMapper, deine Tastendrücke in Tipp- und Wischgesten umzuwandeln – auch außerhalb der App. Deine Zuordnungen funktionieren erst nach der Aktivierung. JoyMapper nutzt sie nur, um deine eingerichteten Aktionen auszuführen, und sammelt keine persönlichen Daten."
           ],
           "video": "xbevEmk-T1Q",
           "tiktok": "7695321646764231966"
@@ -27,25 +27,16 @@
           "id": "q04",
           "q": "Nach einer Weile im Hintergrund hört es auf zu funktionieren. Wie behebe ich das?",
           "a": [
-            "Android schließt Apps im Hintergrund möglicherweise, um Energie zu sparen. Erlaube Gamepad Pro die Ausführung im Hintergrund, indem du die Akkuoptimierung deaktivierst. Manche Marken (wie MIUI oder Samsung) haben zusätzliche Energiesparregeln – die Anleitung auf dontkillmyapp.com zeigt, wie du diese für dein Gerät ausschaltest."
+            "Android schließt Apps im Hintergrund möglicherweise, um Energie zu sparen. Erlaube JoyMapper die Ausführung im Hintergrund, indem du die Akkuoptimierung deaktivierst. Manche Marken (wie MIUI oder Samsung) haben zusätzliche Energiesparregeln – die Anleitung auf dontkillmyapp.com zeigt, wie du diese für dein Gerät ausschaltest."
           ],
           "video": "8hZqhdyWx_Y",
           "tiktok": "7695320574507191582"
         },
         {
-          "id": "q07",
-          "q": "Warum muss ich die Gamepad-Pro-Tastatur aktivieren?",
-          "a": [
-            "Vor allem, damit sich die Analog-Sticks und die L2/R2-Trigger deines Controllers zuordnen lassen. Androids Bedienungshilfe kann normale Tastendrücke lesen, aber nicht die Bewegung von Analog-Sticks und Triggern — nur die Gamepad-Pro-Tastatur kann diese erfassen. Auch für Aktionen wie Texteingabe wird sie gebraucht. Aktiviere sie und wechsle zu ihr, wenn du dazu aufgefordert wirst, damit diese Zuordnungen und Aktionen funktionieren."
-          ],
-          "video": "bkJYiGawnnc",
-          "tiktok": "7695321963761323294"
-        },
-        {
           "id": "q11",
-          "q": "Benötigt Gamepad Pro Root-Zugriff?",
+          "q": "Benötigt JoyMapper Root-Zugriff?",
           "a": [
-            "Nein. Gamepad Pro funktioniert über die Bedienungshilfe und benötigt kein Root. Root oder Shizuku ist nur für einige optionale erweiterte Funktionen nötig."
+            "Nein. JoyMapper funktioniert über die Bedienungshilfe und benötigt kein Root. Root oder Shizuku ist nur für einige optionale erweiterte Funktionen nötig."
           ]
         },
         {
@@ -56,26 +47,31 @@
           ]
         },
         {
-          "id": "q23",
-          "q": "Die Gamepad-Pro-Tastatur hat übernommen. Wie schreibe ich jetzt?",
-          "a": [
-            "Die Gamepad-Pro-Tastatur hat keine Schreiboberfläche — sie liest nur Sticks und Trigger, deshalb erscheint nichts, wenn du auf ein Textfeld tippst. Tippe unten rechts auf die Weltkugel, um zu deiner eigenen Tastatur zurückzuwechseln. Besser noch: Aktiviere „Eingabemethode automatisch wechseln“ — dann nutzt Gamepad Pro seine eigene Tastatur nur, solange Zuordnungen laufen, und gibt dir danach deine zurück."
-          ],
-          "video": "AAa5IUf8mPo",
-          "tiktok": "7695322404259679518"
-        },
-        {
           "id": "q25",
-          "q": "Warum warnt Android, dass Gamepad Pro Passwörter lesen kann?",
+          "q": "Warum warnt Android, dass JoyMapper Passwörter lesen kann?",
           "a": [
-            "Android zeigt dieselbe Warnung bei jeder Bedienungshilfen-App. Gamepad Pro nutzt sie nur, um deinen Controller und die App im Vordergrund zu lesen und Berührungen zu setzen. Es liest, speichert oder lädt niemals hoch, was auf deinem Bildschirm zu sehen ist oder was du tippst."
+            "Android zeigt dieselbe Warnung bei jeder Bedienungshilfen-App. JoyMapper nutzt sie nur, um deinen Controller und die App im Vordergrund zu lesen und Berührungen zu setzen. Es liest, speichert oder lädt niemals hoch, was auf deinem Bildschirm zu sehen ist oder was du tippst."
           ]
         },
         {
           "id": "q29",
           "q": "Warum sehe ich die Benachrichtigung zum Pausieren und Fortsetzen nicht?",
           "a": [
-            "Gamepad Pro fragt nie von sich aus nach der Benachrichtigungsberechtigung. Für die Benachrichtigung zum Pausieren und Fortsetzen schalte unter Einstellungen → Zuordnung „Statusbenachrichtigung“ ein oder tippe unten auf die Schaltfläche. Ab Android 13 wirst du dann nach der Benachrichtigungsberechtigung gefragt; hast du sie früher abgelehnt, öffnen sich stattdessen die Benachrichtigungseinstellungen des Systems, damit du sie dort erlauben kannst. Brauchst du die Benachrichtigung nicht, schalte die Einstellung einfach wieder aus. Alles andere funktioniert auch ohne sie."
+            "JoyMapper fragt nie von sich aus nach der Benachrichtigungsberechtigung. Für die Benachrichtigung zum Pausieren und Fortsetzen schalte unter Einstellungen → Zuordnung „Statusbenachrichtigung“ ein oder tippe unten auf die Schaltfläche. Ab Android 13 wirst du dann nach der Benachrichtigungsberechtigung gefragt; hast du sie früher abgelehnt, öffnen sich stattdessen die Benachrichtigungseinstellungen des Systems, damit du sie dort erlauben kannst. Brauchst du die Benachrichtigung nicht, schalte die Einstellung einfach wieder aus. Alles andere funktioniert auch ohne sie."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Hat Gamepad Pro seinen Namen geändert?",
+          "a": [
+            "Ja. Die App heißt jetzt JoyMapper Gamepad Pro, auf deinem Startbildschirm steht sie als JoyMapper. Die Funktionen, deine Zuordnungen und dein Pro-Kauf bleiben genau gleich – du musst nichts neu einrichten."
+          ]
+        },
+        {
+          "id": "q40",
+          "q": "Warum erinnert mich Android daran, dass JoyMapper vollen Zugriff auf mein Gerät hat?",
+          "a": [
+            "Ab Android 12 erinnert dich das System einmal an jeden Bedienungshilfen-Dienst, den du einschaltest, etwa einen Tag nach dem Aktivieren. Die Erinnerung kommt als Benachrichtigung. Auf Pixel-Handys öffnet sie Einstellungen → Datenschutz & Sicherheit, wo es die Schaltfläche „Zugriff entfernen“ gibt; auf anderen Handys öffnet sie die Bedienungshilfen. JoyMapper nutzt den Dienst nur, um deinen Controller und die App im Vordergrund zu lesen und Berührungen zu setzen. Es liest, speichert oder lädt niemals hoch, was auf deinem Bildschirm zu sehen ist oder was du tippst. Die Erinnerung lässt sich nicht abschalten und kommt jedes Mal, wenn du den Dienst wieder einschaltest, einmal zurück. Hast du auf „Zugriff entfernen“ getippt, ist der Dienst ausgeschaltet. Tippe unten auf die Schaltfläche oder öffne JoyMapper und schalte ihn wieder ein."
           ]
         }
       ]
@@ -88,10 +84,9 @@
           "id": "q03",
           "q": "Meine Tastenzuordnung funktioniert nicht. Was soll ich prüfen?",
           "a": [
-            "1. Stelle sicher, dass die Bedienungshilfe aktiviert ist (Einstellungen → Bedienungshilfen → Gamepad Pro).",
+            "1. Stelle sicher, dass die Bedienungshilfe aktiviert ist (Einstellungen → Bedienungshilfen → JoyMapper Gamepad Pro).",
             "2. Stelle sicher, dass die Zuordnung eingeschaltet (nicht pausiert) ist.",
-            "3. Wechsle für Textaktionen zur Gamepad-Pro-Tastatur.",
-            "4. Wenn es früher ging und nun stoppt, prüfe die Akku-/Hintergrundeinstellungen (siehe nächste Frage)."
+            "3. Wenn es früher ging und nun stoppt, prüfe die Akku-/Hintergrundeinstellungen (siehe nächste Frage)."
           ]
         },
         {
@@ -124,7 +119,7 @@
           "id": "q10",
           "q": "Wie ordne ich die Analog-Sticks oder L2/R2-Trigger zu?",
           "a": [
-            "Du musst sie nicht aufnehmen — beide Sticks und beide Trigger sind in jedem neuen Layout schon vorhanden. Zieh sie einfach auf die Stellen, die sie steuern sollen, und tippe einen an, um seine Einstellungen zu öffnen: Der rechte Stick kann ein Kamera-Wischen (die Standardeinstellung) oder ein Bewegungsfeld sein, Empfindlichkeit und Reaktionskurve findest du ebenfalls dort. Dafür muss die Gamepad-Pro-Tastatur aktiviert sein, da Androids Bedienungshilfe die Bewegung von Analog-Sticks und Triggern nicht lesen kann."
+            "Du musst sie nicht aufnehmen — beide Sticks und beide Trigger sind in jedem neuen Layout schon vorhanden. Zieh sie einfach auf die Stellen, die sie steuern sollen, und tippe einen an, um seine Einstellungen zu öffnen: Der rechte Stick kann ein Kamera-Wischen (die Standardeinstellung) oder ein Bewegungsfeld sein, Empfindlichkeit und Reaktionskurve findest du ebenfalls dort. Auf diesem Smartphone liest Androids Bedienungshilfe sie direkt aus – eine zusätzliche Tastatur ist nicht nötig."
           ],
           "video": "rEvNu-S6_CY",
           "tiktok": "7695320133933354271"
@@ -172,7 +167,7 @@
           "id": "q22",
           "q": "Eine Taste sitzt an der falschen Stelle. Kann ich das beheben, ohne das Spiel zu verlassen?",
           "a": [
-            "Ja. Tippe beim Spielen auf die schwebende Schaltfläche, dann erscheint dein Layout über dem Spiel — zieh die Taste an die richtige Stelle und tippe erneut auf die schwebende Schaltfläche, um sie zu übernehmen. Mit einem langen Druck auf die schwebende Schaltfläche wechselst du zu einem anderen Layout, ohne das Spiel zu verlassen (dafür brauchst du mindestens zwei gespeicherte Layouts)."
+            "Ja. Tippe beim Spielen auf die schwebende Schaltfläche und dann auf Tasten bearbeiten — dein Layout erscheint über dem Spiel. Zieh eine Taste an die richtige Stelle und tippe erneut auf die schwebende Schaltfläche, um sie zu übernehmen. Um zu einem anderen Layout zu wechseln, ohne das Spiel zu verlassen, wähle es aus der Liste oben im Panel (dafür brauchst du mindestens zwei gespeicherte Layouts)."
           ],
           "video": "nz4xZcZ95hY",
           "tiktok": "7695321174254882079"
@@ -190,7 +185,7 @@
           "id": "q27",
           "q": "Wie funktionieren Layouts?",
           "a": [
-            "Jedes Spiel kann mehrere Layouts haben: eins zum Kämpfen, eins zum Fahren, eins für Menüs und so weiter. Layout 1 wird beim Spielstart verwendet. Im Spiel wechselst du das Layout mit der Wechselkombination, die du im Profil festgelegt hast, oder über die schwebende Layout-Anzeige."
+            "Jedes Spiel kann mehrere Layouts haben: eins zum Kämpfen, eins zum Fahren, eins für Menüs und so weiter. Layout 1 wird beim Spielstart verwendet. Im Spiel wechselst du das Layout mit der Wechselkombination, die du im Profil festgelegt hast, oder über die Liste im In-Game-Panel (tippe auf die schwebende Schaltfläche)."
           ]
         },
         {
@@ -204,14 +199,32 @@
           "id": "q31",
           "q": "Ich kann im Spiel nichts schreiben, solange die Zuordnung aktiv ist. Was kann ich tun?",
           "a": [
-            "Auf diesem Handy hält Gamepad Pro während der Zuordnung den Eingabefokus des Spiels, damit es deine Sticks und Trigger ohne Tastatur lesen kann. Wenn du im Spiel auf ein Textfeld tippst, gibt es den Fokus zurück, damit sich deine Tastatur öffnen kann — erscheint die Tastatur nicht, tippe einfach noch einmal auf das Textfeld. Klappt das Schreiben immer noch nicht? Tippe auf der schwebenden Schaltfläche auf die Pause-Taste („Zuordnung pausieren“), schreib deine Nachricht und tippe dann erneut darauf, um fortzufahren."
+            "Auf diesem Handy hält JoyMapper während der Zuordnung den Eingabefokus des Spiels, damit es deine Sticks und Trigger ohne Tastatur lesen kann. Wenn du im Spiel auf ein Textfeld tippst, gibt es den Fokus zurück, damit sich deine Tastatur öffnen kann — erscheint die Tastatur nicht, tippe einfach noch einmal auf das Textfeld. Klappt das Schreiben immer noch nicht? Tippe auf die schwebende Schaltfläche und dann auf „Zuordnung pausieren“, schreib deine Nachricht und setze die Zuordnung auf demselben Weg fort."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Die Kamera dreht sich zu schnell oder zu langsam. Wie behebe ich das?",
+          "a": [
+            "1. Im Spiel: Tippe auf die schwebende Schaltfläche → Kamerasteuerung → Langsamer / Schneller.",
+            "2. Für alle Spiele auf einmal: Einstellungen → Kamerasteuerung.",
+            "3. Du willst genaue Werte? Einstellungen → Kamerasteuerung → Erweitert.",
+            "4. Presets sind auf die Standard-Empfindlichkeit des Spiels abgestimmt. Hast du die Empfindlichkeit in den Einstellungen des Spiels geändert, gleich das mit Langsamer / Schneller aus.",
+            "5. Passt es immer noch nicht? Schreib uns über die Schaltfläche unten eine E-Mail — deine Stick-Kalibrierung und Kameraeinstellungen werden automatisch angehängt."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Kann ich Spielmenüs antippen, ohne den Bildschirm zu berühren?",
+          "a": [
+            "Ja, mit dem Cursor-Modus (Pro). Tippe im Spiel auf die schwebende Schaltfläche und wähle Cursor, oder halte kurz L3 + R3 (beide Sticks hineindrücken). Beweg einen Stick, um den Cursor zu steuern, und drück A oder R2, um dort zu tippen, wo er hinzeigt. Halte die Taste für einen langen Druck, oder halte sie und beweg den Stick, um zu ziehen und zu scrollen. Deine anderen Tasten funktionieren weiter. Zum Beenden wähle Zuordnung im Panel oder halte die Kombination erneut. Kombination, Tipp-Tasten, Stick und Geschwindigkeit änderst du unter Einstellungen → In-Game-Panel → Cursor-Modus."
           ]
         },
         {
           "id": "shizuku",
           "q": "Was ist Shizuku und brauche ich es?",
           "a": [
-            "Shizuku ist eine optionale Erweiterung. Damit speist Gamepad Pro Berührungen direkter ein als über den Bedienungshilfen-Pfad: Die Eingabelatenz ist geringer, und wenn du selbst den Bildschirm berührst, werden die zugeordneten Tasten nicht mehr unterbrochen – Touchscreen und Controller lassen sich also gleichzeitig nutzen. Multi-Touch an sich funktioniert auch ohne. Es ersetzt den Bedienungshilfen-Dienst nicht. Ab Android 11 lässt es sich per WLAN-Debugging starten, muss nach einem Geräteneustart aber meist erneut gestartet werden."
+            "Shizuku ist eine optionale Erweiterung. Damit speist JoyMapper Berührungen direkter ein als über den Bedienungshilfen-Pfad: Die Eingabelatenz ist geringer, und wenn du selbst den Bildschirm berührst, werden die zugeordneten Tasten nicht mehr unterbrochen – Touchscreen und Controller lassen sich also gleichzeitig nutzen. Multi-Touch an sich funktioniert auch ohne. Es ersetzt den Bedienungshilfen-Dienst nicht. Ab Android 11 lässt es sich per WLAN-Debugging starten, muss nach einem Geräteneustart aber meist erneut gestartet werden."
           ]
         }
       ]
@@ -240,14 +253,55 @@
           "id": "q26",
           "q": "Mein linker Stick bewegt eine unsichtbare Maus. Wie stoppe ich das?",
           "a": [
-            "Manche Spiele und Launcher haben eine eingebaute Controller-Unterstützung und machen aus dem linken Stick einen Mauszeiger. Funktioniert das Spiel bereits mit deinem Controller, öffne sein Profil und schalte die Zuordnung für dieses Spiel aus oder lösche die Zuordnung des linken Sticks. Soll stattdessen Gamepad Pro das übernehmen, öffne das Layout, tippe auf die Tastenkappe des linken Sticks und wähle Bewegungsfeld."
+            "Manche Spiele und Launcher haben eine eingebaute Controller-Unterstützung und machen aus dem linken Stick einen Mauszeiger. Funktioniert das Spiel bereits mit deinem Controller, öffne sein Profil und schalte die Zuordnung für dieses Spiel aus oder lösche die Zuordnung des linken Sticks. Soll stattdessen JoyMapper das übernehmen, öffne das Layout, tippe auf die Tastenkappe des linken Sticks und wähle Bewegungsfeld."
           ]
         },
         {
           "id": "q28",
           "q": "Kann ich meine PS5- oder PS4-Spiele auf diesem Handy spielen?",
           "a": [
-            "Nicht mit Gamepad Pro: Es legt einen echten Controller auf Touch-Spiele, eine Konsole streamen kann es damit nicht. Dafür haben wir eine eigene App gemacht: Relaypad. Sie streamt deine PS5 oder PS4 auf dieses Handy, ein Tablet oder einen Fernseher – zu Hause oder über mobile Daten –, und du spielst mit dem Gamepad auf dem Bildschirm oder mit einem Bluetooth- oder USB-Controller, den du an die Konsole weiterleitest. Du brauchst eine eigene Konsole, auf der Remote Play in den Einstellungen aktiviert ist. Relaypad gibt es als kostenlosen Download, ohne Werbung und ohne Abo."
+            "Nicht mit JoyMapper: Es legt einen echten Controller auf Touch-Spiele, eine Konsole streamen kann es damit nicht. Dafür haben wir eine eigene App gemacht: Relaypad. Sie streamt deine PS5 oder PS4 auf dieses Handy, ein Tablet oder einen Fernseher – zu Hause oder über mobile Daten –, und du spielst mit dem Gamepad auf dem Bildschirm oder mit einem Bluetooth- oder USB-Controller, den du an die Konsole weiterleitest. Du brauchst eine eigene Konsole, auf der Remote Play in den Einstellungen aktiviert ist. Relaypad gibt es als kostenlosen Download, ohne Werbung und ohne Abo."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mein Stick driftet oder zielt nicht präzise. Was kann ich tun?",
+          "a": [
+            "Controller von Drittanbietern lassen sich oft nicht ganz bis zum Rand drücken oder driften in der Mitte ein wenig. Führe einmal die Stick-Kalibrierung aus (etwa 30 Sekunden), sie stellt Totzone und Reichweiten-Boost für dich ein. Driftet der Stick von allein um mehr als ein Drittel, ist das ein Hardwareproblem — die Kalibrierung warnt dich, und mit dem Drift-Test kannst du es überprüfen."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Sticks reagieren im Spiel nicht. Was kann ich tun?",
+          "a": [
+            "Unter Android 9 bis 15 liest JoyMapper Sticks und Trigger über ein unsichtbares Fenster, das den Eingabefokus des Bildschirms braucht. Manche Spiele, schwebende Fenster von Game-Boostern oder Spielassistenten sowie Systembildschirme können diesen Fokus festhalten – dann reagieren die Sticks nicht, während Tasten eventuell weiter funktionieren.",
+            "1. Schließe das Spiel vollständig (aus den zuletzt verwendeten Apps wischen) und öffne es erneut.",
+            "2. Schalte den Bedienungshilfen-Dienst von JoyMapper aus und wieder ein (Einstellungen → Bedienungshilfen → JoyMapper Gamepad Pro).",
+            "3. Wenn dein Handy einen schwebenden Spielassistenten oder Game-Booster hat, schalte ihn für dieses Spiel aus.",
+            "4. Tippe unter Android 11 bis 15 im Spiel auf die schwebende Schaltfläche und schalte den Kompatibilitätsmodus ein.",
+            "5. Passiert es weiterhin? Schreib uns über die Schaltfläche unten und sag uns, in welchem Spiel es auftritt."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Das Spiel pausiert oder reagiert nicht mehr, sobald die Zuordnung startet. Was kann ich tun?",
+          "a": [
+            "Manche Spiele pausieren oder reagieren nicht mehr auf Berührungen, sobald ein anderes Fenster den Eingabefokus des Bildschirms übernimmt – und genau so liest JoyMapper unter Android 9 bis 15 normalerweise deine Sticks. Unter Android 11 bis 15 können diese Spiele im Kompatibilitätsmodus laufen: JoyMapper liest die Sticks dann über seinen eigenen Tastaturdienst, sodass das Spiel den Fokus behält. Bei Spielen, von denen wir wissen, dass sie ihn brauchen, schaltet sich der Kompatibilitätsmodus unter Android 13 bis 15 von selbst ein und sagt dir einmal Bescheid. Bei allen anderen Spielen öffnest du das Spiel, tippst auf die schwebende Schaltfläche, wählst Kompatibilitätsmodus und schaltest ihn ein; ausschalten geht genauso. Während du spielst, wechselt deine Tastatur zu JoyMapper und wieder zurück, wenn du aufhörst oder die Zuordnung pausierst.",
+            "Unter Android 13 und neuer musst du sonst nichts einrichten. Unter Android 11 und 12 schaltest du die JoyMapper-Tastatur einmalig in den Systemeinstellungen ein, wenn du dazu aufgefordert wirst. Unter Android 9 und 10 ist der Kompatibilitätsmodus nicht verfügbar, und ab Android 16 wird er nicht gebraucht."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Mein Spiel unterstützt Controller, aber sobald die Zuordnung läuft, reagiert der Controller nicht mehr. Warum?",
+          "a": [
+            "Während die Zuordnung läuft, übernimmt JoyMapper standardmäßig den ganzen Controller, sodass das Spiel keine Taste sieht, die du nicht zugeordnet hast. So schalten Spiele nicht mitten im Match auf ihre eigene Controller-Oberfläche um. Soll das Spiel deine nicht zugeordneten Tasten und Sticks trotzdem bekommen, etwa beim Cloud-Gaming oder in einem Spiel mit eigener Controller-Unterstützung, schalte unter Einstellungen → Zuordnung „Nicht zugeordnete Eingaben an Spiele weitergeben“ ein oder tippe unten auf die Schaltfläche. Das funktioniert nur mit Layouts, die ausschließlich Tasten nutzen: Ein Layout mit Stick, LT/RT oder Steuerkreuz behält immer den ganzen Controller. Um dem Spiel den Controller vorübergehend zurückzugeben, tippe auf die schwebende Schaltfläche und pausiere die Zuordnung."
+          ]
+        },
+        {
+          "id": "q39",
+          "q": "Das Spiel zeigt plötzlich „Controller connected“ und die Bildschirmtasten ändern sich. Was ist passiert?",
+          "a": [
+            "Manche Spiele schalten auf ihre eigene Controller-Oberfläche um, sobald sie auch nur einen einzigen Tastendruck vom Controller bekommen – oft durch das Hineindrücken eines Sticks (L3 / R3). Die Bildschirmtasten verschieben sich dann oder verschwinden, und die Tipps von JoyMapper gehen ins Leere. Stell sicher, dass „Nicht zugeordnete Eingaben an Spiele weitergeben“ unter Einstellungen → Zuordnung ausgeschaltet ist (tippe unten auf die Schaltfläche). Dann lässt JoyMapper keine einzige Controller-Taste zum Spiel durch, solange die Zuordnung läuft. Wechselt die Oberfläche nicht zurück, starte das Spiel neu. Passiert es immer noch? Schreib uns über die Schaltfläche unten eine E-Mail und sag uns, welches Spiel und welchen Controller du verwendest."
           ]
         }
       ]
@@ -280,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-08"
+  "extractedAt": "2026-12-03"
 }
