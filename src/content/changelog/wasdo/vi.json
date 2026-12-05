@@ -3,6 +3,18 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Mới trong thư viện layout có sẵn: Blood Strike, đi bộ và lái xe (Pro)",
+        "Sửa lỗi một số đầu thu bàn phím và chuột bị nhận là tay cầm nên phím không có tác dụng",
+        "Chế độ tương thích: nếu không bật được, phím vẫn hoạt động. Nếu bạn tự bật, có thể tắt trong bảng điều khiển của nút nổi",
+        "Giúp ánh xạ chạy ổn định hơn: thêm bước cho vivo, OPPO, realme, OnePlus, Infinix và Tecno",
+        "Sửa lỗi đứng hình khi kéo nút nổi"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

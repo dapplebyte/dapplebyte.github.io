@@ -3,6 +3,18 @@
   "locale": "id",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Baru di Pustaka preset: Blood Strike, jalan kaki dan berkendara (Pro)",
+        "Memperbaiki sebagian receiver keyboard dan mouse yang terbaca sebagai gamepad sehingga tombol tidak berfungsi",
+        "Mode kompatibilitas: jika gagal aktif, tombol tetap berfungsi. Jika kamu sendiri yang menyalakannya, matikan di panel pengalih melayang",
+        "Tingkatkan keandalan pemetaan: langkah baru untuk vivo, OPPO, realme, OnePlus, Infinix, dan Tecno",
+        "Memperbaiki macet saat menyeret pengalih melayang"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

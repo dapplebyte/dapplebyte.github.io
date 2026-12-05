@@ -3,6 +3,18 @@
   "locale": "de",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Neu in der Preset-Bibliothek: Blood Strike, zu Fuß und im Fahrzeug (Pro)",
+        "Behoben: Manche Tastatur-Maus-Empfänger galten als Gamepad, Tasten blieben wirkungslos",
+        "Kompatibilitätsmodus: Startet er nicht, funktionieren deine Tasten trotzdem. Selbst eingeschaltet? Dann im Panel des Umschalters ausschalten",
+        "Zuverlässigkeit verbessern: neue Schritte für vivo, OPPO, realme, OnePlus, Infinix und Tecno",
+        "Behoben: Hänger beim Ziehen des Umschalters"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

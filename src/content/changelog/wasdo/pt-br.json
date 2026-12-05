@@ -3,6 +3,18 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Novo na biblioteca de esquemas predefinidos: Blood Strike, a pé e dirigindo (Pro)",
+        "Corrigido: alguns receptores de teclado e mouse eram vistos como controle e as teclas não funcionavam",
+        "Modo de compatibilidade: se não iniciar, suas teclas continuam funcionando. Se você o ativou, desative no painel do botão flutuante",
+        "Melhorar a confiabilidade: novos passos para vivo, OPPO, realme, OnePlus, Infinix e Tecno",
+        "Corrigido o travamento ao arrastar o botão flutuante"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

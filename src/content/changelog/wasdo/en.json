@@ -3,6 +3,18 @@
   "locale": "en",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "New in the preset library: Blood Strike, on foot and driving (Pro)",
+        "Fixed some keyboard-and-mouse receivers being read as a gamepad, so keys did nothing",
+        "Compatibility mode: if it can't start, your keys still work. If you turned it on yourself, you can turn it off in the pill panel",
+        "Improve mapping reliability: added steps for vivo, OPPO, realme, OnePlus, Infinix and Tecno",
+        "Fixed freezes when dragging the floating pill"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

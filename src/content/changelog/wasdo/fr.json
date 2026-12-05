@@ -3,6 +3,18 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Nouveau dans la bibliothèque prédéfinie : Blood Strike, à pied et en véhicule (Pro)",
+        "Correction : certains récepteurs clavier-souris étaient vus comme une manette et les touches ne marchaient pas",
+        "Mode de compatibilité : s'il ne démarre pas, vos touches marchent. Si vous l'avez activé, désactivez-le dans le panneau de la bulle",
+        "Améliorer la fiabilité du mappage : étapes pour vivo, OPPO, realme, OnePlus, Infinix et Tecno",
+        "Correction des blocages en déplaçant la bulle"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }

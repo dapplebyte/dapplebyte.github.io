@@ -3,6 +3,18 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 203,
+      "name": "2.0.3",
+      "date": "2026-12-05",
+      "items": [
+        "Nowość w bibliotece gotowych układów: Blood Strike, pieszo i w pojeździe (Pro)",
+        "Naprawiono: niektóre odbiorniki klawiatury i myszy były rozpoznawane jako pad, więc klawisze nie działały",
+        "Tryb zgodności: gdy się nie uruchomi, klawisze nadal działają. Jeśli włączyłeś go sam, wyłączysz go w panelu przełącznika",
+        "Popraw niezawodność mapowania: nowe kroki dla vivo, OPPO, realme, OnePlus, Infinix i Tecno",
+        "Naprawiono zacinanie przy przeciąganiu przełącznika"
+      ]
+    },
+    {
       "code": 202,
       "name": "2.0.2",
       "date": "2026-12-01",
@@ -54,5 +66,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-05"
 }
