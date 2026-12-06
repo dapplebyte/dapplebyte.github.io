@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { createLastmod } from './scripts/lastmod.mjs';
 
 import locales from './src/i18n/locales.json' with { type: 'json' };
 
@@ -52,6 +53,7 @@ function draftPaths() {
 }
 
 const DRAFTS = draftPaths();
+const lastmodFor = createLastmod(locales.map((l) => l.slug));
 const LOCALE_PREFIX = new RegExp(`^/(${locales.map((l) => l.slug).join('|')})(?=/)`);
 
 // https://astro.build/config
@@ -75,6 +77,11 @@ export default defineConfig({
         // /key/ is a noindex tool page (stream key to QR for Relaypad), not content.
         if (path === '/key/') return false;
         return !DRAFTS.some((d) => path.startsWith(d));
+      },
+      // lastmod = newest commit of the files that feed the page (scripts/lastmod.mjs).
+      serialize(item) {
+        const lastmod = lastmodFor(item.url);
+        return lastmod ? { ...item, lastmod } : item;
       },
     }),
   ],

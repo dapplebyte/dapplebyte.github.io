@@ -17,6 +17,8 @@ const products = defineCollection({
     platform: z.string().default('Android'),
     applicationId: z.string().optional(),
     playUrl: z.string().url().optional(),
+    /** Price to install from Google Play, in USD. 0 = free to install (in-app purchases don't count). Leave out when unknown: no `offers` is emitted. */
+    installPrice: z.number().min(0).optional(),
     sourceUrl: z.string().url().optional(),
     sourceLicense: z.string().optional(),
     category: z.string().default('SoftwareApplication'),

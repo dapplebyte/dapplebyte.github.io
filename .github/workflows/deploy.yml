@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      full:
+        description: 'Submit every URL to IndexNow, not just the changed ones'
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -19,8 +24,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # Full history: sitemap lastmod comes from commit dates (scripts/lastmod.mjs).
+          fetch-depth: 0
       - name: Install, build, and upload site
         uses: withastro/action@v6
+      - name: List URLs for IndexNow
+        env:
+          SINCE: ${{ github.event_name == 'push' && github.event.before || '' }}
+          FULL: ${{ inputs.full }}
+        run: |
+          if [ "$FULL" = "true" ] || [ -z "$SINCE" ]; then
+            node scripts/indexnow.mjs list --out indexnow-urls.txt
+          else
+            node scripts/indexnow.mjs list --since "$SINCE" --out indexnow-urls.txt
+          fi
+      - name: Keep the list for after the deploy
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-urls
+          path: indexnow-urls.txt
+          retention-days: 3
 
   deploy:
     needs: build
@@ -32,3 +56,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Get the URL list
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-urls
+      - name: Submit to IndexNow
+        # A failed ping must not mark the deploy as failed; the next deploy sends its own list.
+        continue-on-error: true
+        run: node scripts/indexnow.mjs submit indexnow-urls.txt

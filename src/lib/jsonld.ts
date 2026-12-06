@@ -4,6 +4,12 @@ export const SITE = 'https://dapplebyte.com';
 export const ORG_ID = `${SITE}/#org`;
 export const WEBSITE_ID = `${SITE}/#website`;
 
+/**
+ * Profiles that are the studio itself, so search engines can tie them to this site as one entity.
+ * Add the Google Play developer page, the YouTube channel and the Wikidata item once they exist.
+ */
+const ORG_SAME_AS = ['https://github.com/dapplebyte', 'https://t.me/dapplebyte'];
+
 export function organization() {
   return {
     '@type': 'Organization',
@@ -12,7 +18,7 @@ export function organization() {
     url: SITE,
     logo: `${SITE}/favicon.svg`,
     email: 'hello@dapplebyte.com',
-    sameAs: ['https://github.com/dapplebyte'],
+    sameAs: ORG_SAME_AS,
   };
 }
 
@@ -67,11 +73,23 @@ export function softwareApplication(product: Product, copy: ProductCopy, langs: 
     screenshot: screenshotUrls,
     inLanguage: langs,
     ...(product.playUrl ? { installUrl: product.playUrl, downloadUrl: product.playUrl } : {}),
+    ...(product.playUrl && product.installPrice !== undefined
+      ? { offers: { '@type': 'Offer', price: product.installPrice, priceCurrency: 'USD', url: product.playUrl, availability: 'https://schema.org/InStock' } }
+      : {}),
+    ...(appSameAs(product).length ? { sameAs: appSameAs(product) } : {}),
     ...(product.sourceUrl ? { codeRepository: product.sourceUrl } : {}),
     ...(product.sourceLicense ? { license: licenseUrl(product.sourceLicense) } : {}),
     publisher: { '@id': ORG_ID },
     author: { '@id': ORG_ID },
   };
+}
+
+/** The product's own pages elsewhere: its Google Play listing and its YouTube playlist. */
+function appSameAs(product: Product) {
+  return [
+    ...(product.playUrl ? [product.playUrl] : []),
+    ...(product.youtubePlaylist ? [`https://www.youtube.com/playlist?list=${product.youtubePlaylist}`] : []),
+  ];
 }
 
 function licenseUrl(license: string) {
