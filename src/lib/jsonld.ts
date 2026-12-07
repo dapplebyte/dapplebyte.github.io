@@ -8,7 +8,11 @@ export const WEBSITE_ID = `${SITE}/#website`;
  * Profiles that are the studio itself, so search engines can tie them to this site as one entity.
  * Add the Google Play developer page, the YouTube channel and the Wikidata item once they exist.
  */
-const ORG_SAME_AS = ['https://github.com/dapplebyte', 'https://t.me/dapplebyte'];
+const ORG_SAME_AS = [
+  'https://play.google.com/store/apps/developer?id=DappleByte',
+  'https://github.com/dapplebyte',
+  'https://t.me/dapplebyte',
+];
 
 export function organization() {
   return {
