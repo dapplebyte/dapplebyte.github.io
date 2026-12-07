@@ -1,0 +1,204 @@
+{
+  "$comment": "Games that get their own page under /<product>/presets/<slug>/. Keyed by the preset library's gameId. `slug` is public and never changes once live. `editions` names every package the preset covers (the build fails when a published package is missing here). `roles` overrides the shared action names in game-roles.json for this game, `productRoles` for one product only; `scenes` replaces a pack's scene name; `peripheralRisk` marks games Wasdo tags as detecting peripherals.",
+  "games": {
+    "pubgm": {
+      "slug": "pubg-mobile",
+      "name": "PUBG MOBILE",
+      "aliases": [
+        "BGMI",
+        "Battlegrounds Mobile India",
+        "PUBG Mobile KR",
+        "PUBG Mobile VN"
+      ],
+      "owner": "KRAFTON, Inc.",
+      "peripheralRisk": true,
+      "editions": {
+        "com.tencent.ig": "PUBG MOBILE (global)",
+        "com.pubg.imobile": "Battlegrounds Mobile India (BGMI)",
+        "com.pubg.krmobile": "PUBG MOBILE KR",
+        "com.vng.pubgmobile": "PUBG MOBILE VN",
+        "com.rekoo.pubgm": "PUBG MOBILE Taiwan"
+      },
+      "roles": {
+        "interact": "Open door",
+        "interact_at_vehicle_enter": "Drive",
+        "interact_at_pickup": "Pick up first item",
+        "vehicle_enter": "Drive",
+        "pickup": "Pick up first item",
+        "enter_passenger": "Get in as passenger",
+        "weapon_3": "Pistol",
+        "grenade": "Throwable",
+        "heal": "Healing item",
+        "brake": "Handbrake",
+        "auto_drive": "Cruise control",
+        "skydive": "Jump from plane",
+        "parachute": "Open parachute"
+      }
+    },
+    "freefire": {
+      "slug": "free-fire",
+      "name": "Free Fire",
+      "aliases": [
+        "Free Fire MAX",
+        "Free Fire India",
+        "Garena Free Fire"
+      ],
+      "owner": "Garena",
+      "editions": {
+        "com.dts.freefireth": "Free Fire",
+        "com.dts.freefiremax": "Free Fire MAX",
+        "com.garena.game.ffi": "Free Fire India"
+      },
+      "roles": {
+        "interact": "Interact (drive, open, pick up)",
+        "enter_passenger": "Get in as passenger",
+        "weapon_3": "Fists",
+        "brake": "Brake / reverse",
+        "auto_drive": "Auto drive",
+        "skydive": "Jump / dive"
+      }
+    },
+    "codm": {
+      "slug": "call-of-duty-mobile",
+      "name": "Call of Duty: Mobile",
+      "aliases": [
+        "CODM",
+        "COD Mobile",
+        "Call of Duty Mobile Garena",
+        "CODM VN",
+        "CODM KR"
+      ],
+      "owner": "Activision Publishing, Inc.",
+      "editions": {
+        "com.activision.callofduty.shooter": "Call of Duty: Mobile (global)",
+        "com.garena.game.codm": "Call of Duty: Mobile (Garena)",
+        "com.vng.codmvn": "Call of Duty: Mobile VN",
+        "com.tencent.tmgp.kr.codm": "Call of Duty: Mobile KR"
+      },
+      "roles": {
+        "grenade": "Lethal equipment",
+        "tactical": "Tactical equipment",
+        "skill_1": "Operator skill",
+        "weapon_2": "Weapon 2",
+        "heal": "Heal",
+        "interact_at_open_door": "Open door",
+        "open_door": "Open door",
+        "fire_mode": "Fire mode (auto / single)",
+        "fpp_tpp": "First / third person"
+      },
+      "scenes": {
+        "default": "Multiplayer",
+        "br": "Battle Royale"
+      },
+      "productRoles": {
+        "gamepad-pro": {
+          "weapon_1": "Switch weapon",
+          "weapon_2": "Switch weapon"
+        }
+      }
+    },
+    "bloodstrike": {
+      "slug": "blood-strike",
+      "name": "Blood Strike",
+      "aliases": [],
+      "owner": "NetEase, Inc.",
+      "editions": {
+        "com.netease.newspike": "Blood Strike",
+        "com.netease.newspikeme": "Blood Strike (regional build)"
+      },
+      "roles": {
+        "skill_1": "Striker skill",
+        "skill_2": "Sub skill",
+        "vehicle_enter": "Context button A (aid, drive, zipline)",
+        "interact_at_vehicle_enter": "Context button A (aid, drive, zipline)",
+        "interact": "Context button B (open, ride, parachute)",
+        "weapon_2": "Weapon 2",
+        "heal": "Medical item",
+        "grenade": "Throwable",
+        "brake": "Brake / reverse"
+      },
+      "productRoles": {
+        "gamepad-pro": {
+          "weapon_1": "Switch weapon",
+          "weapon_2": "Switch weapon"
+        }
+      }
+    },
+    "standoff2": {
+      "slug": "standoff-2",
+      "name": "Standoff 2",
+      "aliases": [],
+      "owner": "Axlebolt",
+      "editions": {
+        "com.axlebolt.standoff2": "Standoff 2"
+      },
+      "roles": {
+        "cancel": "Cancel (scope or throw)",
+        "interact": "Plant / defuse bomb",
+        "bomb": "C4",
+        "weapon_1": "Primary weapon",
+        "weapon_2": "Pistol",
+        "weapon_3": "Knife",
+        "shop": "Buy menu",
+        "map": "Map (hold)"
+      }
+    },
+    "brawlstars": {
+      "slug": "brawl-stars",
+      "name": "Brawl Stars",
+      "aliases": [],
+      "owner": "Supercell Oy",
+      "editions": {
+        "com.supercell.brawlstars": "Brawl Stars"
+      },
+      "roles": {
+        "fire": "Attack (auto-aim tap)",
+        "attack": "Attack",
+        "attack_stick": "Aim attack (release to fire)"
+      }
+    },
+    "efootball": {
+      "slug": "efootball",
+      "name": "eFootball",
+      "aliases": [
+        "eFootball 2025",
+        "PES Mobile"
+      ],
+      "owner": "Konami Digital Entertainment",
+      "editions": {
+        "jp.konami.pesam": "eFootball"
+      },
+      "roles": {
+        "pass": "Pass / switch player",
+        "pass_b": "Pass (second key)",
+        "through_pass": "Through pass / match-up",
+        "shoot": "Shoot / tackle",
+        "sprint": "Dash / press",
+        "lob_pass": "Lofted pass",
+        "pause": "Pause",
+        "auto_play": "Auto play on / off"
+      }
+    },
+    "fcmobile": {
+      "slug": "ea-fc-mobile",
+      "name": "EA SPORTS FC Mobile",
+      "aliases": [
+        "FC Mobile",
+        "FIFA Mobile",
+        "FC Mobile VN"
+      ],
+      "owner": "Electronic Arts Inc.",
+      "editions": {
+        "com.ea.gp.fifamobile": "EA SPORTS FC Mobile",
+        "com.garena.game.fcmobilevn": "FC Mobile VN"
+      },
+      "roles": {
+        "pass": "Pass / switch player",
+        "through_pass": "Through pass / second defender",
+        "shoot": "Shoot / slide tackle",
+        "sprint": "Sprint & skill / sprint & tackle",
+        "pause": "Match menu"
+      }
+    }
+  }
+}

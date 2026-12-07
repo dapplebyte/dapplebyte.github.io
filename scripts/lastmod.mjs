@@ -5,6 +5,7 @@
 // Needs the git history: CI checks out with `fetch-depth: 0`. In a shallow or missing history the
 // map is empty and pages get no `lastmod`, which is better than a wrong one.
 import { execFileSync } from 'node:child_process';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
 const PAGES = 'src/pages/[...lang]';
 
@@ -72,12 +73,55 @@ function sources(rest, locale) {
     case 'vs':
       return [`src/content/compare/${slug}.json`, i18n, tpl(page === 'vs' ? 'vs/[competitor].astro' : 'compare.astro')];
     case 'presets':
-      return [`public/${slug}/presets/v1/latest.json`, tpl('presets.astro')];
+      if (sub) return gamePageSources(slug, sub, tpl('presets/[game].astro'));
+      return [`public/${slug}/presets/v1/latest.json`, 'src/content/games.json', `src/content/game-facts/${slug}/_catalog.json`, tpl('presets.astro')];
     case 'rules':
       return [`public/${slug}/rules/v1/`, tpl('rules.astro')];
     default:
       return [];
   }
+}
+
+const versionKey = (v) => v.split('.').map(Number);
+const byVersion = (a, b) => {
+  const pa = versionKey(a);
+  const pb = versionKey(b);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) if ((pa[i] ?? 0) !== (pb[i] ?? 0)) return (pa[i] ?? 0) - (pb[i] ?? 0);
+  return 0;
+};
+
+/**
+ * A game page (`/<slug>/presets/<game slug>/`, see src/lib/games.ts): its facts file, the name tables, the template,
+ * and the manifest of the oldest library version still online whose files for that game match the current ones.
+ * A library release that leaves the game unchanged doesn't move the date.
+ */
+function gamePageSources(slug, gameSlug, template) {
+  const out = ['src/content/games.json', 'src/content/game-roles.json', template];
+  let games = {};
+  try {
+    games = JSON.parse(readFileSync('src/content/games.json', 'utf8')).games ?? {};
+  } catch {
+    return out;
+  }
+  const gameId = Object.keys(games).find((id) => games[id].slug === gameSlug);
+  if (!gameId) return out;
+  out.push(`src/content/game-facts/${slug}/${gameId}.json`);
+  const root = `public/${slug}/presets/v1`;
+  if (!existsSync(`${root}/latest.json`)) return out;
+  const latest = JSON.parse(readFileSync(`${root}/latest.json`, 'utf8')).version;
+  const files = (v) =>
+    JSON.parse(readFileSync(`${root}/${v}/manifest.json`, 'utf8'))
+      .files.filter((f) => f.path.startsWith(`games/${gameId}/`))
+      .map((f) => `${f.path}:${f.sha256}`)
+      .sort()
+      .join('\n');
+  const current = files(latest);
+  const stable = readdirSync(root)
+    .filter((v) => /^\d+(\.\d+){1,5}$/.test(v) && existsSync(`${root}/${v}/manifest.json`) && byVersion(v, latest) <= 0)
+    .sort(byVersion)
+    .find((v) => files(v) === current);
+  out.push(`${root}/${stable ?? latest}/manifest.json`);
+  return out;
 }
 
 /**

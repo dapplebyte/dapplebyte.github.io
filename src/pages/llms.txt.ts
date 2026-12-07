@@ -3,6 +3,8 @@ import { getEntry } from 'astro:content';
 import { liveProducts, getCopy, getFaq } from '../lib/content';
 import { SITE } from '../lib/jsonld';
 import { useT } from '../i18n/t';
+import { hasPresets } from '../lib/presets';
+import { gamePages } from '../lib/games';
 
 // https://llmstxt.org — a short, plain-text map of the site for language models.
 export const GET: APIRoute = async () => {
@@ -36,6 +38,13 @@ export const GET: APIRoute = async () => {
     lines.push(`- [Support](${SITE}/${p.slug}/support/): how to get help, what to include, refunds`);
     lines.push(`- [Privacy policy](${SITE}/${p.slug}/privacy/)`);
     if (log?.entries.length) lines.push(`- [Release notes](${SITE}/${p.slug}/changelog/)`);
+    if (hasPresets(p.slug)) {
+      lines.push(`- [Game presets](${SITE}/${p.slug}/presets/): official per-game key layouts and genre templates`);
+      for (const g of gamePages(p.slug)) {
+        const how = g.input === 'controller' ? 'with a controller' : 'with keyboard and mouse';
+        lines.push(`  - [How to play ${g.name} ${how}](${SITE}/${p.slug}/presets/${g.slug}/): ${g.scenes.length === 1 ? 'key table' : `key tables for ${g.scenes.length} ${g.input === 'controller' ? 'phases' : 'layouts'}`}`);
+      }
+    }
     lines.push(`- [Press kit](${SITE}/${p.slug}/press/): fact sheet, boilerplate, assets`);
     if (videos.length) lines.push(`- [Videos](${SITE}/${p.slug}/videos/)`);
     if (compare && !compare.draft) lines.push(`- [Compared with other apps](${SITE}/${p.slug}/compare/)`);

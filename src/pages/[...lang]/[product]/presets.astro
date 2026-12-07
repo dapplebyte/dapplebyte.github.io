@@ -6,6 +6,7 @@ import { useT, formatDate, type Vars } from '../../../i18n/t';
 import { getProduct, localesFor, liveProducts } from '../../../lib/content';
 import { presetLibrary, presetsZipPath, schemeName, type PresetLibrary } from '../../../lib/presets';
 import { formatSize } from '../../../lib/rules';
+import { gamePages, templateGameNames } from '../../../lib/games';
 import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../lib/jsonld';
 
 // Only products that publish a preset library (public/<slug>/presets/v1/latest.json) get this page,
@@ -39,6 +40,9 @@ const zipHref = presetsZipPath(slug, latest);
 const zipName = latest.zip.split('/').pop();
 const size = formatSize(latest.zipSize, loc.lang);
 const anyBeta = library.games.some((g) => g.beta);
+// Each game with its own preset has an English page with the full key tables (src/lib/games.ts).
+const pageOf = new Map(gamePages(slug).map((g) => [g.gameId, `/${slug}/presets/${g.slug}/`]));
+const templateGames = templateGameNames(slug);
 const jsonLd = graph(
   organization(),
   website(loc.lang),
@@ -91,7 +95,11 @@ const jsonLd = graph(
                   {library.games.map((g) => (
                     <tr>
                       <td>
-                        <span class="game">{g.name}</span>
+                        {pageOf.has(g.id) ? (
+                          <a class="game" href={pageOf.get(g.id)} hreflang={locale === DEFAULT_LOCALE ? undefined : 'en'}>{g.name}</a>
+                        ) : (
+                          <span class="game">{g.name}</span>
+                        )}
                         {g.beta && <span class="badge mono">{tx('presets.beta')}</span>}
                       </td>
                       <td>{g.schemes.map((s) => schemeName(s, locale)).join(' · ')}</td>
@@ -110,6 +118,7 @@ const jsonLd = graph(
             <ul class="chips">
               {library.genres.map((id) => <li class="mono">{t(`presets.genre.${id}`)}</li>)}
             </ul>
+            {templateGames.length > 0 && <p class="muted fine-note">{tx('presets.templateGames', { games: templateGames.join(', ') })}</p>}
           </div>
         )}
       </div>
@@ -193,6 +202,14 @@ const jsonLd = graph(
   .game {
     font-weight: 600;
     color: var(--fg);
+  }
+  a.game {
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+  }
+  a.game:hover {
+    text-decoration-color: currentColor;
   }
   .badge {
     display: inline-block;

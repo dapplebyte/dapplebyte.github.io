@@ -1,0 +1,316 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import ProductNav from '../../../../components/ProductNav.astro';
+import PlayCta from '../../../../components/PlayCta.astro';
+import { DEFAULT_LOCALE } from '../../../../i18n/locales';
+import { useT, formatDate } from '../../../../i18n/t';
+import { getProduct, liveProducts } from '../../../../lib/content';
+import { gamePages, type GamePage } from '../../../../lib/games';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../../lib/jsonld';
+
+// One English page per game per product that publishes a preset library (src/lib/games.ts).
+// English only for now: other languages come once these pages are indexed and cited.
+export async function getStaticPaths() {
+  const out = [];
+  const live = await liveProducts();
+  for (const p of live) {
+    for (const g of gamePages(p.slug)) {
+      // The same game in the sister product (controller ↔ keyboard and mouse), when it has a page there too.
+      const sister = live
+        .filter((o) => o.slug !== p.slug)
+        .flatMap((o) => gamePages(o.slug).filter((x) => x.gameId === g.gameId && x.input !== g.input).map((x) => ({ page: x, name: o.name })))[0];
+      out.push({ params: { lang: undefined, product: p.slug, game: g.slug }, props: { slug: p.slug, page: g, sister } });
+    }
+  }
+  return out;
+}
+
+const { slug, page, sister } = Astro.props as { slug: string; page: GamePage; sister?: { page: GamePage; name: string } };
+const locale = DEFAULT_LOCALE;
+const { t, tpOr } = useT(locale);
+const product = await getProduct(slug);
+const pad = page.input === 'controller';
+const game = page.name;
+/** The name people see on their phone. */
+const appName = pad ? 'JoyMapper Gamepad Pro' : product.name;
+const phase = pad ? 'phase' : 'layout';
+const phases = `${phase}s`;
+const n = page.scenes.length;
+const sceneList = page.scenes.map((s) => s.name).join(', ');
+/** "KRAFTON, Inc." ends its own sentence. */
+const owner = page.owner;
+const ownerEnd = owner.endsWith('.') ? owner : `${owner}.`;
+const date = (d: string) => formatDate(locale, d, 'en');
+const facts = page.facts;
+const devices = facts.devices.length > 1 ? `${facts.devices.slice(0, -1).join(', ')} and ${facts.devices.at(-1)}` : facts.devices[0];
+
+const path = `/${slug}/presets/${page.slug}/`;
+const url = new URL(path, SITE).href;
+const title = pad ? `How to play ${game} with a controller on Android` : `How to play ${game} with keyboard and mouse on Android`;
+const description = pad
+  ? `${game} controller layout for Android: the official ${product.name} preset maps ${n === 1 ? 'the game' : `${n} ${phases}`} to Xbox and PlayStation buttons. No root, no PC.`
+  : `${game} keyboard and mouse layout for Android: the official ${product.name} preset maps ${n === 1 ? 'the game' : `${n} ${phases}`} to keys and mouse. No root, no PC.`;
+const scenesSentence = n === 1 ? '' : ` with ${n} ${phases}: ${sceneList}`;
+const lead = pad
+  ? `${appName}, a controller mapper for Android made by DappleByte, includes an official ${game} preset${scenesSentence}. It maps the buttons and sticks of an Xbox, PlayStation or other Bluetooth or USB controller to the game's on-screen controls, with no root and no PC.`
+  : `${appName}, a keyboard and mouse mapper for Android made by DappleByte, includes an official ${game} preset${scenesSentence}. It turns a USB or Bluetooth keyboard and mouse into taps on the game's on-screen controls, with no root, no PC and no activation.`;
+const mapped = `The keys were placed on the game's default button layout in ${game} ${facts.gameVersion} on ${devices}, ${date(facts.mappedOn)}.`;
+const verified = facts.verifiedOn ? ` Last tested in a match on ${date(facts.verifiedOn)}.` : '';
+
+const editions = page.editions.length > 1;
+
+// Scene keys (Wasdo): F2 → Vehicle and so on, in the preset's own order.
+const usesMouse = page.scenes.some((s) => s.rows.some((r) => r.keys.some((k) => k === 'Mouse' || /click|Wheel/.test(k)) || r.action.includes('with the mouse')));
+const fNum = (k: string) => (/^F(\d+)$/.test(k) ? Number(k.slice(1)) : 99);
+const switchKeys = page.scenes
+  .filter((s) => page.sceneKeys[s.id])
+  .sort((a, b) => fNum(page.sceneKeys[a.id]) - fNum(page.sceneKeys[b.id]))
+  .map((s) => `${page.sceneKeys[s.id]} for ${s.name}`);
+const steps: string[] = pad
+  ? [
+      `Install ${appName} from Google Play and turn on its accessibility service when the app asks. Root and a PC are not needed.`,
+      'Pair your controller with Android over Bluetooth, or plug it in by USB.',
+      `In ${appName}, pick ${game} from your game list, open its page and tap New phase.`,
+      n === 1
+        ? `Choose the ${game} card and tap Create phase.`
+        : `Choose the ${game} card and tap Create phase. ${n === 2 ? 'Both' : `All ${n}`} phases are added at once: ${sceneList}.`,
+      'Tap Launch with mapping and play.',
+      ...(n > 1
+        ? [`To change phase during a match, for example when you get in a vehicle, tap the floating button and pick the phase from the list. You can also set a cycle key on the game's page under Switching.`]
+        : []),
+    ]
+  : [
+      `Install ${appName} from Google Play and turn on its accessibility service when the app asks. Root, a PC and ADB are not needed.`,
+      'Connect a keyboard and a mouse with a USB-C adapter or hub, a 2.4 GHz receiver or Bluetooth. Do this before you open the game.',
+      n === 1
+        ? `In ${appName}, add ${game}, then on its page tap New layout and pick ${game} under Made for this game.`
+        : `In ${appName}, add ${game}, then on its page tap New layout and pick ${game} under Made for this game. The full set is added at once: ${sceneList}.`,
+      usesMouse
+        ? `Start ${game} and press Esc to lock the mouse. The mouse now turns the camera or aims; press Esc again to get the cursor back.`
+        : `Start ${game} and play. This preset uses the keyboard only.`,
+      ...(switchKeys.length ? [`Switch layouts with the F keys: ${switchKeys.join(', ')}.`] : []),
+    ];
+
+const sisterPath = sister ? `/${sister.page.product}/presets/${sister.page.slug}/` : undefined;
+const notes = [
+  ...facts.publicNotes,
+  ...(!pad && page.peripheralRisk
+    ? [
+        `Players have reported that ${game} detects external keyboards and mice, and ${appName} shows a Detects peripherals tag on it. Some games restrict accounts that use them, and ${appName} does not provide any way around that. Check the game's rules before playing ranked matches.`,
+      ]
+    : []),
+  `The preset matches ${game}'s default button layout. If you moved buttons in the game's own control settings, switch them back to default, or drag the keys onto the buttons in ${appName}'s editor. Every key can be moved or changed after you add the preset.`,
+];
+
+// Newest of: when this game's files last changed in the library, when it was mapped, when it was last tested.
+const modified = [page.layoutDate, facts.mappedOn, facts.verifiedOn].filter((d): d is string => !!d).sort().at(-1)!;
+const jsonLd = graph(
+  organization(),
+  website('en'),
+  {
+    ...webPage(url, title, description, 'en', modified),
+    about: { '@type': 'VideoGame', name: game, gamePlatform: 'Android', ...(page.aliases.length ? { alternateName: page.aliases } : {}) },
+    mentions: { '@id': `${SITE}/${slug}/#app` },
+  },
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL('/', SITE).href },
+    { name: product.name, url: new URL(`/${slug}/`, SITE).href },
+    { name: tpOr(slug, 'labels.presets'), url: new URL(`/${slug}/presets/`, SITE).href },
+    { name: game, url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="presets" />
+  <section class="wrap section">
+    <nav class="mono crumbs" aria-label="Breadcrumb">
+      <a href={`/${slug}/presets/`}>{product.name} presets</a> / {game}
+    </nav>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{lead}</p>
+    <p class="muted" style="margin-top:12px">{mapped}{verified}</p>
+    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} /></div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">{editions ? 'Versions it covers' : 'Version it covers'}</h2>
+    <p class="muted" style="margin-bottom:12px">
+      {editions
+        ? `${appName} offers the same ${game} preset for each of these versions of the game:`
+        : `${appName} offers the preset for this version of the game:`}
+    </p>
+    <ul class="editions">
+      {page.editions.map((e) => (
+        <li>
+          <span>{e.name}</span> <code class="mono">{e.packageName}</code>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">Set it up</h2>
+    <ol class="steps">
+      {steps.map((s) => <li>{s}</li>)}
+    </ol>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:8px">{pad ? 'Controller layout' : 'Keyboard and mouse layout'}</h2>
+    <p class="muted" style="margin-bottom:24px">
+      {pad
+        ? `Button names for Xbox and PlayStation controllers. ${appName} labels keys to match the controller you connect.`
+        : `Every key below comes from the published ${product.name} preset for ${game}.`}
+    </p>
+    <div class="scenes">
+      {page.scenes.map((s) => (
+        <div>
+          <h3 class="h-sub" style="margin-bottom:10px">{n === 1 ? game : `${s.name}`}</h3>
+          <div class="table-scroll">
+            <table class="keys">
+              <thead>
+                <tr>
+                  <th scope="col">Action</th>
+                  {pad ? (
+                    <>
+                      <th scope="col">Xbox</th>
+                      <th scope="col">PlayStation</th>
+                    </>
+                  ) : (
+                    <th scope="col">Key</th>
+                  )}
+                </tr>
+              </thead>
+              <tbody>
+                {s.rows.map((r) => (
+                  <tr>
+                    <td>{r.action}</td>
+                    {r.keys.map((k) => (
+                      <td class="mono key">{k}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">Good to know</h2>
+    <ul class="notes">
+      {notes.map((x) => <li>{x}</li>)}
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">Related</h2>
+    <ul class="related">
+      {sister && sisterPath && (
+        <li>
+          {pad ? 'Using a keyboard and mouse instead? ' : 'Using a controller instead? '}
+          <a href={sisterPath}>{sister.page.input === 'controller' ? `How to play ${game} with a controller` : `How to play ${game} with keyboard and mouse`}</a>
+          {` (${sister.name})`}
+        </li>
+      )}
+      <li><a href={`/${slug}/presets/`}>All {product.name} game presets</a> and genre templates</li>
+      <li><a href={`/${slug}/faq/`}>{product.name} FAQ</a></li>
+    </ul>
+  </section>
+
+  <section class="wrap section fine">
+    <p class="mono">
+      Mapped {date(facts.mappedOn)} · {game} {facts.gameVersion}{facts.verifiedOn ? ` · Last tested ${date(facts.verifiedOn)}` : ''} · Preset library {page.libraryVersion}
+    </p>
+    <p class="muted">
+      {game} is a trademark of {ownerEnd} {product.name} and DappleByte are not affiliated with or endorsed by {ownerEnd}
+      {pad && ` ${t('trademarks.controllers', { name: product.name })}`}
+    </p>
+  </section>
+</Base>
+
+<style>
+  .crumbs {
+    margin-bottom: 14px;
+    color: var(--fg-2);
+  }
+  .crumbs a {
+    color: var(--accent, var(--fg));
+  }
+  .muted {
+    color: var(--fg-2);
+  }
+  .editions,
+  .notes,
+  .related {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  .editions code {
+    font-size: 12px;
+    color: var(--fg-2);
+    margin-inline-start: 6px;
+  }
+  .editions span {
+    color: var(--fg);
+  }
+  .steps {
+    margin: 0;
+    padding-inline-start: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  .scenes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+  }
+  .keys {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+  }
+  .keys th,
+  .keys td {
+    text-align: start;
+    vertical-align: top;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+  }
+  .keys th {
+    background: var(--surface);
+    font-weight: 600;
+  }
+  .keys td.key {
+    color: var(--fg);
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .related a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .fine p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: var(--fg-2);
+  }
+  @media (max-width: 860px) {
+    .scenes {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
