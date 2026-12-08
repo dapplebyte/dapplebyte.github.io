@@ -3,6 +3,17 @@
   "locale": "it",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "App e pannello di gioco si aprono prima, il pulsante flottante si trascina meglio.",
+        "Scollegando controller o tastiera in partita, i tasti premuti vengono rilasciati.",
+        "Android 16: i tasti di una tastiera con ricevitore USB in comune con mouse o controller non sono più bloccati come pulsanti del controller.",
+        "Novità 2.0.2: «Nascondi in pausa», Modalità compatibilità automatica (es. Standoff 2), configurazione Xiaomi più facile, convivenza con Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

@@ -3,6 +3,17 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "Schnellerer App-Start und In-Game-Panel, flüssigeres Ziehen der schwebenden Schaltfläche.",
+        "Beim Trennen von Controller oder Tastatur im Spiel werden gehaltene Tasten losgelassen.",
+        "Android 16: Tastaturtasten am USB-Kombiempfänger mit Maus oder Controller werden nicht mehr als Controller-Tasten blockiert.",
+        "Neu in 2.0.2: „Bei Pause ausblenden“, automatischer Kompatibilitätsmodus etwa für Standoff 2, einfachere Xiaomi-Einrichtung, Koexistenz mit Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

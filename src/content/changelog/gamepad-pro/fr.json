@@ -3,6 +3,17 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "App et panneau en jeu plus rapides, bouton flottant plus fluide à faire glisser.",
+        "Débrancher une manette ou un clavier en jeu relâche les touches maintenues.",
+        "Android 16 : les touches d'un clavier partageant un récepteur USB avec souris ou manette ne sont plus bloquées comme boutons de manette.",
+        "Nouveautés de la 2.0.2 : « Masquer en pause », Mode de compatibilité auto, p. ex. pour Standoff 2, configuration Xiaomi simplifiée, cohabitation avec Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -172,5 +183,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

@@ -3,6 +3,17 @@
   "locale": "en",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "Faster app start, in-game panel and floating button dragging.",
+        "Unplugging a controller or keyboard mid-game releases any held keys.",
+        "Android 16: keyboard keys on a combo USB receiver are no longer blocked as controller buttons.",
+        "From 2.0.2: Hide while paused, auto Compatibility mode for games like Standoff 2, easier Xiaomi setup, Wasdo coexistence."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

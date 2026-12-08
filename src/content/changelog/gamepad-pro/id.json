@@ -3,6 +3,17 @@
   "locale": "id",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "App dan panel dalam game terbuka lebih cepat, tombol melayang lebih mulus saat digeser.",
+        "Mencabut kontroler atau keyboard saat main akan melepas tombol yang ditahan.",
+        "Android 16: tombol keyboard yang berbagi receiver USB dengan mouse atau kontroler tidak lagi diblokir sebagai tombol kontroler.",
+        "Dari 2.0.2: \"Sembunyikan saat dijeda\", Mode kompatibilitas otomatis untuk game seperti Standoff 2, penyiapan Xiaomi lebih mudah, berdampingan dengan Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

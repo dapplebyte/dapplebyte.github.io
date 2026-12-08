@@ -3,6 +3,17 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "App e painel no jogo abrem mais rápido; arrastar o botão flutuante ficou mais suave.",
+        "Desconectar controle ou teclado no meio da partida solta as teclas pressionadas.",
+        "Android 16: as teclas de um teclado que divide receptor USB com mouse ou controle não são mais bloqueadas como botões de controle.",
+        "Novo na 2.0.2: “Ocultar quando pausado”, Modo de compatibilidade automático (ex.: Standoff 2), configuração mais fácil no Xiaomi e convivência com Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

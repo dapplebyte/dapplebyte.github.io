@@ -3,6 +3,17 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "App en gamepaneel openen sneller, en de zwevende knop sleept soepeler.",
+        "Controller of toetsenbord loskoppelen in een game laat ingedrukte toetsen los.",
+        "Android 16: toetsen van een toetsenbord dat een USB-ontvanger deelt met muis of controller worden niet meer als controllerknoppen geblokkeerd.",
+        "Nieuw in 2.0.2: ‘Verbergen tijdens pauze’, automatische Compatibiliteitsmodus (bijv. Standoff 2), makkelijker instellen op Xiaomi, samenwerking met Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }

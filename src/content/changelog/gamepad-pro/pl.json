@@ -3,6 +3,17 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 2021,
+      "name": "2.0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "Szybszy start aplikacji i otwieranie panelu w grze, płynniejsze przeciąganie pływającego przycisku.",
+        "Odłączenie kontrolera lub klawiatury w grze zwalnia wciśnięte przyciski.",
+        "Android 16: klawisze klawiatury na wspólnym odbiorniku USB z myszą lub kontrolerem nie są już blokowane jako przyciski kontrolera.",
+        "Nowości z 2.0.2: „Ukryj po wstrzymaniu”, automatyczny tryb zgodności w grach jak Standoff 2, łatwiejsza konfiguracja na Xiaomi, współpraca z Wasdo."
+      ]
+    },
+    {
       "code": 2020,
       "name": "2.0.2",
       "date": "2026-12-02",
@@ -173,5 +184,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-02"
+  "extractedAt": "2026-12-08"
 }
