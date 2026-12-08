@@ -1,0 +1,3600 @@
+{
+  "app": "whendo",
+  "appVersion": 170,
+  "generatedAt": "2026-12-07",
+  "categories": [
+    {
+      "id": "quick_actions",
+      "name": "Quick actions"
+    },
+    {
+      "id": "auto_click",
+      "name": "Auto clicker"
+    },
+    {
+      "id": "commute",
+      "name": "Commute"
+    },
+    {
+      "id": "sleep_focus",
+      "name": "Sleep & focus"
+    },
+    {
+      "id": "battery_network",
+      "name": "Battery & network"
+    },
+    {
+      "id": "notifications",
+      "name": "Notifications"
+    },
+    {
+      "id": "gesture_sensor",
+      "name": "Gestures & sensors"
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities"
+    }
+  ],
+  "applets": [
+    "adjustVolumeTo",
+    "anyBluetoothDeviceConnected",
+    "backTapDouble",
+    "backTapTriple",
+    "batteryCapacityChanged",
+    "bluetoothConnectEvent",
+    "bluetoothDisConnectEvent",
+    "bluetoothOpen",
+    "breakAction",
+    "clearAllNotifications",
+    "click",
+    "clickButtonWithText",
+    "clickUiObjectWithText",
+    "connectedBluetoothDeviceName",
+    "contentChanged",
+    "contentContains",
+    "controlMediaPlayback",
+    "copyText",
+    "currentWifiSsidIs",
+    "currentWindowContainsUiObjectMatches",
+    "deviceFaceDown",
+    "deviceShaken",
+    "doFlow",
+    "durationInThisApp",
+    "extractVerifyCode",
+    "floatingButtonClicked",
+    "getTextFromClipboard",
+    "headsetConnected",
+    "headsetDisconnected",
+    "hourMinSec",
+    "ifAction",
+    "isBatteryCharging",
+    "isHeadsetConnected",
+    "isInteractive",
+    "isKeyguardLocked",
+    "isMediaBusy",
+    "isWifiNetwork",
+    "keyPressed",
+    "keyguardDismissed",
+    "keyguardLocked",
+    "launchApp",
+    "launchShortcut",
+    "lockScreen",
+    "makeToast",
+    "nfcDiscovered",
+    "notificationReceived",
+    "onCalendarEvent",
+    "onLocationEntered",
+    "onTextShared",
+    "ownerInApps",
+    "phoneCallRinging",
+    "pkgEntered",
+    "pkgExited",
+    "playText",
+    "postNotification",
+    "powerConnected",
+    "pressDown",
+    "pressHome",
+    "repeatFlow",
+    "replyToNotification",
+    "setBrightness",
+    "setDndMode",
+    "setFloatingButtonsVisibility",
+    "setRingerMode",
+    "setSystemTimer",
+    "suspension",
+    "swipeScreen",
+    "switchAirplaneMode",
+    "switchAutoRotate",
+    "switchBatterySaver",
+    "switchBluetooth",
+    "switchCellularData",
+    "switchFlashLight",
+    "switchLocation",
+    "switchWifi",
+    "takeScreenshot",
+    "textContains",
+    "timeChanged",
+    "toggleFlashLight",
+    "topAppMatches",
+    "translateText",
+    "vibrate",
+    "waitUntil",
+    "wakeUpScreen",
+    "wifiConnected",
+    "wifiDisconnected"
+  ],
+  "presets": [
+    {
+      "id": "A1",
+      "slug": "floating-button-screenshot",
+      "question": "How to take a screenshot with a floating button on Android",
+      "category": "quick_actions",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "screenshot"
+      ],
+      "title": "Floating button: screenshot",
+      "description": "Tap a floating button to take a screenshot instantly.",
+      "capabilities": [
+        "overlay",
+        "pro"
+      ],
+      "pro": true,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "takeScreenshot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "slug": "one-tap-home-clear-notifications",
+      "question": "How to go to the home screen and clear all notifications with one tap on Android",
+      "category": "quick_actions",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "home",
+        "notifications"
+      ],
+      "title": "Floating button: home and clear notifications",
+      "description": "Tap a floating button to go back to the home screen and clear all notifications.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "pressHome"
+            },
+            {
+              "applet": "clearAllNotifications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "slug": "floating-button-flashlight",
+      "question": "How to toggle the flashlight from a floating button on Android",
+      "category": "quick_actions",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "flashlight"
+      ],
+      "title": "Floating button: flashlight on long-press",
+      "description": "Long-press a floating button to toggle the flashlight.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "toggleFlashLight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "slug": "one-tap-navigate-home",
+      "question": "How to start directions home with one tap on Android",
+      "category": "quick_actions",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "intent_shortcut",
+        "navigation"
+      ],
+      "title": "Floating button: navigate home",
+      "description": "Tap a floating button to start map directions to your home address.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Home address",
+          "type": "text"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchShortcut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "slug": "one-tap-call-contact",
+      "question": "How to call a contact with one tap from any screen on Android",
+      "category": "quick_actions",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "intent_shortcut",
+        "call"
+      ],
+      "title": "Floating button: call a contact",
+      "description": "Tap a floating button to dial your emergency or favorite contact.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Phone number",
+          "type": "contact_phone"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchShortcut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "slug": "one-tap-whatsapp-message",
+      "question": "How to send a ready-made WhatsApp message with one tap on Android",
+      "category": "quick_actions",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "intent_shortcut",
+        "whatsapp"
+      ],
+      "title": "Floating button: WhatsApp “I’m here”",
+      "description": "Tap a floating button to open WhatsApp with a ready-made message.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Message",
+          "type": "text"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchShortcut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A7",
+      "slug": "one-tap-movie-mode",
+      "question": "How to turn on a movie mode with one tap on Android",
+      "category": "quick_actions",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "dnd",
+        "brightness",
+        "movie"
+      ],
+      "title": "Floating button: movie mode",
+      "description": "Tap a floating button to switch on priority-only DND, dim the screen and set media volume to 60%.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setBrightness"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A8",
+      "slug": "volume-button-flashlight",
+      "question": "How to turn on the flashlight by double-pressing Volume Down on Android",
+      "category": "quick_actions",
+      "order": 8,
+      "type": "resident",
+      "tags": [
+        "key_trigger",
+        "flashlight"
+      ],
+      "title": "Double-press Volume Down: flashlight",
+      "description": "Double-press the Volume Down key to toggle the flashlight, even when the screen is off.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "keyPressed"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "toggleFlashLight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A9",
+      "slug": "volume-button-next-track",
+      "question": "How to skip to the next track with a volume button on Android",
+      "category": "quick_actions",
+      "order": 9,
+      "type": "resident",
+      "tags": [
+        "key_trigger",
+        "media"
+      ],
+      "title": "Long-press Volume Up: next track",
+      "description": "Long-press the Volume Up key to skip to the next track.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "keyPressed"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "controlMediaPlayback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "slug": "floating-buttons-only-in-games",
+      "question": "How to show floating buttons only while a game is open on Android",
+      "category": "quick_actions",
+      "order": 10,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "games",
+        "visibility"
+      ],
+      "title": "Show floating buttons only in games",
+      "description": "Show your floating buttons when a chosen game opens and hide them when you leave.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Games",
+          "type": "app_packages"
+        },
+        {
+          "label": "Games",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            },
+            {
+              "applet": "pkgExited"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setFloatingButtonsVisibility"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "setFloatingButtonsVisibility"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "slug": "volume-button-next-short-video",
+      "question": "How to scroll to the next short video with a volume button on Android",
+      "category": "quick_actions",
+      "order": 11,
+      "type": "resident",
+      "tags": [
+        "key_trigger",
+        "swipe",
+        "short_video",
+        "hands_free"
+      ],
+      "title": "Volume Down: next short video",
+      "description": "Press Volume Down to swipe up to the next video in short-video apps, hands-free. Volume keys are intercepted while this task is on.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Short-video apps",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "keyPressed"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "swipeScreen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "slug": "one-tap-silent-voice-input",
+      "question": "How to mute media and start voice typing with one tap on Android",
+      "category": "quick_actions",
+      "order": 12,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "volume",
+        "voice_input"
+      ],
+      "title": "Floating button: silent voice input",
+      "description": "Tap a floating button to mute media, tap the microphone button you choose, then restore the volume after 3 seconds.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Tap position",
+          "type": "coords"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "adjustVolumeTo"
+            },
+            {
+              "applet": "click"
+            },
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "slug": "auto-clicker-tap-100-times",
+      "question": "How to auto-tap a spot 100 times without root on Android",
+      "category": "auto_click",
+      "order": 1,
+      "type": "oneshot",
+      "tags": [
+        "auto_click",
+        "coords"
+      ],
+      "title": "Auto clicker: tap 100 times",
+      "description": "Tap a point you choose 100 times, 200 ms apart with slight random jitter.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Tap position",
+          "type": "coords"
+        }
+      ],
+      "flow": [
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "click"
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "slug": "auto-clicker-floating-button",
+      "question": "How to start an auto clicker from a floating button on Android",
+      "category": "auto_click",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "floating_button"
+      ],
+      "title": "Auto clicker: start from a floating button",
+      "description": "Tap a floating button to click a chosen point 300 times.",
+      "capabilities": [
+        "overlay",
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Tap position",
+          "type": "coords"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "click"
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "slug": "idle-game-auto-tapper",
+      "question": "How to set up an auto tapper for idle games on Android",
+      "category": "auto_click",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "games",
+        "idle"
+      ],
+      "title": "Idle game auto-tapper",
+      "description": "When a chosen game opens, wake the screen and tap a point every 3 seconds until you leave the game.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Games",
+          "type": "app_packages"
+        },
+        {
+          "label": "Tap position",
+          "type": "coords"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "wakeUpScreen"
+            },
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "ifAction",
+                  "children": [
+                    {
+                      "applet": "topAppMatches",
+                      "inverted": true
+                    }
+                  ]
+                },
+                {
+                  "applet": "doFlow",
+                  "children": [
+                    {
+                      "applet": "breakAction"
+                    }
+                  ]
+                },
+                {
+                  "applet": "click"
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "slug": "auto-tap-button-by-text",
+      "question": "How to tap a button with a given text automatically on Android",
+      "category": "auto_click",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "ui_text",
+        "continue"
+      ],
+      "title": "Auto-tap “Continue”",
+      "description": "In the apps you choose, automatically tap a button with the given text whenever it appears.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Apps",
+          "type": "app_packages"
+        },
+        {
+          "label": "Button text",
+          "type": "text"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "contentChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "clickButtonWithText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "slug": "auto-scroll-reading",
+      "question": "How to auto-scroll pages at a fixed interval on Android",
+      "category": "auto_click",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "swipe",
+        "reading",
+        "floating_button"
+      ],
+      "title": "Auto-scroll for reading",
+      "description": "Tap a floating button to scroll up slowly at a fixed interval, 200 pages max.",
+      "capabilities": [
+        "overlay",
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        },
+        {
+          "label": "Interval between pages (ms)",
+          "type": "number"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "swipeScreen"
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "slug": "daily-check-in",
+      "question": "How to automate a daily check-in in an app on Android",
+      "category": "auto_click",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "time",
+        "checkin"
+      ],
+      "title": "Daily check-in",
+      "description": "At a set time, open the app and tap its check-in button.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Time",
+          "type": "time"
+        },
+        {
+          "label": "App to check in",
+          "type": "app_package"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchApp"
+            },
+            {
+              "applet": "waitUntil",
+              "children": [
+                {
+                  "applet": "currentWindowContainsUiObjectMatches",
+                  "children": [
+                    {
+                      "applet": "textContains"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "applet": "clickUiObjectWithText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "slug": "refresh-until-text-appears",
+      "question": "How to refresh a page until a word appears and tap it automatically on Android",
+      "category": "auto_click",
+      "order": 7,
+      "type": "oneshot",
+      "tags": [
+        "auto_click",
+        "refresh",
+        "swipe"
+      ],
+      "title": "Refresh until a word appears, then tap it",
+      "description": "Pull to refresh every 2 seconds until the keyword shows up, then tap it and stop.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Keyword",
+          "type": "text"
+        },
+        {
+          "label": "Keyword",
+          "type": "text"
+        }
+      ],
+      "flow": [
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "swipeScreen"
+                },
+                {
+                  "applet": "suspension"
+                },
+                {
+                  "applet": "ifAction",
+                  "children": [
+                    {
+                      "applet": "currentWindowContainsUiObjectMatches",
+                      "children": [
+                        {
+                          "applet": "textContains"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "applet": "doFlow",
+                  "children": [
+                    {
+                      "applet": "clickUiObjectWithText"
+                    },
+                    {
+                      "applet": "breakAction"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B8",
+      "slug": "long-press-repeater",
+      "question": "How to automate repeated long-presses on Android",
+      "category": "auto_click",
+      "order": 8,
+      "type": "oneshot",
+      "tags": [
+        "auto_click",
+        "long_press",
+        "games"
+      ],
+      "title": "Long-press repeater",
+      "description": "Press and hold a chosen point for 1 second, 50 times.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Tap position",
+          "type": "coords"
+        }
+      ],
+      "flow": [
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "pressDown"
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B9",
+      "slug": "auto-accept-cookie-banners",
+      "question": "How to accept cookie banners automatically in your browser on Android",
+      "category": "auto_click",
+      "order": 9,
+      "type": "resident",
+      "tags": [
+        "auto_click",
+        "ui_text",
+        "cookies",
+        "browser"
+      ],
+      "title": "Accept cookie banners automatically",
+      "description": "In your browsers, tap “Accept all” whenever a cookie banner appears.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Browsers",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "contentChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "clickButtonWithText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "slug": "car-bluetooth-navigation-dnd",
+      "question": "How to open navigation and turn on Do Not Disturb when your car's Bluetooth connects on Android",
+      "category": "commute",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "car",
+        "navigation",
+        "dnd"
+      ],
+      "title": "Car connected: navigation and DND",
+      "description": "When your car’s Bluetooth connects, open your maps app and switch on priority-only DND.",
+      "capabilities": [
+        "bluetooth"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        },
+        {
+          "label": "Maps app",
+          "type": "app_package"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothConnectEvent"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchApp"
+            },
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "slug": "car-bluetooth-disconnect-parking-note",
+      "question": "How to restore sound and get a parking note when your car's Bluetooth disconnects on Android",
+      "category": "commute",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "car",
+        "parking"
+      ],
+      "title": "Car disconnected: restore and parking note",
+      "description": "When your car’s Bluetooth disconnects, restore sounds and post a note that you parked nearby.",
+      "capabilities": [
+        "bluetooth"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothDisConnectEvent"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "slug": "car-bluetooth-mobile-data",
+      "question": "How to switch from Wi-Fi to mobile data when your car's Bluetooth connects on Android",
+      "category": "commute",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "car",
+        "hotspot",
+        "wifi"
+      ],
+      "title": "Car connected: mobile data on, Wi-Fi off",
+      "description": "When your car’s Bluetooth connects, turn off Wi-Fi and turn on mobile data.",
+      "capabilities": [
+        "bluetooth"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothConnectEvent"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchWifi",
+              "inverted": true
+            },
+            {
+              "applet": "switchCellularData"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "slug": "headphones-play-music",
+      "question": "How to play music automatically when headphones connect on Android",
+      "category": "commute",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "headset",
+        "music",
+        "volume"
+      ],
+      "title": "Headphones on: play music",
+      "description": "When headphones connect and nothing is playing, set media volume to 60% and open your music app.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Music app",
+          "type": "app_package"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "headsetConnected"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isMediaBusy",
+              "inverted": true
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "adjustVolumeTo"
+            },
+            {
+              "applet": "launchApp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "slug": "headphones-pause",
+      "question": "How to pause playback when headphones disconnect on Android",
+      "category": "commute",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "headset",
+        "media"
+      ],
+      "title": "Headphones off: pause",
+      "description": "Pause playback when headphones disconnect.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "headsetDisconnected"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "controlMediaPlayback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "slug": "arrive-home-wifi-on",
+      "question": "How to turn on Wi-Fi and turn off mobile data when you arrive home on Android",
+      "category": "commute",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "location",
+        "home",
+        "wifi",
+        "data"
+      ],
+      "title": "Arriving home: Wi-Fi on, data off",
+      "description": "When you arrive home, turn on Wi-Fi and turn off mobile data.",
+      "capabilities": [
+        "location",
+        "pro"
+      ],
+      "pro": true,
+      "setup": [
+        {
+          "label": "Home location",
+          "type": "location"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "onLocationEntered"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchWifi"
+            },
+            {
+              "applet": "switchCellularData",
+              "inverted": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "slug": "leave-home-mobile-data",
+      "question": "How to turn on mobile data and raise the ringer when you leave your home Wi-Fi on Android",
+      "category": "commute",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "wifi",
+        "data",
+        "volume",
+        "leaving_home"
+      ],
+      "title": "Leaving home: data on, ring loud",
+      "description": "When you disconnect from your home Wi-Fi, turn on mobile data and raise the ringer to full.",
+      "capabilities": [
+        "location"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Home Wi-Fi name",
+          "type": "wifi_ssid"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "wifiDisconnected"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchCellularData"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "slug": "calendar-event-vibrate",
+      "question": "How to switch to vibrate automatically during calendar events on Android",
+      "category": "commute",
+      "order": 8,
+      "type": "resident",
+      "tags": [
+        "calendar",
+        "meeting",
+        "vibrate"
+      ],
+      "title": "Calendar event: vibrate",
+      "description": "When the chosen calendar event starts, switch to vibrate and priority-only DND.",
+      "capabilities": [
+        "calendar",
+        "pro"
+      ],
+      "pro": true,
+      "setup": [
+        {
+          "label": "Calendar event",
+          "type": "calendar_event"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "onCalendarEvent"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setRingerMode"
+            },
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "slug": "driving-read-messages-aloud",
+      "question": "How to have incoming messages read aloud while driving on Android",
+      "category": "commute",
+      "order": 9,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "car",
+        "tts",
+        "notification"
+      ],
+      "title": "Driving: read messages aloud",
+      "description": "While connected to your car, read new messages from chosen apps aloud.",
+      "capabilities": [
+        "bluetooth",
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Messaging apps",
+          "type": "app_packages"
+        },
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "ownerInApps"
+            },
+            {
+              "applet": "connectedBluetoothDeviceName"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "playText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "slug": "car-bluetooth-media-volume",
+      "question": "How to raise media volume automatically when your car's Bluetooth connects on Android",
+      "category": "commute",
+      "order": 10,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "car",
+        "volume"
+      ],
+      "title": "Car connected: louder media",
+      "description": "When your car’s Bluetooth connects, set media volume to 80%.",
+      "capabilities": [
+        "bluetooth"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothConnectEvent"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "slug": "night-charging-dnd",
+      "question": "How to turn on Do Not Disturb automatically when charging at night on Android",
+      "category": "sleep_focus",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "charging",
+        "night",
+        "dnd"
+      ],
+      "title": "Night charging: quiet",
+      "description": "When you plug in between 22:00 and 06:00, switch to alarms-only DND and dim the screen.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "powerConnected"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "hourMinSec"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setBrightness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "slug": "morning-dnd-off",
+      "question": "How to turn off Do Not Disturb automatically in the morning on Android",
+      "category": "sleep_focus",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "time",
+        "morning",
+        "dnd"
+      ],
+      "title": "Morning: restore sounds",
+      "description": "At the time you choose, turn DND off and restore the normal ringer.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Time",
+          "type": "time"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setRingerMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "slug": "focus-timer-25-minutes",
+      "question": "How to start a 25-minute focus session with Do Not Disturb on Android",
+      "category": "sleep_focus",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "focus",
+        "timer",
+        "dnd"
+      ],
+      "title": "Focus 25 minutes",
+      "description": "Tap a floating button to start a 25-minute focus session with total silence and a system timer.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setSystemTimer"
+            },
+            {
+              "applet": "postNotification"
+            },
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "slug": "app-time-limit",
+      "question": "How to set a 30-minute time limit for apps on Android",
+      "category": "sleep_focus",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "screen_time",
+        "limit"
+      ],
+      "title": "30-minute app limit",
+      "description": "After 30 minutes in the apps you choose, show a reminder and return to the home screen.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Apps",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "contentChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            },
+            {
+              "applet": "durationInThisApp"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "makeToast"
+            },
+            {
+              "applet": "pressHome"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "slug": "bedtime-app-block",
+      "question": "How to block apps at bedtime on Android",
+      "category": "sleep_focus",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "bedtime",
+        "block",
+        "short_video"
+      ],
+      "title": "Bedtime block",
+      "description": "Between 23:00 and 06:00, chosen apps are closed as soon as they open.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Apps to block at bedtime",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "hourMinSec"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "pressHome"
+            },
+            {
+              "applet": "makeToast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "slug": "reading-mode",
+      "question": "How to turn on Do Not Disturb and dim the screen when a reading app opens on Android",
+      "category": "sleep_focus",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "reading",
+        "dnd",
+        "brightness"
+      ],
+      "title": "Reading mode",
+      "description": "When a reading app opens, switch on priority-only DND and set brightness to 40%; restore when you leave.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Reading apps",
+          "type": "app_packages"
+        },
+        {
+          "label": "Reading apps",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            },
+            {
+              "applet": "pkgExited"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setBrightness"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "slug": "dnd-while-locked",
+      "question": "How to turn on Do Not Disturb while the screen is locked on Android",
+      "category": "sleep_focus",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "lock",
+        "dnd"
+      ],
+      "title": "Locked: DND on, unlocked: off",
+      "description": "Priority-only DND while the screen is locked, normal when unlocked.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "keyguardLocked"
+            },
+            {
+              "applet": "keyguardDismissed"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isKeyguardLocked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D8",
+      "slug": "bedtime-dim-screen",
+      "question": "How to dim the screen and lower the volume at bedtime automatically on Android",
+      "category": "sleep_focus",
+      "order": 8,
+      "type": "resident",
+      "tags": [
+        "bedtime",
+        "brightness",
+        "volume"
+      ],
+      "title": "Bedtime: dim the screen",
+      "description": "At 22:30, dim the screen and turn media volume down to 20%.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Time",
+          "type": "time"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setBrightness"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "slug": "battery-80-percent-reminder",
+      "question": "How to get a notification when the battery reaches 80% on Android",
+      "category": "battery_network",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "battery",
+        "charging",
+        "notification"
+      ],
+      "title": "80% charged reminder",
+      "description": "Vibrate and notify when the battery reaches 80% while charging.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "batteryCapacityChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isBatteryCharging"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "vibrate"
+            },
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "slug": "low-battery-power-saver",
+      "question": "How to turn on battery saver automatically at 15% on Android",
+      "category": "battery_network",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "battery",
+        "low",
+        "saver"
+      ],
+      "title": "Low battery: power saver",
+      "description": "At 15% and not charging, enable battery saver, lower brightness and notify.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "batteryCapacityChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isBatteryCharging",
+              "inverted": true
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchBatterySaver"
+            },
+            {
+              "applet": "setBrightness"
+            },
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "slug": "battery-full-notification",
+      "question": "How to get a notification when the battery is fully charged on Android",
+      "category": "battery_network",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "battery",
+        "full",
+        "notification"
+      ],
+      "title": "Battery full",
+      "description": "Vibrate and notify when the battery reaches 100%.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "batteryCapacityChanged"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "vibrate"
+            },
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "slug": "bluetooth-auto-off",
+      "question": "How to turn off Bluetooth automatically when nothing connects on Android",
+      "category": "battery_network",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "auto_off"
+      ],
+      "title": "Bluetooth auto-off",
+      "description": "If nothing connects within 5 minutes of turning Bluetooth on, turn it off.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothOpen"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "ifAction",
+              "children": [
+                {
+                  "applet": "anyBluetoothDeviceConnected",
+                  "inverted": true
+                }
+              ]
+            },
+            {
+              "applet": "doFlow",
+              "children": [
+                {
+                  "applet": "switchBluetooth",
+                  "inverted": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "slug": "wifi-auto-off",
+      "question": "How to turn off Wi-Fi automatically when it stays disconnected on Android",
+      "category": "battery_network",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "wifi",
+        "auto_off"
+      ],
+      "title": "Wi-Fi auto-off",
+      "description": "If Wi-Fi stays disconnected for 5 minutes, turn it off.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "wifiDisconnected"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "ifAction",
+              "children": [
+                {
+                  "applet": "isWifiNetwork",
+                  "inverted": true
+                }
+              ]
+            },
+            {
+              "applet": "doFlow",
+              "children": [
+                {
+                  "applet": "switchWifi",
+                  "inverted": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "slug": "home-wifi-mobile-data-off",
+      "question": "How to turn off mobile data automatically on your home Wi-Fi on Android",
+      "category": "battery_network",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "wifi",
+        "data",
+        "home"
+      ],
+      "title": "Home Wi-Fi: mobile data off",
+      "description": "Mobile data off while connected to your home Wi-Fi, on again when you leave it.",
+      "capabilities": [
+        "location"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Home Wi-Fi name",
+          "type": "wifi_ssid"
+        },
+        {
+          "label": "Home Wi-Fi name",
+          "type": "wifi_ssid"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "wifiConnected"
+            },
+            {
+              "applet": "wifiDisconnected"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "currentWifiSsidIs"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchCellularData",
+              "inverted": true
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "switchCellularData"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "slug": "airplane-mode-at-night",
+      "question": "How to turn on airplane mode automatically at night on Android",
+      "category": "battery_network",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "airplane",
+        "night",
+        "time"
+      ],
+      "title": "Airplane mode at night",
+      "description": "Airplane mode on at 00:30 and off at 06:30.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            },
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "hourMinSec"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchAirplaneMode"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "switchAirplaneMode",
+              "inverted": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F1",
+      "slug": "copy-verification-codes",
+      "question": "How to copy verification codes from notifications automatically on Android",
+      "category": "notifications",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "notification",
+        "otp",
+        "clipboard"
+      ],
+      "title": "Copy verification codes",
+      "description": "When a notification contains a verification code, copy it to the clipboard.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "extractVerifyCode"
+            },
+            {
+              "applet": "copyText"
+            },
+            {
+              "applet": "makeToast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "slug": "read-notifications-aloud-headphones",
+      "question": "How to have notifications read aloud when headphones are connected on Android",
+      "category": "notifications",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "notification",
+        "tts",
+        "headset"
+      ],
+      "title": "Read notifications aloud with headphones",
+      "description": "When headphones are connected, read incoming notifications aloud.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isHeadsetConnected"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "playText"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "slug": "custom-vibration-for-app-notifications",
+      "question": "How to get a different vibration for notifications from chosen apps on Android",
+      "category": "notifications",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "notification",
+        "vip",
+        "vibrate"
+      ],
+      "title": "Important app: triple vibrate",
+      "description": "Vibrate three times for notifications from the apps you choose.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Apps",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "ownerInApps"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "vibrate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "slug": "flash-on-incoming-call",
+      "question": "How to make the flashlight blink for incoming calls on Android",
+      "category": "notifications",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "call",
+        "flashlight"
+      ],
+      "title": "Incoming call: flash",
+      "description": "Blink the flashlight when the phone rings.",
+      "capabilities": [
+        "pro"
+      ],
+      "pro": true,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "phoneCallRinging"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "switchFlashLight"
+                },
+                {
+                  "applet": "suspension"
+                },
+                {
+                  "applet": "switchFlashLight",
+                  "inverted": true
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "slug": "driving-auto-reply",
+      "question": "How to auto-reply to messages while driving on Android",
+      "category": "notifications",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "notification",
+        "auto_reply",
+        "driving"
+      ],
+      "title": "Driving auto-reply",
+      "description": "While connected to your car, reply to messages from chosen apps automatically.",
+      "capabilities": [
+        "bluetooth",
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Messaging apps",
+          "type": "app_packages"
+        },
+        {
+          "label": "Car Bluetooth device",
+          "type": "bluetooth_device"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "ownerInApps"
+            },
+            {
+              "applet": "connectedBluetoothDeviceName"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "replyToNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "slug": "bluetooth-connection-notifier",
+      "question": "How to get a notification when a Bluetooth device connects or disconnects on Android",
+      "category": "notifications",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "bluetooth",
+        "notification"
+      ],
+      "title": "Bluetooth connection notifier",
+      "description": "Post a notification when a Bluetooth device connects or disconnects.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "bluetoothConnectEvent"
+            },
+            {
+              "applet": "bluetoothDisConnectEvent"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "anyBluetoothDeviceConnected"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "postNotification"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F7",
+      "slug": "translate-shared-text",
+      "question": "How to translate shared text with one tap on Android",
+      "category": "notifications",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "share",
+        "translate"
+      ],
+      "title": "Translate shared text",
+      "description": "Share text to WhenDo to translate it, copy the result and show it.",
+      "capabilities": [
+        "pro"
+      ],
+      "pro": true,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "onTextShared"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "translateText"
+            },
+            {
+              "applet": "copyText"
+            },
+            {
+              "applet": "makeToast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F8",
+      "slug": "notification-keyword-alert",
+      "question": "How to get an alert when a notification contains a keyword on Android",
+      "category": "notifications",
+      "order": 8,
+      "type": "resident",
+      "tags": [
+        "notification",
+        "keyword",
+        "alert"
+      ],
+      "title": "Keyword alert",
+      "description": "Vibrate and post an alert when a notification contains your keyword.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Keyword",
+          "type": "text"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "notificationReceived"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "contentContains"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "vibrate"
+            },
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1",
+      "slug": "shake-for-flashlight",
+      "question": "How to turn on the flashlight by shaking your phone on Android",
+      "category": "gesture_sensor",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "shake",
+        "flashlight"
+      ],
+      "title": "Shake for flashlight",
+      "description": "Shake the phone to toggle the flashlight.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "deviceShaken"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "toggleFlashLight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "slug": "flip-to-silence",
+      "question": "How to silence your phone by placing it face down on Android",
+      "category": "gesture_sensor",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "flip",
+        "silent"
+      ],
+      "title": "Flip to silence",
+      "description": "Place the phone face down to silence it and switch on priority-only DND.",
+      "capabilities": [
+        "pro"
+      ],
+      "pro": true,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "deviceFaceDown"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setRingerMode"
+            },
+            {
+              "applet": "setDndMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G3",
+      "slug": "back-tap-screenshot",
+      "question": "How to take a screenshot by double-tapping the back of your phone on Android",
+      "category": "gesture_sensor",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "back_tap",
+        "screenshot"
+      ],
+      "title": "Back tap: screenshot",
+      "description": "Double-tap the back of the phone to take a screenshot.",
+      "capabilities": [
+        "pro"
+      ],
+      "pro": true,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "backTapDouble"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "takeScreenshot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "slug": "back-tap-camera",
+      "question": "How to open the camera by tapping the back of your phone on Android",
+      "category": "gesture_sensor",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "back_tap",
+        "camera"
+      ],
+      "title": "Back tap: camera",
+      "description": "Triple-tap the back of the phone to open your camera app.",
+      "capabilities": [
+        "pro"
+      ],
+      "pro": true,
+      "setup": [
+        {
+          "label": "Camera app",
+          "type": "app_package"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "backTapTriple"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "launchApp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G5",
+      "slug": "nfc-tag-sleep-mode",
+      "question": "How to switch to sleep mode by scanning an NFC tag on Android",
+      "category": "gesture_sensor",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "nfc",
+        "sleep",
+        "dnd"
+      ],
+      "title": "NFC tag: sleep mode",
+      "description": "Scan an NFC tag to switch to alarms-only DND, minimum brightness and silent.",
+      "capabilities": [
+        "nfc",
+        "pro"
+      ],
+      "pro": true,
+      "setup": [
+        {
+          "label": "NFC tag ID",
+          "type": "nfc_tag"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "nfcDiscovered"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setDndMode"
+            },
+            {
+              "applet": "setBrightness"
+            },
+            {
+              "applet": "setRingerMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "slug": "sos-flashlight",
+      "question": "How to flash SOS in Morse code with the flashlight on Android",
+      "category": "gesture_sensor",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "key_trigger",
+        "sos",
+        "flashlight"
+      ],
+      "title": "SOS flashlight",
+      "description": "Long-press Volume Up to flash SOS in Morse code.",
+      "capabilities": [
+        "accessibility"
+      ],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "keyPressed"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "switchFlashLight"
+                },
+                {
+                  "applet": "suspension"
+                },
+                {
+                  "applet": "switchFlashLight",
+                  "inverted": true
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            },
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "switchFlashLight"
+                },
+                {
+                  "applet": "suspension"
+                },
+                {
+                  "applet": "switchFlashLight",
+                  "inverted": true
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            },
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "repeatFlow",
+              "children": [
+                {
+                  "applet": "switchFlashLight"
+                },
+                {
+                  "applet": "suspension"
+                },
+                {
+                  "applet": "switchFlashLight",
+                  "inverted": true
+                },
+                {
+                  "applet": "suspension"
+                }
+              ]
+            },
+            {
+              "applet": "suspension"
+            },
+            {
+              "applet": "switchFlashLight",
+              "inverted": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H1",
+      "slug": "drink-water-reminder",
+      "question": "How to get a drink-water reminder every 2 hours on Android",
+      "category": "utilities",
+      "order": 1,
+      "type": "resident",
+      "tags": [
+        "time",
+        "reminder",
+        "water"
+      ],
+      "title": "Drink water every 2 hours",
+      "description": "A reminder every 2 hours between 09:00 and 21:00.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "hourMinSec"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "postNotification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "slug": "silent-while-camera-open",
+      "question": "How to switch your phone to silent while the camera app is open on Android",
+      "category": "utilities",
+      "order": 2,
+      "type": "resident",
+      "tags": [
+        "camera",
+        "silent"
+      ],
+      "title": "Silent camera shutter",
+      "description": "Silence the ringer while the camera app is open; restore when you leave.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            },
+            {
+              "applet": "pkgExited"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "setRingerMode"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "setRingerMode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "slug": "auto-rotate-video-apps",
+      "question": "How to turn on auto-rotate only for video apps on Android",
+      "category": "utilities",
+      "order": 3,
+      "type": "resident",
+      "tags": [
+        "video",
+        "rotation"
+      ],
+      "title": "Auto-rotate for video apps",
+      "description": "Auto-rotate on while a video app is open, off when you leave.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Video apps",
+          "type": "app_packages"
+        },
+        {
+          "label": "Video apps",
+          "type": "app_packages"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            },
+            {
+              "applet": "pkgExited"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchAutoRotate"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "switchAutoRotate",
+              "inverted": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "slug": "location-only-for-maps",
+      "question": "How to turn on location only while a maps app is open on Android",
+      "category": "utilities",
+      "order": 4,
+      "type": "resident",
+      "tags": [
+        "maps",
+        "location",
+        "battery"
+      ],
+      "title": "Location only for maps",
+      "description": "Turn location on when a maps app opens and off when you leave.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "pkgEntered"
+            },
+            {
+              "applet": "pkgExited"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "topAppMatches"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "switchLocation"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "switchLocation",
+              "inverted": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "slug": "floating-button-lock-screen",
+      "question": "How to lock the screen with a floating button on Android",
+      "category": "utilities",
+      "order": 5,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "lock"
+      ],
+      "title": "Floating button: lock screen",
+      "description": "Tap a floating button to lock the screen.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "lockScreen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "slug": "one-tap-search-clipboard",
+      "question": "How to search copied text with one tap on Android",
+      "category": "utilities",
+      "order": 6,
+      "type": "resident",
+      "tags": [
+        "floating_button",
+        "clipboard",
+        "search"
+      ],
+      "title": "Floating button: search clipboard",
+      "description": "Tap a floating button to search the clipboard text in your browser.",
+      "capabilities": [
+        "overlay"
+      ],
+      "pro": false,
+      "setup": [
+        {
+          "label": "Floating button",
+          "type": "floating_button"
+        }
+      ],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "floatingButtonClicked"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "getTextFromClipboard"
+            },
+            {
+              "applet": "launchShortcut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "slug": "eye-rest-reminder",
+      "question": "How to get an eye-rest reminder every 20 minutes on Android",
+      "category": "utilities",
+      "order": 7,
+      "type": "resident",
+      "tags": [
+        "time",
+        "eye_rest",
+        "reminder"
+      ],
+      "title": "Rest your eyes every 20 minutes",
+      "description": "While the screen is on, a gentle reminder every 20 minutes.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "isInteractive"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "makeToast"
+            },
+            {
+              "applet": "vibrate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "slug": "volume-by-time-of-day",
+      "question": "How to change ring and media volume automatically by time of day on Android",
+      "category": "utilities",
+      "order": 8,
+      "type": "resident",
+      "tags": [
+        "time",
+        "volume",
+        "night"
+      ],
+      "title": "Volume by time of day",
+      "description": "At 22:00, turn ring and media volume down to 30%; at 08:00, bring them back to 80% and 60%.",
+      "capabilities": [],
+      "pro": false,
+      "setup": [],
+      "flow": [
+        {
+          "section": "when",
+          "items": [
+            {
+              "applet": "timeChanged"
+            },
+            {
+              "applet": "timeChanged"
+            }
+          ]
+        },
+        {
+          "section": "if",
+          "items": [
+            {
+              "applet": "hourMinSec"
+            }
+          ]
+        },
+        {
+          "section": "do",
+          "items": [
+            {
+              "applet": "adjustVolumeTo"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        },
+        {
+          "section": "else",
+          "items": [
+            {
+              "applet": "adjustVolumeTo"
+            },
+            {
+              "applet": "adjustVolumeTo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

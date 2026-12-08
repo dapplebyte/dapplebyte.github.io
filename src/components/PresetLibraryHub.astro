@@ -1,0 +1,253 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductNav from './ProductNav.astro';
+import { getLocale, localePath, DEFAULT_LOCALE } from '../i18n/locales';
+import { useT, formatDate, type Vars } from '../i18n/t';
+import { getProduct } from '../lib/content';
+import { presetsZipPath, schemeName, type PresetLibrary } from '../lib/presets';
+import { formatSize } from '../lib/rules';
+import { gamePages, templateGameNames } from '../lib/games';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../lib/jsonld';
+
+// The hub of a product's downloadable preset library (src/lib/presets.ts), rendered by presets.astro.
+interface Props {
+  locale: string;
+  slug: string;
+  alternates: string[];
+  library: PresetLibrary;
+}
+
+const { locale, slug, alternates, library } = Astro.props;
+const { t, tpOr } = useT(locale);
+// Shared copy, unless this product words it its own way under `products.<slug>.` (Wasdo says layouts, not phases).
+const tx = (key: string, vars: Vars = {}) => tpOr(slug, key, vars);
+const loc = getLocale(locale);
+const product = await getProduct(slug);
+const name = product.name;
+const latest = library.latest;
+const path = `/${slug}/presets/`;
+const url = new URL(localePath(locale, path), SITE).href;
+const title = tx('presets.title', { name });
+const description = tx('presets.description', { name });
+const zipHref = presetsZipPath(slug, latest);
+const zipName = latest.zip.split('/').pop();
+const size = formatSize(latest.zipSize, loc.lang);
+const anyBeta = library.games.some((g) => g.beta);
+// Each game with its own preset has an English page with the full key tables (src/lib/games.ts).
+const pageOf = new Map(gamePages(slug).map((g) => [g.gameId, `/${slug}/presets/${g.slug}/`]));
+const templateGames = templateGameNames(slug);
+const jsonLd = graph(
+  organization(),
+  website(loc.lang),
+  webPage(url, title, description, loc.lang, latest.published),
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL(localePath(locale, '/'), SITE).href },
+    { name: product.name, url: new URL(localePath(locale, `/${slug}/`), SITE).href },
+    { name: tx('labels.presets'), url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="presets" />
+  <section class="wrap section">
+    <div class="mono mono-accent" style="margin-bottom:14px">{name}</div>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{tx('presets.lede', { name })}</p>
+  </section>
+
+  <section class="wrap section">
+    <div class="current">
+      <div class="panel release">
+        <div class="mono">{tx('presets.currentHeading')}</div>
+        <div class="version">{latest.version}</div>
+        <div class="muted">{tx('presets.published', { date: formatDate(locale, latest.published, loc.lang) })}</div>
+        <div class="actions" style="margin-top:20px">
+          <a class="button" href={zipHref} download={zipName}>{tx('presets.download')}</a>
+          <span class="mono">ZIP · {size}</span>
+        </div>
+        <div class="hash">
+          <span class="mono">SHA-256</span>
+          <code>{latest.zipSha256}</code>
+        </div>
+      </div>
+      <div class="contents">
+        {library.games.length > 0 && (
+          <div>
+            <h2 class="h-sub" style="margin-bottom:8px">{tx('presets.gamesHeading')}</h2>
+            <p class="muted" style="margin-bottom:16px">{tx('presets.gamesBody')}</p>
+            <div class="table-scroll">
+              <table class="games">
+                <thead>
+                  <tr>
+                    <th scope="col">{tx('presets.colGame')}</th>
+                    <th scope="col">{tx('presets.colPhases')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {library.games.map((g) => (
+                    <tr>
+                      <td>
+                        {pageOf.has(g.id) ? (
+                          <a class="game" href={pageOf.get(g.id)} hreflang={locale === DEFAULT_LOCALE ? undefined : 'en'}>{g.name}</a>
+                        ) : (
+                          <span class="game">{g.name}</span>
+                        )}
+                        {g.beta && <span class="badge mono">{tx('presets.beta')}</span>}
+                      </td>
+                      <td>{g.schemes.map((s) => schemeName(s, locale)).join(' · ')}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {anyBeta && <p class="muted fine-note">{tx('presets.betaNote')}</p>}
+          </div>
+        )}
+        {library.genres.length > 0 && (
+          <div>
+            <h2 class="h-sub" style="margin-bottom:8px">{tx('presets.templatesHeading')}</h2>
+            <p class="muted" style="margin-bottom:12px">{tx('presets.templatesBody')}</p>
+            <ul class="chips">
+              {library.genres.map((id) => <li class="mono">{t(`presets.genre.${id}`)}</li>)}
+            </ul>
+            {templateGames.length > 0 && <p class="muted fine-note">{tx('presets.templateGames', { games: templateGames.join(', ') })}</p>}
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">{tx('presets.importHeading')}</h2>
+    <ol class="steps">
+      <li>{tx('presets.step1')}</li>
+      <li>{tx('presets.step2', { name })}</li>
+      <li>{tx('presets.step3', { name })}</li>
+    </ol>
+    <p class="muted" style="margin-top:16px">{tx('presets.noImport', { name })}</p>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">{tx('presets.updatesHeading')}</h2>
+    <p class="lede">{tx('presets.updatesBody', { name })}</p>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">{tx('presets.safetyHeading')}</h2>
+    <p class="lede">{tx('presets.safetyBody', { name })}</p>
+  </section>
+</Base>
+
+<style>
+  .current {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+  }
+  .release {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .version {
+    font-family: var(--font-mono);
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.1;
+    color: var(--fg);
+    overflow-wrap: anywhere;
+  }
+  .hash {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hash code {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--fg-2);
+    word-break: break-all;
+  }
+  .contents {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .games {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+  }
+  .games th,
+  .games td {
+    text-align: start;
+    vertical-align: top;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+  }
+  .games th {
+    background: var(--surface);
+    font-weight: 600;
+  }
+  .game {
+    font-weight: 600;
+    color: var(--fg);
+  }
+  a.game {
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+  }
+  a.game:hover {
+    text-decoration-color: currentColor;
+  }
+  .badge {
+    display: inline-block;
+    margin-inline-start: 8px;
+    padding: 1px 6px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 11px;
+    vertical-align: middle;
+  }
+  .fine-note {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  .chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chips li {
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--fg);
+  }
+  .steps {
+    margin: 0;
+    padding-inline-start: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--fg-2);
+    max-width: 64ch;
+  }
+  .muted {
+    color: var(--fg-2);
+  }
+  @media (max-width: 860px) {
+    .current {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

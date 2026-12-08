@@ -1,0 +1,18 @@
+{
+  "$comment": "English name of every permission a WhenDo preset can list in `capabilities` (src/content/automations/<slug>.json, read by src/lib/automations.ts). `pro` is not a permission: pages show it from the preset's `pro` field.",
+  "capabilities": {
+    "overlay": "Display over other apps",
+    "accessibility": "Accessibility service",
+    "location": "Location",
+    "calendar": "Calendar",
+    "nfc": "NFC",
+    "bluetooth": "Bluetooth",
+    "camera": "Camera",
+    "microphone": "Microphone",
+    "phone": "Phone state",
+    "post_notifications": "Notifications",
+    "dnd": "Do Not Disturb access",
+    "write_settings": "Modify system settings",
+    "shizuku": "Shizuku"
+  }
+}

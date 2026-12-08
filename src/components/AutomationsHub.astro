@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductNav from './ProductNav.astro';
+import PlayCta from './PlayCta.astro';
+import { DEFAULT_LOCALE } from '../i18n/locales';
+import { useT } from '../i18n/t';
+import { getProduct } from '../lib/content';
+import { automationLibrary } from '../lib/automations';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../lib/jsonld';
+
+// The English hub of a product's ready-made automations (src/lib/automations.ts), rendered by presets.astro.
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const locale = DEFAULT_LOCALE;
+const { t, tpOr } = useT(locale);
+const product = await getProduct(slug);
+const name = product.name;
+const library = automationLibrary(slug)!;
+const path = `/${slug}/presets/`;
+const url = new URL(path, SITE).href;
+const total = library.pages.length;
+const cats = library.categories.length;
+const title = `${name} ready-made automations`;
+const intro = `${name}, an automation app for Android made by DappleByte, ships ${total} ready-made presets in ${cats} categories.`;
+const lede = `${intro} Each one is added with a tap, or after filling in one or two details such as an app or a Bluetooth device. No root.`;
+const description = `${intro} No root.`;
+const jsonLd = graph(
+  organization(),
+  website('en'),
+  webPage(url, title, description, 'en', library.generatedAt),
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL('/', SITE).href },
+    { name, url: new URL(`/${slug}/`, SITE).href },
+    { name: tpOr(slug, 'labels.presets'), url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="presets" />
+  <section class="wrap section">
+    <div class="mono mono-accent" style="margin-bottom:14px">{name}</div>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{lede}</p>
+  </section>
+
+  {library.categories.map((c) => (
+    <section class="wrap section" id={c.id}>
+      <h2 class="h-section" style="margin-bottom:16px">{c.name}</h2>
+      <ul class="presets">
+        {c.pages.map((p) => (
+          <li>
+            <a href={`${path}${p.slug}/`}>{p.question}</a>{' '}
+            <span class="desc">{p.description}</span>
+            {p.setup.length > 0 && <>{' '}<span class="badge mono">Set up</span></>}
+            {p.pro && <>{' '}<span class="badge mono">Pro</span></>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="wrap section">
+    <p class="lede">Questions about permissions, the free resident-task limit or Pro? <a class="inline" href={`/${slug}/faq/`}>Read the {name} FAQ</a>.</p>
+    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} /></div>
+  </section>
+</Base>
+
+<style>
+  .presets {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 80ch;
+  }
+  .presets a,
+  .inline {
+    color: var(--fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+  }
+  .presets a:hover,
+  .inline:hover {
+    text-decoration-color: currentColor;
+  }
+  .desc {
+    display: block;
+    color: var(--fg-2);
+    margin-top: 2px;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 6px;
+    margin-inline-end: 6px;
+    padding: 1px 6px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    font-size: 11px;
+    color: var(--fg-2);
+  }
+</style>

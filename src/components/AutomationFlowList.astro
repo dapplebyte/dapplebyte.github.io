@@ -1,0 +1,32 @@
+---
+import type { FlowNode } from '../lib/automations';
+
+// One level of an automation's flow as a nested list (Repeat, If, Then and Wait until hold their own steps).
+interface Props {
+  items: FlowNode[];
+}
+const { items } = Astro.props;
+---
+
+<ul class="flow-list">
+  {items.map((i) => (
+    <li>
+      {i.text}
+      {i.children.length > 0 && <Astro.self items={i.children} />}
+    </li>
+  ))}
+</ul>
+
+<style>
+  .flow-list {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--fg-2);
+  }
+  .flow-list .flow-list {
+    margin-top: 6px;
+  }
+</style>

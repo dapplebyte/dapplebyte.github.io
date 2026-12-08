@@ -1,0 +1,191 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductNav from './ProductNav.astro';
+import PlayCta from './PlayCta.astro';
+import AutomationFlowList from './AutomationFlowList.astro';
+import { DEFAULT_LOCALE } from '../i18n/locales';
+import { useT, formatDate } from '../i18n/t';
+import { getProduct } from '../lib/content';
+import { automationCategories, joinAnd, type AutomationPage } from '../lib/automations';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../lib/jsonld';
+
+// The English page of one ready-made automation (src/lib/automations.ts), rendered by presets/[slug].astro.
+interface Props {
+  slug: string;
+  page: AutomationPage;
+}
+
+const { slug, page } = Astro.props;
+const locale = DEFAULT_LOCALE;
+const { t, tpOr } = useT(locale);
+const product = await getProduct(slug);
+const name = product.name;
+const category = page.category;
+const hub = `/${slug}/presets/`;
+const path = `${hub}${page.slug}/`;
+const url = new URL(path, SITE).href;
+const title = page.question;
+const longDescription = `${page.description} A ready-made ${name} preset for Android; no root.`;
+const description = longDescription.length > 160 ? page.description : longDescription;
+
+const n = page.setup.length;
+const count = ['no', 'one', 'two', 'three', 'four', 'five'][n] ?? String(n);
+const labels = joinAnd(page.setup);
+const setupClause = n ? `; it asks for ${count} ${n === 1 ? 'detail' : 'details'}: ${labels}` : '; it needs no setup';
+const lead = `${name}, an automation app for Android made by DappleByte, includes a ready-made preset for this: “${page.title}”. ${page.description} It runs on the phone without root. Add it from Templates › Presets in the ${category.name} category${setupClause}.`;
+
+const typeNote =
+  page.type === 'oneshot'
+    ? 'This is a one-shot task: it runs once, when you tap it.'
+    : 'This is a resident task: it keeps watching for its trigger and runs on its own.';
+
+const needs = [
+  page.permissions.length
+    ? `${page.permissions.length === 1 ? 'Permission' : 'Permissions'}: ${joinAnd(page.permissions)}.`
+    : `No special permission beyond the ones ${name} already asks for.`,
+  ...(page.pro ? [`Uses a Pro action, so it needs ${name} Pro (a one-time purchase, no subscription).`] : []),
+  ...(n ? [`You fill in: ${labels}.`] : []),
+  ...(page.type === 'resident' && page.freeTriggersOnly
+    ? ["Tasks triggered only by a floating button or a physical key don't count toward the free resident-task limit."]
+    : []),
+];
+
+const steps = [
+  `Install ${name} from Google Play.`,
+  `Open Templates › Presets and pick the ${category.name} category.`,
+  `Tap ${page.title}. ${n ? `Fill in ${labels} when asked.` : 'It needs no setup.'}`,
+  'The task turns on right away. Tap its status chip if it still needs a permission.',
+];
+
+// Up to five others in the same category, starting after this one so every page gets linked.
+const siblings = automationCategories(slug).find((c) => c.id === category.id)?.pages ?? [];
+const at = siblings.findIndex((p) => p.slug === page.slug);
+const related = [...siblings.slice(at + 1), ...siblings.slice(0, Math.max(at, 0))].slice(0, 5);
+
+const date = (d: string) => formatDate(locale, d, 'en');
+const jsonLd = graph(
+  organization(),
+  website('en'),
+  {
+    ...webPage(url, title, description, 'en', page.generatedAt),
+    about: { '@type': 'Thing', name: page.title },
+    mentions: { '@id': `${SITE}/${slug}/#app` },
+  },
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL('/', SITE).href },
+    { name, url: new URL(`/${slug}/`, SITE).href },
+    { name: tpOr(slug, 'labels.presets'), url: new URL(hub, SITE).href },
+    { name: title, url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="presets" />
+  <section class="wrap section">
+    <nav class="mono crumbs" aria-label="Breadcrumb">
+      <a href={hub}>{name} presets</a> / <a href={`${hub}#${category.id}`}>{category.name}</a>
+    </nav>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{lead}</p>
+    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} /></div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">What it does</h2>
+    <p class="muted" style="margin-bottom:16px">{typeNote}</p>
+    <div class="flow">
+      {page.flow.map((s) => (
+        <div class="flow-block">
+          <h3 class="mono flow-label">{s.label}</h3>
+          <AutomationFlowList items={s.items} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">What it needs</h2>
+    <ul class="notes">
+      {needs.map((x) => <li>{x}</li>)}
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">Add it</h2>
+    <ol class="steps">
+      {steps.map((s) => <li>{s}</li>)}
+    </ol>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">Related</h2>
+    <ul class="related">
+      {related.map((p) => (
+        <li><a href={`${hub}${p.slug}/`}>{p.question}</a></li>
+      ))}
+      <li><a href={hub}>All {name} presets</a></li>
+      <li><a href={`/${slug}/faq/`}>{name} FAQ</a></li>
+    </ul>
+  </section>
+
+  <section class="wrap section fine">
+    <p class="mono">Preset {page.id} · {name} preset library {page.appVersion} · Exported {date(page.generatedAt)}</p>
+  </section>
+</Base>
+
+<style>
+  .crumbs {
+    margin-bottom: 14px;
+    color: var(--fg-2);
+  }
+  .crumbs a {
+    color: var(--accent, var(--fg));
+  }
+  .muted {
+    color: var(--fg-2);
+  }
+  .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 72ch;
+  }
+  .flow-label {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent, var(--fg));
+  }
+  .notes,
+  .related {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  .steps {
+    margin: 0;
+    padding-inline-start: 1.3em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  .related a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .fine p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: var(--fg-2);
+  }
+</style>

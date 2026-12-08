@@ -1,24 +1,26 @@
 {
   "slug": "apk-extractor",
-  "draft": true,
-  "verifiedOn": null,
+  "draft": false,
+  "verifiedOn": "2026-10-27",
+  "highlights": ["wifi-transfer", "version-history", "device-migration", "no-subscription", "no-account"],
   "competitors": [
-    { "id": "ml-manager", "name": "ML Manager", "url": "https://play.google.com/store/apps/details?id=com.javiersantos.mlmanager" },
-    { "id": "apk-extractor-meher", "name": "Apk Extractor (Meher)", "url": "https://play.google.com/store/apps/details?id=com.ext.ui" }
+    { "id": "toralabs", "name": "Apk Extractor - Apk Manager (toralabs)", "url": "https://play.google.com/store/apps/details?id=com.toralabs.apkextractor" },
+    { "id": "ytheekshana", "name": "APK & XAPK Extractor (ytheekshana)", "url": "https://play.google.com/store/apps/details?id=com.ytheekshana.apkextractor" },
+    { "id": "ml-manager", "name": "ML Manager: APK Extractor", "url": "https://play.google.com/store/apps/details?id=com.javiersantos.mlmanager" }
   ],
   "rows": [
-    { "id": "platform", "values": { "apk-extractor": "Android 7.0+", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "extract-apk", "values": { "apk-extractor": "yes", "ml-manager": "yes", "apk-extractor-meher": "yes" } },
-    { "id": "xapk-install", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "batch-install", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "version-history", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "device-migration", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "wifi-transfer", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "no-root", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "no-account", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "free-install", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "no-ads", "values": { "apk-extractor": "no", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "no-subscription", "values": { "apk-extractor": "yes", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } },
-    { "id": "pricing-model", "values": { "apk-extractor": "free-with-pro", "ml-manager": "unknown", "apk-extractor-meher": "unknown" } }
+    { "id": "platform", "values": { "apk-extractor": "Android 7.0+", "toralabs": "unknown", "ytheekshana": "unknown", "ml-manager": "unknown" } },
+    { "id": "extract-apk", "values": { "apk-extractor": "yes", "toralabs": "yes", "ytheekshana": "yes", "ml-manager": "yes" } },
+    { "id": "xapk-install", "values": { "apk-extractor": "yes", "toralabs": "yes", "ytheekshana": "yes", "ml-manager": "yes" } },
+    { "id": "batch-install", "values": { "apk-extractor": "yes", "toralabs": "unknown", "ytheekshana": "unknown", "ml-manager": "unknown" } },
+    { "id": "version-history", "values": { "apk-extractor": "yes", "toralabs": "unknown", "ytheekshana": "partial", "ml-manager": "unknown" } },
+    { "id": "device-migration", "values": { "apk-extractor": "yes", "toralabs": "unknown", "ytheekshana": "unknown", "ml-manager": "unknown" } },
+    { "id": "wifi-transfer", "values": { "apk-extractor": "yes", "toralabs": "unknown", "ytheekshana": "unknown", "ml-manager": "unknown" } },
+    { "id": "no-root", "values": { "apk-extractor": "yes", "toralabs": "yes", "ytheekshana": "yes", "ml-manager": "yes" } },
+    { "id": "no-account", "values": { "apk-extractor": "yes", "toralabs": "unknown", "ytheekshana": "unknown", "ml-manager": "unknown" } },
+    { "id": "free-install", "values": { "apk-extractor": "yes", "toralabs": "yes", "ytheekshana": "yes", "ml-manager": "yes" } },
+    { "id": "no-ads", "values": { "apk-extractor": "no", "toralabs": "no", "ytheekshana": "no", "ml-manager": "yes" } },
+    { "id": "no-subscription", "values": { "apk-extractor": "yes", "toralabs": "no", "ytheekshana": "unknown", "ml-manager": "yes" } },
+    { "id": "pricing-model", "values": { "apk-extractor": "free-with-pro", "toralabs": "subscription", "ytheekshana": "Free, in-app purchases", "ml-manager": "Free; a separate paid Pro app" } }
   ]
 }

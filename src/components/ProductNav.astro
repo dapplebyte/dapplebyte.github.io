@@ -1,26 +1,30 @@
 ---
 import { getEntry } from 'astro:content';
-import { localePath } from '../i18n/locales';
+import { localePath, DEFAULT_LOCALE } from '../i18n/locales';
 import { useT } from '../i18n/t';
 import type { Product } from '../lib/content';
 import { hasRules } from '../lib/rules';
 import { hasPresets } from '../lib/presets';
+import { hasAutomations } from '../lib/automations';
+import { hasControllers } from '../lib/controllers';
 
 interface Props {
   locale: string;
   product: Product;
-  current: 'overview' | 'features' | 'faq' | 'videos' | 'compare' | 'support' | 'privacy' | 'changelog' | 'rules' | 'presets' | 'press';
-  /** Defaults: Videos when the product has any, Compare when its comparison is no longer a draft, Rules when it publishes a rule library, Presets when it publishes a preset library. */
+  current: 'overview' | 'features' | 'faq' | 'videos' | 'compare' | 'support' | 'privacy' | 'changelog' | 'controllers' | 'rules' | 'presets' | 'press';
+  /** Defaults: Videos when the product has any, Compare when its comparison is no longer a draft, Rules when it publishes a rule library, Presets when it publishes a preset library (or, in English, ready-made automations), Controllers (English only) when it publishes controller pages. */
   showVideos?: boolean;
   showCompare?: boolean;
   showRules?: boolean;
   showPresets?: boolean;
+  showControllers?: boolean;
 }
 const { locale, product, current } = Astro.props;
 const showVideos = Astro.props.showVideos ?? ((await getEntry('videos', product.slug))?.data.items.length ?? 0) > 0;
 const showCompare = Astro.props.showCompare ?? (((await getEntry('compare', product.slug))?.data.draft ?? true) === false);
 const showRules = Astro.props.showRules ?? hasRules(product.slug);
-const showPresets = Astro.props.showPresets ?? hasPresets(product.slug);
+const showPresets = Astro.props.showPresets ?? (hasPresets(product.slug) || (hasAutomations(product.slug) && locale === DEFAULT_LOCALE));
+const showControllers = Astro.props.showControllers ?? (hasControllers(product.slug) && locale === DEFAULT_LOCALE);
 const { tpOr } = useT(locale);
 const base = `/${product.slug}`;
 const items: { key: Props['current']; path: string }[] = [
@@ -32,6 +36,7 @@ const items: { key: Props['current']; path: string }[] = [
   { key: 'support', path: `${base}/support/` },
   { key: 'privacy', path: `${base}/privacy/` },
   { key: 'changelog', path: `${base}/changelog/` },
+  ...(showControllers ? [{ key: 'controllers' as const, path: `${base}/controllers/` }] : []),
   ...(showRules ? [{ key: 'rules' as const, path: `${base}/rules/` }] : []),
   ...(showPresets ? [{ key: 'presets' as const, path: `${base}/presets/` }] : []),
 ];

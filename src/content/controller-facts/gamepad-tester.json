@@ -1,0 +1,158 @@
+{
+  "app": "gamepad-tester",
+  "generatedAt": "2026-12-07",
+  "minSdk": { "led": 31, "motion": 31, "touchpad": 26, "battery": 29 },
+  "tests": ["buttons", "sticks", "triggers", "vibration", "led", "motion", "touchpad", "battery"],
+  "controllers": [
+    {
+      "id": "dualsense",
+      "name": "PS5 DualSense controller",
+      "aliases": ["DualSense", "PS5 controller"],
+      "brand": "playstation",
+      "maker": "Sony Interactive Entertainment",
+      "vendorId": "054C",
+      "productIds": ["0CE6"],
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "yes", "usb": "yes" },
+        "vibration": { "bluetooth": "depends", "usb": "depends" },
+        "led":       { "bluetooth": "depends_android12", "usb": "no_use_bluetooth" },
+        "motion":    { "bluetooth": "yes_android12", "usb": "yes_android12" },
+        "touchpad":  { "bluetooth": "yes_android8", "usb": "yes_android8" },
+        "battery":   { "bluetooth": "yes_android10", "usb": "usually_no" }
+      },
+      "notes": [
+        "Over USB, Android does not open the light bar to apps; connect over Bluetooth to set its colour.",
+        "Over Bluetooth it works when the phone's driver exposes the light (it did on a Pixel 6 on 2026-09-16); if not, the light itself may still be fine.",
+        "Motion sensors need Android 12 or newer, and touchpad capture needs Android 8.0 or newer.",
+        "Battery level is normally reported over Bluetooth; USB connections usually do not report it."
+      ],
+      "lastTested": { "on": "2026-09-16", "device": "Pixel 6", "what": "Light bar over Bluetooth and USB" }
+    },
+    {
+      "id": "dualshock-4",
+      "name": "PS4 DualShock 4 controller",
+      "aliases": ["DualShock 4", "DS4", "PS4 controller"],
+      "brand": "playstation",
+      "maker": "Sony Interactive Entertainment",
+      "vendorId": "054C",
+      "productIds": ["05C4", "09CC"],
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "yes", "usb": "yes" },
+        "vibration": { "bluetooth": "depends", "usb": "depends" },
+        "led":       { "bluetooth": "depends_android12", "usb": "no_use_bluetooth" },
+        "motion":    { "bluetooth": "yes_android12", "usb": "yes_android12" },
+        "touchpad":  { "bluetooth": "yes_android8", "usb": "yes_android8" },
+        "battery":   { "bluetooth": "yes_android10", "usb": "usually_no" }
+      },
+      "notes": [
+        "Over USB, Android does not open the light bar to apps; connect over Bluetooth to set its colour.",
+        "Over Bluetooth it works when the phone's driver exposes the light (it did on a Pixel 6 on 2026-09-16); if not, the light itself may still be fine.",
+        "Motion sensors need Android 12 or newer, and touchpad capture needs Android 8.0 or newer.",
+        "Battery level is normally reported over Bluetooth; USB connections usually do not report it."
+      ],
+      "lastTested": { "on": "2026-09-16", "device": "Pixel 6", "what": "Light bar over Bluetooth and USB" }
+    },
+    {
+      "id": "xbox-wireless-controller",
+      "name": "Xbox Wireless Controller (Series X|S)",
+      "aliases": ["Xbox Series controller", "Xbox Series X controller", "Xbox Series S controller"],
+      "brand": "xbox",
+      "maker": "Microsoft",
+      "vendorId": "045E",
+      "productIds": ["0B12", "0B13"],
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "yes", "usb": "yes" },
+        "vibration": { "bluetooth": "depends", "usb": "usually_no" },
+        "led":       { "bluetooth": "no", "usb": "usually_no" },
+        "motion":    { "bluetooth": "no", "usb": "no" },
+        "touchpad":  { "bluetooth": "not_applicable", "usb": "not_applicable" },
+        "battery":   { "bluetooth": "yes_android10", "usb": "usually_no" }
+      },
+      "notes": [
+        "The Xbox button light is managed by the controller firmware; over Bluetooth Android does not open it to any app, and this version does not control it over USB either.",
+        "Over USB, most Android kernels do not expose rumble for Xbox controllers; the same controller usually vibrates over Bluetooth.",
+        "The controller has no gyroscope and no touchpad, so the motion and touchpad tests do not apply.",
+        "Battery level is normally reported over Bluetooth; USB connections usually do not report it."
+      ]
+    },
+    {
+      "id": "xbox-one-controller",
+      "name": "Xbox One Wireless Controller",
+      "aliases": ["Xbox One controller", "Xbox One S controller"],
+      "brand": "xbox",
+      "maker": "Microsoft",
+      "vendorId": "045E",
+      "productIds": ["02EA", "02FD"],
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "yes", "usb": "yes" },
+        "vibration": { "bluetooth": "depends", "usb": "usually_no" },
+        "led":       { "bluetooth": "no", "usb": "usually_no" },
+        "motion":    { "bluetooth": "no", "usb": "no" },
+        "touchpad":  { "bluetooth": "not_applicable", "usb": "not_applicable" },
+        "battery":   { "bluetooth": "yes_android10", "usb": "usually_no" }
+      },
+      "notes": [
+        "The Xbox button light is managed by the controller firmware; over Bluetooth Android does not open it to any app, and this version does not control it over USB either.",
+        "Over USB, most Android kernels do not expose rumble for Xbox controllers; the same controller usually vibrates over Bluetooth.",
+        "The controller has no gyroscope and no touchpad, so the motion and touchpad tests do not apply.",
+        "Battery level is normally reported over Bluetooth; USB connections usually do not report it."
+      ]
+    },
+    {
+      "id": "switch-pro-controller",
+      "name": "Nintendo Switch Pro Controller",
+      "aliases": ["Switch Pro Controller", "Switch Pro", "Nintendo Pro Controller"],
+      "brand": "nintendo",
+      "maker": "Nintendo",
+      "vendorId": "057E",
+      "productIds": ["2009"],
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "yes", "usb": "yes" },
+        "vibration": { "bluetooth": "depends", "usb": "depends" },
+        "led":       { "bluetooth": "depends_android12", "usb": "depends_android12" },
+        "motion":    { "bluetooth": "yes_android12", "usb": "yes_android12" },
+        "touchpad":  { "bluetooth": "not_applicable", "usb": "not_applicable" },
+        "battery":   { "bluetooth": "depends", "usb": "depends" }
+      },
+      "notes": [
+        "Motion sensors need Android 12 or newer, and the controller has to publish them to the system.",
+        "There is no touchpad, so the touchpad test does not apply.",
+        "If the phone's kernel driver exposes the Home light, it shows up as a single-colour light that only supports brightness; this has not been checked on real hardware yet.",
+        "A and B (and X and Y) sit in swapped positions compared with Xbox controllers, so the same key code lands elsewhere on screen; Key History shows the real key code for every press."
+      ]
+    },
+    {
+      "id": "generic",
+      "name": "Other Bluetooth and USB controllers",
+      "aliases": ["8BitDo", "GameSir", "Flydigi", "telescopic phone controller", "generic HID gamepad"],
+      "brand": "generic",
+      "maker": "Various",
+      "cells": {
+        "buttons":   { "bluetooth": "yes", "usb": "yes" },
+        "sticks":    { "bluetooth": "yes", "usb": "yes" },
+        "triggers":  { "bluetooth": "depends", "usb": "depends" },
+        "vibration": { "bluetooth": "depends", "usb": "depends" },
+        "led":       { "bluetooth": "depends_android12", "usb": "depends_android12" },
+        "motion":    { "bluetooth": "depends", "usb": "depends" },
+        "touchpad":  { "bluetooth": "depends", "usb": "depends" },
+        "battery":   { "bluetooth": "depends", "usb": "depends" }
+      },
+      "notes": [
+        "How much can be tested depends on what the controller reports; Device Info in the app lists exactly what yours exposes.",
+        "A pad with no motor has no vibration test, and one with no touchpad has no touchpad test.",
+        "Most third-party pads never send a battery level, and USB connections usually do not either.",
+        "Light control needs Android 12 or newer and turns on only when the app detects a controllable light."
+      ]
+    }
+  ]
+}

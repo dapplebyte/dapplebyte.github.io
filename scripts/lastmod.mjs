@@ -72,9 +72,33 @@ function sources(rest, locale) {
     case 'compare':
     case 'vs':
       return [`src/content/compare/${slug}.json`, i18n, tpl(page === 'vs' ? 'vs/[competitor].astro' : 'compare.astro')];
-    case 'presets':
-      if (sub) return gamePageSources(slug, sub, tpl('presets/[game].astro'));
-      return [`public/${slug}/presets/v1/latest.json`, 'src/content/games.json', `src/content/game-facts/${slug}/_catalog.json`, tpl('presets.astro')];
+    case 'presets': {
+      // Ready-made automations (src/lib/automations.ts) or a game preset library (src/lib/games.ts).
+      const automations = `src/content/automations/${slug}.json`;
+      if (existsSync(automations)) {
+        if (sub)
+          return [
+            automations,
+            'src/content/automation-applets.json',
+            'src/content/automation-capabilities.json',
+            tpl('presets/[slug].astro'),
+            'src/components/AutomationPresetPage.astro',
+          ];
+        return [automations, tpl('presets.astro'), 'src/components/AutomationsHub.astro'];
+      }
+      if (sub) return [...gamePageSources(slug, sub, tpl('presets/[slug].astro')), 'src/components/GamePresetPage.astro'];
+      return [
+        `public/${slug}/presets/v1/latest.json`,
+        'src/content/games.json',
+        `src/content/game-facts/${slug}/_catalog.json`,
+        tpl('presets.astro'),
+        'src/components/PresetLibraryHub.astro',
+      ];
+    }
+    case 'controllers': {
+      const facts = `src/content/controller-facts/${slug}.json`;
+      return sub ? [facts, tpl('controllers/[controller].astro')] : [facts, tpl('controllers.astro')];
+    }
     case 'rules':
       return [`public/${slug}/rules/v1/`, tpl('rules.astro')];
     default:

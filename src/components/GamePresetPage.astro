@@ -1,31 +1,22 @@
 ---
-import Base from '../../../../layouts/Base.astro';
-import ProductNav from '../../../../components/ProductNav.astro';
-import PlayCta from '../../../../components/PlayCta.astro';
-import { DEFAULT_LOCALE } from '../../../../i18n/locales';
-import { useT, formatDate } from '../../../../i18n/t';
-import { getProduct, liveProducts } from '../../../../lib/content';
-import { gamePages, type GamePage } from '../../../../lib/games';
-import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../../lib/jsonld';
+import Base from '../layouts/Base.astro';
+import ProductNav from './ProductNav.astro';
+import PlayCta from './PlayCta.astro';
+import { DEFAULT_LOCALE } from '../i18n/locales';
+import { useT, formatDate } from '../i18n/t';
+import { getProduct } from '../lib/content';
+import type { GamePage } from '../lib/games';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../lib/jsonld';
 
-// One English page per game per product that publishes a preset library (src/lib/games.ts).
-// English only for now: other languages come once these pages are indexed and cited.
-export async function getStaticPaths() {
-  const out = [];
-  const live = await liveProducts();
-  for (const p of live) {
-    for (const g of gamePages(p.slug)) {
-      // The same game in the sister product (controller ↔ keyboard and mouse), when it has a page there too.
-      const sister = live
-        .filter((o) => o.slug !== p.slug)
-        .flatMap((o) => gamePages(o.slug).filter((x) => x.gameId === g.gameId && x.input !== g.input).map((x) => ({ page: x, name: o.name })))[0];
-      out.push({ params: { lang: undefined, product: p.slug, game: g.slug }, props: { slug: p.slug, page: g, sister } });
-    }
-  }
-  return out;
+// The English page of one game in a product's preset library (src/lib/games.ts), rendered by presets/[slug].astro.
+interface Props {
+  slug: string;
+  page: GamePage;
+  /** The same game in the sister product (controller ↔ keyboard and mouse), when it has a page there too. */
+  sister?: { page: GamePage; name: string };
 }
 
-const { slug, page, sister } = Astro.props as { slug: string; page: GamePage; sister?: { page: GamePage; name: string } };
+const { slug, page, sister } = Astro.props;
 const locale = DEFAULT_LOCALE;
 const { t, tpOr } = useT(locale);
 const product = await getProduct(slug);

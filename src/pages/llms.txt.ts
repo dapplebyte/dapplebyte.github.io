@@ -5,6 +5,8 @@ import { SITE } from '../lib/jsonld';
 import { useT } from '../i18n/t';
 import { hasPresets } from '../lib/presets';
 import { gamePages } from '../lib/games';
+import { automationLibrary } from '../lib/automations';
+import { controllerPages, controllerHeading } from '../lib/controllers';
 
 // https://llmstxt.org — a short, plain-text map of the site for language models.
 export const GET: APIRoute = async () => {
@@ -44,6 +46,16 @@ export const GET: APIRoute = async () => {
         const how = g.input === 'controller' ? 'with a controller' : 'with keyboard and mouse';
         lines.push(`  - [How to play ${g.name} ${how}](${SITE}/${p.slug}/presets/${g.slug}/): ${g.scenes.length === 1 ? 'key table' : `key tables for ${g.scenes.length} ${g.input === 'controller' ? 'phases' : 'layouts'}`}`);
       }
+    }
+    const automations = automationLibrary(p.slug);
+    if (automations) {
+      lines.push(`- [Ready-made automations](${SITE}/${p.slug}/presets/): ${automations.pages.length} presets in ${automations.categories.length} categories`);
+      for (const a of automations.pages) lines.push(`  - [${a.question}](${SITE}/${p.slug}/presets/${a.slug}/)`);
+    }
+    const controllers = controllerPages(p.slug);
+    if (controllers.length) {
+      lines.push(`- [Controllers you can test](${SITE}/${p.slug}/controllers/): which tests work over Bluetooth and USB for common controllers`);
+      for (const c of controllers) lines.push(`  - [${controllerHeading(c)}](${SITE}/${p.slug}/controllers/${c.id}/)`);
     }
     lines.push(`- [Press kit](${SITE}/${p.slug}/press/): fact sheet, boilerplate, assets`);
     if (videos.length) lines.push(`- [Videos](${SITE}/${p.slug}/videos/)`);

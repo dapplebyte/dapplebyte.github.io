@@ -1,0 +1,103 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ProductNav from '../../../components/ProductNav.astro';
+import { DEFAULT_LOCALE } from '../../../i18n/locales';
+import { useT } from '../../../i18n/t';
+import { getProduct, liveProducts } from '../../../lib/content';
+import { controllerPages, controllerHeading } from '../../../lib/controllers';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../lib/jsonld';
+
+// Hub of a controller tester's per-controller pages (src/lib/controllers.ts). English only, like the pages it lists.
+export async function getStaticPaths() {
+  const out = [];
+  for (const p of await liveProducts()) {
+    if (controllerPages(p.slug).length) out.push({ params: { lang: undefined, product: p.slug }, props: { slug: p.slug } });
+  }
+  return out;
+}
+
+const { slug } = Astro.props as { slug: string };
+const locale = DEFAULT_LOCALE;
+const { t, tpOr } = useT(locale);
+const product = await getProduct(slug);
+const name = product.name;
+const pages = controllerPages(slug);
+const path = `/${slug}/controllers/`;
+const url = new URL(path, SITE).href;
+const title = `Controllers you can test with ${name}`;
+const lede = `${name}, a controller tester for Android made by DappleByte, works with anything Android recognises as a game controller. These pages list, for the most common controllers, which tests work over Bluetooth and over USB and which need a newer Android version.`;
+const description = `Which ${name} tests work over Bluetooth and over USB, and which need a newer Android version, for the most common game controllers.`;
+const generatedAt = pages.map((p) => p.generatedAt).sort().at(-1);
+const jsonLd = graph(
+  organization(),
+  website('en'),
+  webPage(url, title, description, 'en', generatedAt),
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL('/', SITE).href },
+    { name, url: new URL(`/${slug}/`, SITE).href },
+    { name: tpOr(slug, 'labels.controllers'), url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="controllers" />
+  <section class="wrap section">
+    <div class="mono mono-accent" style="margin-bottom:14px">{name}</div>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{lede}</p>
+  </section>
+
+  <section class="wrap section">
+    <ul class="cards">
+      {pages.map((p) => (
+        <li class="panel card">
+          <h2 class="h-sub">{p.name}</h2>
+          {p.aliases.length > 0 && <p class="mono aliases">{p.aliases.join(' · ')}</p>}
+          <a href={`${path}${p.id}/`}>{controllerHeading(p)}</a>
+        </li>
+      ))}
+    </ul>
+    <p class="muted" style="margin-top:24px">Other controllers: how much can be tested depends on what the controller reports; Device Info in the app lists exactly what yours exposes.</p>
+  </section>
+</Base>
+
+<style>
+  .cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .aliases {
+    font-size: 12px;
+    color: var(--fg-2);
+  }
+  .card a {
+    margin-top: auto;
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+  }
+  .card a:hover {
+    text-decoration-color: currentColor;
+  }
+  .muted {
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  @media (max-width: 860px) {
+    .cards {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
