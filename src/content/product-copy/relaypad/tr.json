@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "tr",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "PS5/PS4'ten yayın açın: Twitch, YouTube, Kick, TikTok. PC ve yakalama kartı yok.",
+  "shortDescription": "Telefonda PS5 ve PS4 oynayın, evde veya dışarıda. PC'siz Twitch'te yayın açın.",
   "requires": "Ayarlarında Remote Play açık bir PS5 veya PS4 konsolu gerekir.",
-  "tagline": "Relaypad, Android telefonunuzu kendi konsolunuza bağlar ve oyunu Twitch, YouTube, Kick, TikTok veya herhangi bir RTMP sunucusunda canlı yayına verir. Evde veya dışarıda bir Remote Play istemcisi ve kumanda olarak da çalışır.",
+  "tagline": "Telefonda PS5 ve PS4 oynayın, evde veya dışarıda. PC'siz Twitch'te yayın açın.",
   "sections": [
     {
       "id": "intro",
+      "title": "Ücretsiz Remote Play Kumandası, Telefonda 1080p60'a Kadar",
+      "paragraphs": [],
+      "bullets": [
+        "Telefon veya tablet; destekleyen cihazlarda HEVC ve HDR",
+        "Evden uzakta 5G, 4G veya başka bir Wi-Fi ile, çoğu zaman modem ayarı gerekmeden",
+        "Beş yerleşimli sanal kumanda ya da Bluetooth veya USB kumandayı konsola aktarma",
+        "HDMI ile TV çıkışı, pencere içinde pencere ve FSR keskinleştirme"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play Çalışmıyor mu? Bağlantı Doktoru Nedenini Bulur",
+      "paragraphs": [
+        "Ağ, konsolun bekleme modu, Wi-Fi bandı, gecikme ve NAT türü için 18 kontrol. Raporu bize e-postayla gönderebilirsiniz."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PC ve Yakalama Kartı Olmadan PS5 ve PS4 Oyun Yayını",
       "paragraphs": [
         "Relaypad, Android telefonunuzu kendi konsolunuza bağlar ve oyunu Twitch, YouTube, Kick, TikTok veya herhangi bir RTMP sunucusunda canlı yayına verir. Evde veya dışarıda bir Remote Play istemcisi ve kumanda olarak da çalışır."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Ekran Kaydı Değil: Yayına Yalnızca Oyun Çıkar",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "PC Olmadan Konsoldan Yayın Açma",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: Yayın Anahtarı veya Özel RTMP",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: Kamera, Dikey 9:16 ve Çoklu Yayın",
       "paragraphs": [
         "Ücretsiz yayınlar tek platforma gider ve köşede küçük bir Relaypad filigranı taşır. Pro şunları ekler:"
@@ -56,25 +75,6 @@
         "Son 30 saniyenin anlık tekrarı",
         "Filigranı kapatma"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Ücretsiz Remote Play Kumandası, Telefonda 1080p60'a Kadar",
-      "paragraphs": [],
-      "bullets": [
-        "Telefon veya tablet; destekleyen cihazlarda HEVC ve HDR",
-        "Evden uzakta 5G, 4G veya başka bir Wi-Fi ile, çoğu zaman modem ayarı gerekmeden",
-        "Beş yerleşimli sanal kumanda ya da Bluetooth veya USB kumandayı konsola aktarma",
-        "HDMI ile TV çıkışı, pencere içinde pencere ve FSR keskinleştirme"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play Çalışmıyor mu? Bağlantı Doktoru Nedenini Bulur",
-      "paragraphs": [
-        "Ağ, konsolun bekleme modu, Wi-Fi bandı, gecikme ve NAT türü için 18 kontrol. Raporu bize e-postayla gönderebilirsiniz."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

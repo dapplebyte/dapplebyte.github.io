@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Op welke manieren kan ik een account toevoegen?",
           "a": [
-            "Je Account ID ophalen biedt twee groepen. Aanmelden, de aanbevolen groep, heeft Aanmelden in de app, waarbij je je wachtwoord invult op de officiële pagina, en Aanmelden via je browser, dat werkt met passkeys en wachtwoordmanagers. Alleen lokaal instellen heeft geen aanmelding nodig: Je Online ID gebruiken dekt consoles van de 4e generatie onder 8.0, en Account ID invoeren onder Geavanceerd neemt het ID over van een andere telefoon waarop deze app al is aangemeld. Zonder aanmelden kun je thuis nog steeds koppelen en spelen, maar niet instellen zonder code of Extern gebruiken."
+            "Je Account ID ophalen biedt twee groepen. Aanmelden, de aanbevolen groep, heeft Aanmelden in de app, waarbij je je wachtwoord invult op de officiële pagina, en Aanmelden via je browser, dat werkt met passkeys en wachtwoordmanagers. Alleen lokaal instellen heeft geen aanmelding nodig: open Geavanceerd, kies Account ID invoeren en typ het ID van 12 tekens over van een andere telefoon waarop deze app al is aangemeld. Zonder aanmelden kun je thuis nog steeds koppelen en spelen, maar niet instellen zonder code of Extern gebruiken."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Kan ik de app instellen zonder aan te melden?",
           "a": [
-            "Ja, met Alleen lokaal instellen. Je Online ID gebruiken werkt voor consoles van de 4e generatie onder 8.0; kies voor nieuwere consoles Account ID invoeren onder Geavanceerd en kopieer het ID uit Instellingen, Accounts op een andere telefoon waarop deze app is aangemeld. Hoe dan ook kun je op je thuisnetwerk koppelen en spelen, maar instellen zonder code, de consoles op je account en Extern hebben een aangemeld account nodig. Een Online ID wordt opgezocht via een openbare dienst."
+            "Ja, met Alleen lokaal instellen. Open Geavanceerd, kies Account ID invoeren en typ het ID van 12 tekens over dat onder Instellingen, Accounts staat op een andere telefoon waarop deze app is aangemeld. Dat is genoeg om op je thuisnetwerk te koppelen en te spelen, maar instellen zonder code, de consoles op je account en Extern hebben een aangemeld account nodig. Heb je geen andere aangemelde telefoon, gebruik dan Aanmelden in de app of Aanmelden via je browser."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

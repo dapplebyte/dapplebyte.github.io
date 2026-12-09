@@ -3,6 +3,18 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 111,
+      "name": "1.1.1",
+      "date": "2026-12-09",
+      "items": [
+        "ID en ligne ou e-mail saisi dans le champ Account ID ? L’app vous le signale et propose « Se connecter plutôt »",
+        "Nouvelle option « Je n’ai pas de compte PlayStation ni de console » à l’étape du compte",
+        "Préparez un live sans console : choisissez la plateforme et enregistrez la clé de stream, la console viendra ensuite",
+        "Les mises à jour se téléchargent dans l’app ; touchez Redémarrer quand c’est prêt",
+        "Correction d’un plantage rare pendant le streaming"
+      ]
+    },
+    {
       "code": 110,
       "name": "1.1.0",
       "date": "2026-11-18",
@@ -39,5 +51,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

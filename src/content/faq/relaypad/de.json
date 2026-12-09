@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Welche Wege gibt es, ein Konto hinzuzufügen?",
           "a": [
-            "„Account ID abrufen“ bietet zwei Gruppen. Die Anmeldung, der empfohlene Weg, umfasst „In der App anmelden“, bei dem Sie Ihr Passwort auf der offiziellen Seite eingeben, und „Im Browser anmelden“, das mit Passkeys und Passwortmanagern funktioniert. „Nur lokale Einrichtung“ kommt ohne Anmeldung aus: „Online ID verwenden“ deckt Konsolen der 4. Generation unter 8.0 ab, und „Account ID eingeben“ unter „Erweitert“ übernimmt die ID von einem anderen Telefon, auf dem diese App bereits angemeldet ist. Ohne Anmeldung können Sie zu Hause weiterhin koppeln und spielen, aber weder ohne Code einrichten noch „Remote“ nutzen."
+            "„Account ID abrufen“ bietet zwei Gruppen. Die Anmeldung, der empfohlene Weg, umfasst „In der App anmelden“, bei dem Sie Ihr Passwort auf der offiziellen Seite eingeben, und „Im Browser anmelden“, das mit Passkeys und Passwortmanagern funktioniert. „Nur lokale Einrichtung“ kommt ohne Anmeldung aus: Öffnen Sie „Erweitert“, wählen Sie „Account ID eingeben“ und geben Sie die 12 Zeichen lange ID von einem anderen Telefon ein, auf dem diese App bereits angemeldet ist. Ohne Anmeldung können Sie zu Hause weiterhin koppeln und spielen, aber weder ohne Code einrichten noch „Remote“ nutzen."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Kann ich die App ohne Anmeldung einrichten?",
           "a": [
-            "Ja, mit „Nur lokale Einrichtung“. „Online ID verwenden“ funktioniert bei Konsolen der 4. Generation unter 8.0; bei neueren Konsolen wählen Sie „Account ID eingeben“ unter „Erweitert“ und kopieren die ID unter Einstellungen, Konten auf einem anderen Telefon, auf dem diese App angemeldet ist. In beiden Fällen können Sie im Heimnetzwerk koppeln und spielen, aber die Einrichtung ohne Code, die Konsolen auf Ihrem Konto und „Remote“ brauchen ein angemeldetes Konto. Eine Online ID wird über einen öffentlichen Dienst nachgeschlagen."
+            "Ja, mit „Nur lokale Einrichtung“. Öffnen Sie „Erweitert“, wählen Sie „Account ID eingeben“ und geben Sie die 12 Zeichen lange ID ein, die auf einem anderen Telefon mit angemeldeter App unter Einstellungen, Konten steht. Das reicht, um im Heimnetzwerk zu koppeln und zu spielen, aber die Einrichtung ohne Code, die Konsolen auf Ihrem Konto und „Remote“ brauchen ein angemeldetes Konto. Wenn kein anderes Telefon angemeldet ist, nutzen Sie stattdessen „In der App anmelden“ oder „Im Browser anmelden“."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

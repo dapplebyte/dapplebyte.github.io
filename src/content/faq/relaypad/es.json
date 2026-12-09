@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "¿Qué formas hay de añadir una cuenta?",
           "a": [
-            "«Consigue tu Account ID» ofrece dos grupos. El de iniciar sesión, que es el recomendado, tiene «Inicia sesión dentro de la app», que usa tu contraseña en la página oficial, e «Inicia sesión con tu navegador», que funciona con claves de acceso y gestores de contraseñas. «Solo configuración local» no necesita iniciar sesión: «Usa tu Online ID» sirve para consolas de 4.ª generación con una versión anterior a la 8.0, y «Escribe un Account ID», dentro de «Avanzado», toma el identificador de otro teléfono donde esta app ya tiene la sesión iniciada. Sin iniciar sesión puedes emparejar y jugar en casa, pero no configurar sin código ni usar «Remoto»."
+            "«Consigue tu Account ID» ofrece dos grupos. El de iniciar sesión, que es el recomendado, tiene «Inicia sesión dentro de la app», que usa tu contraseña en la página oficial, e «Inicia sesión con tu navegador», que funciona con claves de acceso y gestores de contraseñas. «Solo configuración local» no necesita iniciar sesión: abre «Avanzado», elige «Escribe un Account ID» y escribe el identificador de 12 caracteres de otro teléfono donde esta app ya tenga la sesión iniciada. Sin iniciar sesión puedes emparejar y jugar en casa, pero no configurar sin código ni usar «Remoto»."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "¿Puedo configurarlo sin iniciar sesión?",
           "a": [
-            "Sí, con «Solo configuración local». «Usa tu Online ID» sirve para consolas de 4.ª generación con una versión anterior a la 8.0; para consolas más nuevas, elige «Escribe un Account ID» dentro de «Avanzado» y copia el identificador desde Ajustes → Cuentas en otro teléfono donde esta app tenga la sesión iniciada. De las dos maneras puedes emparejar y jugar en tu red doméstica, pero configurar sin código, ver las consolas de tu cuenta y usar «Remoto» necesitan una cuenta con la sesión iniciada. Un Online ID se consulta a través de un servicio público."
+            "Sí, con «Solo configuración local». Abre «Avanzado», elige «Escribe un Account ID» y escribe el identificador de 12 caracteres que aparece en Ajustes → Cuentas de otro teléfono donde esta app tenga la sesión iniciada. Con eso basta para emparejar y jugar en tu red doméstica, pero configurar sin código, ver las consolas de tu cuenta y usar «Remoto» necesitan una cuenta con la sesión iniciada. Si no tienes otro teléfono con la sesión iniciada, usa «Inicia sesión dentro de la app» o «Inicia sesión con tu navegador»."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Hesap eklemenin yolları neler?",
           "a": [
-            "“Account ID'nizi alın” iki grup sunar. Önerilen giriş grubunda, parolanızı resmi sayfada kullanan “Uygulama içinde giriş yapın” ile geçiş anahtarları ve parola yöneticileriyle çalışan “Tarayıcınızla giriş yapın” bulunur. “Yalnızca yerel kurulum” giriş gerektirmez: “Online ID'nizi kullanın” 8.0 altındaki 4. nesil konsolları kapsar, “Gelişmiş” altındaki “Account ID girin” ise kimliği bu uygulamada zaten giriş yapılmış başka bir telefondan alır. Giriş yapmadan da evde eşleştirip oynayabilirsiniz, ancak kodsuz kurulum yapamaz ve “Uzaktan” seçeneğini kullanamazsınız."
+            "“Account ID'nizi alın” iki grup sunar. Önerilen giriş grubunda, parolanızı resmi sayfada kullanan “Uygulama içinde giriş yapın” ile geçiş anahtarları ve parola yöneticileriyle çalışan “Tarayıcınızla giriş yapın” bulunur. “Yalnızca yerel kurulum” giriş gerektirmez: “Gelişmiş” bölümünü açıp “Account ID girin” seçeneğini seçin, ardından bu uygulamada zaten giriş yapılmış başka bir telefondaki 12 karakterlik kimliği yazın. Giriş yapmadan da evde eşleştirip oynayabilirsiniz, ancak kodsuz kurulum yapamaz ve “Uzaktan” seçeneğini kullanamazsınız."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Giriş yapmadan kurabilir miyim?",
           "a": [
-            "Evet, “Yalnızca yerel kurulum” ile. “Online ID'nizi kullanın” 8.0 altındaki 4. nesil konsollarda çalışır; daha yeni konsollar için “Gelişmiş” altındaki “Account ID girin” seçeneğini seçin ve kimliği, bu uygulamada giriş yapılmış başka bir telefondaki “Ayarlar → Hesaplar” bölümünden kopyalayın. İki durumda da ev ağınızda eşleştirip oynayabilirsiniz; ancak kodsuz kurulum, hesabınızdaki konsollar ve “Uzaktan” için giriş yapılmış bir hesap gerekir. Online ID herkese açık bir hizmet üzerinden sorgulanır."
+            "Evet, “Yalnızca yerel kurulum” ile. “Gelişmiş” bölümünü açın, “Account ID girin” seçeneğini seçin ve bu uygulamada giriş yapılmış başka bir telefonda “Ayarlar → Hesaplar” altında görünen 12 karakterlik kimliği yazın. Bu, ev ağınızda eşleştirip oynamak için yeterlidir; ancak kodsuz kurulum, hesabınızdaki konsollar ve “Uzaktan” için giriş yapılmış bir hesap gerekir. Giriş yapılmış başka bir telefonunuz yoksa bunun yerine “Uygulama içinde giriş yapın” veya “Tarayıcınızla giriş yapın” seçeneğini kullanın."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

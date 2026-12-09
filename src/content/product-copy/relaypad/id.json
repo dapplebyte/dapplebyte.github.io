@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "id",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "Siaran langsung PS5/PS4 ke Twitch, YouTube, Kick, TikTok. Tanpa PC/capture card",
+  "shortDescription": "Main PS5 & PS4 di ponsel, di rumah atau di luar. Bisa live ke Twitch tanpa PC.",
   "requires": "Perlu konsol PS5 atau PS4 yang Remote Play-nya sudah aktif di setelan konsol.",
-  "tagline": "Relaypad menyambungkan ponsel Android ke konsol Anda sendiri dan menyiarkan game langsung ke Twitch, YouTube, Kick, TikTok, atau server RTMP mana pun. Relaypad juga klien Remote Play dan kontroler, di rumah atau di luar.",
+  "tagline": "Main PS5 & PS4 di ponsel, di rumah atau di luar. Bisa live ke Twitch tanpa PC.",
   "sections": [
     {
       "id": "intro",
+      "title": "Kontroler Remote Play Gratis, hingga 1080p60 di Ponsel",
+      "paragraphs": [],
+      "bullets": [
+        "Ponsel atau tablet, dengan HEVC dan HDR jika didukung",
+        "Dari luar rumah lewat 5G, 4G, atau Wi-Fi lain, biasanya tanpa setel router",
+        "Gamepad virtual dengan lima tata letak, atau teruskan stik Bluetooth atau USB",
+        "Output HDMI ke TV, picture-in-picture, dan penajaman FSR"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play Tidak Bisa Connect? Dokter Koneksi Cari Tahu Penyebabnya",
+      "paragraphs": [
+        "18 pemeriksaan untuk jaringan, mode istirahat konsol, pita Wi-Fi, latensi, dan jenis NAT, dengan laporan yang bisa Anda email ke kami."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "Live Streaming Game PS5 dan PS4 Tanpa PC dan Tanpa Capture Card",
       "paragraphs": [
         "Relaypad menyambungkan ponsel Android ke konsol Anda sendiri dan menyiarkan game langsung ke Twitch, YouTube, Kick, TikTok, atau server RTMP mana pun. Relaypad juga klien Remote Play dan kontroler, di rumah atau di luar."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Bukan Rekam Layar: Hanya Game yang Tampil di Siaran",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "Streaming Konsol ke Twitch dan YouTube Tanpa PC",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: Stream Key atau RTMP Kustom",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: Facecam, Vertikal 9:16, dan Multistream",
       "paragraphs": [
         "Siaran gratis ke satu platform dan menampilkan watermark kecil Relaypad. Pro menambahkan:"
@@ -56,25 +75,6 @@
         "Putar ulang instan 30 detik terakhir",
         "Tanpa watermark"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Kontroler Remote Play Gratis, hingga 1080p60 di Ponsel",
-      "paragraphs": [],
-      "bullets": [
-        "Ponsel atau tablet, dengan HEVC dan HDR jika didukung",
-        "Dari luar rumah lewat 5G, 4G, atau Wi-Fi lain, biasanya tanpa setel router",
-        "Gamepad virtual dengan lima tata letak, atau teruskan stik Bluetooth atau USB",
-        "Output HDMI ke TV, picture-in-picture, dan penajaman FSR"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play Tidak Bisa Connect? Dokter Koneksi Cari Tahu Penyebabnya",
-      "paragraphs": [
-        "18 pemeriksaan untuk jaringan, mode istirahat konsol, pita Wi-Fi, latensi, dan jenis NAT, dengan laporan yang bisa Anda email ke kami."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

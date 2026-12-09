@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "What are the ways to add an account?",
           "a": [
-            "Get your Account ID offers two groups. Signing in, the recommended one, has Sign in inside the app, which uses your password on the official page, and Sign in with your browser, which works with passkeys and password managers. Local setup only needs no sign-in: Use your Online ID covers 4th gen consoles below 8.0, and Enter an Account ID under Advanced takes the ID from another phone where this app is already signed in. Without signing in you can still pair and play at home, but not set up without a code or use Remote."
+            "Get your Account ID offers two groups. Signing in, the recommended one, has Sign in inside the app, which uses your password on the official page, and Sign in with your browser, which works with passkeys and password managers. Local setup only needs no sign-in: open Advanced and pick Enter an Account ID, then type the 12-character ID from another phone where this app is already signed in. Without signing in you can still pair and play at home, but not set up without a code or use Remote."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Can I set it up without signing in?",
           "a": [
-            "Yes, with Local setup only. Use your Online ID works for 4th gen consoles below 8.0; for newer consoles, pick Enter an Account ID under Advanced and copy the ID from Settings, Accounts on another phone where this app is signed in. Either way you can pair and play on your home network, but setup without a code, the consoles on your account and Remote all need a signed-in account. An Online ID is looked up through a public service."
+            "Yes, with Local setup only. Open Advanced, pick Enter an Account ID and type the 12-character ID shown under Settings, Accounts on another phone where this app is signed in. That is enough to pair and play on your home network, but setup without a code, the consoles on your account and Remote all need a signed-in account. With no other signed-in phone, use Sign in inside the app or Sign in with your browser instead."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

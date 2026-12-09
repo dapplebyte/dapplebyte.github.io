@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Jakie są sposoby dodania konta?",
           "a": [
-            "Krok „Pobierz Account ID” ma dwie grupy. Zalecane logowanie obejmuje „Zaloguj się w aplikacji”, gdzie hasło wpisujesz na oficjalnej stronie, oraz „Zaloguj się w przeglądarce”, które działa z kluczami dostępu i menedżerami haseł. „Tylko konfiguracja lokalna” nie wymaga logowania: „Użyj Online ID” obsługuje konsole 4. generacji poniżej 8.0, a „Wpisz Account ID” w sekcji „Zaawansowane” przyjmuje identyfikator z innego telefonu, na którym ta aplikacja jest już zalogowana. Bez logowania nadal sparujesz konsolę i zagrasz w domu, ale nie skonfigurujesz jej bez kodu ani nie użyjesz połączenia zdalnego."
+            "Krok „Pobierz Account ID” ma dwie grupy. Zalecane logowanie obejmuje „Zaloguj się w aplikacji”, gdzie hasło wpisujesz na oficjalnej stronie, oraz „Zaloguj się w przeglądarce”, które działa z kluczami dostępu i menedżerami haseł. „Tylko konfiguracja lokalna” nie wymaga logowania: otwórz „Zaawansowane”, wybierz „Wpisz Account ID” i wpisz 12-znakowy identyfikator z innego telefonu, na którym ta aplikacja jest już zalogowana. Bez logowania nadal sparujesz konsolę i zagrasz w domu, ale nie skonfigurujesz jej bez kodu ani nie użyjesz połączenia zdalnego."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Czy mogę skonfigurować aplikację bez logowania?",
           "a": [
-            "Tak, przez „Tylko konfiguracja lokalna”. „Użyj Online ID” działa z konsolami 4. generacji poniżej 8.0; przy nowszych konsolach wybierz „Wpisz Account ID” w sekcji „Zaawansowane” i skopiuj identyfikator z „Ustawienia → Konta” na innym telefonie, na którym ta aplikacja jest zalogowana. Tak czy inaczej sparujesz konsolę i zagrasz w sieci domowej, ale konfiguracja bez kodu, konsole na Twoim koncie i połączenie zdalne wymagają zalogowanego konta. Online ID jest sprawdzane przez publiczną usługę."
+            "Tak, przez „Tylko konfiguracja lokalna”. Otwórz „Zaawansowane”, wybierz „Wpisz Account ID” i wpisz 12-znakowy identyfikator widoczny w „Ustawienia → Konta” na innym telefonie, na którym ta aplikacja jest zalogowana. To wystarczy, by sparować konsolę i grać w sieci domowej, ale konfiguracja bez kodu, konsole na Twoim koncie i połączenie zdalne wymagają zalogowanego konta. Jeśli nie masz innego zalogowanego telefonu, użyj zamiast tego „Zaloguj się w aplikacji” lub „Zaloguj się w przeglądarce”."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

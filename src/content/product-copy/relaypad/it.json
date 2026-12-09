@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "it",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "Dirette PS5 e PS4 su Twitch, YouTube, Kick e TikTok. Senza PC né capture card",
+  "shortDescription": "Gioca a PS5 e PS4 sul telefono, a casa o fuori. In diretta su Twitch senza PC.",
   "requires": "Richiede una PS5 o PS4 con Remote Play attivo nelle impostazioni.",
-  "tagline": "Relaypad collega il tuo telefono Android alla tua console e manda la partita in diretta su Twitch, YouTube, Kick, TikTok o qualsiasi server RTMP. È anche un client Remote Play e un controller, a casa o fuori.",
+  "tagline": "Gioca a PS5 e PS4 sul telefono, a casa o fuori. In diretta su Twitch senza PC.",
   "sections": [
     {
       "id": "intro",
+      "title": "Controller Remote Play gratuito, fino a 1080p60 sul telefono",
+      "paragraphs": [],
+      "bullets": [
+        "Telefono o tablet, con HEVC e HDR dove supportati",
+        "Fuori casa in 5G, 4G o da un altro Wi-Fi, di solito senza toccare il router",
+        "Pad virtuale con cinque layout, oppure inoltra un controller Bluetooth o USB",
+        "Uscita HDMI verso la TV, picture-in-picture e nitidezza FSR"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play non funziona? La Diagnostica connessione ti dice perché",
+      "paragraphs": [
+        "18 controlli su rete, console in riposo, banda Wi-Fi, latenza e tipo di NAT, con un report da mandarci via email."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "Dirette dei giochi PS5 e PS4 senza PC né capture card",
       "paragraphs": [
         "Relaypad collega il tuo telefono Android alla tua console e manda la partita in diretta su Twitch, YouTube, Kick, TikTok o qualsiasi server RTMP. È anche un client Remote Play e un controller, a casa o fuori."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Non registra lo schermo: in diretta va solo il gioco",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "Streaming della console senza PC: il telefono accanto alla TV",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: chiave stream o RTMP personalizzato",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: fotocamera, verticale 9:16 e multistream",
       "paragraphs": [
         "Le dirette gratuite vanno su una piattaforma e mostrano una piccola filigrana Relaypad. Pro aggiunge:"
@@ -56,25 +75,6 @@
         "Replay istantaneo degli ultimi 30 secondi",
         "Niente filigrana"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Controller Remote Play gratuito, fino a 1080p60 sul telefono",
-      "paragraphs": [],
-      "bullets": [
-        "Telefono o tablet, con HEVC e HDR dove supportati",
-        "Fuori casa in 5G, 4G o da un altro Wi-Fi, di solito senza toccare il router",
-        "Pad virtuale con cinque layout, oppure inoltra un controller Bluetooth o USB",
-        "Uscita HDMI verso la TV, picture-in-picture e nitidezza FSR"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play non funziona? La Diagnostica connessione ti dice perché",
-      "paragraphs": [
-        "18 controlli su rete, console in riposo, banda Wi-Fi, latenza e tipo di NAT, con un report da mandarci via email."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

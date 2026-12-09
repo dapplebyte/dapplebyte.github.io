@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "ko",
   "title": "Relaypad: 리모트 플레이·게임 방송",
-  "shortDescription": "PS5·PS4 라이브 스트리밍을 Twitch·YouTube·TikTok·Kick으로, PC·캡처보드 없이. 휴대폰이 패드가 되고 밖에서도 접속",
+  "shortDescription": "휴대폰으로 PS5·PS4 게임을 집에서도 밖에서도 플레이하세요. PC·캡처보드 없이 Twitch로 라이브 방송도 할 수 있어요",
   "requires": "PS5 또는 PS4 콘솔이 필요하며, 콘솔 설정에서 리모트 플레이를 켜 두어야 해요.",
-  "tagline": "Relaypad는 Android 휴대폰을 내 콘솔에 연결해 게임을 Twitch, YouTube, Kick, TikTok 또는 원하는 RTMP 서버로 바로 라이브 방송해요. 리모트 플레이 클라이언트이자 컨트롤러이기도 해서, 집에서도 밖에서 모바일 데이터로도 플레이할 수 있어요.",
+  "tagline": "휴대폰으로 PS5·PS4 게임을 집에서도 밖에서도 플레이하세요. PC·캡처보드 없이 Twitch로 라이브 방송도 할 수 있어요",
   "sections": [
     {
       "id": "intro",
+      "title": "무료 리모트 플레이 컨트롤러, 휴대폰에서 최대 1080p60",
+      "paragraphs": [],
+      "bullets": [
+        "휴대폰이나 태블릿에서 최대 1080p60, 지원 기기에서는 HEVC와 HDR",
+        "집 밖에서도 5G, 4G, 다른 Wi-Fi로 접속, 대부분 공유기 설정 필요 없음",
+        "가상 게임패드 레이아웃 5종과 레이아웃 편집기, 블루투스·USB 게임패드 입력 전달도 지원",
+        "HDMI TV 출력, 화면 속 화면, FSR 선명화, 지연을 보여 주는 성능 오버레이"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "리모트 플레이가 안 되나요? 연결 진단이 원인을 알려 줘요",
+      "paragraphs": [
+        "네트워크, 콘솔 대기 모드, Wi-Fi 대역, 지연, NAT 유형 등 18가지를 점검해요. 결과는 한 번에 복사하거나 이메일로 바로 보낼 수 있어요."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PS5·PS4 게임 방송, PC도 캡처보드도 필요 없어요",
       "paragraphs": [
         "Relaypad는 Android 휴대폰을 내 콘솔에 연결해 게임을 Twitch, YouTube, Kick, TikTok 또는 원하는 RTMP 서버로 바로 라이브 방송해요. 리모트 플레이 클라이언트이자 컨트롤러이기도 해서, 집에서도 밖에서 모바일 데이터로도 플레이할 수 있어요."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "화면 녹화가 아니라 게임 화면만 송출",
       "paragraphs": [],
       "bullets": [
@@ -26,7 +45,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "PC 없이 콘솔 방송: 휴대폰이 캡처보드 역할",
       "paragraphs": [],
       "bullets": [
@@ -36,7 +55,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok에 스트림 키로 방송, 커스텀 RTMP도 지원",
       "paragraphs": [],
       "bullets": [
@@ -49,7 +68,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: 캠 화면, 세로 방송 9:16, 두 플랫폼 동시 송출",
       "paragraphs": [
         "무료 방송은 한 번에 플랫폼 하나로 나가고, 모서리에 작은 Relaypad 워터마크가 붙어요. Pro에서 더해지는 기능:"
@@ -61,25 +80,6 @@
         "즉시 다시보기: 마지막 30초를 언제든 클립으로 저장",
         "모서리 워터마크 끄기"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "무료 리모트 플레이 컨트롤러, 휴대폰에서 최대 1080p60",
-      "paragraphs": [],
-      "bullets": [
-        "휴대폰이나 태블릿에서 최대 1080p60, 지원 기기에서는 HEVC와 HDR",
-        "집 밖에서도 5G, 4G, 다른 Wi-Fi로 접속, 대부분 공유기 설정 필요 없음",
-        "가상 게임패드 레이아웃 5종과 레이아웃 편집기, 블루투스·USB 게임패드 입력 전달도 지원",
-        "HDMI TV 출력, 화면 속 화면, FSR 선명화, 지연을 보여 주는 성능 오버레이"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "리모트 플레이가 안 되나요? 연결 진단이 원인을 알려 줘요",
-      "paragraphs": [
-        "네트워크, 콘솔 대기 모드, Wi-Fi 대역, 지연, NAT 유형 등 18가지를 점검해요. 결과는 한 번에 복사하거나 이메일로 바로 보낼 수 있어요."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -128,5 +128,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

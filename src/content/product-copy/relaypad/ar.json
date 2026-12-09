@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "ar",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "بث مباشر من PS5 وPS4 إلى Twitch وYouTube وKick وTikTok بلا حاسوب أو بطاقة التقاط",
+  "shortDescription": "العب PS5 وPS4 على هاتفك في المنزل أو خارجه، وابدأ البث على Twitch بلا حاسوب.",
   "requires": "يتطلب جهاز PS5 أو PS4 مع تفعيل Remote Play من إعداداته.",
-  "tagline": "يوصل Relaypad هاتف Android بجهاز الألعاب الخاص بك، ويبث اللعبة مباشرةً إلى Twitch أو YouTube أو Kick أو TikTok أو أي خادم RTMP. وهو أيضًا عميل Remote Play ويد تحكم، في المنزل أو خارجه.",
+  "tagline": "العب PS5 وPS4 على هاتفك في المنزل أو خارجه، وابدأ البث على Twitch بلا حاسوب.",
   "sections": [
     {
       "id": "intro",
+      "title": "يد تحكم Remote Play مجانية، حتى 1080p60 على هاتفك",
+      "paragraphs": [],
+      "bullets": [
+        "على الهاتف أو الجهاز اللوحي، مع HEVC و HDR حيث يدعمهما الجهاز",
+        "خارج المنزل عبر 5G أو 4G أو شبكة Wi-Fi أخرى، وغالبًا دون أي إعداد للراوتر",
+        "يد تحكم افتراضية بخمسة تخطيطات، أو مرّر يد تحكم Bluetooth أو USB إلى جهاز الألعاب",
+        "إخراج HDMI إلى التلفزيون، وصورة داخل صورة، وتحسين الحدة بتقنية FSR"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play لا يعمل؟ تشخيص الاتصال يكشف لك السبب",
+      "paragraphs": [
+        "18 فحصًا للشبكة، ووضع الراحة في جهاز الألعاب، ونطاق Wi-Fi، وزمن الاستجابة، ونوع NAT، مع تقرير يمكنك إرساله إلينا بالبريد."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "بث مباشر لألعاب PS5 و PS4 بلا حاسوب وبلا بطاقة التقاط",
       "paragraphs": [
         "يوصل Relaypad هاتف Android بجهاز الألعاب الخاص بك، ويبث اللعبة مباشرةً إلى Twitch أو YouTube أو Kick أو TikTok أو أي خادم RTMP. وهو أيضًا عميل Remote Play ويد تحكم، في المنزل أو خارجه."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "ليس تسجيلًا للشاشة: لا يصل إلى البث سوى اللعبة",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "بث جهاز الألعاب دون حاسوب: الهاتف يكفي",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch و YouTube و Kick و TikTok، بمفتاح البث أو خادم RTMP مخصّص",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: نافذة الكاميرا والبث الطولي 9:16 والبث على منصتين معًا",
       "paragraphs": [
         "يذهب البث المجاني إلى منصة واحدة، وتظهر فيه علامة Relaypad مائية صغيرة في الزاوية. ويضيف Pro:"
@@ -56,25 +75,6 @@
         "الإعادة الفورية لآخر 30 ثانية",
         "إيقاف العلامة المائية"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "يد تحكم Remote Play مجانية، حتى 1080p60 على هاتفك",
-      "paragraphs": [],
-      "bullets": [
-        "على الهاتف أو الجهاز اللوحي، مع HEVC و HDR حيث يدعمهما الجهاز",
-        "خارج المنزل عبر 5G أو 4G أو شبكة Wi-Fi أخرى، وغالبًا دون أي إعداد للراوتر",
-        "يد تحكم افتراضية بخمسة تخطيطات، أو مرّر يد تحكم Bluetooth أو USB إلى جهاز الألعاب",
-        "إخراج HDMI إلى التلفزيون، وصورة داخل صورة، وتحسين الحدة بتقنية FSR"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play لا يعمل؟ تشخيص الاتصال يكشف لك السبب",
-      "paragraphs": [
-        "18 فحصًا للشبكة، ووضع الراحة في جهاز الألعاب، ونطاق Wi-Fi، وزمن الاستجابة، ونوع NAT، مع تقرير يمكنك إرساله إلينا بالبريد."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

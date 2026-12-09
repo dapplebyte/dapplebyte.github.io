@@ -3,6 +3,18 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 111,
+      "name": "1.1.1",
+      "date": "2026-12-09",
+      "items": [
+        "Lỡ nhập ID trực tuyến hoặc email vào ô Account ID? Ứng dụng giờ sẽ nhắc và gợi ý \"Chuyển sang đăng nhập\"",
+        "Thêm lựa chọn \"Tôi không có tài khoản PlayStation hay máy chơi game\" ở bước tài khoản",
+        "Chuẩn bị phát trực tiếp ngay cả khi chưa thêm máy: chọn nền tảng, lưu khóa stream, thiết lập máy chơi game sau",
+        "Bản cập nhật giờ tải ngay trong ứng dụng; xong thì chạm Khởi động lại",
+        "Sửa lỗi hiếm gặp khiến ứng dụng thoát khi đang stream"
+      ]
+    },
+    {
       "code": 110,
       "name": "1.1.0",
       "date": "2026-11-18",
@@ -39,5 +51,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

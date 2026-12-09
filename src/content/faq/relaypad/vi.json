@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Có những cách nào để thêm tài khoản?",
           "a": [
-            "“Lấy Account ID của bạn” có hai nhóm. Nhóm đăng nhập, được khuyên dùng, gồm “Đăng nhập ngay trong ứng dụng”, dùng mật khẩu trên trang chính thức, và “Đăng nhập bằng trình duyệt”, dùng được passkey và trình quản lý mật khẩu. “Chỉ thiết lập nội bộ” không cần đăng nhập: “Dùng Online ID của bạn” dành cho máy thế hệ 4 chạy phiên bản dưới 8.0, còn “Nhập Account ID” trong “Nâng cao” lấy ID từ một điện thoại khác đã đăng nhập ứng dụng này. Không đăng nhập thì bạn vẫn ghép nối và chơi ở nhà được, nhưng không thể thiết lập không cần mã ghép nối hay dùng “Từ xa”."
+            "“Lấy Account ID của bạn” có hai nhóm. Nhóm đăng nhập, được khuyên dùng, gồm “Đăng nhập ngay trong ứng dụng”, dùng mật khẩu trên trang chính thức, và “Đăng nhập bằng trình duyệt”, dùng được passkey và trình quản lý mật khẩu. “Chỉ thiết lập nội bộ” không cần đăng nhập: mở “Nâng cao”, chọn “Nhập Account ID”, rồi nhập ID 12 ký tự lấy từ một điện thoại khác đã đăng nhập ứng dụng này. Không đăng nhập thì bạn vẫn ghép nối và chơi ở nhà được, nhưng không thể thiết lập không cần mã ghép nối hay dùng “Từ xa”."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Tôi có thiết lập được mà không cần đăng nhập không?",
           "a": [
-            "Được, với “Chỉ thiết lập nội bộ”. “Dùng Online ID của bạn” dùng được cho máy thế hệ 4 chạy phiên bản dưới 8.0; với máy mới hơn, hãy chọn “Nhập Account ID” trong “Nâng cao” và chép ID từ Cài đặt → Tài khoản trên một điện thoại khác đã đăng nhập ứng dụng này. Cách nào thì bạn cũng ghép nối và chơi được trong mạng nhà, nhưng thiết lập không cần mã ghép nối, danh sách máy chơi game trên tài khoản và “Từ xa” đều cần một tài khoản đã đăng nhập. Online ID được tra cứu qua một dịch vụ công khai."
+            "Được, với “Chỉ thiết lập nội bộ”. Mở “Nâng cao”, chọn “Nhập Account ID” rồi nhập ID 12 ký tự hiển thị trong Cài đặt → Tài khoản trên một điện thoại khác đã đăng nhập ứng dụng này. Như vậy là đủ để ghép nối và chơi trong mạng nhà, nhưng thiết lập không cần mã ghép nối, danh sách máy chơi game trên tài khoản và “Từ xa” đều cần một tài khoản đã đăng nhập. Nếu không có điện thoại nào khác đã đăng nhập, hãy dùng “Đăng nhập ngay trong ứng dụng” hoặc “Đăng nhập bằng trình duyệt”."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

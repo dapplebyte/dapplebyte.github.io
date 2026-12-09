@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "zh-cn",
   "title": "Relaypad: Remote Play 主机游戏直播",
-  "shortDescription": "PS5、PS4 手机开播：推流到 Twitch、YouTube、TikTok、Kick，不用电脑、不用采集卡。也能当手柄，出门在外照样连回家玩。",
+  "shortDescription": "在手机上玩 PS5 和 PS4，在家或出门都行。还能直播到 Twitch，不用电脑。",
   "requires": "需要一台已在设置里开启远程游玩（Remote Play）的 PS5 或 PS4 主机。",
-  "tagline": "Relaypad 让 Android 手机连上你自己的主机，直接把游戏推流到 Twitch、YouTube、Kick、TikTok，或任何 RTMP 服务器。它同时是 Remote Play 客户端和手柄，在家用 Wi-Fi、出门用移动数据都能玩。",
+  "tagline": "在手机上玩 PS5 和 PS4，在家或出门都行。还能直播到 Twitch，不用电脑。",
   "sections": [
     {
       "id": "intro",
+      "title": "免费的 Remote Play 手柄：用手机玩主机游戏，最高 1080p60",
+      "paragraphs": [],
+      "bullets": [
+        "在手机或平板上玩主机游戏，最高 1080p60，手机支持就能用 HEVC 与 HDR",
+        "不在家也能用 5G、4G 或别的 Wi-Fi 连回去，多数情况不用设置路由器",
+        "虚拟手柄有五套布局和布局编辑器，也能把蓝牙或 USB 手柄转发给主机",
+        "HDMI 接电视、画中画、FSR 锐化，还有显示延迟的性能叠加层"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play 连不上？连接诊断告诉你为什么",
+      "paragraphs": [
+        "18 项检查，覆盖网络、主机待机、Wi-Fi 频段、延迟与 NAT 类型。报告可以一键复制，或者直接发邮件给我们。"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PS5、PS4 游戏直播：不用电脑、不用采集卡",
       "paragraphs": [
         "Relaypad 让 Android 手机连上你自己的主机，直接把游戏推流到 Twitch、YouTube、Kick、TikTok，或任何 RTMP 服务器。它同时是 Remote Play 客户端和手柄，在家用 Wi-Fi、出门用移动数据都能玩。"
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "不是录屏：推出去的只有游戏画面",
       "paragraphs": [],
       "bullets": [
@@ -26,7 +45,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "不用电脑也能开播：手机就是你的主机直播设备",
       "paragraphs": [],
       "bullets": [
@@ -36,7 +55,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch、YouTube、Kick、TikTok 粘贴推流码就能开播，或自定义 RTMP 推流",
       "paragraphs": [],
       "bullets": [
@@ -49,7 +68,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro：摄像头露脸、竖屏 9:16、双平台同时推流",
       "paragraphs": [
         "免费直播一次推一个平台，画面角落有一个小小的 Relaypad 水印。Pro 再加上："
@@ -61,25 +80,6 @@
         "即时回放：随时把最近 30 秒存成片段",
         "关闭角落水印"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "免费的 Remote Play 手柄：用手机玩主机游戏，最高 1080p60",
-      "paragraphs": [],
-      "bullets": [
-        "在手机或平板上玩主机游戏，最高 1080p60，手机支持就能用 HEVC 与 HDR",
-        "不在家也能用 5G、4G 或别的 Wi-Fi 连回去，多数情况不用设置路由器",
-        "虚拟手柄有五套布局和布局编辑器，也能把蓝牙或 USB 手柄转发给主机",
-        "HDMI 接电视、画中画、FSR 锐化，还有显示延迟的性能叠加层"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play 连不上？连接诊断告诉你为什么",
-      "paragraphs": [
-        "18 项检查，覆盖网络、主机待机、Wi-Fi 频段、延迟与 NAT 类型。报告可以一键复制，或者直接发邮件给我们。"
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -128,5 +128,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

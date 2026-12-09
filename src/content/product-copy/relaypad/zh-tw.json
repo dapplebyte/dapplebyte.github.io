@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "zh-tw",
   "title": "Relaypad: Remote Play 主機遊戲直播",
-  "shortDescription": "PS5、PS4 免電腦、免擷取卡，用手機就能在 Twitch、YouTube、Kick、TikTok 開台實況。也能當遙控遊玩手把，人在外面照樣連回家玩。",
+  "shortDescription": "在手機上玩 PS5 和 PS4，在家或外出都行。還能直播到 Twitch，不用電腦。",
   "requires": "需要一台已在主機設定裡開啟「遙控遊玩」的 PS5 或 PS4 主機。",
-  "tagline": "Relaypad 讓 Android 手機連上你自己的主機，直接把遊戲實況到 Twitch、YouTube、Kick、TikTok，或任何 RTMP 伺服器。它同時是 Remote Play 客戶端與手把，在家或出門用行動數據都能玩。",
+  "tagline": "在手機上玩 PS5 和 PS4，在家或外出都行。還能直播到 Twitch，不用電腦。",
   "sections": [
     {
       "id": "intro",
+      "title": "免費的 Remote Play 手把：用手機玩主機遊戲，最高 1080p60",
+      "paragraphs": [],
+      "bullets": [
+        "在手機或平板上玩主機遊戲，最高 1080p60，手機支援就能用 HEVC 與 HDR",
+        "不在家也能用 5G、4G 或其他 Wi-Fi 連回去，多數情況不必設定路由器",
+        "虛擬手把有五套佈局和佈局編輯器，也能把藍牙或 USB 手把轉發給主機",
+        "HDMI 接電視、子母畫面、FSR 畫質銳化，還有顯示延遲的效能疊層"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play 連不上？連線醫生告訴你為什麼",
+      "paragraphs": [
+        "18 項檢查，涵蓋網路、主機待機、Wi-Fi 頻段、延遲與 NAT 類型。報告可以一鍵複製，或直接寄給我們。"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PS5、PS4 遊戲直播：免電腦、免擷取卡",
       "paragraphs": [
         "Relaypad 讓 Android 手機連上你自己的主機，直接把遊戲實況到 Twitch、YouTube、Kick、TikTok，或任何 RTMP 伺服器。它同時是 Remote Play 客戶端與手把，在家或出門用行動數據都能玩。"
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "不走螢幕錄製：播出去的只有遊戲畫面",
       "paragraphs": [],
       "bullets": [
@@ -26,7 +45,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "不用電腦也能開台：手機就是你的主機實況設備",
       "paragraphs": [],
       "bullets": [
@@ -37,7 +56,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch、YouTube、Kick、TikTok 都能開台，或自訂 RTMP 推流",
       "paragraphs": [],
       "bullets": [
@@ -50,7 +69,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro：鏡頭小視窗、直向 9:16、同時直播到兩個平台",
       "paragraphs": [
         "免費直播一次推一個平台，畫面角落有一個小小的 Relaypad 浮水印。Pro 再加上："
@@ -62,25 +81,6 @@
         "即時重播：隨時把最近 30 秒存成片段",
         "關閉角落浮水印"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "免費的 Remote Play 手把：用手機玩主機遊戲，最高 1080p60",
-      "paragraphs": [],
-      "bullets": [
-        "在手機或平板上玩主機遊戲，最高 1080p60，手機支援就能用 HEVC 與 HDR",
-        "不在家也能用 5G、4G 或其他 Wi-Fi 連回去，多數情況不必設定路由器",
-        "虛擬手把有五套佈局和佈局編輯器，也能把藍牙或 USB 手把轉發給主機",
-        "HDMI 接電視、子母畫面、FSR 畫質銳化，還有顯示延遲的效能疊層"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play 連不上？連線醫生告訴你為什麼",
-      "paragraphs": [
-        "18 項檢查，涵蓋網路、主機待機、Wi-Fi 頻段、延遲與 NAT 類型。報告可以一鍵複製，或直接寄給我們。"
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -129,5 +129,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

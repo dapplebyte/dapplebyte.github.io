@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "vi",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "Phát trực tiếp PS5/PS4 lên Twitch, YouTube, Kick, TikTok. Không PC/capture card",
+  "shortDescription": "Chơi PS5, PS4 trên điện thoại ở nhà hay ra ngoài. Live lên Twitch, không cần PC.",
   "requires": "Cần máy PS5 hoặc PS4 đã bật Remote Play trong phần cài đặt của máy.",
-  "tagline": "Relaypad kết nối điện thoại Android với máy chơi game của chính bạn và phát trực tiếp game lên Twitch, YouTube, Kick, TikTok hoặc bất kỳ máy chủ RTMP nào. Ứng dụng cũng là trình Remote Play và tay cầm, ở nhà hay ra ngoài.",
+  "tagline": "Chơi PS5, PS4 trên điện thoại ở nhà hay ra ngoài. Live lên Twitch, không cần PC.",
   "sections": [
     {
       "id": "intro",
+      "title": "Tay cầm Remote Play miễn phí, tới 1080p60 trên điện thoại",
+      "paragraphs": [],
+      "bullets": [
+        "Điện thoại hoặc máy tính bảng, có HEVC và HDR nếu máy hỗ trợ",
+        "Chơi xa nhà qua 5G, 4G hoặc Wi-Fi khác, thường không cần cài đặt router",
+        "Tay cầm ảo với năm bố cục, hoặc chuyển tiếp tay cầm Bluetooth hay USB",
+        "Xuất hình HDMI ra TV, cửa sổ nổi và làm nét FSR"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play không kết nối được? Chẩn đoán kết nối chỉ ra lý do",
+      "paragraphs": [
+        "18 mục kiểm tra mạng, chế độ nghỉ của máy, băng tần Wi-Fi, độ trễ và loại NAT, kèm báo cáo bạn có thể gửi email cho chúng tôi."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "Livestream game PS5, PS4 không cần máy tính, không cần card capture",
       "paragraphs": [
         "Relaypad kết nối điện thoại Android với máy chơi game của chính bạn và phát trực tiếp game lên Twitch, YouTube, Kick, TikTok hoặc bất kỳ máy chủ RTMP nào. Ứng dụng cũng là trình Remote Play và tay cầm, ở nhà hay ra ngoài."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Không quay màn hình: chỉ có game lên sóng",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "Stream máy chơi game lên Twitch, YouTube không cần PC",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: stream key hoặc RTMP tùy chỉnh",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: facecam, khung dọc 9:16 và phát đa nền tảng",
       "paragraphs": [
         "Bản miễn phí phát lên một nền tảng và có một hình mờ Relaypad nhỏ ở góc. Pro thêm:"
@@ -56,25 +75,6 @@
         "Phát lại tức thì 30 giây gần nhất",
         "Tắt hình mờ"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Tay cầm Remote Play miễn phí, tới 1080p60 trên điện thoại",
-      "paragraphs": [],
-      "bullets": [
-        "Điện thoại hoặc máy tính bảng, có HEVC và HDR nếu máy hỗ trợ",
-        "Chơi xa nhà qua 5G, 4G hoặc Wi-Fi khác, thường không cần cài đặt router",
-        "Tay cầm ảo với năm bố cục, hoặc chuyển tiếp tay cầm Bluetooth hay USB",
-        "Xuất hình HDMI ra TV, cửa sổ nổi và làm nét FSR"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play không kết nối được? Chẩn đoán kết nối chỉ ra lý do",
-      "paragraphs": [
-        "18 mục kiểm tra mạng, chế độ nghỉ của máy, băng tần Wi-Fi, độ trễ và loại NAT, kèm báo cáo bạn có thể gửi email cho chúng tôi."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

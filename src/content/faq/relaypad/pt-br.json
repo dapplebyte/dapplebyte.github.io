@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Quais são as formas de adicionar uma conta?",
           "a": [
-            "“Obtenha o seu Account ID” oferece dois grupos. O de login, que é o recomendado, tem “Entrar dentro do app”, que usa a sua senha na página oficial, e “Entrar pelo navegador”, que funciona com chaves de acesso e gerenciadores de senhas. “Só configuração local” não precisa de login: “Usar o seu Online ID” atende consoles de 4ª geração abaixo da 8.0, e “Digitar um Account ID”, em “Avançado”, usa o ID de outro celular onde este app já está logado. Sem login, você ainda consegue parear e jogar em casa, mas não consegue configurar sem código nem usar “Remoto”."
+            "“Obtenha o seu Account ID” oferece dois grupos. O de login, que é o recomendado, tem “Entrar dentro do app”, que usa a sua senha na página oficial, e “Entrar pelo navegador”, que funciona com chaves de acesso e gerenciadores de senhas. “Só configuração local” não precisa de login: abra “Avançado”, escolha “Digitar um Account ID” e digite o ID de 12 caracteres de outro celular onde este app já está logado. Sem login, você ainda consegue parear e jogar em casa, mas não consegue configurar sem código nem usar “Remoto”."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Dá para configurar sem fazer login?",
           "a": [
-            "Dá, com “Só configuração local”. “Usar o seu Online ID” funciona para consoles de 4ª geração abaixo da 8.0; para consoles mais novos, escolha “Digitar um Account ID” em “Avançado” e copie o ID em Configurações, Contas de outro celular onde este app esteja logado. Nos dois casos você consegue parear e jogar na rede de casa, mas configurar sem código, ver os consoles da sua conta e usar “Remoto” exigem uma conta com login. O Online ID é consultado por meio de um serviço público."
+            "Dá, com “Só configuração local”. Abra “Avançado”, escolha “Digitar um Account ID” e digite o ID de 12 caracteres que aparece em Configurações, Contas de outro celular onde este app esteja logado. Isso já basta para parear e jogar na rede de casa, mas configurar sem código, ver os consoles da sua conta e usar “Remoto” exigem uma conta com login. Se você não tiver outro celular logado, use “Entrar dentro do app” ou “Entrar pelo navegador”."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

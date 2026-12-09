@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "ja",
   "title": "Relaypad: リモートプレイ・ゲーム配信",
-  "shortDescription": "PS5・PS4 をライブ実況、Twitch・YouTube・TikTok・Kick へ。PC・キャプチャーボード不要。スマホがパッドになり外出先からも遊べます",
+  "shortDescription": "PS5・PS4 のゲームをスマホで、自宅でも外出先でもプレイ。Twitch へのライブ配信も PC・キャプチャーボードなしでできます",
   "requires": "PS5 または PS4 のゲーム機が必要です。ゲーム機の設定でリモートプレイを有効にしておいてください。",
-  "tagline": "Relaypad は Android スマートフォンを自分のゲーム機につなぎ、ゲームをそのまま Twitch、YouTube、Kick、TikTok、または任意の RTMP サーバーへライブ配信します。リモートプレイ用のクライアントとコントローラーとしても使え、自宅でも外出先のモバイルデータ通信でも遊べます。",
+  "tagline": "PS5・PS4 のゲームをスマホで、自宅でも外出先でもプレイ。Twitch へのライブ配信も PC・キャプチャーボードなしでできます",
   "sections": [
     {
       "id": "intro",
+      "title": "無料のリモートプレイ用コントローラー、スマホで最大 1080p60",
+      "paragraphs": [],
+      "bullets": [
+        "スマホやタブレットで最大 1080p60、対応機種なら HEVC と HDR",
+        "外出先から 5G、4G、別の Wi-Fi で接続、たいていルーターの設定は不要",
+        "仮想パッドは 5 つのレイアウトとレイアウト編集つき、Bluetooth や USB のゲームパッドの入力転送にも対応",
+        "HDMI でテレビ出力、ピクチャーインピクチャー、FSR シャープネス、遅延がわかるパフォーマンス表示"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "リモートプレイがつながらない？接続診断で原因がわかる",
+      "paragraphs": [
+        "ネットワーク、ゲーム機のスタンバイ、Wi-Fi の周波数帯、遅延、NAT タイプなど 18 項目をチェックします。結果はワンタップでコピーでき、そのままメールで送ることもできます。"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PS5・PS4 のゲーム配信・実況、PC もキャプチャーボードも不要",
       "paragraphs": [
         "Relaypad は Android スマートフォンを自分のゲーム機につなぎ、ゲームをそのまま Twitch、YouTube、Kick、TikTok、または任意の RTMP サーバーへライブ配信します。リモートプレイ用のクライアントとコントローラーとしても使え、自宅でも外出先のモバイルデータ通信でも遊べます。"
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "画面録画ではなく、ゲーム画面だけを配信",
       "paragraphs": [],
       "bullets": [
@@ -26,7 +45,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "PC なしでゲーム機を配信：スマホがキャプチャーボード代わり",
       "paragraphs": [],
       "bullets": [
@@ -36,7 +55,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch、YouTube、Kick、TikTok にストリームキーで配信、カスタム RTMP にも対応",
       "paragraphs": [],
       "bullets": [
@@ -49,7 +68,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro：顔出しカメラ、縦型 9:16、2 か所同時配信",
       "paragraphs": [
         "無料の配信は一度に 1 つのプラットフォームへ届き、隅に小さな Relaypad のウォーターマークが入ります。Pro で増えるもの："
@@ -61,25 +80,6 @@
         "インスタントリプレイ：直前 30 秒をいつでもクリップとして保存",
         "隅のウォーターマークをオフ"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "無料のリモートプレイ用コントローラー、スマホで最大 1080p60",
-      "paragraphs": [],
-      "bullets": [
-        "スマホやタブレットで最大 1080p60、対応機種なら HEVC と HDR",
-        "外出先から 5G、4G、別の Wi-Fi で接続、たいていルーターの設定は不要",
-        "仮想パッドは 5 つのレイアウトとレイアウト編集つき、Bluetooth や USB のゲームパッドの入力転送にも対応",
-        "HDMI でテレビ出力、ピクチャーインピクチャー、FSR シャープネス、遅延がわかるパフォーマンス表示"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "リモートプレイがつながらない？接続診断で原因がわかる",
-      "paragraphs": [
-        "ネットワーク、ゲーム機のスタンバイ、Wi-Fi の周波数帯、遅延、NAT タイプなど 18 項目をチェックします。結果はワンタップでコピーでき、そのままメールで送ることもできます。"
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -128,5 +128,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

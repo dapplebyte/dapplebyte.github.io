@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Apa saja cara menambahkan akun?",
           "a": [
-            "Dapatkan Account ID Anda menawarkan dua kelompok. Kelompok masuk akun, yang direkomendasikan, berisi Masuk di dalam aplikasi, yang memakai kata sandi Anda di halaman resmi, dan Masuk lewat browser, yang mendukung passkey dan pengelola kata sandi. Hanya penyiapan lokal tidak perlu masuk: Pakai Online ID Anda untuk konsol generasi ke-4 di bawah 8.0, dan Masukkan Account ID di bawah Lanjutan mengambil ID dari ponsel lain yang sudah masuk di aplikasi ini. Tanpa masuk, Anda tetap bisa menyandingkan dan main di rumah, tetapi tidak bisa menyiapkan tanpa kode atau memakai Jarak jauh."
+            "Dapatkan Account ID Anda menawarkan dua kelompok. Kelompok masuk akun, yang direkomendasikan, berisi Masuk di dalam aplikasi, yang memakai kata sandi Anda di halaman resmi, dan Masuk lewat browser, yang mendukung passkey dan pengelola kata sandi. Hanya penyiapan lokal tidak perlu masuk: buka Lanjutan dan pilih Masukkan Account ID, lalu ketik ID 12 karakter dari ponsel lain yang sudah masuk di aplikasi ini. Tanpa masuk, Anda tetap bisa menyandingkan dan main di rumah, tetapi tidak bisa menyiapkan tanpa kode atau memakai Jarak jauh."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Bisakah saya menyiapkannya tanpa masuk akun?",
           "a": [
-            "Bisa, dengan Hanya penyiapan lokal. Pakai Online ID Anda berfungsi untuk konsol generasi ke-4 di bawah 8.0; untuk konsol yang lebih baru, pilih Masukkan Account ID di bawah Lanjutan lalu salin ID dari Setelan, Akun di ponsel lain yang sudah masuk di aplikasi ini. Dengan cara mana pun, Anda bisa menyandingkan dan main di jaringan rumah, tetapi penyiapan tanpa kode, konsol di akun Anda, dan Jarak jauh semuanya butuh akun yang sudah masuk. Online ID dicari lewat layanan publik."
+            "Bisa, dengan Hanya penyiapan lokal. Buka Lanjutan, pilih Masukkan Account ID, lalu ketik ID 12 karakter yang tampil di Setelan, Akun pada ponsel lain yang sudah masuk di aplikasi ini. Itu cukup untuk menyandingkan dan main di jaringan rumah, tetapi penyiapan tanpa kode, konsol di akun Anda, dan Jarak jauh semuanya butuh akun yang sudah masuk. Jika tidak ada ponsel lain yang sudah masuk, pakai Masuk di dalam aplikasi atau Masuk lewat browser."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

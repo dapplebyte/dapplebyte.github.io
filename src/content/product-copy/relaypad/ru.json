@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "ru",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "Стрим игр с PS5 и PS4 на Twitch, YouTube, Kick, TikTok. Без ПК и карты захвата.",
+  "shortDescription": "Играйте в PS5 и PS4 на телефоне, дома и вне дома. Стримьте на Twitch без ПК.",
   "requires": "Нужна консоль PS5 или PS4, на которой в настройках включён Remote Play.",
-  "tagline": "Relaypad подключает Android-телефон к вашей консоли и выводит игру в эфир на Twitch, YouTube, Kick, TikTok или любой RTMP-сервер. Это ещё и клиент Remote Play и геймпад — дома и вне дома.",
+  "tagline": "Играйте в PS5 и PS4 на телефоне, дома и вне дома. Стримьте на Twitch без ПК.",
   "sections": [
     {
       "id": "intro",
+      "title": "Бесплатный геймпад Remote Play, до 1080p60 на телефоне",
+      "paragraphs": [],
+      "bullets": [
+        "Телефон или планшет, HEVC и HDR там, где они поддерживаются",
+        "Вне дома через 5G, 4G или другой Wi-Fi, обычно без настройки роутера",
+        "Экранный геймпад с пятью раскладками или проброс Bluetooth- и USB-геймпада",
+        "Вывод на телевизор по HDMI, картинка в картинке и резкость FSR"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play не работает? Диагностика подключения покажет причину",
+      "paragraphs": [
+        "18 проверок: сеть, режим покоя консоли, диапазон Wi-Fi, задержка и тип NAT. Отчёт можно отправить нам по почте."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "Стрим игр с PS5 и PS4 без ПК и без карты захвата",
       "paragraphs": [
         "Relaypad подключает Android-телефон к вашей консоли и выводит игру в эфир на Twitch, YouTube, Kick, TikTok или любой RTMP-сервер. Это ещё и клиент Remote Play и геймпад — дома и вне дома."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Не запись экрана: в эфир идёт только игра",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "Стрим с консоли без компьютера",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: ключ стрима или свой RTMP",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: окно камеры, вертикальный 9:16 и мультистрим",
       "paragraphs": [
         "Бесплатный стрим идёт на одну платформу, в углу — маленький водяной знак Relaypad. Pro добавляет:"
@@ -56,25 +75,6 @@
         "Мгновенный повтор последних 30 секунд",
         "Отключение водяного знака"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Бесплатный геймпад Remote Play, до 1080p60 на телефоне",
-      "paragraphs": [],
-      "bullets": [
-        "Телефон или планшет, HEVC и HDR там, где они поддерживаются",
-        "Вне дома через 5G, 4G или другой Wi-Fi, обычно без настройки роутера",
-        "Экранный геймпад с пятью раскладками или проброс Bluetooth- и USB-геймпада",
-        "Вывод на телевизор по HDMI, картинка в картинке и резкость FSR"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play не работает? Диагностика подключения покажет причину",
-      "paragraphs": [
-        "18 проверок: сеть, режим покоя консоли, диапазон Wi-Fi, задержка и тип NAT. Отчёт можно отправить нам по почте."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

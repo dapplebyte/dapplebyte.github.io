@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "hi",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "PS5, PS4 स्ट्रीम करें Twitch, YouTube, Kick, TikTok पर, बिना PC या कैप्चर कार्ड",
+  "shortDescription": "फ़ोन पर PS5 और PS4 खेलें, घर या बाहर। बिना PC के Twitch पर लाइव स्ट्रीम करें।",
   "requires": "इसके लिए ऐसा PS5 या PS4 कंसोल चाहिए जिसकी सेटिंग्स में Remote Play चालू हो।",
-  "tagline": "Relaypad आपके Android फ़ोन को आपके अपने कंसोल से जोड़ता है और गेम को सीधे Twitch, YouTube, Kick, TikTok या किसी भी RTMP सर्वर पर लाइव भेजता है। यह एक Remote Play क्लाइंट और कंट्रोलर भी है, घर पर भी और बाहर भी।",
+  "tagline": "फ़ोन पर PS5 और PS4 खेलें, घर या बाहर। बिना PC के Twitch पर लाइव स्ट्रीम करें।",
   "sections": [
     {
       "id": "intro",
+      "title": "मुफ़्त Remote Play कंट्रोलर, फ़ोन पर 1080p60 तक",
+      "paragraphs": [],
+      "bullets": [
+        "फ़ोन या टैबलेट पर, जहाँ सपोर्ट हो वहाँ HEVC और HDR के साथ",
+        "घर से बाहर 5G, 4G या दूसरे Wi-Fi से, ज़्यादातर बिना राउटर सेटअप के",
+        "पाँच लेआउट वाला वर्चुअल गेमपैड, या ब्लूटूथ या USB पैड को कंसोल तक फ़ॉरवर्ड करें",
+        "HDMI से TV आउटपुट, पिक्चर-इन-पिक्चर और FSR शार्पनिंग"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play काम नहीं कर रहा? कनेक्शन डॉक्टर बताएगा क्यों",
+      "paragraphs": [
+        "नेटवर्क, कंसोल का रेस्ट मोड, Wi-Fi बैंड, लेटेंसी और NAT टाइप समेत 18 जाँचें, और एक रिपोर्ट जो आप हमें ईमेल कर सकते हैं।"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "बिना PC और बिना कैप्चर कार्ड के PS5 और PS4 गेम लाइव स्ट्रीम करें",
       "paragraphs": [
         "Relaypad आपके Android फ़ोन को आपके अपने कंसोल से जोड़ता है और गेम को सीधे Twitch, YouTube, Kick, TikTok या किसी भी RTMP सर्वर पर लाइव भेजता है। यह एक Remote Play क्लाइंट और कंट्रोलर भी है, घर पर भी और बाहर भी।"
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "स्क्रीन रिकॉर्डिंग नहीं: लाइव में सिर्फ़ गेम जाता है",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "बिना PC के कंसोल स्ट्रीमिंग सेटअप",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: स्ट्रीम की या कस्टम RTMP",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: कैमरा विंडो, वर्टिकल 9:16 और एक साथ दो प्लेटफ़ॉर्म",
       "paragraphs": [
         "मुफ़्त लाइव एक प्लेटफ़ॉर्म पर जाता है और उसके कोने में Relaypad का छोटा वॉटरमार्क रहता है। Pro में ये जुड़ता है:"
@@ -56,25 +75,6 @@
         "पिछले 30 सेकंड का इंस्टेंट रीप्ले",
         "कोने का वॉटरमार्क बंद करें"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "मुफ़्त Remote Play कंट्रोलर, फ़ोन पर 1080p60 तक",
-      "paragraphs": [],
-      "bullets": [
-        "फ़ोन या टैबलेट पर, जहाँ सपोर्ट हो वहाँ HEVC और HDR के साथ",
-        "घर से बाहर 5G, 4G या दूसरे Wi-Fi से, ज़्यादातर बिना राउटर सेटअप के",
-        "पाँच लेआउट वाला वर्चुअल गेमपैड, या ब्लूटूथ या USB पैड को कंसोल तक फ़ॉरवर्ड करें",
-        "HDMI से TV आउटपुट, पिक्चर-इन-पिक्चर और FSR शार्पनिंग"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play काम नहीं कर रहा? कनेक्शन डॉक्टर बताएगा क्यों",
-      "paragraphs": [
-        "नेटवर्क, कंसोल का रेस्ट मोड, Wi-Fi बैंड, लेटेंसी और NAT टाइप समेत 18 जाँचें, और एक रिपोर्ट जो आप हमें ईमेल कर सकते हैं।"
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

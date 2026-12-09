@@ -2,12 +2,31 @@
   "slug": "relaypad",
   "locale": "nl",
   "title": "Relaypad: Remote Play & Live",
-  "shortDescription": "PS5/PS4 streamen naar Twitch, YouTube, Kick, TikTok. Zonder pc of capturekaart.",
+  "shortDescription": "Speel PS5 en PS4 op je telefoon, thuis en onderweg. Live op Twitch, zonder pc.",
   "requires": "Vereist een PS5 of PS4 met Remote Play ingeschakeld.",
-  "tagline": "Relaypad verbindt je Android-telefoon met je eigen console en zendt de game live uit naar Twitch, YouTube, Kick, TikTok of een willekeurige RTMP-server. Het is ook een Remote Play-client en controller, thuis of onderweg.",
+  "tagline": "Speel PS5 en PS4 op je telefoon, thuis en onderweg. Live op Twitch, zonder pc.",
   "sections": [
     {
       "id": "intro",
+      "title": "Gratis Remote Play-controller, tot 1080p60 op je telefoon",
+      "paragraphs": [],
+      "bullets": [
+        "Op telefoon of tablet, met HEVC en HDR waar ondersteund",
+        "Buitenshuis via 5G, 4G of ander Wi-Fi, meestal zonder routerinstellingen",
+        "Schermcontroller met vijf indelingen, of stuur een Bluetooth- of USB-controller door",
+        "HDMI-uitvoer naar de tv, scherm-in-scherm en FSR-verscherping"
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Remote Play werkt niet? De verbindingsdokter zoekt uit waarom",
+      "paragraphs": [
+        "18 controles voor netwerk, console-standby, Wi-Fi-band, vertraging en NAT-type; het rapport kun je ons mailen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "virtual-gamepad",
       "title": "PS5- en PS4-games livestreamen zonder pc en zonder capturekaart",
       "paragraphs": [
         "Relaypad verbindt je Android-telefoon met je eigen console en zendt de game live uit naar Twitch, YouTube, Kick, TikTok of een willekeurige RTMP-server. Het is ook een Remote Play-client en controller, thuis of onderweg."
@@ -15,7 +34,7 @@
       "bullets": []
     },
     {
-      "id": "use-cases",
+      "id": "console-streaming",
       "title": "Geen schermopname: alleen de game gaat live",
       "paragraphs": [],
       "bullets": [
@@ -24,7 +43,7 @@
       ]
     },
     {
-      "id": "virtual-gamepad",
+      "id": "remote-play-away",
       "title": "Console streamen zonder pc, alleen met je telefoon",
       "paragraphs": [],
       "bullets": [
@@ -34,7 +53,7 @@
       ]
     },
     {
-      "id": "console-streaming",
+      "id": "connection-doctor",
       "title": "Twitch, YouTube, Kick, TikTok: streamsleutel of eigen RTMP-server",
       "paragraphs": [],
       "bullets": [
@@ -44,7 +63,7 @@
       ]
     },
     {
-      "id": "remote-play-away",
+      "id": "guided-setup",
       "title": "Relaypad Pro: facecam, staand 9:16 en multistream",
       "paragraphs": [
         "Gratis livestreams gaan naar één platform en tonen een klein Relaypad-watermerk. Pro voegt toe:"
@@ -56,25 +75,6 @@
         "Directe herhaling van de laatste 30 seconden",
         "Geen watermerk"
       ]
-    },
-    {
-      "id": "connection-doctor",
-      "title": "Gratis Remote Play-controller, tot 1080p60 op je telefoon",
-      "paragraphs": [],
-      "bullets": [
-        "Op telefoon of tablet, met HEVC en HDR waar ondersteund",
-        "Buitenshuis via 5G, 4G of ander Wi-Fi, meestal zonder routerinstellingen",
-        "Schermcontroller met vijf indelingen, of stuur een Bluetooth- of USB-controller door",
-        "HDMI-uitvoer naar de tv, scherm-in-scherm en FSR-verscherping"
-      ]
-    },
-    {
-      "id": "guided-setup",
-      "title": "Remote Play werkt niet? De verbindingsdokter zoekt uit waarom",
-      "paragraphs": [
-        "18 controles voor netwerk, console-standby, Wi-Fi-band, vertraging en NAT-type; het rapport kun je ons mailen."
-      ],
-      "bullets": []
     },
     {
       "id": "pricing",
@@ -122,5 +122,5 @@
       "bullets": []
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "In quali modi posso aggiungere un account?",
           "a": [
-            "«Ottieni il tuo Account ID» offre due gruppi. L'accesso, quello consigliato, comprende «Accedi dentro l'app», che usa la tua password sulla pagina ufficiale, e «Accedi con il browser», che funziona con passkey e gestori di password. «Solo configurazione locale» non richiede l'accesso: «Usa il tuo Online ID» copre le console di 4ª generazione con versione inferiore alla 8.0, e «Inserisci un Account ID» in «Avanzate» prende l'ID da un altro telefono su cui questa app ha già effettuato l'accesso. Senza accesso puoi comunque abbinare e giocare a casa, ma non configurare senza codice né usare «Remoto»."
+            "«Ottieni il tuo Account ID» offre due gruppi. L'accesso, quello consigliato, comprende «Accedi dentro l'app», che usa la tua password sulla pagina ufficiale, e «Accedi con il browser», che funziona con passkey e gestori di password. «Solo configurazione locale» non richiede l'accesso: apri «Avanzate», scegli «Inserisci un Account ID» e digita l'ID di 12 caratteri preso da un altro telefono su cui questa app ha già effettuato l'accesso. Senza accesso puoi comunque abbinare e giocare a casa, ma non configurare senza codice né usare «Remoto»."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Posso configurare tutto senza accedere?",
           "a": [
-            "Sì, con «Solo configurazione locale». «Usa il tuo Online ID» funziona con le console di 4ª generazione con versione inferiore alla 8.0; per le console più recenti scegli «Inserisci un Account ID» in «Avanzate» e copia l'ID da Impostazioni → Account su un altro telefono dove questa app ha effettuato l'accesso. In entrambi i casi puoi abbinare e giocare sulla rete di casa, ma la configurazione senza codice, le console del tuo account e «Remoto» richiedono un account con l'accesso effettuato. Un Online ID viene cercato tramite un servizio pubblico."
+            "Sì, con «Solo configurazione locale». Apri «Avanzate», scegli «Inserisci un Account ID» e digita l'ID di 12 caratteri che trovi in Impostazioni → Account su un altro telefono dove questa app ha effettuato l'accesso. Basta per abbinare e giocare sulla rete di casa, ma la configurazione senza codice, le console del tuo account e «Remoto» richiedono un account con l'accesso effettuato. Se non hai un altro telefono con l'accesso effettuato, usa invece «Accedi dentro l'app» o «Accedi con il browser»."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

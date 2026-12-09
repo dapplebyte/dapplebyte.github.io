@@ -3,6 +3,18 @@
   "locale": "en",
   "entries": [
     {
+      "code": 111,
+      "name": "1.1.1",
+      "date": "2026-12-09",
+      "items": [
+        "Typed your online ID or email in the Account ID box? The app now points it out and offers \"Sign in instead\"",
+        "New \"I don't have a PlayStation account or console\" option on the account step",
+        "Go Live before adding a console: pick a platform and save your stream key now, set up the console later",
+        "Updates now download inside the app; tap Restart when it's ready",
+        "Fixed a rare crash while streaming"
+      ]
+    },
+    {
       "code": 110,
       "name": "1.1.0",
       "date": "2026-11-18",
@@ -39,5 +51,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }

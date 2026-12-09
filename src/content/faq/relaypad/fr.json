@@ -185,7 +185,7 @@
           "id": "login_paths",
           "q": "Quelles sont les façons d'ajouter un compte ?",
           "a": [
-            "« Obtenir votre Account ID » propose deux groupes. La connexion, recommandée, comprend « Se connecter dans l'application », qui utilise votre mot de passe sur la page officielle, et « Se connecter avec le navigateur », compatible avec les clés d'accès et les gestionnaires de mots de passe. « Configuration locale uniquement » ne demande aucune connexion : « Utiliser votre Online ID » couvre les consoles de 4e génération antérieures à la 8.0, et « Saisir un Account ID », dans « Avancé », reprend l'ID d'un autre téléphone où cette application est déjà connectée. Sans connexion, vous pouvez quand même appairer et jouer à la maison, mais pas configurer sans code ni utiliser « À distance »."
+            "« Obtenir votre Account ID » propose deux groupes. La connexion, recommandée, comprend « Se connecter dans l'application », qui utilise votre mot de passe sur la page officielle, et « Se connecter avec le navigateur », compatible avec les clés d'accès et les gestionnaires de mots de passe. « Configuration locale uniquement » ne demande aucune connexion : ouvrez « Avancé », choisissez « Saisir un Account ID », puis saisissez l'ID de 12 caractères d'un autre téléphone où cette application est déjà connectée. Sans connexion, vous pouvez quand même appairer et jouer à la maison, mais pas configurer sans code ni utiliser « À distance »."
           ]
         },
         {
@@ -220,7 +220,7 @@
           "id": "local_setup_limits",
           "q": "Puis-je tout configurer sans me connecter ?",
           "a": [
-            "Oui, avec « Configuration locale uniquement ». « Utiliser votre Online ID » fonctionne pour les consoles de 4e génération antérieures à la 8.0 ; pour les consoles plus récentes, choisissez « Saisir un Account ID » dans « Avancé » et copiez l'ID depuis Paramètres → Comptes sur un autre téléphone où cette application est connectée. Dans les deux cas, vous pouvez appairer et jouer sur votre réseau domestique, mais la configuration sans code, les consoles de votre compte et « À distance » demandent un compte connecté. Un Online ID est recherché via un service public."
+            "Oui, avec « Configuration locale uniquement ». Ouvrez « Avancé », choisissez « Saisir un Account ID » et saisissez l'ID de 12 caractères affiché dans Paramètres → Comptes sur un autre téléphone où cette application est connectée. Cela suffit pour appairer et jouer sur votre réseau domestique, mais la configuration sans code, les consoles de votre compte et « À distance » demandent un compte connecté. Si vous n'avez pas d'autre téléphone connecté, utilisez plutôt « Se connecter dans l'application » ou « Se connecter avec le navigateur »."
           ]
         },
         {
@@ -850,5 +850,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-18"
+  "extractedAt": "2026-12-09"
 }
