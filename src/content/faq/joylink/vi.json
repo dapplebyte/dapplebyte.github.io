@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux hoặc Steam Link không nhận tay cầm.",
+          "a": [
+            "Steam và Steam Link tìm tay cầm thông qua SDL. Thiết bị kết hợp mặc định của JoyLink còn kèm cả bàn phím và chuột, nên Linux có thể xếp nó vào nhóm bàn phím. Hãy bật Cài đặt → Kết nối → Chế độ rút gọn (chỉ tay cầm), sau đó vào Steam → Settings → Controller và bật Steam Input cho tay cầm phổ thông. Nếu máy tính vẫn hiện thiết bị cũ, hãy gỡ JoyLink khỏi danh sách Bluetooth của máy đó rồi ghép đôi lại."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Trên Android TV, nhấn một nút lại kích hoạt nhiều thao tác cùng lúc, hoặc các nút bị lẫn lộn.",
+          "a": [
+            "Android TV ánh xạ tay cầm theo cách riêng, và thiết bị kết hợp còn gửi cả phím bàn phím lẫn phím media, khiến một số màn hình chính của TV phản hồi theo. Hãy bật Cài đặt → Kết nối → Chế độ rút gọn (chỉ tay cầm) rồi kết nối lại; nếu TV vẫn hiện thiết bị cũ, hãy gỡ nó khỏi danh sách Bluetooth của TV rồi ghép đôi lại. Để di chuyển trong menu, chế độ Điều khiển TV sẽ phù hợp hơn."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "Máy bên kia không nhận ra JoyLink, hoặc coi nó là bàn phím và chuột.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux of Steam Link negeert de gamepad.",
+          "a": [
+            "Steam en Steam Link vinden gamepads via SDL. Het standaard combi-apparaat van JoyLink bevat ook een toetsenbord en muis, en Linux kan het daardoor bij de toetsenborden indelen. Zet Instellingen → Verbinding → Eenvoudige modus (alleen gamepad) aan en zet daarna in Steam → Instellingen → Controller Steam Input voor generieke controllers aan. Toont de computer nog het oude apparaat? Verwijder JoyLink dan uit de Bluetooth-lijst van de computer en koppel opnieuw."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Op Android TV doen de knoppen meerdere dingen tegelijk, of lopen ze door elkaar.",
+          "a": [
+            "Android TV wijst gamepads op zijn eigen manier toe, en het combi-apparaat stuurt ook toetsenbord- en mediatoetsen waar sommige tv-launchers op reageren. Zet Instellingen → Verbinding → Eenvoudige modus (alleen gamepad) aan en maak opnieuw verbinding; toont de tv nog het oude apparaat, verwijder het dan uit de Bluetooth-lijst van de tv en koppel opnieuw. Om door menu's te navigeren is de modus ‘Tv-afstandsbediening’ geschikter."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "De host herkent JoyLink niet, of ziet hem als toetsenbord en muis.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

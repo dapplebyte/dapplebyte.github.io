@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux atau Steam Link mengabaikan gamepad-nya.",
+          "a": [
+            "Steam dan Steam Link mencari gamepad lewat SDL. Perangkat gabungan bawaan JoyLink juga membawa keyboard dan mouse, sehingga Linux bisa saja menggolongkannya sebagai keyboard. Aktifkan Setelan → Koneksi → Mode ringkas (hanya gamepad), lalu di Steam → Settings → Controller aktifkan Steam Input untuk kontroler generik. Kalau komputer masih menampilkan perangkat lama, hapus JoyLink dari daftar Bluetooth-nya lalu sandingkan ulang."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Di Android TV, satu tombol memicu beberapa aksi sekaligus, atau tombolnya terasa tertukar.",
+          "a": [
+            "Android TV memetakan gamepad dengan caranya sendiri, dan perangkat gabungan juga mengirim tombol keyboard dan tombol media yang ditanggapi sebagian launcher TV. Aktifkan Setelan → Koneksi → Mode ringkas (hanya gamepad) lalu sambungkan ulang; kalau TV masih menampilkan perangkat lama, hapus dari daftar Bluetooth TV lalu sandingkan ulang. Untuk berpindah-pindah di menu, mode Remote TV lebih cocok."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "Perangkat tujuan tidak mengenali JoyLink, atau menganggapnya keyboard dan mouse.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

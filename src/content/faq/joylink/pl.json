@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux lub Steam Link ignoruje pada.",
+          "a": [
+            "Steam i Steam Link wykrywają pady przez SDL. Domyślne urządzenie JoyLink typu „wszystko w jednym” zgłasza też klawiaturę i mysz, więc Linux może zaliczyć je do klawiatur. Włącz Ustawienia → Połączenie → Tryb prosty (tylko pad), a potem w Steam → Ustawienia → Kontroler włącz Steam Input dla kontrolerów ogólnych. Jeśli komputer nadal pokazuje stare urządzenie, usuń JoyLink z jego listy Bluetooth i sparuj ponownie."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Na Android TV przyciski robią kilka rzeczy naraz albo są pomieszane.",
+          "a": [
+            "Android TV mapuje pady po swojemu, a urządzenie „wszystko w jednym” wysyła też klawisze klawiatury i multimedialne, na które reagują niektóre launchery telewizorów. Włącz Ustawienia → Połączenie → Tryb prosty (tylko pad) i połącz się ponownie; jeśli telewizor nadal pokazuje stare urządzenie, usuń je z listy Bluetooth telewizora i sparuj ponownie. Do poruszania się po menu lepiej nadaje się tryb „Pilot do TV”."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "Drugie urządzenie nie rozpoznaje JoyLink albo traktuje go jak klawiaturę i mysz.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

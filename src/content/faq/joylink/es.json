@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux o Steam Link ignoran el mando.",
+          "a": [
+            "Steam y Steam Link detectan los mandos a través de SDL. El dispositivo todo en uno que JoyLink usa por defecto también incluye teclado y ratón, y Linux puede clasificarlo como teclado. Activa Ajustes → Conexión → Modo simple (solo mando) y luego, en Steam → Configuración → Mando, activa Steam Input para mandos genéricos. Si el equipo sigue mostrando el dispositivo antiguo, elimina JoyLink de su lista de Bluetooth y vuelve a emparejarlo."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "En Android TV, los botones hacen varias cosas a la vez o parecen cambiados.",
+          "a": [
+            "Android TV asigna los mandos a su manera, y el dispositivo todo en uno también envía teclas de teclado y multimedia, a las que reaccionan algunas pantallas de inicio de TV. Activa Ajustes → Conexión → Modo simple (solo mando) y vuelve a conectar; si la tele sigue mostrando el dispositivo antiguo, elimínalo de la lista de Bluetooth de la tele y vuelve a emparejarlo. Para moverte por los menús, el modo Mando de TV es más adecuado."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "El equipo no reconoce JoyLink, o lo trata como teclado y ratón.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

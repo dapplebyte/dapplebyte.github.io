@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux ya da Steam Link kumandayı yok sayıyor.",
+          "a": [
+            "Steam ve Steam Link oyun kumandalarını SDL üzerinden bulur. JoyLink'in varsayılan hepsi bir arada cihazı klavye ve fareyi de içerir; Linux bu yüzden onu klavye olarak sınıflandırabilir. Ayarlar → Bağlantı → Basit mod (yalnızca oyun kumandası) seçeneğini açın, ardından Steam → Ayarlar → Kumanda bölümünde genel kumandalar için Steam Input'u etkinleştirin. Bilgisayar hâlâ eski cihazı gösteriyorsa JoyLink'i onun Bluetooth listesinden kaldırın ve yeniden eşleştirin."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Android TV'de bir tuş aynı anda birkaç iş yapıyor ya da tuşlar karışmış gibi.",
+          "a": [
+            "Android TV oyun kumandalarını kendine göre eşler; hepsi bir arada cihaz ayrıca klavye ve medya tuşları da gönderir ve bazı TV başlatıcıları bunlara tepki verir. Ayarlar → Bağlantı → Basit mod (yalnızca oyun kumandası) seçeneğini açıp yeniden bağlanın; TV hâlâ eski cihazı gösteriyorsa onu TV'nin Bluetooth listesinden kaldırın ve yeniden eşleştirin. Menülerde gezinmek için “TV kumandası” modu daha uygundur."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "Karşı cihaz JoyLink'i tanımıyor ya da klavye ve fare sanıyor.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

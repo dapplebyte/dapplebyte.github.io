@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux or Steam Link ignores the controller.",
+          "a": [
+            "Steam and Steam Link find gamepads through SDL. JoyLink's default all-in-one device also carries a keyboard and mouse, and Linux can file it under keyboards instead. Turn on Settings → Connection → Simple mode (gamepad only), then in Steam → Settings → Controller enable Steam Input for generic controllers. If the computer still shows the old device, remove JoyLink from its Bluetooth list and pair again."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "On Android TV the buttons do several things at once, or feel mixed up.",
+          "a": [
+            "Android TV maps gamepads its own way, and the all-in-one device also sends keyboard and media keys that some TV launchers react to. Turn on Settings → Connection → Simple mode (gamepad only) and reconnect; if the TV still shows the old device, remove it from the TV's Bluetooth list and pair again. For moving around menus, the TV remote mode is the better fit."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "The host doesn't recognise JoyLink, or treats it as a keyboard and mouse.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

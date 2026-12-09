@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux oder Steam Link ignoriert das Gamepad.",
+          "a": [
+            "Steam und Steam Link finden Gamepads über SDL. Das standardmäßige Kombigerät von JoyLink bringt auch Tastatur und Maus mit, und Linux ordnet es dann womöglich als Tastatur ein. Schalte Einstellungen → Verbindung → Einfacher Modus (nur Gamepad) ein und aktiviere danach unter Steam → Einstellungen → Controller Steam Input für generische Controller. Zeigt der Computer noch das alte Gerät, entferne JoyLink aus seiner Bluetooth-Liste und kopple neu."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Auf Android TV lösen die Tasten mehrere Dinge gleichzeitig aus oder wirken vertauscht.",
+          "a": [
+            "Android TV ordnet Gamepads auf seine eigene Weise zu, und das Kombigerät schickt zusätzlich Tastatur- und Medientasten, auf die manche TV-Launcher reagieren. Schalte Einstellungen → Verbindung → Einfacher Modus (nur Gamepad) ein und verbinde neu; zeigt der Fernseher noch das alte Gerät, entferne es aus seiner Bluetooth-Liste und kopple neu. Zum Navigieren durch Menüs passt der Modus „TV-Fernbedienung“ besser."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "Die Gegenstelle erkennt JoyLink nicht oder hält es für Tastatur und Maus.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

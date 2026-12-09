@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "O Linux ou o Steam Link ignora o controle.",
+          "a": [
+            "O Steam e o Steam Link encontram controles pelo SDL. O dispositivo tudo em um que o JoyLink usa por padrão também traz teclado e mouse, e o Linux pode acabar classificando ele como teclado. Ligue Configurações → Conexão → Modo simples (só controle) e depois, em Steam → Configurações → Controle, ative o Steam Input para controles genéricos. Se o computador ainda mostrar o dispositivo antigo, remova o JoyLink da lista de Bluetooth dele e pareie de novo."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "No Android TV, os botões fazem várias coisas ao mesmo tempo ou parecem trocados.",
+          "a": [
+            "O Android TV mapeia controles do jeito dele, e o dispositivo tudo em um também envia teclas de teclado e de mídia, às quais algumas telas iniciais de TV reagem. Ligue Configurações → Conexão → Modo simples (só controle) e conecte de novo; se a TV ainda mostrar o dispositivo antigo, remova ele da lista de Bluetooth da TV e pareie de novo. Para navegar pelos menus, o modo Controle de TV é mais indicado."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "O aparelho não reconhece o JoyLink, ou trata ele como teclado e mouse.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }

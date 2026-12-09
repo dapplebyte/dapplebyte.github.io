@@ -113,6 +113,20 @@
           ]
         },
         {
+          "id": "linux_steam",
+          "q": "Linux ou Steam Link ignore la manette.",
+          "a": [
+            "Steam et Steam Link détectent les manettes via SDL. Par défaut, JoyLink se présente comme un appareil tout-en-un qui embarque aussi un clavier et une souris, et Linux peut alors le ranger parmi les claviers. Activez Réglages → Connexion → Mode simple (manette seule), puis dans Steam → Paramètres → Manette, activez Steam Input pour les manettes génériques. Si l'ordinateur affiche toujours l'ancien appareil, supprimez JoyLink de sa liste Bluetooth et appairez à nouveau."
+          ]
+        },
+        {
+          "id": "tv_buttons_mixed",
+          "q": "Sur Android TV, un bouton déclenche plusieurs actions à la fois, ou les boutons semblent mélangés.",
+          "a": [
+            "Android TV gère les manettes à sa manière, et l'appareil tout-en-un envoie aussi des touches clavier et média auxquelles certains lanceurs TV réagissent. Activez Réglages → Connexion → Mode simple (manette seule) et reconnectez-vous ; si la TV affiche toujours l'ancien appareil, supprimez-le de la liste Bluetooth de la TV et appairez à nouveau. Pour naviguer dans les menus, le mode « Télécommande TV » est plus adapté."
+          ]
+        },
+        {
           "id": "host_not_recognised",
           "q": "L'appareil connecté ne reconnaît pas JoyLink, ou le prend pour un clavier et une souris.",
           "a": [
@@ -314,5 +328,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-11-26"
+  "extractedAt": "2026-12-09"
 }
