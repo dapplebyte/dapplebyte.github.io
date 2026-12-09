@@ -3,6 +3,14 @@
   "locale": "en",
   "entries": [
     {
+      "code": 204,
+      "name": "2.0.4",
+      "date": "2026-12-08",
+      "items": [
+        "New setting “Mouse direction”: if the camera moves sideways when you push the mouse forward in a landscape game, pick the direction it actually goes and Wasdo will correct it"
+      ]
+    },
+    {
       "code": 203,
       "name": "2.0.3",
       "date": "2026-12-05",
@@ -66,5 +74,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-05"
+  "extractedAt": "2026-12-09"
 }
