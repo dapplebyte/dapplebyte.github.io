@@ -3,11 +3,27 @@
   "locale": "it",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Nessuna tastiera o mouse collegati? Wasdo non compare nel gioco: niente pulsante mobile, niente cursore. Collegane uno o premi un tasto e la mappatura parte. I giochi avviati da Wasdo funzionano come prima.",
+        "Solo tastiera: la modalità cursore non mostra più un cursore al centro dello schermo",
+        "Meno blocchi e messaggi \"non risponde\", soprattutto su Android meno recenti",
+        "Risolta la mappatura che si interrompeva per un attimo subito dopo l'avvio del gioco"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nuova impostazione “Direzione del mouse”: se in un gioco orizzontale la visuale va di lato quando spingi il mouse in avanti, scegli dove va davvero e Wasdo la corregge"
+        "La prima versione ufficiale di Wasdo. Gioca ai giochi solo touch su telefono o tablet con tastiera e mouse USB o Bluetooth:",
+        "WASD per muoverti, il mouse per la visuale, i tasti per le abilità",
+        "Esc per la modalità cursore, Invio per scrivere in chat",
+        "Modelli FPS e MOBA ed editor drag and drop",
+        "Un solo permesso di accessibilità: niente root, ADB o PC",
+        "Tastiera o mouse non rilevati? Vai su Impostazioni → Assistente di connessione. Grazie a chi ha partecipato al test aperto!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

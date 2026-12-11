@@ -3,11 +3,27 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Chưa kết nối bàn phím hay chuột? Wasdo sẽ không hiện trong game: không nút nổi, không con trỏ. Kết nối một thiết bị hoặc nhấn một phím là ánh xạ bắt đầu. Game mở từ Wasdo vẫn hoạt động như trước.",
+        "Chỉ có bàn phím: chế độ con trỏ không còn hiện con trỏ giữa màn hình",
+        "Giảm đứng hình và lỗi \"không phản hồi\", nhất là trên Android đời cũ",
+        "Sửa lỗi ánh xạ bị ngắt chốc lát ngay sau khi game khởi động"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Cài đặt mới “Hướng chuột”: nếu trong game ngang camera quay sang bên khi bạn đẩy chuột về phía trước, hãy chọn hướng nó thực sự đi và Wasdo sẽ sửa lại"
+        "Phiên bản chính thức đầu tiên của Wasdo. Chơi game chỉ hỗ trợ cảm ứng trên điện thoại hoặc máy tính bảng bằng bàn phím và chuột USB hoặc Bluetooth:",
+        "WASD để di chuyển, chuột để xoay camera, phím để dùng kỹ năng",
+        "Esc để vào chế độ con trỏ, Enter để chat",
+        "Mẫu FPS và MOBA cùng trình chỉnh sửa kéo thả",
+        "Chỉ cần một quyền hỗ trợ tiếp cận: không root, không ADB, không cần PC",
+        "Không nhận bàn phím hoặc chuột? Vào Cài đặt → Trợ lý kết nối. Cảm ơn mọi người đã tham gia thử nghiệm mở!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

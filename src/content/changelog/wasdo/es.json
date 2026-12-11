@@ -3,11 +3,27 @@
   "locale": "es",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "¿Sin teclado ni mouse conectados? Wasdo no aparece en tu juego: ni botón flotante ni cursor. Conecta uno o presiona una tecla y la asignación empieza. Los juegos iniciados desde Wasdo funcionan como antes.",
+        "Solo teclado: el modo cursor ya no muestra un cursor en el centro de la pantalla",
+        "Menos congelamientos y avisos de \"no responde\", sobre todo en versiones anteriores de Android",
+        "Se corrigió la asignación que se cortaba un momento justo al iniciar un juego"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nuevo ajuste «Dirección del ratón»: si en un juego horizontal la cámara se mueve de lado al empujar el mouse hacia adelante, elige hacia dónde se mueve y Wasdo lo corrige"
+        "Primera versión oficial de Wasdo. Juega títulos solo táctiles en tu teléfono o tablet con teclado y mouse USB o Bluetooth:",
+        "WASD para moverte, el mouse para la cámara, teclas para habilidades",
+        "Esc para el modo cursor, Enter para escribir en el chat",
+        "Plantillas FPS y MOBA y editor de arrastrar y soltar",
+        "Un solo permiso de accesibilidad: sin root, ADB ni PC",
+        "¿No se detecta el teclado o el mouse? Revisa Ajustes → Asistente de conexión. ¡Gracias a todos los que la probaron!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

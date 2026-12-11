@@ -3,11 +3,27 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Ni clavier ni souris branchés ? Wasdo ne s'affiche plus dans ton jeu : ni bulle, ni curseur. Branche-en un ou appuie sur une touche et le mappage démarre. Rien ne change pour les jeux lancés depuis Wasdo.",
+        "Clavier seul : le mode curseur n'affiche plus de curseur au milieu de l'écran",
+        "Moins de blocages et de messages « ne répond pas », surtout sur les anciennes versions d'Android",
+        "Correction d'une brève coupure du mappage juste après le lancement d'un jeu"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nouveau réglage « Direction de la souris » : si, dans un jeu en paysage, la caméra part sur le côté quand vous poussez la souris vers l’avant, choisissez la direction réelle et Wasdo la corrige"
+        "Première version officielle de Wasdo. Jouez aux jeux tactiles sur téléphone ou tablette avec un clavier et une souris USB ou Bluetooth :",
+        "WASD pour bouger, la souris pour la caméra, les touches pour les compétences",
+        "Échap pour le mode curseur, Entrée pour le chat",
+        "Modèles FPS et MOBA, éditeur par glisser-déposer",
+        "Une seule autorisation d'accessibilité : ni root, ni ADB, ni PC",
+        "Clavier ou souris non détecté ? Paramètres → Assistant de connexion. Merci à tous nos testeurs !"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

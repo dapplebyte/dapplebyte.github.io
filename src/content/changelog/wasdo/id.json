@@ -3,11 +3,27 @@
   "locale": "id",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Keyboard atau mouse belum tersambung? Wasdo tidak muncul di game: tanpa pengalih melayang, tanpa kursor. Sambungkan salah satunya atau tekan tombol, dan pemetaan langsung berjalan. Game yang dimulai dari Wasdo tetap seperti biasa.",
+        "Hanya keyboard: mode kursor tidak lagi memunculkan kursor di tengah layar",
+        "Lebih jarang macet dan muncul \"tidak merespons\", terutama di Android versi lama",
+        "Memperbaiki pemetaan yang sempat terputus sesaat tepat setelah game dimulai"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Setelan baru “Arah mouse”: jika kamera bergerak ke samping saat mouse didorong ke depan di game lanskap, pilih arah geraknya dan Wasdo akan memperbaikinya"
+        "Versi resmi pertama Wasdo. Main game khusus layar sentuh di HP atau tablet pakai keyboard dan mouse USB atau Bluetooth:",
+        "WASD untuk jalan, mouse untuk kamera, tombol untuk skill",
+        "Esc untuk mode kursor, Enter untuk mengetik di chat",
+        "Template FPS dan MOBA plus editor seret dan lepas",
+        "Cukup satu izin aksesibilitas: tanpa root, ADB, atau PC",
+        "Keyboard atau mouse tidak terdeteksi? Buka Setelan → Asisten koneksi. Terima kasih untuk semua yang ikut uji terbuka!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

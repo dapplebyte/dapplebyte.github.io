@@ -3,11 +3,27 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Klavye veya fare bağlı değil mi? Wasdo oyunda görünmez: yüzen düğme de imleç de çıkmaz. Birini bağlayın ya da bir tuşa basın, eşleme başlar. Wasdo'dan başlatılan oyunlar eskisi gibi çalışır.",
+        "Yalnızca klavye: imleç modu artık ekranın ortasında imleç göstermiyor",
+        "Daha az donma ve \"yanıt vermiyor\" hatası, özellikle eski Android sürümlerinde",
+        "Oyun başladıktan hemen sonra eşlemenin bir an kesilmesi düzeltildi"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Yeni ayar “Fare yönü”: yatay oyunda fareyi ileri ittiğinizde kamera yana kayıyorsa, gerçekte gittiği yönü seçin, Wasdo düzeltsin"
+        "Wasdo'nun ilk resmi sürümü. Yalnızca dokunmatik oyunları telefon veya tablette USB ya da Bluetooth klavye ve fareyle oyna:",
+        "WASD ile yürü, fareyle kamerayı çevir, tuşlarla yetenek kullan",
+        "Esc ile imleç modu, Enter ile sohbet",
+        "FPS ve MOBA şablonları, sürükle-bırak düzenleyici",
+        "Tek bir erişilebilirlik izni: root, ADB veya PC yok",
+        "Klavye ya da fare algılanmıyor mu? Ayarlar → Bağlantı yardımcısı. Açık testte bize destek olan herkese teşekkürler!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

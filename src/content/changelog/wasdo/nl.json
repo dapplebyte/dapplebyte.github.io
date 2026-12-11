@@ -3,11 +3,27 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Geen toetsenbord of muis aangesloten? Dan blijft Wasdo uit je game: geen wisselaar, geen cursor. Sluit er een aan of druk op een toets en de toewijzing start. Games die je vanuit Wasdo start, werken zoals altijd.",
+        "Alleen toetsenbord: de cursormodus zet geen cursor meer midden in beeld",
+        "Minder vastlopers en 'reageert niet'-meldingen, vooral op oudere Android-versies",
+        "Opgelost: toewijzing viel direct na het starten van een game even weg"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nieuwe instelling ‘Muisrichting’: beweegt de camera in een liggende game opzij als je de muis naar voren duwt, kies dan de echte richting en Wasdo corrigeert het"
+        "De eerste officiële versie van Wasdo. Speel touch-only games op je telefoon of tablet met een USB- of Bluetooth-toetsenbord en -muis:",
+        "WASD om te lopen, muis voor de camera, toetsen voor skills",
+        "Esc voor cursormodus, Enter om te chatten",
+        "FPS- en MOBA-sjablonen plus een sleepeditor",
+        "Eén toegankelijkheidsrecht: geen root, geen ADB, geen pc",
+        "Toetsenbord of muis niet herkend? Instellingen → Verbindingshulp. Dank aan iedereen die meedeed aan de open test!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

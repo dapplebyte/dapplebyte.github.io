@@ -3,11 +3,27 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Sem teclado ou mouse conectado? O Wasdo não aparece no seu jogo: nada de botão flutuante nem cursor. Conecte um ou aperte uma tecla e o mapeamento começa. Jogos iniciados pelo Wasdo funcionam como antes.",
+        "Só teclado: o modo cursor não mostra mais um cursor no meio da tela",
+        "Menos travamentos e avisos de \"não está respondendo\", principalmente em versões mais antigas do Android",
+        "Corrigido o mapeamento que parava por um instante logo depois de o jogo começar"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nova opção “Direção do mouse”: se em um jogo na horizontal a câmera vai para o lado quando você empurra o mouse para frente, escolha para onde ela foi e o Wasdo corrige"
+        "A primeira versão oficial do Wasdo. Jogue games só de toque no celular ou tablet com teclado e mouse USB ou Bluetooth:",
+        "WASD para andar, mouse para a câmera, teclas para habilidades",
+        "Esc para o modo cursor, Enter para digitar no chat",
+        "Modelos de FPS e MOBA e editor de arrastar e soltar",
+        "Só uma permissão de acessibilidade: sem root, sem ADB, sem PC",
+        "Teclado ou mouse não detectado? Vá em Configurações → Assistente de conexão. Valeu a todo mundo que testou na fase aberta!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

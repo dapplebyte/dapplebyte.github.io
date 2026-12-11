@@ -3,11 +3,27 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Brak podłączonej klawiatury i myszy? Wasdo nie pojawia się w grze: ani przełącznika, ani kursora. Podłącz któreś z nich lub naciśnij klawisz, a mapowanie się uruchomi. Gry uruchomione z Wasdo działają jak dotąd.",
+        "Tylko klawiatura: tryb kursora nie wyświetla już kursora na środku ekranu",
+        "Mniej zawieszeń i komunikatów „nie odpowiada”, zwłaszcza na starszych wersjach Androida",
+        "Naprawiono chwilowe przerywanie mapowania tuż po uruchomieniu gry"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Nowe ustawienie „Kierunek myszy”: jeśli w grze poziomej kamera ucieka w bok, gdy pchasz mysz do przodu, wybierz, dokąd naprawdę się rusza, a Wasdo to poprawi"
+        "Pierwsza oficjalna wersja Wasdo. Graj w gry dotykowe na telefonie lub tablecie z klawiaturą i myszą USB lub Bluetooth:",
+        "WASD do ruchu, mysz do rozglądania się, klawisze do umiejętności",
+        "Esc – tryb kursora, Enter – czat",
+        "Szablony FPS i MOBA oraz edytor „przeciągnij i upuść”",
+        "Jedno uprawnienie ułatwień dostępu: bez roota, ADB i PC",
+        "Klawiatura lub mysz nie jest wykrywana? Ustawienia → Pomocnik połączenia. Dzięki wszystkim, którzy testowali w otwartych testach!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

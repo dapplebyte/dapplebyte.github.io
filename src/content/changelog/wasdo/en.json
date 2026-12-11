@@ -3,11 +3,27 @@
   "locale": "en",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "No keyboard or mouse connected? Wasdo stays out of your game: no pill, no cursor. Connect one or press a key and mapping starts. Games started from Wasdo work as before.",
+        "Keyboard only: cursor mode no longer puts a cursor in the middle of the screen",
+        "Fewer freezes and \"app not responding\" errors, mostly on older Android",
+        "Fixed mapping cutting out for a moment right after a game starts"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "New setting “Mouse direction”: if the camera moves sideways when you push the mouse forward in a landscape game, pick the direction it actually goes and Wasdo will correct it"
+        "Wasdo's first official release. Play touch-only games on your phone or tablet with a USB or Bluetooth keyboard and mouse:",
+        "WASD to move, mouse to turn the camera, keys for skills",
+        "Esc for cursor mode, Enter to type in chat",
+        "FPS and MOBA templates plus a drag-and-drop editor",
+        "One accessibility permission: no root, no ADB, no PC",
+        "Keyboard or mouse not detected? Try Settings → Connection helper. Thanks to all our open testers!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }

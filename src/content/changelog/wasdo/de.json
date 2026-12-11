@@ -3,11 +3,27 @@
   "locale": "de",
   "entries": [
     {
+      "code": 205,
+      "name": "2.0.5",
+      "date": "2026-12-11",
+      "items": [
+        "Keine Tastatur oder Maus verbunden? Dann hält sich Wasdo aus deinem Spiel raus: kein Umschalter, kein Cursor. Schließ ein Gerät an oder drück eine Taste, und die Zuordnung startet. Über Wasdo gestartete Spiele laufen wie bisher.",
+        "Nur Tastatur: Der Cursormodus zeigt keinen Cursor mehr mitten auf dem Bildschirm",
+        "Weniger Hänger und „reagiert nicht“-Meldungen, vor allem auf älteren Android-Versionen",
+        "Behoben: Zuordnung setzte direkt nach dem Spielstart kurz aus"
+      ]
+    },
+    {
       "code": 204,
       "name": "2.0.4",
       "date": "2026-12-08",
       "items": [
-        "Neue Einstellung „Mausrichtung“: Wenn sich die Kamera in Querformat-Spielen seitlich bewegt, obwohl du die Maus nach vorn schiebst, wähle die tatsächliche Richtung und Wasdo korrigiert sie"
+        "Die erste offizielle Version von Wasdo. Spiele reine Touch-Spiele auf Handy oder Tablet mit USB- oder Bluetooth-Tastatur und Maus:",
+        "WASD zum Laufen, Maus zum Umsehen, Tasten für Skills",
+        "Esc für den Cursormodus, Enter zum Chatten",
+        "FPS- und MOBA-Vorlagen plus Drag-and-drop-Editor",
+        "Nur eine Bedienungshilfe-Berechtigung: kein Root, kein ADB, kein PC",
+        "Tastatur oder Maus wird nicht erkannt? Einstellungen → Verbindungshilfe. Danke an alle, die im offenen Test mitgemacht haben!"
       ]
     },
     {
@@ -74,5 +90,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-09"
+  "extractedAt": "2026-12-11"
 }
