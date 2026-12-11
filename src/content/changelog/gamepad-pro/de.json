@@ -3,6 +3,14 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2022,
+      "name": "2.0.2.2",
+      "date": "2026-12-11",
+      "items": [
+        "Kein Controller verbunden? JoyMapper wartet jetzt im Hintergrund: keine schwebende Schaltfläche und keine Zuordnung in deinen Spielen. Verbinde einen Controller oder starte das Spiel aus JoyMapper, dann ist die Zuordnung sofort aktiv."
+      ]
+    },
+    {
       "code": 2021,
       "name": "2.0.2.1",
       "date": "2026-12-07",
@@ -184,5 +192,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-08"
+  "extractedAt": "2026-12-11"
 }
