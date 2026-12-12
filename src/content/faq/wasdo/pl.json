@@ -236,6 +236,17 @@
             "• Klawisz przełączający na inny układ tej samej gry, np. do jazdy: dotknij + i dodaj klawisz „Scena”.",
             "Wasdo powtarza tylko to, co ustawisz. Nie kontroluje odrzutu i nie celuje za Ciebie."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "Kamera skacze, przycina lub laguje. Jak sprawić, żeby chodziła płynniej?",
+          "a": [
+            "Wasdo obraca kamerę, przesuwając palec wewnątrz koła „Kamera myszą”. Gdy palec dojdzie do krawędzi, odrywa się i zaczyna od nowa ze środka, a gra za każdym razem widzi krótką przerwę. Jeśli koło jest małe albo obracasz się szybko, dzieje się to kilka razy na sekundę, więc kamera skacze, przycina albo raz przyspiesza, raz zwalnia. Aby to wygładzić:",
+            "1. Otwórz swój układ, dotknij koła „Kamera myszą” i zwiększ „Rozmiar”. Nie musi zajmować całego ekranu. Umieść je w tej części ekranu, której gra używa do obracania kamery, z dala od przycisków.",
+            "2. Przeprowadź raz kalibrację myszy (Ustawienia → Klawiatura i mysz → Czułość myszy i krzyżyk → Kalibracja myszy).",
+            "3. Jeśli kamera nadal skacze, podczas gry naciśnij klawisz [, aby ją spowolnić, albo obniż czułość kamery w ustawieniach samej gry.",
+            "Android może przekazywać dotyk do gry tylko jako osobne ruchy palcem, więc idealnie ciągły obrót nie jest możliwy, ale po tych krokach przerwy będą dużo mniej widoczne."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

@@ -236,6 +236,17 @@
             "• Une touche qui passe à une autre disposition du même jeu, par exemple pour conduire : touche + et ajoute une touche « Scène ».",
             "Wasdo ne fait que répéter ce que tu as configuré. Il ne contrôle pas le recul et ne vise pas à ta place."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "La caméra saute, saccade ou traîne. Comment la rendre plus fluide ?",
+          "a": [
+            "Wasdo fait tourner la caméra en faisant glisser un doigt dans le cercle « Caméra à la souris ». Quand ce doigt atteint le bord, il se lève et repart du centre, et le jeu voit une courte coupure à chaque fois. Si le cercle est petit ou que tu tournes vite, ça arrive plusieurs fois par seconde : la caméra saute, saccade, ou accélère puis ralentit. Pour la rendre plus fluide :",
+            "1. Ouvre ta disposition, touche le cercle « Caméra à la souris » et augmente « Taille ». Pas besoin qu'il couvre tout l'écran. Garde-le sur la zone que le jeu utilise pour tourner la caméra, à l'écart des boutons.",
+            "2. Fais une fois le calibrage de la souris (Paramètres → Clavier et souris → Sensibilité de la souris et réticule → Calibrage de la souris).",
+            "3. Si ça saute encore, appuie sur [ en jeu pour ralentir la caméra, ou baisse la sensibilité de la caméra dans le jeu.",
+            "Android ne peut transmettre les touchers à un jeu que sous forme de glissements de doigt séparés, donc une rotation parfaitement continue n'est pas possible, mais ces réglages rendent les coupures beaucoup moins visibles."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

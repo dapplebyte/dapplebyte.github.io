@@ -236,6 +236,17 @@
             "• Araç kullanma gibi, aynı oyunun başka bir düzenine geçiren bir tuş: + simgesine dokunup bir «Sahne» tuşu ekleyin.",
             "Wasdo yalnızca sizin ayarladığınızı tekrarlar. Sekmeyi sizin yerinize kontrol etmez, sizin yerinize nişan da almaz."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "Kamera zıplıyor, takılıyor ya da gecikiyor. Nasıl daha akıcı hâle getiririm?",
+          "a": [
+            "Wasdo kamerayı «Fareyle kamera» dairesinin içinde bir parmağı kaydırarak döndürür. Parmak kenara ulaştığında kalkar ve yeniden merkezden başlar; oyun da her seferinde kısa bir kesinti görür. Daire küçükse ya da hızlı dönüyorsanız bu saniyede birkaç kez olur ve kamera zıplar, takılır ya da bir hızlanıp bir yavaşlar. Daha akıcı hâle getirmek için:",
+            "1. Düzeninizi açın, «Fareyle kamera» dairesine dokunun ve «Boyut» değerini artırın. Tüm ekranı kaplaması gerekmez; oyunun kamerayı döndürmek için kullandığı bölgede, düğmelerden uzakta tutun.",
+            "2. Bir kez fare kalibrasyonu yapın (Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh → Fare kalibrasyonu).",
+            "3. Hâlâ zıplıyorsa oynarken kamerayı yavaşlatmak için [ tuşuna basın ya da oyun içindeki kamera hassasiyetini düşürün.",
+            "Android dokunuşları oyuna yalnızca ayrı ayrı parmak hareketleri olarak iletebilir; bu yüzden tamamen kesintisiz bir dönüş mümkün değil, ama bu adımlarla kesintiler çok daha az fark edilir."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

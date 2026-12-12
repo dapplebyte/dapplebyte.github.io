@@ -3,6 +3,19 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Boczne przyciski myszy nie wyrzucają już z trybu kamery",
+        "Naprawiono wykrywanie niektórych klawiatur na Androidzie 11 i 12",
+        "Szybkie klikanie startuje wcześniej: domyślne opóźnienie to 200 ms",
+        "Kamera skacze? Nowa wskazówka w grze i pytanie w FAQ mówią, co zrobić",
+        "Przy nagrywaniu klawisza kliknięcia w karty panelu nie liczą się już jako lewy przycisk",
+        "Już w 2.0.5: bez klawiatury i myszy w grze nie ma przełącznika ani kursora; mniej zawieszeń na starszych Androidach"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

@@ -236,6 +236,17 @@
             "• Tombol untuk beralih ke layout lain dari game yang sama, misalnya saat menyetir: ketuk + lalu tambahkan tombol “Scene”.",
             "Wasdo hanya mengulang apa yang kamu atur. Wasdo tidak mengontrol recoil atau membidik untukmu."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "Kamera melompat, patah-patah, atau tersendat. Bagaimana supaya lebih mulus?",
+          "a": [
+            "Wasdo memutar kamera dengan menggeser satu jari di dalam lingkaran Kamera mouse. Saat jari sampai di tepi lingkaran, jari diangkat lalu mulai lagi dari tengah, dan setiap kali itu terjadi, game melihat jeda singkat. Kalau lingkarannya kecil atau kamu memutar dengan cepat, ini terjadi beberapa kali per detik, sehingga kamera melompat, patah-patah, atau kadang cepat kadang lambat. Supaya lebih mulus:",
+            "1. Buka layout-mu, ketuk lingkaran Kamera mouse, lalu besarkan Ukuran. Tidak perlu menutupi seluruh layar. Cukup taruh di bagian layar yang dipakai game untuk memutar kamera, jauh dari tombol.",
+            "2. Lakukan kalibrasi mouse sekali (Setelan → Keyboard & mouse → Sensitivitas mouse dan crosshair → Kalibrasi mouse).",
+            "3. Kalau masih melompat, tekan [ saat bermain untuk memperlambat kamera, atau turunkan sensitivitas kamera di dalam game.",
+            "Android hanya bisa meneruskan sentuhan ke game sebagai gesekan jari yang terpisah-pisah, jadi putaran yang benar-benar tanpa putus memang tidak mungkin, tapi langkah-langkah ini membuat jedanya jauh kurang terasa."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

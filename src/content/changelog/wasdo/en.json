@@ -3,6 +3,19 @@
   "locale": "en",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Mouse side buttons no longer kick you out of camera mode",
+        "Fixed some keyboards not detected on Android 11 and 12",
+        "Turbo starts sooner: default start delay is now 200 ms",
+        "Camera jumping? A new in-game tip and FAQ answer show how to fix it",
+        "Recording a key: mouse clicks on the panel tabs aren't recorded as Left click",
+        "Also in 2.0.5: no pill or cursor without a keyboard or mouse; fewer freezes on older Android"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

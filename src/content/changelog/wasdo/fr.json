@@ -3,6 +3,19 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Les boutons latéraux de la souris ne font plus quitter le mode caméra",
+        "Correction de claviers non détectés sous Android 11 et 12",
+        "Rafale plus réactive : délai de 200 ms par défaut",
+        "La caméra saute ? Un conseil en jeu et une question de la FAQ aident à corriger",
+        "Enregistrement d'une touche : un clic sur un onglet du panneau n'est plus un clic gauche",
+        "Depuis la 2.0.5 : sans clavier ni souris, ni bulle ni curseur en jeu ; moins de blocages sur les anciens Android"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

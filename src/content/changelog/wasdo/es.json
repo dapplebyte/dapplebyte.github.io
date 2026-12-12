@@ -3,6 +3,19 @@
   "locale": "es",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Los botones laterales del mouse ya no te sacan del modo cámara",
+        "Se corrigió la detección de algunos teclados en Android 11 y 12",
+        "El Turbo arranca antes: el retraso de inicio ahora es de 200 ms",
+        "¿La cámara salta o se traba? Nuevo aviso en el juego y pregunta frecuente con la solución",
+        "Al grabar una tecla, un clic en las pestañas del panel ya no cuenta como clic izquierdo",
+        "De 2.0.5: sin teclado ni mouse, ni botón flotante ni cursor; se congela menos en Android antiguo"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

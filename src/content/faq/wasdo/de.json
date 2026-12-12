@@ -236,6 +236,17 @@
             "• Eine Taste, die zu einem anderen Layout desselben Spiels wechselt, etwa fürs Fahren: Tippe auf + und füge eine „Szene“-Taste hinzu.",
             "Wasdo wiederholt nur, was du selbst eingerichtet hast. Es gleicht keinen Rückstoß aus und zielt nicht für dich."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "Die Kamera springt, ruckelt oder hängt hinterher. Wie wird sie flüssiger?",
+          "a": [
+            "Wasdo dreht die Kamera, indem ein Finger im Kreis „Maus-Kamera“ wischt. Erreicht dieser Finger den Rand, hebt er ab und setzt wieder in der Mitte an, und das Spiel sieht dabei jedes Mal eine kurze Unterbrechung. Ist der Kreis klein oder drehst du schnell, passiert das mehrmals pro Sekunde, und die Kamera springt, ruckelt oder wird abwechselnd schneller und langsamer. So wird es flüssiger:",
+            "1. Öffne dein Layout, tippe auf den Kreis „Maus-Kamera“ und erhöhe „Größe“. Er muss nicht den ganzen Bildschirm abdecken. Lass ihn auf dem Bereich, mit dem das Spiel die Kamera dreht, und halte ihn von Schaltflächen fern.",
+            "2. Führe einmal die Mauskalibrierung durch (Einstellungen → Tastatur & Maus → Mausempfindlichkeit und Fadenkreuz → Mauskalibrierung).",
+            "3. Springt sie immer noch, drücke beim Spielen [, um die Kamera zu verlangsamen, oder senke die Kameraempfindlichkeit im Spiel.",
+            "Android kann Berührungen nur als einzelne Wischbewegungen an ein Spiel weitergeben, deshalb ist eine völlig durchgehende Drehung nicht möglich. Mit diesen Schritten fallen die Unterbrechungen aber deutlich weniger auf."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

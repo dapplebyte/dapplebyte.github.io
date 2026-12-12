@@ -236,6 +236,17 @@
             "• Un tasto che passa a un altro schema dello stesso gioco, ad esempio per guidare: tocca + e aggiungi un tasto «Scena».",
             "Wasdo ripete solo ciò che hai impostato tu. Non controlla il rinculo e non mira al posto tuo."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "La camera salta, va a scatti o è in ritardo. Come la rendo più fluida?",
+          "a": [
+            "Wasdo gira la camera facendo scorrere un dito dentro il cerchio «Camera con il mouse». Quando il dito arriva al bordo, si solleva e riparte dal centro, e ogni volta il gioco vede una breve interruzione. Se il cerchio è piccolo o giri in fretta, succede più volte al secondo, così la camera salta, va a scatti o accelera e rallenta. Per renderla più fluida:",
+            "1. Apri il tuo schema, tocca il cerchio «Camera con il mouse» e aumenta «Dimensione». Non serve che copra tutto lo schermo: tienilo sulla parte dello schermo che il gioco usa per girare la camera, lontano dai pulsanti.",
+            "2. Fai una volta la calibrazione del mouse (Impostazioni → Tastiera e mouse → Sensibilità del mouse e mirino → Calibrazione del mouse).",
+            "3. Se salta ancora, mentre giochi premi [ per rallentare la camera, oppure abbassa la sensibilità della camera nel gioco.",
+            "Android può passare i tocchi a un gioco solo come singoli trascinamenti del dito, quindi una rotazione perfettamente continua non è possibile, ma con questi passaggi le interruzioni si notano molto meno."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

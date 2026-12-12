@@ -3,6 +3,19 @@
   "locale": "id",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Tombol samping mouse tidak lagi mengeluarkanmu dari mode kamera",
+        "Memperbaiki beberapa keyboard tak terdeteksi di Android 11 dan 12",
+        "Turbo mulai lebih cepat: jeda mulai default kini 200 md",
+        "Kamera melompat-lompat? Tips baru di game dan FAQ menunjukkan cara mengatasinya",
+        "Saat merekam tombol, klik pada tab di panel tak lagi terekam sebagai klik kiri",
+        "Juga dari 2.0.5: tanpa keyboard atau mouse, pengalih melayang dan kursor tak muncul di game; lebih jarang macet di Android lama"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

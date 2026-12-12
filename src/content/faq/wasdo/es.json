@@ -236,6 +236,17 @@
             "• Una tecla que cambia a otro esquema del mismo juego, por ejemplo para conducir: toca + y añade una tecla de Escena.",
             "Wasdo solo repite lo que configuras. No controla el retroceso ni apunta por ti."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "La cámara pega saltos, va a tirones o con retraso. ¿Cómo la hago más fluida?",
+          "a": [
+            "Wasdo gira la cámara deslizando un dedo dentro del círculo «Cámara con ratón». Cuando ese dedo llega al borde, se levanta y vuelve a empezar desde el centro, y el juego ve un pequeño corte cada vez. Si el círculo es pequeño o giras rápido, esto pasa varias veces por segundo, así que la cámara pega saltos, va a tirones o se acelera y se frena. Para que vaya más fluida:",
+            "1. Abre tu esquema, toca el círculo «Cámara con ratón» y sube «Tamaño». No hace falta que cubra toda la pantalla: déjalo en la zona que usa el juego para girar la cámara, lejos de los botones.",
+            "2. Haz la calibración del ratón una vez (Ajustes → Teclado y ratón → Sensibilidad del ratón y punto de mira → Calibración del ratón).",
+            "3. Si sigue saltando, pulsa [ mientras juegas para que la cámara vaya más lenta, o baja la sensibilidad de la cámara en el juego.",
+            "Android solo puede pasar los toques a un juego como deslizamientos de dedo separados, así que un giro totalmente continuo no es posible, pero con estos pasos los cortes se notan mucho menos."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

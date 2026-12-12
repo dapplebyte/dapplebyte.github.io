@@ -3,6 +3,19 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Zijknoppen van de muis gooien je niet meer uit de cameramodus",
+        "Opgelost: sommige toetsenborden niet herkend op Android 11 en 12",
+        "Snelvuur start eerder: standaard startvertraging is nu 200 ms",
+        "Camera springt? Een nieuwe tip in de game en een FAQ-vraag laten zien wat helpt",
+        "Toets opnemen: klikken op de paneeltabbladen tellen niet meer als linkerklik",
+        "Al in 2.0.5: zonder toetsenbord of muis geen wisselaar of cursor in je game; minder vastlopers op oudere Android-versies"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

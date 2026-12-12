@@ -236,6 +236,17 @@
             "• Een toets die naar een andere indeling van dezelfde game wisselt, bijvoorbeeld voor rijden: tik op + en voeg een “Scène”-toets toe.",
             "Wasdo herhaalt alleen wat jij hebt ingesteld. Het compenseert geen terugslag en mikt niet voor je."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "De camera springt, hapert of loopt achter. Hoe maak ik hem soepeler?",
+          "a": [
+            "Wasdo draait de camera door een vinger binnen de cirkel “Muiscamera” te laten schuiven. Zodra die vinger de rand bereikt, gaat hij omhoog en begint hij opnieuw in het midden, en de game ziet daarbij elke keer een korte onderbreking. Is de cirkel klein of draai je snel, dan gebeurt dat meerdere keren per seconde en springt of hapert de camera, of gaat hij afwisselend sneller en langzamer. Zo wordt het soepeler:",
+            "1. Open je indeling, tik op de cirkel “Muiscamera” en verhoog “Grootte”. Hij hoeft niet het hele scherm te bedekken. Houd hem op het deel van het scherm waarmee de game de camera draait, uit de buurt van knoppen.",
+            "2. Voer één keer de muiskalibratie uit (Instellingen → Toetsenbord en muis → Muisgevoeligheid en richtkruis → Muiskalibratie).",
+            "3. Springt hij nog steeds, druk dan tijdens het spelen op [ om de camera te vertragen, of verlaag de cameragevoeligheid in de game.",
+            "Android kan aanrakingen alleen als losse vingerbewegingen aan een game doorgeven, dus een volledig doorlopende draai is niet mogelijk. Met deze stappen vallen de onderbrekingen wel veel minder op."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

@@ -3,6 +3,19 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Farenin yan tuşları artık sizi kamera modundan çıkarmıyor",
+        "Android 11 ve 12'de bazı klavyelerin algılanmaması düzeltildi",
+        "Seri dokunma daha erken başlıyor: varsayılan gecikme artık 200 ms",
+        "Kamera zıplıyor mu? Oyun içi ipucu ve «SSS ve Yardım»daki yeni yanıt çözümü gösteriyor",
+        "Tuş kaydederken panel sekmelerine tıklamak artık sol tık olarak kaydedilmiyor",
+        "2.0.5'tekiler de burada: klavye ve fare yokken yüzen düğme ve imleç çıkmaz; eski Android'de daha az donma"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

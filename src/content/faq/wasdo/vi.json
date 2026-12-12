@@ -236,6 +236,17 @@
             "• Phím chuyển sang một layout khác của cùng game, ví dụ khi lái xe: chạm + rồi thêm phím Cảnh.",
             "Wasdo chỉ lặp lại những gì bạn đã cài. Ứng dụng không giảm giật hay ngắm hộ bạn."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "Góc nhìn bị giật, khựng hoặc lúc nhanh lúc chậm. Làm sao cho mượt hơn?",
+          "a": [
+            "Wasdo xoay góc nhìn bằng cách trượt một ngón tay bên trong vòng tròn Góc nhìn bằng chuột. Khi ngón tay chạm tới mép, nó sẽ nhấc lên rồi bắt đầu lại từ tâm, và mỗi lần như vậy game sẽ thấy một khoảng ngắt ngắn. Nếu vòng tròn nhỏ hoặc bạn xoay nhanh, việc này xảy ra nhiều lần mỗi giây, nên góc nhìn bị giật, khựng hoặc lúc nhanh lúc chậm. Để mượt hơn:",
+            "1. Mở layout của bạn, chạm vào vòng tròn Góc nhìn bằng chuột và tăng Kích thước. Không cần phủ kín cả màn hình, chỉ cần đặt ở vùng màn hình mà game dùng để xoay góc nhìn và tránh các nút.",
+            "2. Hiệu chỉnh chuột một lần (Cài đặt → Bàn phím và chuột → Độ nhạy chuột và tâm ngắm → Hiệu chỉnh chuột).",
+            "3. Nếu vẫn giật, hãy bấm [ trong lúc chơi để góc nhìn chậm lại, hoặc giảm độ nhạy camera trong game.",
+            "Android chỉ có thể chuyển thao tác chạm cho game theo từng lần vuốt ngón tay riêng lẻ, nên không thể xoay liền mạch hoàn toàn, nhưng làm theo các bước này thì các khoảng ngắt sẽ khó nhận ra hơn nhiều."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

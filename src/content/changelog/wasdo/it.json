@@ -3,6 +3,19 @@
   "locale": "it",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "I pulsanti laterali del mouse non fanno più uscire dalla modalità camera",
+        "Risolto: alcune tastiere non rilevate su Android 11 e 12",
+        "La raffica parte prima: ora il ritardo di avvio è di 200 ms",
+        "La camera salta? Un suggerimento in gioco e una nuova FAQ spiegano cosa fare",
+        "Registrando un tasto, i clic sulle schede del pannello non contano più come clic sinistro",
+        "Dalla 2.0.5: senza tastiera o mouse niente pulsante mobile né cursore in gioco; meno blocchi sui vecchi Android"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

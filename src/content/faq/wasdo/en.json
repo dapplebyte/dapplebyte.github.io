@@ -236,6 +236,17 @@
             "• A key that swaps to another layout of the same game, such as driving: tap + and add a Scene key.",
             "Wasdo only repeats what you set up. It doesn't control recoil or aim for you."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "The camera jumps, stutters or lags. How do I make it smoother?",
+          "a": [
+            "Wasdo turns the camera by sliding a finger inside the Mouse look circle. When that finger reaches the edge, it lifts and starts again from the center, and the game sees a short break each time. If the circle is small or you turn fast, this happens several times a second, so the camera jumps, stutters or speeds up and slows down. To smooth it out:",
+            "1. Open your layout, tap the Mouse look circle and raise Size. It doesn't need to cover the whole screen. Keep it on the part of the screen the game uses to turn the camera, away from buttons.",
+            "2. Run the mouse calibration once (Settings → Keyboard & mouse → Mouse sensitivity & crosshair → Mouse calibration).",
+            "3. If it still jumps, press [ while you play to slow the camera down, or lower the camera sensitivity in the game.",
+            "Android can only pass touches to a game as separate finger strokes, so a perfectly continuous turn isn't possible, but these steps make the breaks much less noticeable."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

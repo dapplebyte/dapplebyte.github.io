@@ -3,6 +3,19 @@
   "locale": "de",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Maus-Seitentasten werfen dich nicht mehr aus dem Kameramodus",
+        "Manche Tastaturen werden unter Android 11 und 12 jetzt erkannt",
+        "Turbo legt früher los: standardmäßig 200 ms Startverzögerung",
+        "Kamera springt? Ein neuer Hinweis im Spiel und eine FAQ-Antwort helfen weiter",
+        "Beim Aufnehmen einer Taste zählen Klicks auf die Panel-Tabs nicht mehr als Linksklick",
+        "Schon in 2.0.5: ohne Tastatur und Maus kein Umschalter, kein Cursor im Spiel; weniger Hänger auf älterem Android"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

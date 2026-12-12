@@ -3,6 +3,19 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 206,
+      "name": "2.0.6",
+      "date": "2026-12-11",
+      "items": [
+        "Nút bên chuột không còn đẩy bạn ra khỏi chế độ góc nhìn",
+        "Sửa lỗi một số bàn phím không nhận trên Android 11, 12",
+        "Turbo bắt đầu sớm hơn: độ trễ bắt đầu mặc định nay là 200 ms",
+        "Góc nhìn bị giật, khựng? Gợi ý mới trong game và câu hỏi mới trong FAQ chỉ cách khắc phục",
+        "Khi ghi phím, nhấp vào tab trên bảng không còn bị ghi thành nhấp chuột trái",
+        "Có cả thay đổi của 2.0.5: không có bàn phím, chuột thì không hiện nút nổi, con trỏ trong game; ít đứng hình hơn trên Android cũ"
+      ]
+    },
+    {
       "code": 205,
       "name": "2.0.5",
       "date": "2026-12-11",
@@ -90,5 +103,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

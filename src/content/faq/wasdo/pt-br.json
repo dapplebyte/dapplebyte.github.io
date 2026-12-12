@@ -236,6 +236,17 @@
             "• Uma tecla que muda para outro esquema do mesmo jogo, como para dirigir: toque em + e adicione uma tecla de Cena.",
             "O Wasdo só repete o que você configurou. Ele não controla o recuo nem mira por você."
           ]
+        },
+        {
+          "id": "q30",
+          "q": "A câmera pula, trava ou atrasa. Como deixo ela mais suave?",
+          "a": [
+            "O Wasdo gira a câmera deslizando um dedo dentro do círculo “Câmera com mouse”. Quando esse dedo chega à borda, ele é levantado e começa de novo do centro, e o jogo vê uma pequena interrupção a cada vez. Se o círculo for pequeno ou você girar rápido, isso acontece várias vezes por segundo, e a câmera pula, trava ou fica acelerando e desacelerando. Para deixar mais suave:",
+            "1. Abra seu esquema, toque no círculo “Câmera com mouse” e aumente “Tamanho”. Ele não precisa cobrir a tela inteira. Deixe-o na parte da tela que o jogo usa para girar a câmera, longe dos botões.",
+            "2. Faça a calibração do mouse uma vez (Configurações → Teclado e mouse → Sensibilidade do mouse e mira → Calibração do mouse).",
+            "3. Se ainda pular, pressione [ durante o jogo para deixar a câmera mais lenta, ou diminua a sensibilidade da câmera no jogo.",
+            "O Android só consegue passar os toques para um jogo como deslizes de dedo separados, então um giro totalmente contínuo não é possível, mas esses passos deixam as interrupções bem menos perceptíveis."
+          ]
         }
       ]
     },
@@ -269,5 +280,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }
