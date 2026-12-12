@@ -3,11 +3,13 @@
   "locale": "fr",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Aucune manette connectée ? JoyMapper patiente désormais en arrière-plan : pas de bouton flottant ni de mappage dans vos jeux. Connectez une manette ou lancez le jeu depuis JoyMapper, et le mappage démarre aussitôt."
+        "Aucune manette connectée ? JoyMapper patiente désormais en arrière-plan : pas de bouton flottant ni de mappage dans vos jeux. Connectez une manette ou lancez le jeu depuis JoyMapper, et le mappage démarre aussitôt.",
+        "Davantage de manettes USB génériques, comme « Twin USB Joystick », sont désormais reconnues.",
+        "Seulement un clavier ou une souris ? JoyMapper vous demande désormais de connecter une manette."
       ]
     },
     {
@@ -191,5 +193,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

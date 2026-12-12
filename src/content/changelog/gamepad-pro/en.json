@@ -3,11 +3,13 @@
   "locale": "en",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "No controller connected? JoyMapper now waits in the background: no floating button and no mapping in your games. Connect a controller, or start the game from JoyMapper, and mapping starts right away."
+        "No controller connected? JoyMapper now waits in the background: no floating button and no mapping in your games. Connect a controller, or start the game from JoyMapper, and mapping starts right away.",
+        "More generic USB controllers, like \"Twin USB Joystick\", are now detected.",
+        "Only a keyboard or mouse connected? JoyMapper now asks you to connect a controller."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

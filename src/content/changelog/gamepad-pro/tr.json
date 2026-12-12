@@ -3,11 +3,13 @@
   "locale": "tr",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Bağlı kumanda yok mu? JoyMapper artık arka planda bekliyor: oyunlarda yüzen düğme çıkmaz, eşleme de yapılmaz. Bir kumanda bağlayın veya oyunu JoyMapper üzerinden başlatın, eşleme hemen devreye girer."
+        "Bağlı kumanda yok mu? JoyMapper artık arka planda bekliyor: oyunlarda yüzen düğme çıkmaz, eşleme de yapılmaz. Bir kumanda bağlayın veya oyunu JoyMapper üzerinden başlatın, eşleme hemen devreye girer.",
+        "\"Twin USB Joystick\" gibi daha fazla genel USB kumanda artık tanınıyor.",
+        "Yalnızca klavye veya fare mi bağlı? JoyMapper artık bir kumanda bağlamanızı istiyor."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

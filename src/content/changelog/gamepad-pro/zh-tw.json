@@ -3,11 +3,13 @@
   "locale": "zh-tw",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "沒接手把時，JoyMapper 會在背景待命，遊戲裡不出懸浮球，也不做映射。接上手把，或從 JoyMapper 開始遊戲，映射就會立刻啟動。"
+        "沒接手把時，JoyMapper 會在背景待命，遊戲裡不出懸浮球，也不做映射。接上手把，或從 JoyMapper 開始遊戲，映射就會立刻啟動。",
+        "支援更多通用 USB 手把，例如「Twin USB Joystick」。",
+        "只接鍵盤或滑鼠時，JoyMapper 會提示先連接手把。"
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

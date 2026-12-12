@@ -3,11 +3,13 @@
   "locale": "id",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Kontroler tidak terhubung? Sekarang JoyMapper menunggu di latar belakang: tidak ada tombol melayang dan tidak ada pemetaan di game kamu. Hubungkan kontroler atau mulai game dari JoyMapper, dan pemetaan langsung aktif."
+        "Kontroler tidak terhubung? Sekarang JoyMapper menunggu di latar belakang: tidak ada tombol melayang dan tidak ada pemetaan di game kamu. Hubungkan kontroler atau mulai game dari JoyMapper, dan pemetaan langsung aktif.",
+        "Lebih banyak kontroler USB generik, seperti \"Twin USB Joystick\", kini terdeteksi.",
+        "Hanya keyboard atau mouse yang terhubung? JoyMapper sekarang meminta kamu menghubungkan kontroler."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

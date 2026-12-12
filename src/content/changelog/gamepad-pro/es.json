@@ -3,11 +3,13 @@
   "locale": "es",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "¿No hay un control conectado? Ahora JoyMapper espera en segundo plano: sin botón flotante ni asignación en tus juegos. Conecta un control o inicia el juego desde JoyMapper, y la asignación se activa de inmediato."
+        "¿No hay un control conectado? Ahora JoyMapper espera en segundo plano: sin botón flotante ni asignación en tus juegos. Conecta un control o inicia el juego desde JoyMapper, y la asignación se activa de inmediato.",
+        "Ahora se detectan más controles USB genéricos, como \"Twin USB Joystick\".",
+        "¿Solo tienes teclado o mouse conectado? Ahora JoyMapper te pide conectar un control."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

@@ -3,11 +3,13 @@
   "locale": "nl",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Geen controller verbonden? JoyMapper wacht nu op de achtergrond: geen zwevende knop en geen toewijzing in je games. Verbind een controller of start het spel vanuit JoyMapper, en de toewijzing gaat meteen aan."
+        "Geen controller verbonden? JoyMapper wacht nu op de achtergrond: geen zwevende knop en geen toewijzing in je games. Verbind een controller of start het spel vanuit JoyMapper, en de toewijzing gaat meteen aan.",
+        "Meer generieke USB-controllers, zoals 'Twin USB Joystick', worden nu herkend.",
+        "Alleen een toetsenbord of muis verbonden? JoyMapper vraagt je nu een controller te verbinden."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

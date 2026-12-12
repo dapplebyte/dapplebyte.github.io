@@ -3,11 +3,13 @@
   "locale": "de",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Kein Controller verbunden? JoyMapper wartet jetzt im Hintergrund: keine schwebende Schaltfläche und keine Zuordnung in deinen Spielen. Verbinde einen Controller oder starte das Spiel aus JoyMapper, dann ist die Zuordnung sofort aktiv."
+        "Kein Controller verbunden? JoyMapper wartet jetzt im Hintergrund: keine schwebende Schaltfläche und keine Zuordnung in deinen Spielen. Verbinde einen Controller oder starte das Spiel aus JoyMapper, dann ist die Zuordnung sofort aktiv.",
+        "Weitere generische USB-Controller wie „Twin USB Joystick“ werden jetzt erkannt.",
+        "Nur Tastatur oder Maus verbunden? JoyMapper bittet dich jetzt, einen Controller zu verbinden."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }

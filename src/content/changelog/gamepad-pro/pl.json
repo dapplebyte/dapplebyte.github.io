@@ -3,11 +3,13 @@
   "locale": "pl",
   "entries": [
     {
-      "code": 2023,
-      "name": "2.0.2.3",
+      "code": 2024,
+      "name": "2.0.2.4",
       "date": "2026-12-11",
       "items": [
-        "Brak podłączonego kontrolera? JoyMapper czeka teraz w tle: w grach nie ma pływającego przycisku ani mapowania. Podłącz kontroler albo uruchom grę z aplikacji JoyMapper, a mapowanie od razu się włączy."
+        "Brak podłączonego kontrolera? JoyMapper czeka teraz w tle: w grach nie ma pływającego przycisku ani mapowania. Podłącz kontroler albo uruchom grę z aplikacji JoyMapper, a mapowanie od razu się włączy.",
+        "Rozpoznawanych jest więcej ogólnych kontrolerów USB, np. „Twin USB Joystick”.",
+        "Podłączona tylko klawiatura lub mysz? JoyMapper poprosi teraz o podłączenie kontrolera."
       ]
     },
     {
@@ -192,5 +194,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-12"
 }
