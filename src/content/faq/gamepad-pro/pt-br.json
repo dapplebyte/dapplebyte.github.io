@@ -224,7 +224,7 @@
           "id": "shizuku",
           "q": "O que é o Shizuku e eu preciso dele?",
           "a": [
-            "O Shizuku é um aprimoramento opcional. Ele permite que o JoyMapper injete toques de forma mais direta do que a via de acessibilidade: a latência de entrada é menor e, quando você mesmo toca na tela, os botões mapeados não são mais interrompidos, então a tela sensível ao toque e o controle podem ser usados juntos. O multitoque em si funciona sem ele. Ele não substitui o serviço de acessibilidade. No Android 11 ou superior, pode ser iniciado pela depuração sem fio, mas normalmente precisa ser iniciado de novo após reiniciar o aparelho."
+            "O Shizuku é um aprimoramento opcional. Ele permite que o JoyMapper injete toques de forma mais direta do que a via de acessibilidade, então a latência de entrada é menor. O multitoque em si funciona sem ele. Ele não substitui o serviço de acessibilidade. No Android 11 ou superior, pode ser iniciado pela depuração sem fio, mas normalmente precisa ser iniciado de novo após reiniciar o aparelho."
           ]
         }
       ]
@@ -334,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-15"
 }

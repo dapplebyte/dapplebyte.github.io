@@ -3,6 +3,16 @@
   "locale": "en",
   "entries": [
     {
+      "code": 2030,
+      "name": "2.0.3",
+      "date": "2026-12-15",
+      "items": [
+        "New skill aiming for MOBA games: hold a skill button, aim with the right stick, let go to cast. A quick tap still auto-aims. (Pro)",
+        "New swipe options \"Hold at end\" and \"Keep going\": tap for one move, hold for another, like a ground or lofted pass in eFootball. (Pro)",
+        "New: Settings → Touch and controller together lets you tap or drag the screen while using your controller, without cutting out your mapping. Needs Shizuku on Android 15 and below. (Pro)"
+      ]
+    },
+    {
       "code": 2024,
       "name": "2.0.2.4",
       "date": "2026-12-11",
@@ -194,5 +204,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-15"
 }

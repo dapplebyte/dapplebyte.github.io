@@ -224,7 +224,7 @@
           "id": "shizuku",
           "q": "Wat is Shizuku en heb ik het nodig?",
           "a": [
-            "Shizuku is een optionele verbetering. Hiermee injecteert JoyMapper aanrakingen directer dan via toegankelijkheid: de invoerlatentie is lager en als je zelf het scherm aanraakt, worden de toegewezen knoppen niet meer onderbroken, zodat je het touchscreen en de controller samen kunt gebruiken. Multi-touch zelf werkt ook zonder. Het vervangt de toegankelijkheidsservice niet. Op Android 11 en hoger kan het worden gestart via draadloze foutopsporing, maar na een herstart van het apparaat moet het meestal opnieuw worden gestart."
+            "Shizuku is een optionele verbetering. Hiermee injecteert JoyMapper aanrakingen directer dan via toegankelijkheid, zodat de invoerlatentie lager is. Multi-touch zelf werkt ook zonder. Het vervangt de toegankelijkheidsservice niet. Op Android 11 en hoger kan het worden gestart via draadloze foutopsporing, maar na een herstart van het apparaat moet het meestal opnieuw worden gestart."
           ]
         }
       ]
@@ -334,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-15"
 }

@@ -224,7 +224,7 @@
           "id": "shizuku",
           "q": "What is Shizuku, and do I need it?",
           "a": [
-            "Shizuku is an optional enhancement. It lets JoyMapper inject touches more directly than the accessibility path: input latency is lower, and touching the screen yourself no longer interrupts the mapped controls, so the touchscreen and the controller can be used together. Multi-touch itself works without it. It does not replace the Accessibility service. On Android 11 and later it can be started with wireless debugging, but usually needs to be started again after a device reboot."
+            "Shizuku is an optional enhancement. It lets JoyMapper inject touches more directly than the accessibility path, so input latency is lower. Multi-touch itself works without it. It does not replace the Accessibility service. On Android 11 and later it can be started with wireless debugging, but usually needs to be started again after a device reboot."
           ]
         }
       ]
@@ -334,5 +334,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-11"
+  "extractedAt": "2026-12-15"
 }
