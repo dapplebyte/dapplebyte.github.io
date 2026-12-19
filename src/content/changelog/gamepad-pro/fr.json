@@ -3,6 +3,16 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Ajoutez des boutons en jeu : bouton flottant → « Éditer les boutons » → « Ajouter une association », appuyez sur un bouton de la manette, puis faites glisser le nouveau bouton à sa place.",
+        "Si une disposition n'a encore aucun bouton, l'édition en jeu ouvre directement l'ajout de boutons, sans repasser par l'app.",
+        "Manette en mode ShootingPlus V3 ? JoyMapper indique maintenant que ce mode n'est pas pris en charge et montre comment passer en mode Xbox ou Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -203,5 +213,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

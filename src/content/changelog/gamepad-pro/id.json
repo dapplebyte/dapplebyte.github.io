@@ -3,6 +3,16 @@
   "locale": "id",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Tambah tombol langsung di game: tombol melayang → \"Edit tombol\" → \"Tambah pemetaan\", tekan tombol di kontroler, lalu seret tombol baru ke posisinya.",
+        "Kalau layout belum punya tombol sama sekali, edit di game langsung masuk ke tambah tombol, tanpa balik ke aplikasi.",
+        "Kontroler dalam mode ShootingPlus V3? JoyMapper sekarang memberi tahu mode ini tidak didukung dan menunjukkan cara pindah ke mode Xbox atau Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

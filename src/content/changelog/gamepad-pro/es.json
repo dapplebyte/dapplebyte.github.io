@@ -3,6 +3,16 @@
   "locale": "es",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Agrega botones desde el juego: botón flotante → \"Editar botones\" → \"Añadir asignación\", presiona un botón del control y arrastra el nuevo botón a su lugar.",
+        "Si un diseño todavía no tiene botones, editar en el juego te lleva directo a agregar botones, sin volver a la app.",
+        "¿Tu control está en modo ShootingPlus V3? JoyMapper ahora te avisa que no es compatible y te muestra cómo cambiar al modo Xbox o Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

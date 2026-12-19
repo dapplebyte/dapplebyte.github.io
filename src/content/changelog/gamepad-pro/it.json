@@ -3,6 +3,16 @@
   "locale": "it",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Aggiungi pulsanti direttamente in gioco: pulsante flottante → \"Modifica pulsanti\" → \"Aggiungi mappatura\", premi un pulsante del controller e trascina il nuovo pulsante al suo posto.",
+        "Se un layout non ha ancora pulsanti, la modifica in gioco si apre subito sull'aggiunta, senza tornare all'app.",
+        "Controller in modalità ShootingPlus V3? Ora JoyMapper ti dice che non è supportata e ti mostra come passare alla modalità Xbox o Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

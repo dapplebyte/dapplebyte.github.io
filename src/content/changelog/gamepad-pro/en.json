@@ -3,6 +3,16 @@
   "locale": "en",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Add buttons right in your game: tap the floating button → Edit buttons → Add mapping, press a controller button, then drag the new key into place.",
+        "A layout with no keys now opens straight into adding buttons, no trip back to the app.",
+        "Controller in ShootingPlus V3 mode? JoyMapper now says it isn't supported and shows how to switch to Xbox or Android mode."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

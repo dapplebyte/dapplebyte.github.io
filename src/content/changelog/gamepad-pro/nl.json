@@ -3,6 +3,16 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Knoppen toevoegen in het spel: zwevende knop → \"Knoppen bewerken\" → \"Toewijzing toevoegen\", druk op een controllerknop en sleep de nieuwe knop naar zijn plek.",
+        "Heeft een configuratie nog geen knoppen, dan begint bewerken in het spel meteen met knoppen toevoegen, zonder terug naar de app.",
+        "Controller in de ShootingPlus V3-modus? JoyMapper meldt nu dat die niet wordt ondersteund en laat zien hoe je naar de Xbox- of Android-modus overschakelt."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

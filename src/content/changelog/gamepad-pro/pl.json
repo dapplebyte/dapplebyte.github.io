@@ -3,6 +3,16 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Dodawaj przyciski prosto w grze: pływający przycisk → „Edytuj przyciski” → „Dodaj mapowanie”, naciśnij przycisk na kontrolerze i przeciągnij nowy przycisk na miejsce.",
+        "Gdy konfiguracja nie ma jeszcze przycisków, edycja w grze od razu otwiera dodawanie przycisków, bez powrotu do aplikacji.",
+        "Kontroler w trybie ShootingPlus V3? JoyMapper mówi teraz, że ten tryb nie jest obsługiwany, i pokazuje, jak przełączyć na tryb Xbox lub Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

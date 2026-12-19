@@ -3,6 +3,16 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Adicione botões direto no jogo: botão flutuante → \"Editar botões\" → \"Adicionar mapeamento\", aperte um botão do controle e arraste o novo botão para o lugar.",
+        "Se a configuração ainda não tem nenhum botão, editar no jogo já abre direto em adicionar botões, sem voltar para o app.",
+        "Controle no modo ShootingPlus V3? O JoyMapper agora avisa que esse modo não é compatível e mostra como mudar para o modo Xbox ou Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

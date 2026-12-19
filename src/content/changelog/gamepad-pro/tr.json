@@ -3,6 +3,16 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Düğmeleri doğrudan oyunda ekle: yüzen düğme → \"Düğmeleri düzenle\" → \"Eşleme ekle\", kumandada bir düğmeye bas, ardından yeni düğmeyi yerine sürükle.",
+        "Düzende henüz hiç düğme yoksa oyun içi düzenleme doğrudan düğme eklemeyle açılır, uygulamaya dönmen gerekmez.",
+        "Kumandan ShootingPlus V3 modunda mı? JoyMapper artık bu modun desteklenmediğini söylüyor ve Xbox ya da Android moduna nasıl geçeceğini gösteriyor."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

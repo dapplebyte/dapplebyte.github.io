@@ -3,6 +3,16 @@
   "locale": "vi",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Thêm nút ngay trong game: nút nổi → \"Sửa nút\" → \"Thêm ánh xạ\", bấm một nút trên tay cầm rồi kéo nút mới vào đúng chỗ.",
+        "Nếu layout chưa có nút nào, sửa trong game sẽ vào thẳng phần thêm nút, không phải quay lại app.",
+        "Tay cầm đang ở chế độ ShootingPlus V3? Giờ JoyMapper sẽ báo chế độ này không được hỗ trợ và hướng dẫn chuyển sang chế độ Xbox hoặc Android."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }

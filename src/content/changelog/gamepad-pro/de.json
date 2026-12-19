@@ -3,6 +3,16 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2040,
+      "name": "2.0.4",
+      "date": "2026-12-18",
+      "items": [
+        "Tasten direkt im Spiel hinzufügen: schwebende Schaltfläche → „Tasten bearbeiten“ → „Zuordnung hinzufügen“, Controller-Taste drücken und die neue Taste an ihren Platz ziehen.",
+        "Hat ein Layout noch keine Tasten, startet das Bearbeiten im Spiel direkt mit dem Hinzufügen – ohne Umweg über die App.",
+        "Controller im ShootingPlus-V3-Modus? JoyMapper sagt jetzt, dass er nicht unterstützt wird, und zeigt, wie du in den Xbox- oder Android-Modus wechselst."
+      ]
+    },
+    {
       "code": 2030,
       "name": "2.0.3",
       "date": "2026-12-15",
@@ -204,5 +214,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-15"
+  "extractedAt": "2026-12-19"
 }
