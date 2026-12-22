@@ -3,6 +3,18 @@
   "locale": "es",
   "entries": [
     {
+      "code": 616,
+      "name": "6.1.6",
+      "date": "2026-12-21",
+      "items": [
+        "Corregido: Migración de dispositivo se quedaba bloqueada al cortarse el wifi. Ahora puedes continuar desde el móvil antiguo",
+        "Corregido: la pantalla de restauración no se abría al recibir archivos en una carpeta elegida por ti",
+        "Corregido: en algunos idiomas no aparecía el porcentaje al exportar",
+        "Si una app no ha terminado de descargarse de Google Play, la exportación te avisa y puedes reintentar",
+        "Menos bloqueos y cierres con archivos grandes"
+      ]
+    },
+    {
       "code": 615,
       "name": "6.1.5",
       "date": "2026-10-28",
@@ -61,5 +73,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-28"
+  "extractedAt": "2026-12-22"
 }

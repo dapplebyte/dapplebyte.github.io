@@ -3,6 +3,18 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 616,
+      "name": "6.1.6",
+      "date": "2026-12-21",
+      "items": [
+        "Przenoszenie aplikacji nie zawiesza się już po zerwaniu Wi-Fi. Wznowisz je na starym telefonie",
+        "Ekran przywracania otwiera się też wtedy, gdy pliki trafiają do wybranego przez Ciebie folderu",
+        "Naprawiono brak procentów postępu eksportu w niektórych językach",
+        "Jeśli aplikacja nie pobrała się w całości z Google Play, eksport o tym informuje i pozwala ponowić próbę",
+        "Mniej zawieszeń i awarii przy dużych plikach"
+      ]
+    },
+    {
       "code": 615,
       "name": "6.1.5",
       "date": "2026-10-28",
@@ -61,5 +73,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-28"
+  "extractedAt": "2026-12-22"
 }

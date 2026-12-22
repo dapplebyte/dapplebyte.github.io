@@ -3,6 +3,18 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 616,
+      "name": "6.1.6",
+      "date": "2026-12-21",
+      "items": [
+        "Corrigido: a Migração de dispositivo travava quando o Wi-Fi caía. Agora dá para continuar pelo celular antigo",
+        "Corrigido: a tela de restauração não abria ao receber arquivos em uma pasta escolhida por você",
+        "Corrigida a porcentagem de exportação que não aparecia em alguns idiomas",
+        "Se um app não terminou de ser baixado do Google Play, a exportação avisa e permite tentar de novo",
+        "Menos travamentos e fechamentos com arquivos grandes"
+      ]
+    },
+    {
       "code": 615,
       "name": "6.1.5",
       "date": "2026-10-28",
@@ -61,5 +73,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-28"
+  "extractedAt": "2026-12-22"
 }

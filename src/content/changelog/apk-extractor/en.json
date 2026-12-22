@@ -3,6 +3,18 @@
   "locale": "en",
   "entries": [
     {
+      "code": 616,
+      "name": "6.1.6",
+      "date": "2026-12-21",
+      "items": [
+        "Fixed Device Migration getting stuck when Wi-Fi drops. You can now resume from the old phone",
+        "Fixed the restore page not opening when received files are saved to a folder you picked",
+        "Fixed the export percentage not showing in some languages",
+        "If an app hasn't finished downloading from Google Play, the export now tells you and lets you retry",
+        "Fewer freezes and crashes with large packages"
+      ]
+    },
+    {
       "code": 615,
       "name": "6.1.5",
       "date": "2026-10-28",
@@ -61,5 +73,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-28"
+  "extractedAt": "2026-12-22"
 }
