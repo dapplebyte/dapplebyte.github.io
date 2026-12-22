@@ -3,6 +3,18 @@
   "locale": "it",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Novità: se il controller è in modalità V3, la schermata iniziale lo segnala e spiega come passare alla modalità Xbox o Android",
+        "Risolto: pulsanti dei controller PS4 e PS5 scambiati su Android 8 e versioni precedenti",
+        "Risolto: etichette LB/LT e RB/RT invertite",
+        "Risolto: valori errati di stick destro e grilletti su alcuni controller di tipo Xbox",
+        "Risolto: i grilletti di alcuni controller non eliminavano i blocchi L2/R2 in Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

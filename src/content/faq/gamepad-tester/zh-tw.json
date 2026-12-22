@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "手把說明書叫我裝 ShootingPlus V3，Gamepad Tester 能用嗎？",
+          "a": [
+            "能用，但不能開在 ShootingPlus V3 模式。這個模式下手把自己點螢幕、不送按鍵，Gamepad Tester 讀不到。先在藍牙設定忘記（取消配對）這支手把，照說明書的組合鍵用 Xbox（X-input）模式開機（沒有 Xbox 模式就用 Android 或 HID 模式），再重新配對。Gamepad Tester 不需要 ShootingPlus App。"
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "支援哪些手把？",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

@@ -3,6 +3,18 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Nouveau : si votre manette est en mode V3, l'écran d'accueil l'indique et explique comment passer en mode Xbox ou Android",
+        "Corrigé : touches des manettes PS4 et PS5 mal reconnues sous Android 8 et versions antérieures",
+        "Corrigé : libellés LB/LT et RB/RT inversés",
+        "Corrigé : valeurs erronées du stick droit et des gâchettes sur certaines manettes de type Xbox",
+        "Corrigé : gâchettes de certaines manettes sans effet sur les blocs L2/R2 dans Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

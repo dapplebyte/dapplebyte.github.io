@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "Sách hướng dẫn của tay cầm bảo cài ShootingPlus V3. Gamepad Tester có dùng được với nó không?",
+          "a": [
+            "Được, nhưng không phải ở chế độ ShootingPlus V3. Ở chế độ đó, tay cầm tự chạm vào màn hình và không gửi thao tác bấm nút nào, nên Gamepad Tester không đọc được. Trong cài đặt Bluetooth, hủy ghép đôi tay cầm, bật tay cầm ở chế độ Xbox (X-input) bằng tổ hợp nút trong sách hướng dẫn (nếu không có chế độ Xbox, hãy dùng chế độ Android hoặc HID), rồi ghép đôi lại. Gamepad Tester không cần ứng dụng ShootingPlus."
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "Những tay cầm nào được hỗ trợ?",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

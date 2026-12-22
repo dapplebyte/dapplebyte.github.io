@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "Buku panduan kontrolerku menyuruh instal ShootingPlus V3. Apa Gamepad Tester bisa dipakai?",
+          "a": [
+            "Bisa, tapi tidak dalam mode ShootingPlus V3. Di mode itu, kontroler mengetuk layar sendiri dan tidak mengirim tekanan tombol, jadi Gamepad Tester tidak bisa membacanya. Di setelan Bluetooth, lupakan (hapus pairing) kontroler, nyalakan dalam mode Xbox (X-input) pakai kombinasi tombol dari buku panduan (kalau tidak ada mode Xbox, pakai mode Android atau HID), lalu pasangkan lagi. Gamepad Tester tidak butuh aplikasi ShootingPlus."
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "Kontroler apa saja yang didukung?",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

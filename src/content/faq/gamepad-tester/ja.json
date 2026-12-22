@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "コントローラーの説明書に ShootingPlus V3 をインストールするよう書かれています。Gamepad Tester で使えますか？",
+          "a": [
+            "使えます。ただし ShootingPlus V3 モードでは使えません。このモードではコントローラー自身が画面をタップし、ボタン入力を送らないため、Gamepad Tester から読み取れません。Bluetooth 設定でコントローラーの登録を解除し、説明書にあるボタンの組み合わせを使って Xbox（X-input）モードで電源を入れてから（Xbox モードがない場合は Android か HID モード）、もう一度ペアリングしてください。Gamepad Tester を使うのに ShootingPlus アプリは必要ありません。"
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "どのコントローラーに対応していますか？",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

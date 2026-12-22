@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "컨트롤러 설명서에 ShootingPlus V3를 설치하라고 나와 있습니다. Gamepad Tester에서 쓸 수 있나요?",
+          "a": [
+            "쓸 수 있습니다. 다만 ShootingPlus V3 모드에서는 안 됩니다. 이 모드에서는 컨트롤러가 직접 화면을 탭하고 버튼 입력을 보내지 않아서 Gamepad Tester가 읽을 수 없습니다. 블루투스 설정에서 컨트롤러 등록을 해제하고, 설명서에 나온 버튼 조합으로 Xbox(X-input) 모드로 켠 다음(Xbox 모드가 없으면 Android 또는 HID 모드) 다시 페어링하세요. Gamepad Tester는 ShootingPlus 앱이 없어도 됩니다."
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "어떤 컨트롤러를 지원하나요?",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "In der Anleitung meines Controllers steht, ich soll ShootingPlus V3 installieren. Funktioniert Gamepad Tester damit?",
+          "a": [
+            "Ja, aber nicht im Modus ShootingPlus V3. In diesem Modus tippt der Controller selbst auf den Bildschirm und sendet keine Tastendrücke, deshalb kann Gamepad Tester ihn nicht auslesen. Entferne den Controller in den Bluetooth-Einstellungen, schalte ihn mit der Tastenkombination aus der Anleitung im Xbox-Modus (X-input) ein (gibt es keinen Xbox-Modus, nimm den Android- oder HID-Modus) und kopple ihn dann neu. Gamepad Tester braucht die ShootingPlus-App nicht."
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "Welche Controller werden unterstützt?",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

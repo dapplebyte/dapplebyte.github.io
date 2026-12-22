@@ -3,6 +3,18 @@
   "locale": "en",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "New: if your controller is in V3 mode, the home screen now says so and shows how to switch it to Xbox or Android mode",
+        "Fixed: PS4 and PS5 controller buttons showing up as the wrong buttons on Android 8 and older",
+        "Fixed: LB/LT and RB/RT labels were swapped",
+        "Fixed: wrong right stick and trigger readings on some Xbox-style controllers",
+        "Fixed: triggers on some controllers not clearing L2/R2 blocks in Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

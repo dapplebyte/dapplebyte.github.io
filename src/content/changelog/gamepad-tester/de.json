@@ -3,6 +3,18 @@
   "locale": "de",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Neu: Ist dein Controller im V3-Modus, zeigt der Startbildschirm das an und erklärt den Wechsel in den Xbox- oder Android-Modus",
+        "Behoben: falsch zugeordnete Tasten bei PS4- und PS5-Controllern unter Android 8 und älter",
+        "Behoben: LB/LT und RB/RT waren vertauscht beschriftet",
+        "Behoben: falsche Werte für rechten Stick und Trigger bei einigen Xbox-ähnlichen Controllern",
+        "Behoben: Trigger mancher Controller räumten L2/R2-Blöcke in Button Blitz nicht ab"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

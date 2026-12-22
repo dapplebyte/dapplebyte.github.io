@@ -3,6 +3,18 @@
   "locale": "nl",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Nieuw: staat je controller in V3-modus, dan meldt het startscherm dat en lees je hoe je overschakelt naar Xbox- of Android-modus",
+        "Opgelost: knoppen van PS4- en PS5-controllers werden verkeerd weergegeven op Android 8 en ouder",
+        "Opgelost: de namen LB/LT en RB/RT waren omgewisseld",
+        "Opgelost: verkeerde waarden van rechterstick en triggers bij sommige Xbox-achtige controllers",
+        "Opgelost: triggers van sommige controllers ruimden L2/R2-blokken in Button Blitz niet op"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

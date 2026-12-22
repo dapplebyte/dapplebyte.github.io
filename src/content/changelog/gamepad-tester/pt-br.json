@@ -3,6 +3,18 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Novo: se o controle estiver no modo V3, a tela inicial avisa e mostra como mudar para o modo Xbox ou Android",
+        "Corrigido: botões dos controles de PS4 e PS5 apareciam trocados no Android 8 e anteriores",
+        "Corrigido: os nomes LB/LT e RB/RT estavam invertidos",
+        "Corrigido: leituras erradas do analógico direito e dos gatilhos em alguns controles tipo Xbox",
+        "Corrigido: os gatilhos de alguns controles não eliminavam os blocos L2/R2 no Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

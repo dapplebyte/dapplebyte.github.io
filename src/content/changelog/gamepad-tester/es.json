@@ -3,6 +3,18 @@
   "locale": "es",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Novedad: si el mando está en modo V3, la pantalla de inicio te avisa y explica cómo pasarlo al modo Xbox o Android",
+        "Corregido: los botones de los mandos de PS4 y PS5 aparecían cambiados en Android 8 y anteriores",
+        "Corregido: las etiquetas LB/LT y RB/RT estaban invertidas",
+        "Corregido: lecturas erróneas del stick derecho y los gatillos en algunos mandos tipo Xbox",
+        "Corregido: los gatillos de algunos mandos no eliminaban los bloques L2/R2 en Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

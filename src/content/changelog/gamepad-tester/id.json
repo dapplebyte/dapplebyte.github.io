@@ -3,6 +3,18 @@
   "locale": "id",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Baru: jika kontroler dalam mode V3, layar utama akan memberi tahu dan menunjukkan cara beralih ke mode Xbox atau Android",
+        "Diperbaiki: tombol kontroler PS4 dan PS5 terbaca keliru di Android 8 dan versi sebelumnya",
+        "Diperbaiki: label LB/LT dan RB/RT tertukar",
+        "Diperbaiki: nilai stik kanan dan trigger salah di beberapa kontroler tipe Xbox",
+        "Diperbaiki: trigger beberapa kontroler tidak menghapus blok L2/R2 di Button Blitz"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

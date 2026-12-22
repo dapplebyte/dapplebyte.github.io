@@ -16,6 +16,13 @@
           ]
         },
         {
+          "id": "touch_mode_controller",
+          "q": "Oyun kolumun kılavuzu ShootingPlus V3'ü yüklememi söylüyor. Gamepad Tester bununla çalışır mı?",
+          "a": [
+            "Evet, ama ShootingPlus V3 modunda değil. Bu modda oyun kolu ekrana kendisi dokunur ve tuş basışı göndermez, bu yüzden Gamepad Tester onu okuyamaz. Bluetooth ayarlarında kolu unutun, kılavuzdaki tuş kombinasyonuyla Xbox (X-input) modunda açın (Xbox modu yoksa Android veya HID modunu kullanın), ardından yeniden eşleştirin. Gamepad Tester için ShootingPlus uygulaması gerekmez."
+          ]
+        },
+        {
           "id": "supported_pads",
           "q": "Hangi oyun kolları destekleniyor?",
           "a": [
@@ -320,5 +327,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }

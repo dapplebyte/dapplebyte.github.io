@@ -3,6 +3,18 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 127,
+      "name": "1.2.7",
+      "date": "2026-12-21",
+      "items": [
+        "Yeni: Oyun kolunuz V3 modundaysa ana ekran bunu bildirir ve Xbox ya da Android moduna nasıl geçeceğinizi gösterir",
+        "Düzeltildi: PS4 ve PS5 oyun kollarının tuşları Android 8 ve önceki sürümlerde yanlış görünüyordu",
+        "Düzeltildi: LB/LT ve RB/RT adları yer değiştirmişti",
+        "Düzeltildi: Bazı Xbox tipi oyun kollarında sağ analog ve tetik değerleri yanlıştı",
+        "Düzeltildi: Bazı oyun kollarının tetikleri Button Blitz'de L2/R2 bloklarını temizlemiyordu"
+      ]
+    },
+    {
       "code": 126,
       "name": "1.2.6",
       "date": "2026-10-22",
@@ -55,5 +67,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-22"
+  "extractedAt": "2026-12-22"
 }
