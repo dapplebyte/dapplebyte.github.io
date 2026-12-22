@@ -3,6 +3,16 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 2041,
+      "name": "2.0.4.1",
+      "date": "2026-12-21",
+      "items": [
+        "Naprawiono: po udanej płatności Pro czasem pozostawało zablokowane.",
+        "Dodawaj przyciski prosto w grze: pływający przycisk → „Edytuj przyciski” → „Dodaj mapowanie”, naciśnij przycisk na kontrolerze i przeciągnij nowy przycisk na miejsce.",
+        "Kontroler w trybie ShootingPlus V3? JoyMapper mówi teraz, że ten tryb nie jest obsługiwany, i pokazuje, jak przełączyć na tryb Xbox lub Android."
+      ]
+    },
+    {
       "code": 2040,
       "name": "2.0.4",
       "date": "2026-12-18",
@@ -214,5 +224,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-19"
+  "extractedAt": "2026-12-22"
 }

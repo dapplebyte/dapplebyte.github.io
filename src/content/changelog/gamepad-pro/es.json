@@ -3,6 +3,16 @@
   "locale": "es",
   "entries": [
     {
+      "code": 2041,
+      "name": "2.0.4.1",
+      "date": "2026-12-21",
+      "items": [
+        "Corregido: a veces Pro seguía bloqueado después de un pago exitoso.",
+        "Agrega botones desde el juego: botón flotante → \"Editar botones\" → \"Añadir asignación\", presiona un botón del control y arrastra el nuevo botón a su lugar.",
+        "¿Tu control está en modo ShootingPlus V3? JoyMapper ahora te avisa que no es compatible y te muestra cómo cambiar al modo Xbox o Android."
+      ]
+    },
+    {
       "code": 2040,
       "name": "2.0.4",
       "date": "2026-12-18",
@@ -214,5 +224,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-19"
+  "extractedAt": "2026-12-22"
 }
