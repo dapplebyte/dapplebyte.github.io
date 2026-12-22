@@ -3,6 +3,20 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 208,
+      "name": "2.0.8",
+      "date": "2026-12-22",
+      "items": [
+        "Nouveau Mode MOBA : clic gauche pour attaquer ou toucher un bouton, clic droit pour déplacer le héros",
+        "Smart Cast suit le curseur, et disposition Mobile Legends prête à l'emploi (les deux en Pro)",
+        "Ajout et suppression de touches en jeu : bulle flottante → Modifier les touches",
+        "Touche du mode caméra : boutons latéraux de la souris acceptés",
+        "Free Fire : la caméra ne se bloque plus en tir maintenu",
+        "Cercle de caméra plus petit",
+        "Clavier et souris de Chromebook détectés"
+      ]
+    },
+    {
       "code": 207,
       "name": "2.0.7",
       "date": "2026-12-15",
@@ -113,5 +127,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-16"
+  "extractedAt": "2026-12-22"
 }

@@ -3,6 +3,20 @@
   "locale": "en",
   "entries": [
     {
+      "code": 208,
+      "name": "2.0.8",
+      "date": "2026-12-22",
+      "items": [
+        "New MOBA mode: left-click attacks or taps buttons, right-click moves your hero",
+        "Smart cast skills go toward your cursor, plus a ready-made Mobile Legends layout (both Pro)",
+        "Add or delete keys in-game: floating pill → Edit keys",
+        "The Camera toggle key can now be a mouse side button",
+        "Free Fire: the camera no longer gets stuck while you hold fire",
+        "Smaller mouse camera circle that covers fewer buttons",
+        "Chromebook keyboards and mice are now detected"
+      ]
+    },
+    {
       "code": 207,
       "name": "2.0.7",
       "date": "2026-12-15",
@@ -113,5 +127,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-16"
+  "extractedAt": "2026-12-22"
 }

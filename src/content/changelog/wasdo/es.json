@@ -3,6 +3,20 @@
   "locale": "es",
   "entries": [
     {
+      "code": 208,
+      "name": "2.0.8",
+      "date": "2026-12-22",
+      "items": [
+        "Nuevo Modo MOBA: clic izquierdo para atacar o tocar botones, clic derecho para mover al héroe",
+        "Smart Cast sigue el cursor y hay un esquema listo de Mobile Legends (ambos Pro)",
+        "Agrega o borra teclas en el juego: botón flotante → Editar teclas",
+        "La Tecla del modo cámara puede ser un botón lateral del mouse",
+        "Free Fire: la cámara ya no se traba al mantener el disparo",
+        "Círculo de cámara más pequeño que tapa menos botones",
+        "Ahora se detectan el teclado y el mouse de Chromebook"
+      ]
+    },
+    {
       "code": 207,
       "name": "2.0.7",
       "date": "2026-12-15",
@@ -113,5 +127,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-16"
+  "extractedAt": "2026-12-22"
 }

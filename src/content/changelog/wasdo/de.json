@@ -3,6 +3,20 @@
   "locale": "de",
   "entries": [
     {
+      "code": 208,
+      "name": "2.0.8",
+      "date": "2026-12-22",
+      "items": [
+        "Neuer MOBA-Modus: Linksklick greift an oder tippt Buttons, Rechtsklick bewegt den Helden",
+        "Smart Cast folgt dem Mauszeiger, dazu ein fertiges Mobile-Legends-Layout (beides Pro)",
+        "Tasten im Spiel hinzufügen oder löschen: schwebender Umschalter → Tasten bearbeiten",
+        "Taste für Kameramodus: jetzt auch Maus-Seitentasten",
+        "Free Fire: Kamera bleibt bei gehaltener Feuertaste nicht mehr hängen",
+        "Kleinerer Kamerakreis verdeckt weniger Buttons",
+        "Tastatur und Maus am Chromebook werden erkannt"
+      ]
+    },
+    {
       "code": 207,
       "name": "2.0.7",
       "date": "2026-12-15",
@@ -113,5 +127,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-16"
+  "extractedAt": "2026-12-22"
 }
