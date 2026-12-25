@@ -3,6 +3,17 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 2050,
+      "name": "2.0.5",
+      "date": "2026-12-25",
+      "items": [
+        "Edição completa dentro do jogo: botão flutuante → \"Editar botões\" para adicionar, mover, copiar ou excluir botões, com opção de desfazer. As mudanças são salvas na hora.",
+        "Troque, adicione ou exclua esquemas sem sair do jogo.",
+        "Novo \"Modo horizontal\" para celulares: toque no ícone de girar na tela inicial. Também dá para usar o app com o controle.",
+        "Corrigido: etapas de macro e botões copiados podiam ficar fora da tela."
+      ]
+    },
+    {
       "code": 2041,
       "name": "2.0.4.1",
       "date": "2026-12-21",
@@ -224,5 +235,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }

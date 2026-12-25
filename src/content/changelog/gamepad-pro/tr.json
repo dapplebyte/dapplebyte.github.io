@@ -3,6 +3,17 @@
   "locale": "tr",
   "entries": [
     {
+      "code": 2050,
+      "name": "2.0.5",
+      "date": "2026-12-25",
+      "items": [
+        "Oyun içinde tam düzenleme: yüzen düğme → \"Düğmeleri düzenle\" ile düğme ekle, taşı, kopyala veya sil; geri alma da var. Değişiklikler otomatik kaydedilir.",
+        "Oyundan çıkmadan düzenler arasında geçiş yap, yenisini ekle veya sil.",
+        "Telefonlar için yeni \"Yatay mod\": ana ekrandaki döndürme simgesine dokun. Uygulamayı artık kumandayla da kullanabilirsin.",
+        "Düzeltildi: makro adımları ve kopyalanan düğmeler ekran dışında kalabiliyordu."
+      ]
+    },
+    {
       "code": 2041,
       "name": "2.0.4.1",
       "date": "2026-12-21",
@@ -224,5 +235,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }

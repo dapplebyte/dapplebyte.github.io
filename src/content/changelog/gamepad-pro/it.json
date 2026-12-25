@@ -3,6 +3,17 @@
   "locale": "it",
   "entries": [
     {
+      "code": 2050,
+      "name": "2.0.5",
+      "date": "2026-12-25",
+      "items": [
+        "Modifica completa in gioco: pulsante flottante → \"Modifica pulsanti\" per aggiungere, spostare, copiare o eliminare pulsanti, con annulla. Le modifiche si salvano in automatico.",
+        "Cambia, aggiungi o elimina schemi senza uscire dal gioco.",
+        "Nuova \"Modalità orizzontale\" per telefoni: tocca l'icona di rotazione nella home. Puoi anche usare l'app con il controller.",
+        "Risolto: i passaggi delle macro e i pulsanti copiati potevano finire fuori dallo schermo."
+      ]
+    },
+    {
       "code": 2041,
       "name": "2.0.4.1",
       "date": "2026-12-21",
@@ -224,5 +235,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }

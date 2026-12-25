@@ -3,6 +3,17 @@
   "locale": "de",
   "entries": [
     {
+      "code": 2050,
+      "name": "2.0.5",
+      "date": "2026-12-25",
+      "items": [
+        "Alles direkt im Spiel bearbeiten: schwebende Schaltfläche → „Tasten bearbeiten“, um Tasten hinzuzufügen, zu verschieben, zu kopieren oder zu löschen. Rückgängig geht auch, gespeichert wird automatisch.",
+        "Layouts wechseln, hinzufügen oder löschen, ohne das Spiel zu verlassen.",
+        "Neuer „Querformat-Modus“ für Handys: Drehen-Symbol auf der Startseite antippen. Die App lässt sich auch per Controller bedienen.",
+        "Behoben: Makroschritte und kopierte Tasten konnten außerhalb des Bildschirms landen."
+      ]
+    },
+    {
       "code": 2041,
       "name": "2.0.4.1",
       "date": "2026-12-21",
@@ -224,5 +235,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }

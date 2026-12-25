@@ -3,6 +3,17 @@
   "locale": "fr",
   "entries": [
     {
+      "code": 2050,
+      "name": "2.0.5",
+      "date": "2026-12-25",
+      "items": [
+        "Édition complète en jeu : bouton flottant → « Éditer les boutons » pour ajouter, déplacer, copier ou supprimer des boutons, avec annulation. Tout est enregistré automatiquement.",
+        "Changez, ajoutez ou supprimez des phases sans quitter le jeu.",
+        "Nouveau « Mode paysage » sur téléphone : touchez l'icône de rotation sur l'accueil. Vous pouvez aussi parcourir l'appli à la manette.",
+        "Corrigé : des étapes de macro et des boutons copiés pouvaient sortir de l'écran."
+      ]
+    },
+    {
       "code": 2041,
       "name": "2.0.4.1",
       "date": "2026-12-21",
@@ -223,5 +234,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }
