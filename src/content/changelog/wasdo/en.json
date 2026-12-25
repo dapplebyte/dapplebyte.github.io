@@ -3,6 +3,20 @@
   "locale": "en",
   "entries": [
     {
+      "code": 209,
+      "name": "2.0.9",
+      "date": "2026-12-24",
+      "items": [
+        "Smoother mouse camera: small moves register and fast turns break up less",
+        "At the same sensitivity, Free Fire, PUBG, CODM, Standoff 2 and Blood Strike now turn equally fast. Your saved values were converted, so the numbers may look different",
+        "CODM: fast flicks turn less than before",
+        "New setting: Camera · all games",
+        "WASD no longer gets stuck when you tap keys quickly",
+        "Free Fire: firing while turning no longer moves your character",
+        "Clearer help when a keyboard or mouse won't connect"
+      ]
+    },
+    {
       "code": 208,
       "name": "2.0.8",
       "date": "2026-12-22",
@@ -127,5 +141,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-25"
 }
