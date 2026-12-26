@@ -3,6 +3,18 @@
   "locale": "pt-br",
   "entries": [
     {
+      "code": 617,
+      "name": "6.1.7",
+      "date": "2026-12-25",
+      "items": [
+        "Corrigido: o idioma escolhido em Configurações não era aplicado",
+        "Novidade: ucraniano (Українська)",
+        "O app agora abre direto na tela inicial, sem tela de carregamento",
+        "Traduzidas várias mensagens que só apareciam em inglês",
+        "Corrigidos os passos das perguntas frequentes sobre apps que não aparecem na lista"
+      ]
+    },
+    {
       "code": 616,
       "name": "6.1.6",
       "date": "2026-12-21",
@@ -73,5 +85,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-26"
 }

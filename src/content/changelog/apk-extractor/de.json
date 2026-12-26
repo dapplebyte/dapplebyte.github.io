@@ -3,6 +3,18 @@
   "locale": "de",
   "entries": [
     {
+      "code": 617,
+      "name": "6.1.7",
+      "date": "2026-12-25",
+      "items": [
+        "Behoben: Die in den Einstellungen gewählte Sprache wurde nicht übernommen",
+        "Neu: Ukrainisch (Українська)",
+        "Die App öffnet jetzt direkt die Startseite, ohne vorherigen Ladebildschirm",
+        "Mehrere Meldungen übersetzt, die bisher nur auf Englisch erschienen",
+        "FAQ korrigiert: Schritte für Apps, die in der Liste fehlen"
+      ]
+    },
+    {
       "code": 616,
       "name": "6.1.6",
       "date": "2026-12-21",
@@ -73,5 +85,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-22"
+  "extractedAt": "2026-12-26"
 }
