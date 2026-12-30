@@ -170,6 +170,17 @@ function kbmCopy(): Copy {
 }
 
 const c = pad ? padCopy() : kbmCopy();
+
+/**
+ * A key cell as keycaps: keys at even positions, the text that joins them at odd ones ("LB + RB", "W A S D").
+ * Undefined for a sentence about a key ("Hold Shift while moving"), which stays one piece of text.
+ */
+const [holdBefore, holdAfter] = pad ? ['', ''] : gameWords(locale).page.holdWhileMoving.split('{key}');
+function keycaps(label: string): string[] | undefined {
+  const isSentence = !pad && label.startsWith(holdBefore) && label.endsWith(holdAfter);
+  if (isSentence) return undefined;
+  return label.split(/^\S \S \S \S$/.test(label) ? /( )/ : /( \+ )/);
+}
 const sisterPath = sister ? `/${sister.page.product}/presets/${sister.page.slug}/` : undefined;
 
 // Newest of: when this game's files last changed in the library, when it was mapped, when it was last tested.
@@ -193,42 +204,44 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${c.title} · ${t('site.name')}`} description={c.description} alternates={gamePageLocales(page)} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="presets" />
-  <section class="wrap section">
+  <section class="wrap section page-head">
     <nav class="mono crumbs" aria-label={c.breadcrumbLabel}>
       <a href={localePath(locale, `/${slug}/presets/`)}>{c.breadcrumb}</a> / {game}
     </nav>
     <h1 class="h-page">{c.title}</h1>
-    <p class="lede" style="margin-top:16px">{c.lead}</p>
-    <p class="muted" style="margin-top:12px">{c.provenance}</p>
-    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} campaign={`game_${page.slug}`} /></div>
+    <p class="lede">{c.lead}</p>
+    <p class="muted provenance">{c.provenance}</p>
+    <div class="actions"><PlayCta locale={locale} product={product} campaign={`game_${page.slug}`} /></div>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{c.editionsHeading}</h2>
-    <p class="muted" style="margin-bottom:12px">{c.editionsBody}</p>
-    <ul class="editions">
-      {page.editions.map((e) => (
-        <li>
-          <span>{e.name}</span> <code class="mono">{e.packageName}</code>
-        </li>
-      ))}
-    </ul>
+  <section class="wrap split">
+    <h2 class="h-section">{c.editionsHeading}</h2>
+    <div>
+      <p class="muted">{c.editionsBody}</p>
+      <ul class="editions">
+        {page.editions.map((e) => (
+          <li>
+            <span>{e.name}</span> <code dir="ltr">{e.packageName}</code>
+          </li>
+        ))}
+      </ul>
+    </div>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{c.setupHeading}</h2>
+  <section class="wrap split">
+    <h2 class="h-section">{c.setupHeading}</h2>
     <ol class="steps">
       {c.steps.map((s) => <li>{s}</li>)}
     </ol>
   </section>
 
   <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:8px">{c.tableHeading}</h2>
-    <p class="muted" style="margin-bottom:24px">{c.tableIntro}</p>
+    <h2 class="h-section">{c.tableHeading}</h2>
+    <p class="muted intro">{c.tableIntro}</p>
     <div class="scenes">
       {page.scenes.map((s) => (
         <div>
-          <h3 class="h-sub" style="margin-bottom:10px">{n === 1 ? game : s.name}</h3>
+          <h3 class="h-sub scene" data-rows={s.rows.length}>{n === 1 ? game : s.name}</h3>
           <div class="table-scroll">
             <table class="keys">
               <thead>
@@ -241,9 +254,10 @@ const jsonLd = graph(
                 {s.rows.map((r) => (
                   <tr>
                     <td>{r.action}</td>
-                    {r.keys.map((k) => (
-                      <td class="mono key">{k}</td>
-                    ))}
+                    {r.keys.map((k) => {
+                      const caps = keycaps(k);
+                      return <td class="key">{caps ? <span class="caps" dir="ltr">{caps.map((x, i) => (i % 2 ? x : <kbd>{x}</kbd>))}</span> : k}</td>;
+                    })}
                   </tr>
                 ))}
               </tbody>
@@ -254,15 +268,15 @@ const jsonLd = graph(
     </div>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{c.notesHeading}</h2>
-    <ul class="notes">
+  <section class="wrap split">
+    <h2 class="h-section">{c.notesHeading}</h2>
+    <ul class="bullets">
       {c.notes.map((x) => <li>{x}</li>)}
     </ul>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{c.relatedHeading}</h2>
+  <section class="wrap split">
+    <h2 class="h-section">{c.relatedHeading}</h2>
     <ul class="related">
       {sister && sisterPath && (
         <li>
@@ -276,91 +290,144 @@ const jsonLd = graph(
     </ul>
   </section>
 
-  <section class="wrap section fine">
-    <p class="mono">{c.footer.join(' · ')}</p>
-    <p class="muted">{c.trademark}</p>
+  <section class="wrap section foot">
+    <p class="mono fine">{c.footer.join(' · ')}</p>
+    <p class="fine">{c.trademark}</p>
   </section>
 </Base>
 
 <style>
   .crumbs {
     margin-bottom: 14px;
-    color: var(--fg-2);
   }
   .crumbs a {
-    color: var(--accent, var(--fg));
+    color: var(--fg);
+    text-decoration-color: var(--line-2);
   }
-  .muted {
-    color: var(--fg-2);
+  .crumbs a:hover {
+    text-decoration-color: var(--accent);
   }
-  .editions,
-  .notes,
-  .related {
-    margin: 0;
-    padding-inline-start: 1.2em;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    color: var(--fg-2);
+  .page-head .lede {
+    margin-top: 16px;
+    max-width: 68ch;
+  }
+  .page-head .actions {
+    margin-top: 28px;
+  }
+  .provenance {
+    margin-top: 14px;
+    max-width: 78ch;
+    font-size: 16px;
+  }
+  /* Heading on the left, content on the right, like the updates list of the home page. */
+  .split {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 20px 40px;
+    align-items: start;
+    padding-block: clamp(24px, 3vw, 40px);
+  }
+  .split > .h-section {
+    font-size: clamp(24px, 2.4vw, 30px);
+    overflow-wrap: break-word;
+  }
+  .split :is(p, .bullets, .steps, .related) {
     max-width: 72ch;
   }
-  .editions code {
-    font-size: 12px;
-    color: var(--fg-2);
-    margin-inline-start: 6px;
+  .editions {
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--line);
   }
-  .editions span {
-    color: var(--fg);
-  }
-  .steps {
-    margin: 0;
-    padding-inline-start: 1.3em;
+  .editions li {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
-    color: var(--fg-2);
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2px 24px;
+    padding-block: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .editions code {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  .intro {
+    margin-block: 10px 32px;
     max-width: 72ch;
   }
   .scenes {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px;
+    gap: 48px 32px;
     align-items: start;
   }
-  .keys {
-    border-collapse: collapse;
-    width: 100%;
-    font-size: 15px;
+  .scene {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
   }
-  .keys th,
-  .keys td {
-    text-align: start;
-    vertical-align: top;
-    padding: 8px 12px;
-    border: 1px solid var(--line);
+  /* The number of controls in the table: decoration, so it is not part of the text. */
+  .scene::after {
+    content: attr(data-rows);
+    content: attr(data-rows) / '';
+    flex: none;
+    padding: 6px 9px;
+    border: 1px solid var(--line-2);
+    color: var(--product);
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
   }
-  .keys th {
-    background: var(--surface);
-    font-weight: 600;
+  .keys th:first-child {
+    width: 54%;
   }
-  .keys td.key {
-    color: var(--fg);
+  /* Two key columns: Xbox and PlayStation. */
+  .keys th:first-child:nth-last-child(3) {
+    width: 42%;
+  }
+  .keys .key {
+    font-family: var(--font-mono);
+    font-weight: 500;
     font-size: 13px;
-    white-space: nowrap;
-  }
-  .related a {
-    color: var(--fg);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .fine p {
-    font-size: 13px;
-    margin-bottom: 8px;
+    line-height: 24px;
     color: var(--fg-2);
   }
+  .caps {
+    white-space: nowrap;
+    color: var(--fg);
+  }
+  .caps kbd + kbd {
+    margin-inline-start: 2px;
+  }
+  .foot {
+    padding-top: clamp(24px, 3vw, 40px);
+  }
+  .foot .fine + .fine {
+    margin-top: 8px;
+  }
+  .foot .mono {
+    max-width: none;
+    font-size: 12px;
+  }
   @media (max-width: 860px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr);
+    }
     .scenes {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .keys :is(th, td) {
+      padding-inline: 10px 6px;
     }
   }
 </style>

@@ -24,12 +24,12 @@ const H = `h${level}` as 'h2' | 'h3';
         {e.q}
         <a class="faq-anchor" href={`#${e.id}`} aria-label={linkLabel}>#</a>
       </H>
-      <div class="faq-a">
+      <div class="faq-a prose">
         {e.a.map((p) => <p>{p}</p>)}
         {(e.video || (e.tiktok && tiktokProfile)) && (
           <p class="faq-video">
-            {e.video && <a href={watchUrl(e.video)}>▶ {watchLabel}</a>}
-            {e.tiktok && tiktokProfile && <a href={`${tiktokProfile}/video/${e.tiktok}`}>▶ {tiktokLabel}</a>}
+            {e.video && <a class="link-plain" href={watchUrl(e.video)}>▶ {watchLabel}</a>}
+            {e.tiktok && tiktokProfile && <a class="link-plain" href={`${tiktokProfile}/video/${e.tiktok}`}>▶ {tiktokLabel}</a>}
           </p>
         )}
       </div>
@@ -41,47 +41,48 @@ const H = `h${level}` as 'h2' | 'h3';
   .faq-list {
     display: flex;
     flex-direction: column;
+    gap: clamp(36px, 4vw, 48px);
   }
   .faq-item {
-    padding-block: 26px;
-    border-top: 1px solid var(--line);
+    position: relative;
+    max-width: calc(72ch + 28px);
+    padding-inline-start: 28px;
     scroll-margin-top: 24px;
   }
-  .faq-item:last-child {
-    border-bottom: 1px solid var(--line);
+  .faq-item::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 9px;
+    width: 10px;
+    height: 10px;
+    background: var(--product);
   }
   .faq-q {
-    font-size: 20px;
-    margin-bottom: 10px;
-    max-width: 60ch;
+    margin-bottom: 12px;
+    font-size: 22px;
+    line-height: 1.3;
   }
   .faq-anchor {
+    margin-inline-start: 6px;
     color: var(--line-2);
     text-decoration: none;
-    margin-inline-start: 8px;
-    font-weight: 400;
   }
   .faq-item:hover .faq-anchor,
-  .faq-anchor:focus {
+  .faq-item:target .faq-anchor,
+  .faq-anchor:focus-visible {
     color: var(--accent);
   }
   .faq-a {
-    max-width: 68ch;
     color: var(--fg-2);
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  }
+  .faq-a > :last-child {
+    margin-bottom: 0;
   }
   .faq-video {
     display: flex;
-    gap: 18px;
     flex-wrap: wrap;
-  }
-  .faq-video a {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    text-decoration: none;
+    gap: 8px 20px;
+    font-size: 15px;
   }
 </style>

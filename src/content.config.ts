@@ -13,6 +13,10 @@ const products = defineCollection({
     slug: z.string(),
     name: z.string(),
     order: z.number(),
+    /** Which group of the home page the product is listed in. */
+    group: z.enum(['play', 'tools']).default('tools'),
+    /** Position within that group. Products without one come after those with one, by `order`. */
+    homeOrder: z.number().optional(),
     status: z.enum(['live', 'placeholder']),
     platform: z.string().default('Android'),
     applicationId: z.string().optional(),

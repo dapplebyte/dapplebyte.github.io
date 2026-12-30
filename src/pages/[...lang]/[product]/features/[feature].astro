@@ -3,6 +3,7 @@ import PlayCta from '../../../../components/PlayCta.astro';
 import { Image } from 'astro:assets';
 import { getEntry } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
+import Arrow from '../../../../components/Arrow.astro';
 import ProductNav from '../../../../components/ProductNav.astro';
 import VideoFacade from '../../../../components/VideoFacade.astro';
 import { getLocale, localePath } from '../../../../i18n/locales';
@@ -66,10 +67,10 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="features" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px"><a href={localePath(locale, `/${slug}/features/`)} style="color:inherit;text-decoration:none">{product.name} · {t('features.indexHeading')}</a></div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent"><a class="crumb" href={localePath(locale, `/${slug}/features/`)}>{product.name} · {t('features.indexHeading')}</a></div>
     <h1 class="h-page">{section.title}</h1>
-    {section.paragraphs.map((p) => <p class="lede" style="margin-top:16px">{p}</p>)}
+    {section.paragraphs.map((p) => <p class="lede">{p}</p>)}
     {section.bullets.length > 0 && (
       <ul class="bullets">{section.bullets.map((b) => <li>{b}</li>)}</ul>
     )}
@@ -77,7 +78,7 @@ const jsonLd = graph(
 
   {shots.length > 0 && (
     <section class="wrap section">
-      <div class:list={[shots.length > 1 ? 'shots' : 'single', { portrait }]}>
+      <div class:list={['shots', { portrait, single: shots.length === 1 }]}>
         {shots.map((x) => (
           <figure>
             <Image src={x.img!} alt={t('product.screenshotAlt', { name: product.name, index: x.i })} widths={portrait ? [420, 840] : [640, 1280]} sizes={portrait ? '(max-width: 860px) 100vw, 540px' : '(max-width: 860px) 100vw, 1120px'} />
@@ -89,12 +90,12 @@ const jsonLd = graph(
 
   {feature.video && (
     <section class="wrap section">
-      <div class="section-head mono"><span>{t('product.videoHeading')}</span><a href={localePath(locale, `/${slug}/videos/`)}>{t('product.allVideos')} →</a></div>
+      <div class="section-head mono"><span>{t('product.videoHeading')}</span><a class="crumb" href={localePath(locale, `/${slug}/videos/`)}>{t('product.allVideos')} <Arrow /></a></div>
       <div class:list={['feature-video', { portrait: videoAspect === '9:16' }]}>
         <VideoFacade youtubeId={feature.video} label={`${t('videos.play')}: ${videoName}`} aspect={videoAspect} />
         {video && (
-          <div>
-            <h2 class="h-sub" style="margin-bottom:10px">{videoName}</h2>
+          <div class="video-text">
+            <h2 class="h-section">{videoName}</h2>
             <p class="muted">{t(video.descriptionKey)}</p>
           </div>
         )}
@@ -104,7 +105,7 @@ const jsonLd = graph(
 
   {related.length > 0 && (
     <section class="wrap section">
-      <div class="section-head mono"><span>{t('features.relatedFaq')}</span><a href={localePath(locale, `/${slug}/faq/`)}>{t('product.faqAll')} →</a></div>
+      <div class="section-head mono"><span>{t('features.relatedFaq')}</span><a class="crumb" href={localePath(locale, `/${slug}/faq/`)}>{t('product.faqAll')} <Arrow /></a></div>
       <ul class="related">
         {related.map((x) => (
           <li><a href={localePath(locale, `/${slug}/faq/${x!.section.id}/`) + '#' + x!.entry.id}>{x!.entry.q}</a></li>
@@ -114,72 +115,84 @@ const jsonLd = graph(
   )}
 
   <section class="wrap section">
-    <div class="actions">
-      <PlayCta locale={locale} product={product} />
-      <a class="link-plain" href={localePath(locale, `/${slug}/`)}>{t('features.backToProduct', { name: product.name })}</a>
-      <a class="link-plain" href={localePath(locale, `/${slug}/features/`)}>{t('features.allFeatures', { name: product.name })}</a>
+    <div class="block cta">
+      <img src={`/${slug}/icon.png`} alt="" width="72" height="72" loading="lazy" />
+      <div class="actions">
+        <PlayCta locale={locale} product={product} />
+        <a class="link-plain" href={localePath(locale, `/${slug}/`)}>{t('features.backToProduct', { name: product.name })}</a>
+        <a class="link-plain" href={localePath(locale, `/${slug}/features/`)}>{t('features.allFeatures', { name: product.name })}</a>
+      </div>
     </div>
   </section>
 </Base>
 
 <style>
-  .bullets {
-    margin: 20px 0 0;
-    padding-inline-start: 1.1em;
+  .page-head {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    color: var(--fg-2);
-    font-size: 18px;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+  .crumb {
+    color: inherit;
+    text-decoration: none;
+  }
+  .crumb:hover {
+    text-decoration: underline;
+  }
+
+  .bullets {
+    margin-top: 8px;
     max-width: 64ch;
+    font-size: 18px;
   }
-  .single figure {
-    margin: 0;
-    border: 1px solid var(--line);
-    background: var(--bg-deep);
-  }
-  .single img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-  .single.portrait {
-    max-width: 420px;
-    margin-inline: auto;
+  /* A product can mix portrait and landscape screenshots. */
+  .shots {
+    align-items: start;
   }
   .shots.portrait {
     max-width: 860px;
-    margin-inline: auto;
+  }
+  .shots.single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shots.single.portrait {
+    max-width: 420px;
   }
   .feature-video {
+    display: grid;
+    gap: 20px;
     max-width: 960px;
   }
   .feature-video.portrait {
-    display: grid;
     grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
-    gap: 32px;
+    gap: 24px 48px;
     align-items: center;
   }
-  .feature-video > div + div {
-    margin-top: 16px;
+  .video-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
   }
-  .feature-video.portrait > div + div {
-    margin-top: 0;
+  .related {
+    max-width: 72ch;
   }
-  .muted {
-    color: var(--fg-2);
+  .cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px 32px;
+  }
+  .cta img {
+    border-radius: 22%;
   }
   @media (max-width: 860px) {
     .feature-video.portrait {
       grid-template-columns: minmax(0, 1fr);
     }
-  }
-  .related {
-    margin: 0;
-    padding-inline-start: 1.1em;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    font-size: 17px;
   }
 </style>

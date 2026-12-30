@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Dapples from '../components/Dapples.astro';
 import { LOCALES, localePath } from '../i18n/locales';
 import { useT } from '../i18n/t';
 import { liveProducts } from '../lib/content';
@@ -11,28 +12,101 @@ const products = await liveProducts();
 
 <Base locale={locale} path="/404/" title={`${t('notFound.title')} · ${t('site.name')}`} description={t('notFound.title')} alternates={['en']} noindex>
   <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">404</div>
-    <h1 class="h-page">{t('notFound.title')}</h1>
-    <p class="lede" style="margin-top:16px">{t('notFound.body')}</p>
-    <ul class="links">
-      <li><a href="/">{t('notFound.home')}</a></li>
-      {products.map((p) => (
-        <li><a href={`/${p.slug}/`}>{p.name}</a> · <a href={`/${p.slug}/faq/`}>{t('labels.faq')}</a> · <a href={`/${p.slug}/support/`}>{t('labels.support')}</a></li>
-      ))}
-    </ul>
-    <p class="fine" style="margin-top:32px">
+    <div class="block lost">
+      <Dapples class="spots" width={420} height={260} spots={[[352, 34, 102, 0.08], [236, 56, 30, 0.08], [396, 166, 18, 0.08], [190, 26, 9, 0.08]]} />
+      <div class="code" aria-hidden="true">404</div>
+      <h1 class="h-page">{t('notFound.title')}</h1>
+      <p class="lede">{t('notFound.body')}</p>
+      <a class="button" href="/">{t('notFound.home')}</a>
+      <ul class="apps">
+        {products.map((p) => (
+          <li><img src={`/${p.slug}/icon.png`} alt="" width="32" height="32" /><span><a href={`/${p.slug}/`}>{p.name}</a> · <a href={`/${p.slug}/faq/`}>{t('labels.faq')}</a> · <a href={`/${p.slug}/support/`}>{t('labels.support')}</a></span></li>
+        ))}
+      </ul>
+    </div>
+    <p class="fine languages">
       {LOCALES.map((l, i) => <><a href={localePath(l.slug, '/')} lang={l.lang}>{l.name}</a>{i < LOCALES.length - 1 && ' · '}</>)}
     </p>
   </section>
 </Base>
 
 <style>
-  .links {
-    margin: 24px 0 0;
-    padding-inline-start: 1.1em;
+  .lost {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    font-size: 18px;
+    align-items: center;
+    text-align: center;
+  }
+  .spots {
+    top: 0;
+    right: 0;
+  }
+  .code {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    font-size: clamp(96px, 16vw, 200px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+  .lost h1 {
+    margin-block: 24px 14px;
+  }
+  .lost .lede {
+    text-wrap: balance;
+  }
+  .lost .button {
+    margin-block: 26px 48px;
+    padding-inline: 32px;
+  }
+  .apps {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 16px 56px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--muted);
+    font-size: 16px;
+    text-align: start;
+  }
+  .apps li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .apps img {
+    border-radius: 22%;
+  }
+  .apps a {
+    color: var(--fg-2);
+    text-decoration: none;
+  }
+  .apps a:first-child {
+    color: var(--fg);
+    font-weight: 600;
+  }
+  .apps a:hover {
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+  }
+  .languages {
+    margin: 32px auto 0;
+    text-align: center;
+  }
+  .languages a {
+    color: var(--fg-2);
+    text-decoration: none;
+  }
+  .languages a:hover {
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+  }
+  @media (max-width: 760px) {
+    .apps {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>

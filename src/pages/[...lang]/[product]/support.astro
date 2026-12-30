@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Arrow from '../../../components/Arrow.astro';
 import ProductNav from '../../../components/ProductNav.astro';
 import { getLocale, localePath } from '../../../i18n/locales';
 import { useT } from '../../../i18n/t';
@@ -37,48 +38,46 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="support" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name}</div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">{product.name}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{copy.tagline}</p>
+    <p class="lede">{copy.tagline}</p>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{t('support.beforeHeading')}</h2>
+  <section class="wrap section before">
+    <h2 class="h-section">{t('support.beforeHeading')}</h2>
     <ol class="steps">
       {before.map((b) => <li>{b}</li>)}
     </ol>
-    <p style="margin-top:16px"><a href={localePath(locale, `/${slug}/faq/`)}>{t('support.faqLink')} →</a></p>
+    <p><a class="link-plain" href={localePath(locale, `/${slug}/faq/`)}>{t('support.faqLink')} <Arrow /></a></p>
   </section>
 
-  <section class="wrap section">
-    <div class="write">
+  <section class="wrap">
+    <div class="block write">
       <div>
-        <h2 class="h-section" style="margin-bottom:12px">{t('support.writeHeading')}</h2>
-        <p class="lede" style="margin-bottom:20px">{t('support.writeBody')}</p>
-        <div class="actions">
-          <a class="button" href={mailto}>{t('support.writeButton', { email })}</a>
-          <span class="addr">
-            <code id="support-email">{email}</code>
-            <button type="button" class="copy" data-copy={email} data-done={t('support.copied')} hidden>{t('support.copyAddress')}</button>
-          </span>
+        <h2 class="h-section">{t('support.writeHeading')}</h2>
+        <p class="lede">{t('support.writeBody')}</p>
+        <a class="button" href={mailto}>{t('support.writeButton', { email })}</a>
+        <div class="addr">
+          <code id="support-email">{email}</code>
+          <button type="button" class="copy cut" data-copy={email} data-done={t('support.copied')} hidden>{t('support.copyAddress')}</button>
         </div>
       </div>
-      <div class="panel template">
-        <div class="mono" style="margin-bottom:12px">{t('support.templateHeading')}</div>
+      <div class="cut template">
+        <div class="mono">{t('support.templateHeading')}</div>
         <pre>{templateLines.join('\n')}</pre>
       </div>
     </div>
   </section>
 
   <section class="wrap section">
-    <div class="cells cells-2">
+    <div class="cells cells-2 notes">
       <div>
-        <h2 class="h-sub" style="margin-bottom:8px">{t('support.refundHeading')}</h2>
+        <h2 class="h-sub">{t('support.refundHeading')}</h2>
         <p class="muted">{tp(slug, 'support.refundBody', { name: product.name })}</p>
       </div>
       <div>
-        <h2 class="h-sub" style="margin-bottom:8px">{t('support.replyHeading')}</h2>
+        <h2 class="h-sub">{t('support.replyHeading')}</h2>
         <p class="muted">{t('support.replyBody')}</p>
       </div>
     </div>
@@ -102,63 +101,96 @@ const jsonLd = graph(
 </script>
 
 <style>
-  .steps {
-    margin: 0;
-    padding-inline-start: 1.3em;
+  .page-head {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    color: var(--fg-2);
-    max-width: 64ch;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+
+  .before {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+  .steps {
+    max-width: 68ch;
   }
   .write {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px;
-    align-items: start;
+    gap: 36px 56px;
+    align-items: center;
+  }
+  .write .lede {
+    margin-block: 14px 26px;
+  }
+  .write .button {
+    overflow-wrap: anywhere;
   }
   .addr {
-    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
+    gap: 10px 14px;
+    margin-top: 20px;
   }
   .addr code {
     font-family: var(--font-mono);
+    font-weight: 500;
     font-size: 15px;
-    color: var(--fg);
+    overflow-wrap: anywhere;
   }
+  /* No display here: it would win over the hidden attribute. */
   .copy {
+    --k: 7px;
+    padding: 9px 14px;
+    background: var(--line-solid);
+    color: var(--fg);
+    border: 0;
     font-family: var(--font-mono);
+    font-weight: 500;
     font-size: 12px;
+    line-height: 1.35;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    background: transparent;
-    color: var(--fg-2);
-    border: 1px solid var(--line-2);
-    padding: 6px 10px;
     cursor: pointer;
+    transition: background-color 0.2s;
   }
   .copy:hover {
-    color: var(--fg);
-    border-color: var(--fg);
+    background: var(--line-solid-hover);
+  }
+  .copy:focus-visible {
+    outline-offset: -3px;
   }
   .template {
-    padding: 20px;
+    padding: 24px 26px;
+    background: var(--bg-deep);
   }
   .template pre {
-    margin: 0;
+    margin: 14px 0 0;
+    color: var(--fg-2);
     font-family: var(--font-mono);
+    font-weight: 500;
     font-size: 14px;
-    line-height: 1.7;
+    line-height: 1.8;
     white-space: pre-wrap;
-    color: var(--fg-2);
+    overflow-wrap: anywhere;
   }
-  .muted {
-    color: var(--fg-2);
+  .notes h2 {
+    margin-bottom: 10px;
+  }
+  .notes p {
+    font-size: 16px;
   }
   @media (max-width: 860px) {
     .write {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

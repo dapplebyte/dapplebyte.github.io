@@ -27,53 +27,69 @@ const facts: [string, string | undefined][] = [
 ---
 
 <section class="answer">
-  <p class="what">{tp(slug, 'answer.what')}</p>
-  <div>
+  <div class="text">
+    <p class="what">{tp(slug, 'answer.what')}</p>
     <p>{tp(slug, 'answer.how')}</p>
     {games.length > 0 && <p>{tp(slug, 'answer.games', { games: formatList(lang, games) })}</p>}
   </div>
   <dl>
-    {facts.map(([k, v]) => v && <div><dt>{k}</dt><dd>{v}</dd></div>)}
+    {facts.map(([k, v]) => v && <div><dt class="mono">{k}</dt><dd>{v}</dd></div>)}
   </dl>
 </section>
 
 <style>
   .answer {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px clamp(24px, 4vw, 48px);
-    padding: clamp(22px, 3vw, 36px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: 28px clamp(32px, 3.6vw, 52px);
+    align-items: start;
+    padding-top: clamp(28px, 3.4vw, 44px);
+    border-top: 1px solid var(--line);
     color: var(--fg-2);
     font-size: 16px;
+  }
+  .text {
+    display: grid;
+    gap: 14px;
   }
   .what {
     color: var(--fg);
     font-size: 18px;
   }
-  .answer p + p {
-    margin-top: 12px;
-  }
+  /* Three short facts in a row, the price (the last one, a sentence) on a row of its own. */
   dl {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(3, max-content) minmax(0, 1fr);
-    gap: 14px clamp(24px, 4vw, 48px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     margin: 0;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    font-size: 15px;
+  }
+  dl > div {
+    flex: 1 1 130px;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid var(--line-2);
+  }
+  dl > :last-child {
+    flex-basis: 100%;
   }
   dt {
-    color: var(--muted);
-    font-size: 13px;
+    font-size: 11px;
+    line-height: 1.5;
   }
   dd {
-    margin: 0;
+    margin: 4px 0 0;
+    color: var(--fg);
+    font-size: 16px;
+    line-height: 1.5;
   }
   @media (max-width: 860px) {
-    .answer,
-    dl {
+    .answer {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    dt {
+      font-size: 13px;
     }
   }
 </style>

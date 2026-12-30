@@ -1,232 +1,225 @@
 ---
+import Dapples from './Dapples.astro';
 import PlayCta from './PlayCta.astro';
 import ProductAnswer from './ProductAnswer.astro';
 import { Image } from 'astro:assets';
 import { useT } from '../i18n/t';
 import type { Product, ProductCopy } from '../lib/content';
 import { heroShot, screenshot, screenshots } from '../lib/screenshots';
-import { productStyle } from '../lib/brand';
 
+/** The top of a product page: name, tagline, store button, and the real app on a dark stage. */
 interface Props {
   locale: string;
   product: Product;
   copy: ProductCopy;
-  /** Name is rendered as <h1> on the product page and <h2>/<h3> elsewhere. */
-  level?: 1 | 2 | 3;
-  /** Link the name and add "About" instead of showing it as the current page. */
-  linkTo?: string;
-  kicker?: string;
-  /** Landscape products: which screenshot fills the wide frame. */
-  shot?: number;
-  /** The home page's lead product: bigger name, more screenshots. */
-  featured?: boolean;
-  /** The product page of a product with `answer` copy: the answer block, which says what the selling points say, takes their place. */
+  /** Products with `answer` copy: the answer block, which says what the selling points say, takes their place. */
   answer?: boolean;
 }
-const { locale, product, copy, level = 1, linkTo, kicker, shot = product.heroShot, featured = false, answer = false } = Astro.props;
+const { locale, product, copy, answer = false } = Astro.props;
 const { t, tp, listp } = useT(locale);
-const Heading = `h${level}` as 'h1' | 'h2' | 'h3';
-const iconSrc = `/${product.slug}/icon.png`;
+// Keeps the separator at the end of a line when the kicker wraps.
+const kicker = `${product.platform} · ${tp(product.slug, 'kicker')}`.replaceAll(' · ', '\u00a0· ');
 const points = answer ? [] : listp<string>(product.slug, 'heroPoints');
 const portrait = product.screenshotOrientation === 'portrait';
-const eager = level === 1 || featured;
 // Portrait products show several phone screenshots side by side. Only portrait images are used, so a
 // stray landscape screenshot in the set doesn't end up cropped to a sliver.
 const phoneShots = portrait
   ? screenshots(product.slug, locale, product.screenshotCount)
       .map((img, i) => ({ img, index: i + 1 }))
       .filter((x) => x.img.height > x.img.width)
-      .slice(0, featured ? 3 : 2)
+      .slice(0, 2)
   : [];
 // Landscape products: the raw capture, shown whole. Without one, the store screenshot cropped to its phone.
 const raw = portrait ? undefined : heroShot(product.slug);
-const img = portrait || raw ? undefined : screenshot(product.slug, locale, shot);
-// On the home page the tile carries its own product's colours and display face.
-const style = linkTo ? productStyle(product) : undefined;
+const img = portrait || raw ? undefined : screenshot(product.slug, locale, product.heroShot);
 ---
 
-<article class:list={['hero-tile', { featured, portrait, 'has-answer': answer }]} style={style}>
+<article class:list={['block', 'hero', { portrait }]}>
   <div class="hero-copy">
-    <div class="hero-id">
-      <img src={iconSrc} alt="" width={featured ? 72 : 52} height={featured ? 72 : 52} class="hero-icon" />
-      <div>
-        <Heading class="display hero-name">
-          {linkTo ? <a href={linkTo}>{product.name}</a> : product.name}
-        </Heading>
-        <div class="mono">{kicker ?? `${product.platform} · ${tp(product.slug, 'kicker')}`}</div>
-      </div>
-    </div>
+    <img src={`/${product.slug}/icon.png`} alt="" width="72" height="72" class="hero-icon" />
+    <h1>{product.name}</h1>
+    <p class="mono hero-kicker">{kicker}</p>
     <p class="hero-tagline">{copy.tagline}</p>
     {points.length > 0 && (
-      <ul class="hero-points">
+      <ul class="bullets">
         {points.map((b) => <li>{b}</li>)}
       </ul>
     )}
     <div class="actions">
       <PlayCta locale={locale} product={product} />
-      {linkTo ? (
-        <a class="link-plain" href={linkTo}>{t('cta.about', { name: product.name })} →</a>
-      ) : (
-        product.sourceUrl && <a class="link-plain" href={product.sourceUrl}>{t('cta.readSource')}</a>
-      )}
+      {product.sourceUrl && <a class="link-plain" href={product.sourceUrl}>{t('cta.readSource')}</a>}
     </div>
   </div>
   {answer && <div class="hero-answer"><ProductAnswer locale={locale} product={product} /></div>}
-  <div class="hero-media">
+  <div class="cut stage">
+    <Dapples class="stage-spots" width={600} height={480} spots={[[470, 120, 150, 0.08], [92, 404, 74, 0.08], [196, 436, 20, 0.1], [276, 52, 14, 0.1]]} />
     {portrait ? (
-      <div class="phones" style={`--count:${phoneShots.length}`}>
+      <div class="phones">
         {phoneShots.map((x) => (
-          <Image src={x.img} alt={t('product.screenshotAlt', { name: product.name, index: x.index })} widths={[240, 480]} sizes="(max-width: 860px) 33vw, 240px" loading={eager ? 'eager' : 'lazy'} />
+          <Image src={x.img} alt={t('product.screenshotAlt', { name: product.name, index: x.index })} widths={[240, 480]} sizes="(max-width: 860px) 33vw, 240px" loading="eager" />
         ))}
       </div>
     ) : raw ? (
       <div class="shot">
-        <Image src={raw} alt={t('product.screenshotAlt', { name: product.name, index: shot })} widths={[640, 960, 1280]} sizes="(max-width: 860px) 100vw, 640px" loading={eager ? 'eager' : 'lazy'} />
+        <Image src={raw} alt={t('product.screenshotAlt', { name: product.name, index: product.heroShot })} widths={[640, 960, 1280]} sizes="(max-width: 860px) 100vw, 640px" loading="eager" />
       </div>
     ) : (
       <div class="crop">
-        {img && <Image src={img} alt={t('product.screenshotAlt', { name: product.name, index: shot })} widths={[640, 960, 1280]} sizes="(max-width: 860px) 100vw, 640px" loading={eager ? 'eager' : 'lazy'} />}
+        {img && <Image src={img} alt={t('product.screenshotAlt', { name: product.name, index: product.heroShot })} widths={[640, 960, 1280]} sizes="(max-width: 860px) 100vw, 640px" loading="eager" />}
       </div>
     )}
   </div>
 </article>
 
 <style>
-  .hero-tile {
+  .hero {
+    --hud: var(--product);
     display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-    border: 1px solid var(--line);
-    background: var(--surface);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: clamp(32px, 3.6vw, 52px);
+    padding: clamp(28px, 4.4vw, 56px);
+  }
+  .hero.portrait {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(var(--dot) 1px, transparent 1.6px) 0 0 / 26px 26px;
+    mask-image: radial-gradient(ellipse at 60% 40%, #000 20%, transparent 78%);
   }
   .hero-copy {
-    grid-column: span 5;
     display: flex;
     flex-direction: column;
-    gap: 18px;
-    padding: clamp(22px, 3vw, 36px);
-    border-inline-end: 1px solid var(--line);
-  }
-  .hero-media {
-    grid-column: span 7;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background: var(--bg-deep);
-  }
-  .hero-media .crop,
-  .hero-media .shot {
-    margin: clamp(16px, 2.4vw, 28px);
-  }
-  /* Portrait screenshots side by side, each at its own 9:16 shape. When the frame would get taller than
-     --phones-h, the image keeps its width and loses its bottom (the top carries the caption). */
-  .phones {
-    --phones-h: clamp(260px, 32vw, 420px);
-    --gap: 12px;
-    display: flex;
-    justify-content: center;
     align-items: flex-start;
-    gap: var(--gap);
-    padding: clamp(16px, 2.4vw, 28px);
-  }
-  .phones img {
-    display: block;
-    flex: 0 0 auto;
-    width: calc((100% - (var(--count) - 1) * var(--gap)) / var(--count));
-    max-width: none;
-    height: auto;
-    aspect-ratio: 9 / 16;
-    max-height: var(--phones-h);
-    object-fit: cover;
-    object-position: top;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--bg);
-  }
-  .hero-id {
-    display: flex;
-    align-items: center;
-    gap: 14px;
+    justify-content: center;
   }
   .hero-icon {
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
     display: block;
+    border-radius: 22%;
   }
-  .hero-name {
-    font-size: 28px;
-    line-height: 1.1;
+  h1 {
+    margin-block: 22px 14px;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
   }
-  .hero-name a {
-    color: var(--fg);
-    text-decoration: none;
+  /* A touch of the text colour: the darker reds fall short of readable at this size. */
+  .hero-kicker {
+    color: color-mix(in srgb, var(--product) 86%, var(--fg));
+    line-height: 1.5;
+    text-wrap: balance;
   }
   .hero-tagline {
-    font-size: 18px;
+    margin-top: 18px;
+    font-size: clamp(18px, 1.6vw, 21px);
     line-height: 1.45;
-    font-weight: 500;
+    text-wrap: pretty;
   }
-  .hero-points {
-    margin: 0;
-    padding-inline-start: 1.1em;
-    color: var(--fg-2);
+  :global(:is(:lang(ja), :lang(ko), :lang(zh-CN), :lang(zh-TW), :lang(th), :lang(hi))) .hero-tagline {
+    line-height: 1.65;
+  }
+  .bullets {
+    margin-top: 20px;
     font-size: 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+    line-height: 1.5;
   }
-
-  /* Featured: the home page's lead product. */
-  .featured {
-    border-color: var(--line-2);
+  .actions {
+    margin-top: 28px;
   }
-  .featured .hero-copy {
-    gap: 22px;
-    justify-content: center;
-  }
-  .featured .hero-icon {
-    width: 72px;
-    height: 72px;
-    border-radius: 16px;
-  }
-  .featured .hero-name {
-    font-size: clamp(34px, 4.4vw, 52px);
-    line-height: 1.02;
-  }
-  .featured .hero-tagline {
-    font-size: clamp(18px, 1.8vw, 21px);
-  }
-  .featured .phones {
-    --phones-h: clamp(300px, 38vw, 480px);
+  .actions :global(.button) {
+    padding: 15px 26px;
+    font-size: 17px;
   }
 
   /* The answer comes before the image in the HTML and fills a row of its own under both. */
-  .has-answer .hero-copy {
-    justify-content: center;
-  }
   .hero-answer {
     grid-area: 2 / 1 / auto / -1;
-    border-top: 1px solid var(--line);
+  }
+
+  /* clip-path would cut off a border: the stage is the edge colour and ::before, 1px smaller, the floor. */
+  .stage {
+    --k: var(--cut-tile);
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    padding: clamp(16px, 2.2vw, 28px);
+    background: var(--line-solid);
+  }
+  .hero:not(.portrait) .stage {
+    align-self: center;
+    aspect-ratio: 4 / 3;
+  }
+  .stage::before {
+    --k: calc(var(--cut-tile) - 0.6px);
+    content: '';
+    position: absolute;
+    inset: 1px;
+    z-index: -1;
+    background: var(--bg-deep);
+    clip-path: polygon(var(--k) 0, 100% 0, 100% calc(100% - var(--k)), calc(100% - var(--k)) 100%, 0 100%, 0 var(--k));
+  }
+  .stage-spots {
+    inset: 1px;
+    width: calc(100% - 2px);
+    height: calc(100% - 2px);
+  }
+  /* The first screenshot is the bigger one and sits higher, the second hangs below its end. */
+  .phones {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: clamp(12px, 1.4vw, 20px);
+  }
+  .phones img {
+    display: block;
+    flex: 6 1 0;
+    min-width: 0;
+    max-width: 280px;
+    height: auto;
+    margin-bottom: clamp(20px, 2.4vw, 32px);
+    border: 1px solid var(--line-2);
+    border-radius: 14px;
+    background: var(--bg);
+  }
+  .phones img + img {
+    align-self: flex-end;
+    flex-grow: 5;
+    margin-bottom: 0;
   }
 
   @media (max-width: 860px) {
+    .hero,
+    .hero.portrait {
+      grid-template-columns: minmax(0, 1fr);
+    }
     .hero-answer {
       grid-area: auto;
-      border-top: 0;
-      border-bottom: 1px solid var(--line);
     }
-    .hero-copy,
-    .hero-answer,
-    .hero-media {
-      grid-column: span 12;
+    .hero:not(.portrait) .stage {
+      aspect-ratio: 16 / 10;
     }
-    .hero-copy {
-      border-inline-end: 0;
-      border-bottom: 1px solid var(--line);
+  }
+  @media (max-width: 560px) {
+    /* In RTL the icon is in the corner of the mark. */
+    :global([dir='rtl']) .hero {
+      --hud-inset: 9px;
     }
-    .phones,
-    .featured .phones {
-      --phones-h: clamp(240px, 70vw, 380px);
+    .hero-icon {
+      width: 60px;
+      height: 60px;
+    }
+    h1 {
+      margin-block: 18px 12px;
+    }
+    .actions :global(.button) {
+      padding: 14px 20px;
+      font-size: 16px;
     }
   }
 </style>

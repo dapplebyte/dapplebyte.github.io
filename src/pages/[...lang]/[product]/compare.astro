@@ -47,19 +47,19 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} noindex={compare.draft} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="compare" showCompare={!compare.draft} />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name}</div>
+  <section class="wrap section page-head">
+    <div class="mono mono-accent eyebrow">{product.name}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{t('compare.intro')}</p>
-    <p class="fine" style="margin-top:12px">{compare.verifiedOn ? t('compare.verified', { date: formatDate(locale, compare.verifiedOn, loc.lang) }) : t('compare.notVerified')}</p>
+    <p class="lede">{t('compare.intro')}</p>
+    <p class="fine verified">{compare.verifiedOn ? t('compare.verified', { date: formatDate(locale, compare.verifiedOn, loc.lang) }) : t('compare.notVerified')}</p>
   </section>
-  <section class="wrap section">
+  <section class="wrap">
     <div class="table-scroll">
       <table class="cmp">
         <thead>
           <tr>
             <th scope="col">{t('compare.featureColumn')}</th>
-            {columns.map((c) => <th scope="col">{c.url ? <a href={c.url}>{c.name}</a> : c.name}</th>)}
+            {columns.map((c) => <th scope="col" class={c.id === slug ? 'own' : undefined}>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</th>)}
           </tr>
         </thead>
         <tbody>
@@ -68,7 +68,7 @@ const jsonLd = graph(
               <th scope="row">{t(`compare.rows.${r.id}`)}</th>
               {columns.map((c) => {
                 const v = r.values[c.id] ?? 'unknown';
-                return <td class={`v-${v}`}><CompareCell value={v} label={cell(v)} mark={compareNoteMark(compare.notes, r.id, c.id)} /></td>;
+                return <td class:list={[`v-${v}`, { own: c.id === slug }]}><CompareCell value={v} label={cell(v)} mark={compareNoteMark(compare.notes, r.id, c.id)} /></td>;
               })}
             </tr>
           ))}
@@ -80,21 +80,21 @@ const jsonLd = graph(
         {compare.notes.map((n, i) => <li>{'*'.repeat(i + 1)} {t(`compare.notes.${n.key}`, { name: compare.competitors.find((c) => c.id === n.competitor)!.name, version: n.version, date: formatDate(locale, n.date, loc.lang) })}</li>)}
       </ul>
     )}
-    {proNote && <p class="fine" style="margin-top:12px">{proNote}</p>}
+    {proNote && <p class="fine under">{proNote}</p>}
     <ul class="sources">
       {compare.competitors.map((c) => c.url && <li><a href={c.url}>{c.name}</a></li>)}
     </ul>
-    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} campaign="compare" /></div>
+    <div class="actions cta"><PlayCta locale={locale} product={product} campaign="compare" /></div>
   </section>
   {compare.highlights.length > 0 && (
     <section class="wrap section">
-      <h2 class="h-section" style="margin-bottom:16px">{t('compare.highlightsHeading', { name: product.name })}</h2>
+      <h2 class="h-section highlights-heading">{t('compare.highlightsHeading', { name: product.name })}</h2>
       <ul class="highlights">
         {compare.highlights.map((id) => <li><CompareCell value="yes" label={t(`compare.rows.${id}`)} /></li>)}
       </ul>
     </section>
   )}
-  <section class="wrap section">
+  <section class="wrap section others">
     <div class="actions">
       {compare.competitors.map((c) => <a class="link-plain" href={localePath(locale, `/${slug}/vs/${c.id}/`)}>{t('compare.vsTitle', { name: product.name, other: c.name })}</a>)}
     </div>
@@ -102,36 +102,64 @@ const jsonLd = graph(
 </Base>
 
 <style>
+  .eyebrow {
+    margin-bottom: 14px;
+  }
+  .page-head .lede {
+    margin-top: 16px;
+  }
+  .verified {
+    margin-top: 14px;
+  }
   .cmp {
-    border-collapse: collapse;
-    width: 100%;
-    min-width: 720px;
-    font-size: 15px;
+    min-width: 760px;
   }
-  .cmp th,
-  .cmp td {
-    text-align: start;
-    vertical-align: top;
-    padding: 12px 14px;
-    border: 1px solid var(--line);
-  }
-  .cmp thead th {
-    background: var(--surface);
+  /* Product names, unlike the other table headings, keep their own capitals. */
+  .cmp thead th:not(:first-child) {
+    font-family: var(--font-sans);
     font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--fg);
   }
-  .cmp tbody th {
-    font-weight: 500;
+  .cmp thead a {
+    color: inherit;
+    text-decoration-color: var(--line-2);
+  }
+  .cmp thead a:hover {
+    text-decoration-color: var(--accent);
+  }
+  .cmp tbody td {
     color: var(--fg-2);
+  }
+  /* Stays in view while the other columns scroll under it, so its background has to be opaque. */
+  .cmp th:first-child {
     position: sticky;
     inset-inline-start: 0;
-    background: var(--bg);
+    z-index: 1;
+    width: 26%;
+    min-width: 132px;
   }
-  .cmp tbody td:nth-child(2) {
+  .cmp tbody th {
+    background: var(--bg);
+    font-weight: 500;
+    color: var(--fg-2);
+  }
+  .cmp tbody .own {
+    background: color-mix(in srgb, var(--product) 10%, transparent);
     color: var(--fg);
     font-weight: 500;
   }
-  .v-unknown {
+  .cmp thead .own {
+    background: color-mix(in srgb, var(--product) 26%, var(--surface-2));
+    box-shadow: inset 0 2px var(--product);
+  }
+  .cmp tbody .v-unknown {
     color: var(--muted);
+  }
+  .highlights-heading {
+    margin-bottom: 20px;
   }
   .highlights {
     margin: 0;
@@ -140,13 +168,7 @@ const jsonLd = graph(
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px 32px;
-    color: var(--fg-2);
     max-width: 960px;
-  }
-  @media (max-width: 860px) {
-    .highlights {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-    }
   }
   .notes {
     margin: 16px 0 0;
@@ -155,13 +177,47 @@ const jsonLd = graph(
     font-size: 14px;
     color: var(--muted);
   }
+  .under {
+    margin-top: 12px;
+  }
+  .cta {
+    margin-top: 28px;
+  }
+  .others {
+    padding-top: 48px;
+  }
+  /* After the highlights, which some products do not have. */
+  .section + .others {
+    padding-top: 0;
+  }
   .sources {
     margin: 16px 0 0;
-    padding-inline-start: 1.1em;
-    font-size: 14px;
-    color: var(--muted);
+    padding: 0;
+    list-style: none;
     display: flex;
     gap: 6px 24px;
     flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .sources a {
+    color: var(--fg-2);
+    text-decoration-color: var(--line-2);
+  }
+  .sources a:hover {
+    text-decoration-color: var(--accent);
+  }
+  @media (max-width: 860px) {
+    .highlights {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  /* Leaves room for the other columns next to the sticky one. */
+  @media (max-width: 560px) {
+    .cmp {
+      min-width: 640px;
+    }
+    .cmp th:first-child {
+      width: 140px;
+    }
   }
 </style>

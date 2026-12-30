@@ -53,7 +53,29 @@
   "home": {
     "title": "DappleByte · 獨立開發的 Android app",
     "description": "DappleByte 是一個獨立開發 Android app 的小工作室，產品有 Gamepad Pro：把手把變成觸控操作的按鍵映射工具；Relaypad：PS5 與 PS4 的 Remote Play 控制器與主機串流 app；WhenDo：結合 AI 的自動化與連點器 app；JoyLink：把手機變成藍牙手把、觸控板和電視遙控器；以及 Gamepad Tester Pro：檢查手把有沒有搖桿飄移、輸入延遲和失靈的按鍵。DappleByte 也做了 Apk Extractor：APK 提取、應用程式備份與 XAPK 安裝工具，還能幫你把應用程式搬到新手機。SlopSwipe 會在 YouTube Shorts、TikTok 和 Instagram Reels 裡自動滑走 AI 生成影片，每次跳過都附上原因，一鍵就能還原。最新的 Wasdo 是用 WASD 和滑鼠視角玩 Android 觸控遊戲的鍵鼠映射工具，已在 Google Play 開放搶先體驗。",
+    "taglineAccent": "用心做。",
+    "heroCta": "看看產品",
+    "facts": {
+      "apps": "{count} 個 app",
+      "accounts": "不用註冊帳號",
+      "subscriptions": "沒有訂閱制",
+      "email": "每封信都會回"
+    },
     "appsHeading": "產品",
+    "groups": {
+      "play": {
+        "mark": "手把",
+        "rest": "、鍵盤與滑鼠",
+        "note": "用實體手把和鍵鼠玩觸控遊戲"
+      },
+      "tools": {
+        "mark": "日常",
+        "rest": "工具",
+        "note": "每天用得到的 Android 小工具"
+      }
+    },
+    "featured": "主打",
+    "updatesHeading": "最近更新",
     "principlesHeading": "我們怎麼做事",
     "principles": [
       {

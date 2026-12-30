@@ -53,7 +53,29 @@
   "home": {
     "title": "DappleByte · Niezależne aplikacje na Androida",
     "description": "DappleByte to niezależne studio, które tworzy aplikacje na Androida: Gamepad Pro, maper przycisków, który zamienia pada w sterowanie dotykowe; Relaypad, kontroler Remote Play i aplikację do strumieniowania obrazu z PS5 i PS4; WhenDo, aplikację do automatyzacji z AI i klikaczem (auto clicker); JoyLink, który zamienia telefon w pada Bluetooth, gładzik i pilot do TV; oraz Gamepad Tester Pro, który sprawdza, czy kontroler nie ma driftu gałek, input laga albo martwych przycisków. DappleByte tworzy też Apk Extractor: ekstraktor APK, narzędzie do kopii zapasowych aplikacji i instalator XAPK, który przenosi aplikacje na nowy telefon. SlopSwipe przewija filmy wygenerowane przez SI w YouTube Shorts, TikToku i Instagram Reels, przy każdym pominięciu podaje powód i pozwala je cofnąć jednym dotknięciem. Najnowsza jest Wasdo, maper klawiatury i myszy do grania w dotykowe gry na Androida z WASD i kamerą myszą, już dostępna we wczesnym dostępie w Google Play.",
+    "taglineAccent": "robione starannie.",
+    "heroCta": "Zobacz aplikacje",
+    "facts": {
+      "apps": "Aplikacje: {count}",
+      "accounts": "Bez konta",
+      "subscriptions": "Bez subskrypcji",
+      "email": "Odpowiadamy na każdego maila"
+    },
     "appsHeading": "Aplikacje",
+    "groups": {
+      "play": {
+        "mark": "Kontrolery",
+        "rest": ", klawiatura i mysz",
+        "note": "Gry dotykowe na prawdziwym sprzęcie"
+      },
+      "tools": {
+        "mark": "Narzędzia",
+        "rest": " na co dzień",
+        "note": "Drobne ułatwienia dla Twojego Androida"
+      }
+    },
+    "featured": "Polecane",
+    "updatesHeading": "Ostatnio zaktualizowane",
     "principlesHeading": "Jak pracujemy",
     "principles": [
       {

@@ -51,19 +51,19 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} noindex={compare.draft} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="compare" showCompare={!compare.draft} />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name} · {t('labels.compare')}</div>
+  <section class="wrap section page-head">
+    <div class="mono mono-accent eyebrow">{product.name} · {t('labels.compare')}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{tp(slug, 'compare.vsIntro', { name: product.name, other: other.name })}</p>
-    <p class="fine" style="margin-top:12px">{compare.verifiedOn ? t('compare.verified', { date: formatDate(locale, compare.verifiedOn, loc.lang) }) : t('compare.notVerified')}</p>
+    <p class="lede">{tp(slug, 'compare.vsIntro', { name: product.name, other: other.name })}</p>
+    <p class="fine verified">{compare.verifiedOn ? t('compare.verified', { date: formatDate(locale, compare.verifiedOn, loc.lang) }) : t('compare.notVerified')}</p>
   </section>
-  <section class="wrap section">
+  <section class="wrap table-section">
     <div class="table-scroll">
       <table class="cmp">
         <thead>
           <tr>
             <th scope="col">{t('compare.featureColumn')}</th>
-            <th scope="col">{product.playUrl ? <a href={product.playUrl}>{product.name}</a> : product.name}</th>
+            <th scope="col" class="own">{product.playUrl ? <a href={product.playUrl}>{product.name}</a> : product.name}</th>
             <th scope="col">{other.url ? <a href={other.url}>{other.name}</a> : other.name}</th>
           </tr>
         </thead>
@@ -71,7 +71,7 @@ const jsonLd = graph(
           {compare.rows.map((r) => (
             <tr>
               <th scope="row">{t(`compare.rows.${r.id}`)}</th>
-              <td><CompareCell value={r.values[slug] ?? 'unknown'} label={cell(r.values[slug] ?? 'unknown')} /></td>
+              <td class="own"><CompareCell value={r.values[slug] ?? 'unknown'} label={cell(r.values[slug] ?? 'unknown')} /></td>
               <td class={`v-${r.values[other.id] ?? 'unknown'}`}><CompareCell value={r.values[other.id] ?? 'unknown'} label={cell(r.values[other.id] ?? 'unknown')} mark={compareNoteMark(notes, r.id, other.id)} /></td>
             </tr>
           ))}
@@ -83,35 +83,70 @@ const jsonLd = graph(
         {notes.map((n, i) => <li>{'*'.repeat(i + 1)} {t(`compare.notes.${n.key}`, { name: other.name, version: n.version, date: formatDate(locale, n.date, loc.lang) })}</li>)}
       </ul>
     )}
-    {proNote && <p class="fine" style="margin-top:12px">{proNote}</p>}
-    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} campaign={`vs_${competitorId}`} /></div>
-    <p style="margin-top:20px"><a href={localePath(locale, `/${slug}/compare/`)}>{t('compare.fullComparison')} →</a></p>
+    {proNote && <p class="fine under">{proNote}</p>}
+    <div class="actions cta"><PlayCta locale={locale} product={product} campaign={`vs_${competitorId}`} /></div>
+    <p class="full"><a class="link-plain" href={localePath(locale, `/${slug}/compare/`)}>{t('compare.fullComparison')} →</a></p>
   </section>
 </Base>
 
 <style>
+  .eyebrow {
+    margin-bottom: 14px;
+  }
+  .page-head .lede {
+    margin-top: 16px;
+  }
+  .verified {
+    margin-top: 14px;
+  }
+  .table-section {
+    padding-bottom: clamp(44px, 6vw, 80px);
+  }
   .cmp {
-    border-collapse: collapse;
-    width: 100%;
     min-width: 520px;
-    font-size: 15px;
   }
-  .cmp th,
-  .cmp td {
-    text-align: start;
-    vertical-align: top;
-    padding: 12px 14px;
-    border: 1px solid var(--line);
-  }
-  .cmp thead th {
-    background: var(--surface);
+  /* Product names, unlike the other table headings, keep their own capitals. */
+  .cmp thead th:not(:first-child) {
+    font-family: var(--font-sans);
     font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--fg);
+  }
+  .cmp thead a {
+    color: inherit;
+    text-decoration-color: var(--line-2);
+  }
+  .cmp thead a:hover {
+    text-decoration-color: var(--accent);
+  }
+  .cmp tbody td {
+    color: var(--fg-2);
+  }
+  /* Stays in view while the other columns scroll under it, so its background has to be opaque. */
+  .cmp th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    width: 26%;
+    min-width: 132px;
   }
   .cmp tbody th {
+    background: var(--bg);
     font-weight: 500;
     color: var(--fg-2);
   }
-  .v-unknown {
+  .cmp tbody .own {
+    background: color-mix(in srgb, var(--product) 10%, transparent);
+    color: var(--fg);
+    font-weight: 500;
+  }
+  .cmp thead .own {
+    background: color-mix(in srgb, var(--product) 26%, var(--surface-2));
+    box-shadow: inset 0 2px var(--product);
+  }
+  .cmp tbody .v-unknown {
     color: var(--muted);
   }
   .notes {
@@ -120,5 +155,23 @@ const jsonLd = graph(
     list-style: none;
     font-size: 14px;
     color: var(--muted);
+  }
+  .under {
+    margin-top: 12px;
+  }
+  .cta {
+    margin-top: 28px;
+  }
+  .full {
+    margin-top: 20px;
+  }
+  /* Leaves room for the other columns next to the sticky one. */
+  @media (max-width: 560px) {
+    .cmp {
+      min-width: 480px;
+    }
+    .cmp th:first-child {
+      width: 140px;
+    }
   }
 </style>

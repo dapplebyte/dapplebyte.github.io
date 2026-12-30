@@ -1,0 +1,19 @@
+---
+import { PICTOGRAMS } from '../lib/pictograms';
+
+/**
+ * One of the line pictograms. The container sets `color`, `--c` and `--tilebg` (the global `.tile` does).
+ * Renders nothing for an unknown name, so callers check `PICTOGRAMS` first when they need a fallback.
+ */
+interface Props {
+  name: string;
+  /** Accessible name. Leave out when the text next to the pictogram already says it. */
+  label?: string;
+}
+const { name, label } = Astro.props;
+const pictogram = PICTOGRAMS[name];
+---
+
+{pictogram && (
+  <svg class="pg" viewBox={pictogram.viewBox} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'} set:html={pictogram.body} />
+)}

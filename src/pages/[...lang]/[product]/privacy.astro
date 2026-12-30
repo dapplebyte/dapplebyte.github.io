@@ -21,6 +21,7 @@ const path = `/${slug}/privacy/`;
 const url = new URL(localePath(locale, path), SITE).href;
 const title = t('privacy.title', { name: product.name });
 const description = tp(slug, 'privacyDescription', { name: product.name });
+const [contactBefore, contactAfter] = t('privacy.contact').split('{email}');
 const toc = [...policy.html.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => ({ id: m[1], title: m[2].replace(/<[^>]+>/g, '').trim() }));
 const jsonLd = graph(
   organization(),
@@ -36,63 +37,133 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="privacy" />
-  <section class="wrap section" id="top">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name} · {t('privacy.effective', { date: formatDate(locale, policy.effectiveDate, loc.lang) })}</div>
+  <section class="wrap page-head" id="top">
+    <div class="mono mono-accent">{product.name} · {t('privacy.effective', { date: formatDate(locale, policy.effectiveDate, loc.lang) })}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{t('privacy.appliesTo', { name: product.name, appId: product.applicationId ?? '' })}</p>
+    <p class="lede">{t('privacy.appliesTo', { name: product.name, appId: product.applicationId ?? '' })}</p>
     {!translated && <p class="fine notice">{t('privacy.governing')}</p>}
-    <p style="margin-top:12px">{t('privacy.contact', { email: '' }).replace(': ', ': ')}<a href={`mailto:${product.contactEmail}`}>{product.contactEmail}</a></p>
+    <p class="muted">{contactBefore}<a class="email" href={`mailto:${product.contactEmail}`}>{product.contactEmail}</a>{contactAfter}</p>
   </section>
-  <section class="wrap section policy">
-    <nav class="toc" aria-label={t('privacy.contents')}>
-      <div class="mono" style="margin-bottom:10px">{t('privacy.contents')}</div>
-      <ol>
-        {toc.map((h) => <li><a href={`#${h.id}`}>{h.title}</a></li>)}
-      </ol>
-    </nav>
-    <div class="prose" lang={getLocale(policy.locale).lang} dir={getLocale(policy.locale).dir} set:html={policy.html} />
-  </section>
-  <section class="wrap" style="padding-bottom:48px">
-    <a href="#top" class="mono" style="text-decoration:none">↑ {t('privacy.backToTop')}</a>
+  <section class:list={['wrap section', { policy: toc.length > 0 }]}>
+    {toc.length > 0 && (
+      <nav class="toc" aria-label={t('privacy.contents')}>
+        <div class="mono">{t('privacy.contents')}</div>
+        <ol>
+          {toc.map((h) => <li><a href={`#${h.id}`}>{h.title}</a></li>)}
+        </ol>
+      </nav>
+    )}
+    <div class="prose text" lang={getLocale(policy.locale).lang} dir={getLocale(policy.locale).dir} set:html={policy.html} />
+    <p class="to-top"><a href="#top" class="mono crumb">↑ {t('privacy.backToTop')}</a></p>
   </section>
 </Base>
 
 <style>
+  .page-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+  .crumb {
+    color: inherit;
+    text-decoration: none;
+  }
+  .crumb:hover {
+    text-decoration: underline;
+  }
   .notice {
-    margin-top: 16px;
-    border-inline-start: 2px solid var(--accent);
     padding-inline-start: 12px;
+    border-inline-start: 2px solid var(--accent);
+  }
+
+  .page-head {
+    overflow-wrap: anywhere;
+  }
+  .email {
+    color: var(--fg);
+    text-decoration-color: var(--accent);
   }
   .policy {
     display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
-    gap: 40px;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 40px 72px;
     align-items: start;
   }
+  .toc {
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    padding-block: 24px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-solid-hover) transparent;
+  }
   .toc ol {
-    margin: 0;
-    padding-inline-start: 1.4em;
-    font-size: 14px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: toc;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 9px;
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+  .toc li {
+    counter-increment: toc;
+    display: grid;
+    grid-template-columns: 2.6em minmax(0, 1fr);
+  }
+  .toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    color: var(--muted);
   }
   .toc a {
     color: var(--fg-2);
     text-decoration: none;
   }
   .toc a:hover {
-    color: var(--accent);
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
   }
-  .policy :global(h2) {
+  .text {
+    color: var(--fg-2);
+    overflow-wrap: break-word;
+  }
+  .text :global(:is(h2, h3)) {
+    color: var(--fg);
+  }
+  .text :global(h2) {
     scroll-margin-top: 24px;
   }
-  .policy :global(h2:first-child) {
+  .text > :global(:first-child) {
     margin-top: 0;
+  }
+  .policy .to-top {
+    grid-column: 2;
   }
   @media (max-width: 860px) {
     .policy {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .policy .to-top {
+      grid-column: 1;
+    }
+    .toc {
+      position: static;
+      max-height: none;
+      padding-block: 0;
+    }
+    .toc ol {
+      font-size: 14px;
     }
   }
 </style>

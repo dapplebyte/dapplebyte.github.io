@@ -1,0 +1,27 @@
+---
+/** The studio's light spots as a background decoration. Position it with a class from the page. */
+interface Props {
+  class?: string;
+  width: number;
+  height: number;
+  /** `[cx, cy, r, opacity]` of each spot; they may reach past the edges. */
+  spots: [number, number, number, number][];
+}
+// `rest` carries the scope attribute of the page's own <style>.
+const { class: className, width, height, spots, ...rest } = Astro.props;
+---
+
+<svg class:list={['dapples', className]} viewBox={`0 0 ${width} ${height}`} width={width} height={height} aria-hidden="true" {...rest}>
+  {spots.map(([cx, cy, r, opacity]) => <circle cx={cx} cy={cy} r={r} fill-opacity={opacity} />)}
+</svg>
+
+<style>
+  .dapples {
+    position: absolute;
+    z-index: -1;
+    display: block;
+    overflow: visible;
+    fill: var(--accent);
+    pointer-events: none;
+  }
+</style>

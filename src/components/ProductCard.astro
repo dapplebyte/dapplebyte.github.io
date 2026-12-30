@@ -1,164 +1,281 @@
 ---
+import Arrow from './Arrow.astro';
+import Pictogram from './Pictogram.astro';
 import PlayCta from './PlayCta.astro';
-import { Image } from 'astro:assets';
 import { useT } from '../i18n/t';
 import type { Product, ProductCopy } from '../lib/content';
-import { heroShot, screenshot, screenshots } from '../lib/screenshots';
 import { productStyle } from '../lib/brand';
+import { PICTOGRAMS } from '../lib/pictograms';
 
 /**
- * Compact product card for the home page grid: one screenshot on top, name, tagline and the two
- * calls to action below. The lead product uses ProductHero instead.
+ * A product on the home page: pictogram, name, tagline and the store button. The whole card links to the
+ * product page through one link laid over it; only the store button sits above that link.
  */
 interface Props {
   locale: string;
   product: Product;
   copy: ProductCopy;
   linkTo: string;
-  level?: 2 | 3;
+  /** Two columns wide, with the selling points and a tall pictogram. */
+  featured?: boolean;
 }
-const { locale, product, copy, linkTo, level = 2 } = Astro.props;
-const { t, tp } = useT(locale);
-const Heading = `h${level}` as 'h2' | 'h3';
+const { locale, product, copy, linkTo, featured = false } = Astro.props;
+const { t, tp, listp } = useT(locale);
+const about = t('cta.about', { name: product.name });
+// Keeps the separator at the end of a line when the kicker wraps.
+const kicker = tp(product.slug, 'kicker').replaceAll(' · ', '\u00a0· ');
+const points = featured ? listp<string>(product.slug, 'heroPoints') : [];
+const tall = `${product.slug}-tall`;
+const pictogram = [...(featured ? [tall] : []), product.slug].find((name) => name in PICTOGRAMS);
 const iconSrc = `/${product.slug}/icon.png`;
-const portrait = product.screenshotOrientation === 'portrait';
-// Portrait products: the first portrait screenshot, shown as a phone rising from the bottom of the frame.
-// Landscape products: the raw capture shown whole, like the product page's hero; without one, the hero
-// store screenshot cropped to its phone.
-const phone = portrait
-  ? screenshots(product.slug, locale, product.screenshotCount)
-      .map((img, i) => ({ img, index: i + 1 }))
-      .find((x) => x.img.height > x.img.width)
-  : undefined;
-const raw = portrait ? undefined : heroShot(product.slug);
-const wide = portrait || raw ? undefined : { img: screenshot(product.slug, locale, product.heroShot), index: product.heroShot };
-const alt = (index: number) => t('product.screenshotAlt', { name: product.name, index });
+const iconSize = featured ? 52 : 44;
 ---
 
-<article class="card" style={productStyle(product)}>
-  <a class:list={['card-media', portrait ? 'portrait' : 'landscape']} href={linkTo} tabindex="-1" aria-hidden="true">
-    {phone && <Image src={phone.img} alt={alt(phone.index)} widths={[240, 480]} sizes="(max-width: 860px) 50vw, 180px" loading="lazy" />}
-    {raw && (
-      <div class="shot">
-        <Image src={raw} alt={alt(product.heroShot)} widths={[480, 960]} sizes="(max-width: 860px) 90vw, 320px" loading="lazy" />
-      </div>
-    )}
-    {wide?.img && (
-      <div class="crop">
-        <Image src={wide.img} alt={alt(wide.index)} widths={[480, 960]} sizes="(max-width: 860px) 90vw, 320px" loading="lazy" />
-      </div>
-    )}
-  </a>
-  <div class="card-copy">
-    <div class="card-id">
-      <img src={iconSrc} alt="" width="44" height="44" class="card-icon" />
-      <div>
-        <Heading class="display card-name"><a href={linkTo}>{product.name}</a></Heading>
-        <div class="mono card-kicker">{product.platform} · {tp(product.slug, 'kicker')}</div>
-      </div>
+<article class:list={['card', 'cut', { featured }]} style={productStyle(product)}>
+  <a class="cover" href={linkTo} aria-label={about}></a>
+  <div class:list={['tile', { hud: product.group === 'play' }]}>
+    {pictogram ? <Pictogram name={pictogram} /> : <img class="tile-icon" src={iconSrc} alt="" width="96" height="96" loading="lazy" />}
+  </div>
+  <div class="body">
+    {featured && <span class="tag">{t('home.featured')}</span>}
+    <div class="id">
+      <img class="icon" src={iconSrc} alt="" width={iconSize} height={iconSize} loading="lazy" />
+      <h3 class="name">{product.name}</h3>
+      <p class="mono kicker">{kicker}</p>
     </div>
-    <p class="card-tagline">{copy.tagline}</p>
-    <div class="actions card-actions">
+    <p class="tagline">{copy.tagline}</p>
+    {points.length > 0 && (
+      <ul class="points">
+        {points.map((point) => <li>{point}</li>)}
+      </ul>
+    )}
+    <div class="actions">
       <PlayCta locale={locale} product={product} />
-      <a class="link-plain" href={linkTo}>{t('cta.about', { name: product.name })} →</a>
+      <span class="about" aria-hidden="true">{about} <Arrow /></span>
     </div>
   </div>
 </article>
 
 <style>
+  /* The edge: clip-path would cut off a border, so the card is the edge colour and ::before, 1px smaller
+     all round, is the surface. */
   .card {
-    display: flex;
-    flex-direction: column;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    min-width: 0;
-  }
-  /* A fixed 4:3 window onto the product, lit from below in the product's own colour. */
-  .card-media {
     position: relative;
-    display: block;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    border-bottom: 1px solid var(--line);
-    background:
-      radial-gradient(70% 60% at 50% 108%, color-mix(in srgb, var(--product-solid) 26%, transparent), transparent 70%),
-      var(--bg-deep);
-  }
-  .card-media.portrait img {
-    position: absolute;
-    left: 50%;
-    top: 9%;
-    width: 50%;
-    max-width: none;
-    height: auto;
-    aspect-ratio: 9 / 16;
-    object-fit: cover;
-    object-position: top;
-    transform: translateX(-50%);
-    border: 1px solid var(--line-2);
-    border-bottom: 0;
-    border-radius: 12px 12px 0 0;
-    background: var(--bg);
-    box-shadow: 0 -8px 40px color-mix(in srgb, var(--product-solid) 18%, transparent);
-  }
-  .card-media.landscape .crop,
-  .card-media.landscape .shot {
-    position: absolute;
-    inset-inline: 4.5%;
-    top: 50%;
-    transform: translateY(-50%);
-    box-shadow: 0 10px 40px color-mix(in srgb, var(--product-solid) 18%, transparent);
-  }
-  .card-copy {
     display: flex;
     flex-direction: column;
-    flex: 1;
-    gap: 14px;
-    padding: clamp(18px, 2.4vw, 24px);
-  }
-  .card-id {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .card-icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 10px;
-    display: block;
-    flex: 0 0 auto;
-  }
-  .card-name {
-    font-size: 22px;
-    line-height: 1.1;
-  }
-  .card-name a {
-    color: var(--fg);
-    text-decoration: none;
-  }
-  .card-kicker {
-    margin-top: 2px;
-    font-size: 12px;
-  }
-  .card-tagline {
+    min-width: 0;
+    padding: 14px;
+    background: var(--line-solid);
     font-size: 16px;
-    line-height: 1.5;
+    transition: transform 0.22s, background-color 0.22s;
+  }
+  .card::before {
+    --k: calc(var(--cut-card) - 0.6px);
+    content: '';
+    position: absolute;
+    inset: 1px;
+    background: var(--surface);
+    clip-path: polygon(var(--k) 0, 100% 0, 100% calc(100% - var(--k)), calc(100% - var(--k)) 100%, 0 100%, 0 var(--k));
+  }
+  .card > * {
+    position: relative;
+    z-index: 1;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    background: var(--line-solid-hover);
+  }
+
+  .card > .cover {
+    position: absolute;
+    inset: 0;
+  }
+  .card > .cover:focus-visible {
+    outline-offset: -5px;
+  }
+  .tile,
+  .body {
+    pointer-events: none;
+  }
+  .actions :global(.button) {
+    pointer-events: auto;
+  }
+
+  .tile {
+    flex: none;
+  }
+  .tile-icon {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    border-radius: 22%;
+  }
+
+  .body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 18px 4px 8px;
+  }
+  .id {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 13px;
+    align-items: center;
+  }
+  .icon {
+    grid-row: span 2;
+    border-radius: 22%;
+  }
+  .name {
+    font-size: 24px;
+    line-height: 1.12;
+  }
+  .name::after {
+    content: '';
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-inline-start: 9px;
+    border-radius: 50%;
+    background: var(--product);
+    vertical-align: 0.1em;
+  }
+  .kicker {
+    margin-top: 4px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--product);
+    text-wrap: balance;
+  }
+  .tagline {
+    margin-block: 14px 18px;
     color: var(--fg-2);
+    line-height: 1.5;
+    text-wrap: pretty;
   }
-  .card-actions {
+
+  /* One under the other: side by side they fit for short names only, and the buttons of a row would not line up. */
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
     margin-top: auto;
-    padding-top: 6px;
-    gap: 12px 16px;
   }
-  .card-actions :global(.button) {
+  .actions :global(.button) {
+    --k: 7px;
+    padding: 10px 14px;
     font-size: 14px;
-    padding: 11px 16px;
   }
-  .card-actions :global(.soon) {
+  .actions :global(.soon) {
     font-size: 12px;
     padding: 10px 14px;
   }
-  .card-actions .link-plain {
+  .about {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+  .about :global(.arrow) {
+    transition: translate 0.2s;
+  }
+  .card:hover .about {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
+  }
+  .card:hover .about :global(.arrow) {
+    translate: 3px 0;
+  }
+  :global([dir='rtl']) .card:hover .about :global(.arrow) {
+    translate: -3px 0;
+  }
+
+  .featured .name {
+    font-size: 34px;
+  }
+  .featured .name::after {
+    content: none;
+  }
+  .featured .kicker {
+    grid-column: 1 / -1;
+    margin-top: 16px;
+  }
+  .featured .icon {
+    grid-row: auto;
+  }
+  .featured .id {
+    column-gap: 14px;
+    margin-top: 22px;
+  }
+  .featured .tag {
+    align-self: flex-start;
+  }
+  .featured .tagline {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 1.42;
+  }
+  .points {
+    display: grid;
+    gap: 9px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+    color: var(--fg-2);
     font-size: 15px;
+    line-height: 1.42;
+  }
+  .points li {
+    position: relative;
+    padding-inline-start: 17px;
+    text-wrap: pretty;
+  }
+  .points li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: calc(0.71em - 3px);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--product);
+  }
+
+  @media (max-width: 560px) {
+    .kicker {
+      font-size: 13px;
+    }
+    .actions :global(.button),
+    .about {
+      font-size: 15px;
+    }
+  }
+  /* Side by side from the width at which the home page grid has two columns. The text sets the height
+     and the tile fills it. */
+  @media (min-width: 761px) {
+    .featured {
+      grid-column: span 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 20px;
+    }
+    .featured .body {
+      grid-area: 1 / 1;
+      justify-content: center;
+      padding-block: 10px;
+      padding-inline: 18px 0;
+    }
+    .featured .tile {
+      grid-area: 1 / 2;
+      aspect-ratio: auto;
+    }
+    .featured .tile :global(.pg) {
+      position: absolute;
+      inset: 0;
+    }
+    .featured .actions {
+      margin-top: 0;
+    }
   }
 </style>

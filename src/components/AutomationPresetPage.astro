@@ -82,44 +82,46 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="presets" />
-  <section class="wrap section">
+  <section class="wrap section page-head">
     <nav class="mono crumbs" aria-label="Breadcrumb">
       <a href={hub}>{name} presets</a> / <a href={`${hub}#${category.id}`}>{category.name}</a>
     </nav>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{lead}</p>
-    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} /></div>
+    <p class="lede">{lead}</p>
+    <div class="actions"><PlayCta locale={locale} product={product} /></div>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">What it does</h2>
-    <p class="muted" style="margin-bottom:16px">{typeNote}</p>
-    <div class="flow">
-      {page.flow.map((s) => (
-        <div class="flow-block">
-          <h3 class="mono flow-label">{s.label}</h3>
-          <AutomationFlowList items={s.items} />
-        </div>
-      ))}
+  <section class="wrap split">
+    <h2 class="h-section">What it does</h2>
+    <div>
+      <p class="muted">{typeNote}</p>
+      <div class="flow">
+        {page.flow.map((s) => (
+          <div class:list={['flow-block', s.section]}>
+            <h3 class="mono flow-label">{s.label}</h3>
+            <AutomationFlowList items={s.items} />
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">What it needs</h2>
-    <ul class="notes">
+  <section class="wrap split">
+    <h2 class="h-section">What it needs</h2>
+    <ul class="bullets">
       {needs.map((x) => <li>{x}</li>)}
     </ul>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">Add it</h2>
+  <section class="wrap split">
+    <h2 class="h-section">Add it</h2>
     <ol class="steps">
       {steps.map((s) => <li>{s}</li>)}
     </ol>
   </section>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">Related</h2>
+  <section class="wrap split">
+    <h2 class="h-section">Related</h2>
     <ul class="related">
       {related.map((p) => (
         <li><a href={`${hub}${p.slug}/`}>{p.question}</a></li>
@@ -129,63 +131,105 @@ const jsonLd = graph(
     </ul>
   </section>
 
-  <section class="wrap section fine">
-    <p class="mono">Preset {page.id} · {name} preset library {page.appVersion} · Exported {date(page.generatedAt)}</p>
+  <section class="wrap section foot">
+    <p class="mono fine">Preset {page.id} · {name} preset library {page.appVersion} · Exported {date(page.generatedAt)}</p>
   </section>
 </Base>
 
 <style>
   .crumbs {
     margin-bottom: 14px;
-    color: var(--fg-2);
   }
   .crumbs a {
-    color: var(--accent, var(--fg));
+    color: var(--fg);
+    text-decoration-color: var(--line-2);
   }
-  .muted {
-    color: var(--fg-2);
+  .crumbs a:hover {
+    text-decoration-color: var(--accent);
   }
-  .flow {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+  .page-head .lede {
+    margin-top: 16px;
+    max-width: 68ch;
+  }
+  .page-head .actions {
+    margin-top: 28px;
+  }
+  /* Heading on the left, content on the right, like the updates list of the home page. */
+  .split {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 20px 40px;
+    align-items: start;
+    padding-block: clamp(24px, 3vw, 40px);
+  }
+  .split > .h-section {
+    font-size: clamp(24px, 2.4vw, 30px);
+    overflow-wrap: break-word;
+  }
+  .split :is(p, .bullets, .steps, .related) {
     max-width: 72ch;
+  }
+  /* --rail is where the line that joins the steps runs, from the start edge of a list. */
+  .flow {
+    --rail: 22px;
+    --step-gap: 14px;
+    display: grid;
+    gap: var(--step-gap);
+    margin-top: 24px;
+    max-width: 760px;
+  }
+  .flow-block {
+    --step: var(--surface);
+    position: relative;
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    align-items: start;
+  }
+  .flow-block.when {
+    --step: color-mix(in srgb, var(--product) 15%, var(--surface-2));
+  }
+  /* On to the next block. */
+  .flow-block:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    inset-block: 0 calc(-1 * var(--step-gap));
+    inset-inline-start: calc(96px + var(--rail));
+    width: 2px;
+    background: var(--line-solid-hover);
   }
   .flow-label {
-    margin: 0 0 8px;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--accent, var(--fg));
+    line-height: 48px;
   }
-  .notes,
-  .related {
-    margin: 0;
-    padding-inline-start: 1.2em;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    color: var(--fg-2);
-    max-width: 72ch;
+  .when .flow-label {
+    color: var(--product);
   }
-  .steps {
-    margin: 0;
-    padding-inline-start: 1.3em;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    color: var(--fg-2);
-    max-width: 72ch;
+  .foot {
+    padding-top: clamp(24px, 3vw, 40px);
   }
-  .related a {
-    color: var(--fg);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .foot .fine + .fine {
+    margin-top: 8px;
   }
-  .fine p {
-    font-size: 13px;
-    margin-bottom: 8px;
-    color: var(--fg-2);
+  .foot .mono {
+    max-width: none;
+    font-size: 12px;
+  }
+  @media (max-width: 860px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .flow-block {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .flow-block:not(:last-child)::before {
+      inset-inline-start: var(--rail);
+    }
+    .flow-label {
+      position: relative;
+      padding-block: 6px;
+      background: var(--bg);
+      line-height: 1.5;
+    }
   }
 </style>

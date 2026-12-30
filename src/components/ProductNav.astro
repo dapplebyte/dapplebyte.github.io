@@ -63,4 +63,13 @@ const items: { key: Props['current']; path: string }[] = [
   .product-nav {
     border-bottom: 1px solid var(--line);
   }
+  /* The first label lines up with the page, and on a phone the bar scrolls from edge to edge. */
+  .subnav {
+    --tab-pad: 14px;
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: calc(var(--gutter) - var(--tab-pad));
+  }
+  .subnav a {
+    padding: 13px var(--tab-pad);
+  }
 </style>

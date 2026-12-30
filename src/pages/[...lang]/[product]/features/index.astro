@@ -1,5 +1,6 @@
 ---
 import Base from '../../../../layouts/Base.astro';
+import Arrow from '../../../../components/Arrow.astro';
 import ProductNav from '../../../../components/ProductNav.astro';
 import { getLocale, localePath } from '../../../../i18n/locales';
 import { useT } from '../../../../i18n/t';
@@ -36,18 +37,18 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="features" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name}</div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">{product.name}</div>
     <h1 class="h-page">{t('features.indexHeading')}</h1>
-    <p class="lede" style="margin-top:16px">{copy.tagline}</p>
+    <p class="lede">{copy.tagline}</p>
   </section>
   <section class="wrap section">
     <div class="cells cells-2">
       {items.map(({ f, s }) => (
-        <div>
-          <h2 class="h-sub" style="margin-bottom:10px"><a class="feature-link" href={localePath(locale, `/${slug}/features/${f.id}/`)}>{s.title}</a></h2>
+        <div class="feature">
+          <h2 class="h-sub"><a href={localePath(locale, `/${slug}/features/${f.id}/`)}>{s.title}</a></h2>
           {s.bullets.length > 0 ? <ul class="bullets">{s.bullets.map((b) => <li>{b}</li>)}</ul> : s.paragraphs.map((p) => <p class="muted">{p}</p>)}
-          <p style="margin-top:12px"><a href={localePath(locale, `/${slug}/features/${f.id}/`)}>{t('cta.learnMore')} →</a></p>
+          <p class="more"><a class="link-plain" href={localePath(locale, `/${slug}/features/${f.id}/`)}>{t('cta.learnMore')} <Arrow /></a></p>
         </div>
       ))}
     </div>
@@ -55,22 +56,41 @@ const jsonLd = graph(
 </Base>
 
 <style>
-  .bullets {
-    margin: 0;
-    padding-inline-start: 1.1em;
+  .page-head {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    color: var(--fg-2);
+    align-items: flex-start;
+    gap: 16px;
   }
-  .muted {
-    color: var(--fg-2);
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
   }
-  .feature-link {
+
+  .feature {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 28px;
+    font-size: 16px;
+  }
+  .feature h2 {
+    font-size: 22px;
+  }
+  .feature h2 a {
     color: var(--fg);
     text-decoration: none;
   }
-  .feature-link:hover {
-    color: var(--accent);
+  .feature h2 a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+  }
+  .feature > :is(ul, p) {
+    max-width: 64ch;
+  }
+  .more {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 15px;
   }
 </style>

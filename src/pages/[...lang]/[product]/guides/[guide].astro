@@ -71,87 +71,130 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={title} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="guides" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">
-      <a href={localePath(locale, hub)} style="color:inherit;text-decoration:none">{t('guides.title', { name })}</a>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">
+      <a class="crumb" href={localePath(locale, hub)}>{t('guides.title', { name })}</a>
     </div>
     <h1 class="h-page">{question}</h1>
-    <p class="lede" style="margin-top:16px"><GuideText locale={locale} text={guide.answer} /></p>
+    <p class="lede"><GuideText locale={locale} text={guide.answer} /></p>
+    <p class="chip">{t('labels.lastUpdated', { date: formatDate(locale, updatedAt, loc.lang) })}</p>
   </section>
 
-  {guide.sections.map((s) => (
-    <section class="wrap section">
-      <h2 class="h-section" style="margin-bottom:16px">{s.heading}</h2>
-      <div class="prose blocks">
-        {s.blocks.map((b) => (
-          b.type === 'p' ? (
-            <p><GuideText locale={locale} text={b.text} /></p>
-          ) : b.type === 'steps' ? (
-            <ol>{b.items.map((i) => <li><GuideText locale={locale} text={i} /></li>)}</ol>
-          ) : (
-            <div class="table-scroll">
-              <table class:list={{ wide: isWide(b) }}>
-                <thead>
-                  <tr>{b.head.map((c) => <th scope="col">{c}</th>)}</tr>
-                </thead>
-                <tbody>
-                  {b.rows.map((r) => <tr>{r.map((c) => <td><GuideText locale={locale} text={c} /></td>)}</tr>)}
-                </tbody>
-              </table>
-            </div>
-          )
-        ))}
-      </div>
-    </section>
-  ))}
+  <div class="wrap section article">
+    {guide.sections.map((s) => (
+      <section>
+        <h2 class="h-section">{s.heading}</h2>
+        <div class="prose blocks">
+          {s.blocks.map((b) => (
+            b.type === 'p' ? (
+              <p><GuideText locale={locale} text={b.text} /></p>
+            ) : b.type === 'steps' ? (
+              <ol class="steps">{b.items.map((i) => <li><span><GuideText locale={locale} text={i} /></span></li>)}</ol>
+            ) : (
+              <div class="table-scroll">
+                <table class:list={{ wide: isWide(b) }}>
+                  <thead>
+                    <tr>{b.head.map((c) => <th scope="col">{c}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {b.rows.map((r) => <tr>{r.map((c) => <td><GuideText locale={locale} text={c} /></td>)}</tr>)}
+                  </tbody>
+                </table>
+              </div>
+            )
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
 
-  <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:12px">{t('product.getHeading', { name })}</h2>
-    <p class="lede" style="margin-bottom:20px">{product.playUrl ? t('product.getBody') : t('product.getBodySoon')}</p>
-    <div class="actions"><PlayCta locale={locale} product={product} campaign={`guide_${guide.slug}`} /></div>
+  <section class="wrap">
+    <div class="block get">
+      <h2 class="h-section">{t('product.getHeading', { name })}</h2>
+      <p class="lede">{product.playUrl ? t('product.getBody') : t('product.getBodySoon')}</p>
+      <div class="actions"><PlayCta locale={locale} product={product} campaign={`guide_${guide.slug}`} /></div>
+    </div>
   </section>
 
   <section class="wrap section">
-    <h2 class="h-section" style="margin-bottom:16px">{t('guides.related')}</h2>
+    <h2 class="h-section related-heading">{t('guides.related')}</h2>
     <ul class="related">
       {guides.map((g) => <li><a href={localePath(locale, `${hub}${g.slug}/`)}>{g.question}</a></li>)}
       {games.map((g) => <li><a href={g.href} hreflang={g.english ? 'en' : undefined}>{g.text}</a>{g.english && ` (${getLocale(DEFAULT_LOCALE).name})`}</li>)}
       {faqSections.map((s) => <li><a href={localePath(locale, `/${slug}/faq/${s.id}/`)}>{t('faq.sectionTitle', { section: s.title, name })}</a></li>)}
       <li><a href={localePath(locale, hub)}>{t('guides.all', { name })}</a></li>
     </ul>
-    <p class="fine" style="margin-top:28px">{t('labels.lastUpdated', { date: formatDate(locale, updatedAt, loc.lang) })}</p>
   </section>
 </Base>
 
 <style>
+  .page-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+  .crumb {
+    color: inherit;
+    text-decoration: none;
+  }
+  .crumb:hover {
+    text-decoration: underline;
+  }
+
+  .article {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(40px, 5vw, 60px);
+  }
+  .article h2,
+  .related-heading {
+    margin-bottom: 18px;
+  }
+  /* Tables may be wider than the reading column. */
   .blocks {
+    max-width: 960px;
     color: var(--fg-2);
   }
-  .blocks > :last-child,
-  .blocks > .table-scroll > table {
-    margin-bottom: 0;
+  .blocks > * {
+    max-width: 72ch;
+    margin-block: 0;
   }
-  .blocks > .table-scroll + * {
-    margin-top: 1em;
+  .blocks > .table-scroll {
+    max-width: none;
   }
-  .blocks > * + .table-scroll {
-    margin-top: 1.2em;
+  .blocks > * + * {
+    margin-top: 1.1em;
+  }
+  .blocks table {
+    margin: 0;
+  }
+  .blocks td:first-child {
+    color: var(--fg);
+  }
+  .steps {
+    padding: 0;
+  }
+  .steps > li + li {
+    margin-top: 0;
   }
   .wide {
     min-width: 600px;
   }
-  .related {
-    margin: 0;
-    padding-inline-start: 1.2em;
+  .get {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    color: var(--fg-2);
-    max-width: 72ch;
+    align-items: flex-start;
+    gap: 14px;
   }
-  .related a {
-    color: var(--fg);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .get .actions {
+    margin-top: 10px;
+  }
+  .related {
+    max-width: 72ch;
   }
 </style>

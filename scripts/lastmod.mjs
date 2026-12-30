@@ -2,6 +2,9 @@
 // actually feed that page (its content JSON, its page template, the preset or rule library it
 // lists). Layout and CSS changes don't count, so the date only moves when the page's content does.
 //
+// A restyle has to edit the page templates too. Such a commit carries the trailer `Lastmod: skip`
+// in its message and is left out here, so a change of looks does not date every page as updated.
+//
 // Needs the git history: CI checks out with `fetch-depth: 0`. In a shallow or missing history the
 // map is empty and pages get no `lastmod`, which is better than a wrong one.
 import { execFileSync } from 'node:child_process';
@@ -14,7 +17,7 @@ function commitDates() {
   const out = new Map();
   let log = '';
   try {
-    log = execFileSync('git', ['log', '--format=%x00%cI', '--name-only', '--no-renames', 'HEAD'], {
+    log = execFileSync('git', ['log', '--format=%x00%cI', '--name-only', '--no-renames', '--invert-grep', '--grep=^Lastmod: skip$', 'HEAD'], {
       encoding: 'utf8',
       maxBuffer: 256 * 1024 * 1024,
       stdio: ['ignore', 'pipe', 'ignore'],

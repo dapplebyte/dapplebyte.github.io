@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Dapples from '../../components/Dapples.astro';
 import { getLocale, localePath } from '../../i18n/locales';
 import { useT } from '../../i18n/t';
 import { liveProducts } from '../../lib/content';
@@ -14,6 +15,7 @@ const loc = getLocale(locale);
 const products = await liveProducts();
 const principles = list<{ title: string; body: string }>('home.principles');
 const email = t('site.email');
+const [contactBefore, contactAfter] = t('about.contactBody').split('{email}');
 const url = new URL(localePath(locale, '/about/'), SITE).href;
 const jsonLd = graph(
   organization(),
@@ -27,78 +29,181 @@ const jsonLd = graph(
 ---
 
 <Base locale={locale} path="/about/" title={`${t('about.title')} · ${t('site.name')}`} description={t('about.description')} jsonLd={jsonLd}>
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{t('nav.about')}</div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">{t('nav.about')}</div>
     <h1 class="h-page">{t('about.title')}</h1>
-    <p class="lede" style="margin-top:16px">{t('site.definition')}</p>
+    <p class="lede">{t('site.definition')}</p>
   </section>
 
-  <section class="wrap section about-grid">
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.whatHeading')}</h2>
+  <section class="wrap section">
+    <div class="topic">
+      <h2 class="h-section">{t('about.whatHeading')}</h2>
       <p>{t('about.whatBody')}</p>
     </div>
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.howHeading')}</h2>
-      <ul class="about-principles">
-        {principles.map((p) => (
-          <li><strong>{p.title}</strong> {p.body.replace('{email}', email)}</li>
-        ))}
-      </ul>
+  </section>
+
+  <section class="wrap">
+    <div class="block how">
+      <Dapples class="how-spots" width={420} height={260} spots={[[352, 34, 102, 0.08], [236, 56, 30, 0.08], [396, 166, 18, 0.08], [190, 26, 9, 0.08]]} />
+      <h2 class="h-section">{t('about.howHeading')}</h2>
+      <ol>
+        {principles.map((p, i) => {
+          const [before, after] = p.body.split('{email}');
+          return (
+            <li>
+              <span class="num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{p.title}</h3>
+              <p>{before}{after !== undefined && <><a href={`mailto:${email}`}>{email}</a>{after}</>}</p>
+            </li>
+          );
+        })}
+      </ol>
     </div>
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.openSourceHeading')}</h2>
-      <p>{t('about.openSourceBody')}</p>
-      <ul class="about-links">
-        {products.map((p) => p.sourceUrl && <li><a href={p.sourceUrl}>{p.name}: {p.sourceUrl.replace('https://', '')}</a></li>)}
-      </ul>
+  </section>
+
+  <section class="wrap section topics">
+    <div class="topic">
+      <h2 class="h-section">{t('about.openSourceHeading')}</h2>
+      <div>
+        <p>{t('about.openSourceBody')}</p>
+        <ul class="related">
+          {products.map((p) => p.sourceUrl && <li><a href={p.sourceUrl}>{p.name}: {p.sourceUrl.replace('https://', '')}</a></li>)}
+        </ul>
+      </div>
     </div>
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.contactHeading')}</h2>
-      <p>{t('about.contactBody', { email: '' }).split(': ')[0]}: <a href={`mailto:${email}`}>{email}</a>. {t('about.contactBody', { email }).split('. ').slice(1).join('. ')}</p>
+    <div class="topic">
+      <h2 class="h-section">{t('about.contactHeading')}</h2>
+      <p>{contactBefore}<a href={`mailto:${email}`}>{email}</a>{contactAfter}</p>
     </div>
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.trademarksHeading')}</h2>
-      <p>{t('about.trademarksBody')}</p>
-      {products.map((p) => p.trademark && <p class="fine" style="margin-top:10px">{t(`trademarks.${p.trademark}`, { name: p.name })}</p>)}
+    <div class="topic">
+      <h2 class="h-section">{t('about.trademarksHeading')}</h2>
+      <div>
+        <p>{t('about.trademarksBody')}</p>
+        {products.map((p) => p.trademark && <p class="fine">{t(`trademarks.${p.trademark}`, { name: p.name })}</p>)}
+      </div>
     </div>
-    <div class="about-block">
-      <h2 class="h-sub">{t('about.siteHeading')}</h2>
+    <div class="topic">
+      <h2 class="h-section">{t('about.siteHeading')}</h2>
       <p>{t('about.siteBody')}</p>
     </div>
   </section>
 </Base>
 
 <style>
-  .about-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px 56px;
+  .page-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
   }
-  .about-block {
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+
+  .topics {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(40px, 5vw, 60px);
+  }
+  .topic {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 72ch);
+    gap: 14px 40px;
+    align-items: baseline;
+    color: var(--fg-2);
+    overflow-wrap: anywhere;
+  }
+  .topic h2 {
+    color: var(--fg);
+    font-size: 24px;
+  }
+  .topic div {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    color: var(--fg-2);
-    max-width: 60ch;
   }
-  .about-block h2 {
+  .topic p a,
+  .how p a {
     color: var(--fg);
+    text-decoration-color: var(--accent);
   }
-  .about-principles,
-  .about-links {
+
+  /* The same block as on the home page. */
+  .how {
+    background: var(--surface);
+    overflow: clip;
+  }
+  .how-spots {
+    top: 0;
+    right: 0;
+  }
+  .how h2 {
+    margin-bottom: 40px;
+  }
+  .how ol {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto);
+    column-gap: 36px;
     margin: 0;
-    padding-inline-start: 1.1em;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+    padding: 0;
+    list-style: none;
   }
-  .about-principles strong {
-    color: var(--fg);
+  .how li {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+  }
+  .num {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    font-size: 54px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+  .how h3 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    line-height: 1.18;
+  }
+  .how p {
+    color: var(--fg-2);
+    font-size: 16px;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  @media (max-width: 1100px) {
+    .how ol {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: none;
+      gap: 40px 36px;
+    }
+    .how li {
+      display: block;
+    }
   }
   @media (max-width: 860px) {
-    .about-grid {
-      grid-template-columns: repeat(1, minmax(0, 1fr));
+    .topic {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .how-spots {
+      right: -90px;
+      width: 280px;
+      height: auto;
+    }
+    .how ol {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 34px;
+    }
+    .num {
+      margin-bottom: 14px;
+      font-size: 44px;
     }
   }
 </style>

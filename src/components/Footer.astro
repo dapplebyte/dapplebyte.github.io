@@ -12,77 +12,165 @@ const products = await liveProducts();
 const year = new Date().getUTCFullYear();
 ---
 
-<footer class="site-footer">
+<footer class="site-footer hud hud-single">
   <div class="wrap">
-    <div class="footer-cols">
-      <div class="footer-col">
-        <span class="footer-h">{t('site.name')}</span>
+    <ul class="footer-apps">
+      {products.map((p) => {
+        const links = [
+          { path: `/${p.slug}/`, label: t('labels.overview') },
+          { path: `/${p.slug}/faq/`, label: t('labels.faq') },
+          { path: `/${p.slug}/support/`, label: t('labels.support') },
+          { path: `/${p.slug}/privacy/`, label: t('labels.privacy') },
+          { path: `/${p.slug}/changelog/`, label: t('labels.changelog') },
+          { path: `/${p.slug}/press/`, label: t('labels.press') },
+        ];
+        return (
+          <li>
+            <a class="footer-app" href={localePath(locale, `/${p.slug}/`)}>
+              <img src={`/${p.slug}/icon.png`} alt="" width="20" height="20" loading="lazy" />{p.name}
+            </a>
+            <p class="footer-links">
+              {links.map((l, i) => (
+                <>
+                  <a href={localePath(locale, l.path)}>{l.label}</a>{i < links.length - 1 && ' · '}
+                </>
+              ))}
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+    <div class="footer-langs">
+      <span class="footer-h">{t('footer.languages')}</span>
+      <p class="footer-links">
+        {LOCALES.map((l, i) => (
+          <>
+            <a href={localePath(l.slug, '/')} lang={l.lang} hreflang={l.lang}>{l.name}</a>{i < LOCALES.length - 1 && ' · '}
+          </>
+        ))}
+      </p>
+    </div>
+    <slot name="legal" />
+    <div class="footer-base">
+      <p>{t('footer.copyright', { year })} <span class="footer-note">{t('footer.builtWith')}</span></p>
+      <p class="footer-studio">
         <a href={localePath(locale, '/about/')}>{t('nav.about')}</a>
         <a href={`mailto:${t('site.email')}`}>{t('site.email')}</a>
         <a href="https://github.com/dapplebyte">github.com/dapplebyte</a>
         <a href="/privacy/">{t('footer.privacy')}</a>
-      </div>
-      {products.map((p) => (
-        <div class="footer-col">
-          <span class="footer-h">{p.name}</span>
-          <a href={localePath(locale, `/${p.slug}/`)}>{t('labels.overview')}</a>
-          <a href={localePath(locale, `/${p.slug}/faq/`)}>{t('labels.faq')}</a>
-          <a href={localePath(locale, `/${p.slug}/support/`)}>{t('labels.support')}</a>
-          <a href={localePath(locale, `/${p.slug}/privacy/`)}>{t('labels.privacy')}</a>
-          <a href={localePath(locale, `/${p.slug}/changelog/`)}>{t('labels.changelog')}</a>
-          <a href={localePath(locale, `/${p.slug}/press/`)}>{t('labels.press')}</a>
-        </div>
-      ))}
-      <div class="footer-col footer-langs">
-        <span class="footer-h">{t('footer.languages')}</span>
-        <p>
-          {LOCALES.map((l, i) => (
-            <>
-              <a href={localePath(l.slug, '/')} lang={l.lang} hreflang={l.lang}>{l.name}</a>{i < LOCALES.length - 1 && ' · '}
-            </>
-          ))}
-        </p>
-      </div>
+      </p>
     </div>
-    <slot name="legal" />
-    <p class="fine">{t('footer.builtWith')} {t('footer.copyright', { year })}</p>
   </div>
 </footer>
 
 <style>
+  /* Only the top left corner is cut: the footer runs to the bottom of the page. */
   .site-footer {
-    border-top: 1px solid var(--line);
-    padding-block: 36px 40px;
-    color: var(--muted);
-    font-size: 14px;
+    --k: 56px;
+    --hud-inset: 26px;
+    margin-top: clamp(24px, 3vw, 40px);
+    padding-block: 72px 48px;
+    background: var(--surface);
+    clip-path: polygon(var(--k) 0, 100% 0, 100% 100%, 0 100%, 0 var(--k));
+    font-size: 15px;
+    line-height: 1.5;
   }
-  .footer-cols {
-    display: flex;
-    justify-content: space-between;
-    gap: 24px 40px;
-    flex-wrap: wrap;
-    margin-bottom: 24px;
-  }
-  .footer-col {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-  .footer-col a {
-    color: var(--muted);
+  .site-footer a {
     text-decoration: none;
   }
-  .footer-col a:hover {
+  .site-footer a:hover {
     color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
   }
-  .footer-h {
+  .footer-apps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .footer-app {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     color: var(--fg);
     font-weight: 600;
+    font-size: 16px;
+  }
+  .footer-app img {
+    border-radius: 22%;
+  }
+  .footer-links {
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.8;
+    word-spacing: 0.06em;
+  }
+  .footer-links a {
+    color: inherit;
+    white-space: nowrap;
+  }
+  .footer-app + .footer-links {
+    margin-top: 8px;
   }
   .footer-langs {
-    max-width: 360px;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 4px 28px;
+    align-items: baseline;
+    margin-top: 48px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
   }
-  .footer-langs p {
-    line-height: 1.9;
+  .footer-h {
+    font-weight: 600;
+  }
+  .footer-base {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 28px;
+    margin-top: 26px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    color: var(--fg-2);
+  }
+  .footer-note {
+    color: var(--muted);
+  }
+  .footer-studio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+  }
+  .footer-studio a {
+    color: inherit;
+  }
+  @media (max-width: 860px) {
+    .footer-apps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 560px) {
+    .site-footer {
+      --k: 32px;
+      --hud-inset: 14px;
+      padding-block: 52px 40px;
+    }
+    .footer-apps {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 26px;
+    }
+    .footer-links {
+      font-size: 15px;
+    }
+    .footer-langs {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .footer-note {
+      display: block;
+    }
   }
 </style>

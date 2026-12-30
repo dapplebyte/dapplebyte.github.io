@@ -1,10 +1,12 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import { Image } from 'astro:assets';
 import ProductNav from '../../../components/ProductNav.astro';
-import { getLocale, localePath } from '../../../i18n/locales';
+import { getLocale, localePath, DEFAULT_LOCALE } from '../../../i18n/locales';
 import { useT, formatDate } from '../../../i18n/t';
 import { getProduct, getCopy } from '../../../lib/content';
 import { productLangPaths } from '../../../lib/routes';
+import { screenshot } from '../../../lib/screenshots';
 import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../lib/jsonld';
 
 export const getStaticPaths = productLangPaths;
@@ -20,6 +22,7 @@ const url = new URL(localePath(locale, path), SITE).href;
 const title = t('press.title', { name: product.name });
 const description = tp(slug, 'press.description', { name: product.name });
 const email = t('site.email');
+const [contactBefore, contactAfter] = t('press.contactBody').split('{email}');
 const facts: [string, string | undefined, string?][] = [
   [t('press.facts.name'), product.name],
   [t('press.facts.developer'), 'DappleByte'],
@@ -36,7 +39,9 @@ const facts: [string, string | undefined, string?][] = [
   [t('press.facts.source'), product.sourceUrl?.replace('https://', ''), product.sourceUrl],
   [t('press.facts.contact'), email, `mailto:${email}`],
 ];
-const shots = Array.from({ length: product.screenshotCount }, (_, i) => i + 1);
+const portrait = product.screenshotOrientation === 'portrait';
+// The downloads are the English screenshots, so the thumbnails are too.
+const shots = Array.from({ length: product.screenshotCount }, (_, i) => ({ i: i + 1, img: screenshot(slug, DEFAULT_LOCALE, i + 1) }));
 const jsonLd = graph(
   organization(),
   website(loc.lang),
@@ -51,94 +56,161 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="press" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name}</div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">{product.name}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{t('press.intro')}</p>
+    <p class="lede">{t('press.intro')}</p>
   </section>
 
   <section class="wrap section press-grid">
-    <div>
-      <h2 class="h-sub" style="margin-bottom:12px">{t('press.oneLineHeading')}</h2>
-      <p class="quote">{copy.tagline}</p>
-      <h2 class="h-sub" style="margin:28px 0 12px">{t('press.boilerplateHeading')}</h2>
-      <p class="quote">{tp(slug, 'press.boilerplate', { name: product.name })}</p>
-      <h2 class="h-sub" style="margin:28px 0 12px">{t('press.contactHeading')}</h2>
-      <p>{t('press.contactBody', { email: '' }).replace('. ', '')}<a href={`mailto:${email}`}>{email}</a>. {t('press.contactBody', { email }).split('. ').slice(1).join('. ')}</p>
+    <div class="copy-texts">
+      <h2 class="h-sub">{t('press.oneLineHeading')}</h2>
+      <p class="panel quote">{copy.tagline}</p>
+      <h2 class="h-sub">{t('press.boilerplateHeading')}</h2>
+      <p class="panel quote">{tp(slug, 'press.boilerplate', { name: product.name })}</p>
+      <h2 class="h-sub">{t('press.contactHeading')}</h2>
+      <p class="muted">{contactBefore}<a class="email" href={`mailto:${email}`}>{email}</a>{contactAfter}</p>
     </div>
     <div>
-      <h2 class="h-sub" style="margin-bottom:12px">{t('press.factsHeading')}</h2>
-      <dl class="facts">
-        {facts.map(([k, v, href]) => v && (
-          <div><dt>{k}</dt><dd>{href ? <a href={href}>{v}</a> : v}</dd></div>
-        ))}
-      </dl>
+      <h2 class="h-sub">{t('press.factsHeading')}</h2>
+      <div class="table-scroll">
+        <table class="facts">
+          <tbody>
+            {facts.map(([k, v, href]) => v && (
+              <tr><th scope="row">{k}</th><td>{href ? <a href={href} dir="ltr">{v}</a> : v}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section class="wrap section">
-    <h2 class="h-sub" style="margin-bottom:12px">{t('press.assetsHeading')}</h2>
+    <h2 class="h-section">{t('press.assetsHeading')}</h2>
     <ul class="assets">
-      <li><a href={`/${slug}/press/icon.png`} download>{t('press.assetIcon')}</a></li>
-      <li><a href={`/${slug}/press/feature-graphic.png`} download>{t('press.assetFeature')}</a></li>
-      <li>
-        {tp(slug, 'press.assetScreenshots')}:
-        {shots.map((i) => <a href={`/${slug}/press/screenshot-${String(i).padStart(2, '0')}.png`} download>{t('press.screenshotN', { index: i })}</a>)}
-      </li>
-      <li><a href="/favicon.svg" download>{t('press.assetStudioMark')}</a></li>
+      <li><a class="cut" href={`/${slug}/press/icon.png`} download><span class="thumb"><img class="icon" src={`/${slug}/icon.png`} alt="" width="96" height="96" loading="lazy" /></span>{t('press.assetIcon')}</a></li>
+      <li><a class="cut" href={`/${slug}/press/feature-graphic.png`} download><span class="thumb"><img src={`/${slug}/press/feature-graphic.png`} alt="" width="1024" height="500" loading="lazy" /></span>{t('press.assetFeature')}</a></li>
+      <li><a class="cut" href="/favicon.svg" download><span class="thumb"><img src="/favicon.svg" alt="" width="96" height="96" loading="lazy" /></span>{t('press.assetStudioMark')}</a></li>
+    </ul>
+    <h3 class="h-sub">{tp(slug, 'press.assetScreenshots')}</h3>
+    <ul class="assets">
+      {shots.map(({ i, img }) => (
+        <li>
+          <a class="cut" href={`/${slug}/press/screenshot-${String(i).padStart(2, '0')}.png`} download>
+            <span class="thumb">{img && <Image src={img} alt="" widths={portrait ? [420] : [640]} sizes="280px" />}</span>
+            {t('press.screenshotN', { index: i })}
+          </a>
+        </li>
+      ))}
     </ul>
   </section>
 </Base>
 
 <style>
+  .page-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+
   .press-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px 56px;
+    gap: 48px 56px;
+  }
+  .press-grid h2 {
+    margin-bottom: 14px;
+  }
+  .copy-texts > * + h2 {
+    margin-top: 32px;
   }
   .quote {
-    border-inline-start: 2px solid var(--product);
-    padding-inline-start: 14px;
+    --k: 16px;
+    padding: 22px 26px;
     color: var(--fg-2);
-    max-width: 60ch;
   }
-  .facts {
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    border-top: 1px solid var(--line);
-  }
-  .facts > div {
-    display: grid;
-    grid-template-columns: 160px minmax(0, 1fr);
-    gap: 16px;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 15px;
-  }
-  .facts dt {
-    color: var(--muted);
-  }
-  .facts dd {
-    margin: 0;
+  .email,
+  .facts a {
     color: var(--fg);
+    text-decoration-color: var(--accent);
+  }
+  .facts :is(th, td) {
     overflow-wrap: anywhere;
   }
+  .facts th {
+    width: 36%;
+    padding-inline-start: 0;
+    color: var(--muted);
+    font-weight: 400;
+  }
   .assets {
-    margin: 0;
-    padding-inline-start: 1.1em;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .assets + h3 {
+    margin-top: 40px;
+  }
+  .assets a {
+    --k: 16px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    color: var(--fg-2);
+    gap: 14px;
+    height: 100%;
+    padding: 12px 12px 18px;
+    background: var(--surface);
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 12.5px;
+    line-height: 1.45;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s;
   }
-  .assets li a + a::before {
-    content: ' · ';
-    color: var(--muted);
+  .assets a:hover {
+    background: var(--surface-2);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+  }
+  .assets a:focus-visible {
+    outline-offset: -5px;
+  }
+  .thumb {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    background: var(--bg-deep);
+    overflow: hidden;
+  }
+  .thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+  }
+  .thumb img[width='96'] {
+    width: 72px;
+    height: 72px;
+  }
+  .thumb .icon {
+    border-radius: 22%;
   }
   @media (max-width: 860px) {
     .press-grid {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .assets {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 </style>

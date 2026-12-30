@@ -27,14 +27,17 @@ const kind = ['yes', 'no', 'partial', 'unknown'].includes(value) ? value : 'text
 <style>
   .cc {
     display: inline-flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
+    vertical-align: top;
   }
   .cc-mark {
     flex: 0 0 auto;
+    /* Centred on the first line. */
+    margin-top: calc((1lh - 18px) / 2);
   }
   .cc-yes {
-    color: #3ddc84;
+    color: var(--accent);
   }
   .cc-yes > span {
     color: var(--fg);
@@ -44,9 +47,6 @@ const kind = ['yes', 'no', 'partial', 'unknown'].includes(value) ? value : 'text
     color: var(--muted);
   }
   .cc-partial {
-    color: #f5a524;
-  }
-  .cc-partial > span {
     color: var(--fg-2);
   }
   .cc-unknown {

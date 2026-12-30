@@ -1,5 +1,6 @@
 ---
 import Base from '../../../../layouts/Base.astro';
+import Arrow from '../../../../components/Arrow.astro';
 import ProductNav from '../../../../components/ProductNav.astro';
 import FaqList from '../../../../components/FaqList.astro';
 import { getLocale, localePath, DEFAULT_LOCALE } from '../../../../i18n/locales';
@@ -53,47 +54,128 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="faq" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">
-      <a href={localePath(locale, `/${slug}/faq/`)} style="color:inherit;text-decoration:none">{product.name} · {t('labels.faq')}</a> · {String(index + 1).padStart(2, '0')} / {String(faq.sections.length).padStart(2, '0')}
+  <section class="wrap page-head">
+    <div class="mono mono-accent">
+      <a class="crumb" href={localePath(locale, `/${slug}/faq/`)}>{product.name} · {t('labels.faq')}</a> · {String(index + 1).padStart(2, '0')} / {String(faq.sections.length).padStart(2, '0')}
     </div>
     <h1 class="h-page">{section.title}</h1>
-    <p class="lede" style="margin-top:12px">{t('faq.questionsCount', { count: section.entries.length })}</p>
+    <p class="lede">{t('faq.questionsCount', { count: section.entries.length })}</p>
     {fallback && <p class="fine notice">{t('faq.englishOnly')}</p>}
+    <p class="chip">{t('labels.lastUpdated', { date: formatDate(locale, faq.extractedAt, loc.lang) })}</p>
   </section>
-  <section class="wrap" style="padding-bottom:40px" lang={fallback ? faqLang.lang : undefined} dir={fallback ? faqLang.dir : undefined}>
+  <section class="wrap section" lang={fallback ? faqLang.lang : undefined} dir={fallback ? faqLang.dir : undefined}>
     <FaqList entries={section.entries} level={2} linkLabel={t('faq.linkToQuestion')} watchLabel={t('videos.watchOn')} playlist={product.youtubePlaylist} tiktokLabel={t('videos.watchOnTikTok')} tiktokProfile={product.tiktokProfile} />
   </section>
-  <section class="wrap section">
+  <section class="wrap">
     <nav class="pager" aria-label={t('labels.faq')}>
-      {prev ? <a href={localePath(locale, `/${slug}/faq/${prev.id}/`)}>← {prev.title}</a> : <span />}
-      <a href={localePath(locale, `/${slug}/faq/`)} class="mono">{t('faq.allSections')}</a>
-      {next ? <a href={localePath(locale, `/${slug}/faq/${next.id}/`)}>{next.title} →</a> : <span />}
+      {prev && <a class="cut prev" href={localePath(locale, `/${slug}/faq/${prev.id}/`)}><Arrow /><span>{prev.title}</span></a>}
+      <a class="mono crumb all" href={localePath(locale, `/${slug}/faq/`)}>{t('faq.allSections')}</a>
+      {next && <a class="cut next" href={localePath(locale, `/${slug}/faq/${next.id}/`)}><span>{next.title}</span><Arrow /></a>}
     </nav>
   </section>
   <section class="wrap section">
-    <h2 class="h-sub" style="margin-bottom:8px">{t('faq.notFoundHeading')}</h2>
-    <p class="lede" style="margin-bottom:18px">{tp(slug, 'faqNotFoundBody')}</p>
-    <a class="button" href={localePath(locale, `/${slug}/support/`)}>{t('faq.notFoundCta')}</a>
-    <p class="fine" style="margin-top:24px">{t('labels.lastUpdated', { date: formatDate(locale, faq.extractedAt, loc.lang) })}</p>
+    <div class="block not-found">
+      <h2 class="h-section">{t('faq.notFoundHeading')}</h2>
+      <p class="lede">{tp(slug, 'faqNotFoundBody')}</p>
+      <a class="button" href={localePath(locale, `/${slug}/support/`)}>{t('faq.notFoundCta')}</a>
+    </div>
   </section>
 </Base>
 
 <style>
-  .notice {
-    margin-top: 16px;
-    border-inline-start: 2px solid var(--accent);
-    padding-inline-start: 12px;
-  }
-  .pager {
+  .page-head {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 16px;
-    flex-wrap: wrap;
-    font-weight: 500;
   }
-  .pager a {
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+  .crumb {
+    color: inherit;
     text-decoration: none;
+  }
+  .crumb:hover {
+    text-decoration: underline;
+  }
+  .notice {
+    padding-inline-start: 12px;
+    border-inline-start: 2px solid var(--accent);
+  }
+
+  .pager {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: stretch;
+    gap: 16px 28px;
+  }
+  .prev,
+  .next {
+    --k: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 24px;
+    background: var(--surface);
+    color: var(--fg);
+    font-family: var(--font-display);
+    font-weight: var(--display-weight);
+    font-size: 18px;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: background-color 0.2s;
+  }
+  .prev:hover,
+  .next:hover {
+    background: var(--surface-2);
+    color: var(--fg);
+  }
+  .prev:focus-visible,
+  .next:focus-visible {
+    outline-offset: -5px;
+  }
+  .prev {
+    grid-column: 1;
+  }
+  .prev :global(.arrow) {
+    rotate: 180deg;
+  }
+  .all {
+    grid-column: 2;
+    align-self: center;
+  }
+  .next {
+    grid-column: 3;
+    justify-content: flex-end;
+    text-align: end;
+  }
+  .pager :global(.arrow) {
+    color: var(--accent);
+  }
+  .not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .not-found .button {
+    margin-top: 10px;
+  }
+  @media (max-width: 560px) {
+    .pager {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .prev,
+    .all,
+    .next {
+      grid-column: 1;
+    }
+    .all {
+      order: 1;
+      justify-self: center;
+      padding-block: 8px;
+    }
   }
 </style>

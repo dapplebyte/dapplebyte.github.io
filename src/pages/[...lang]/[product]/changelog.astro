@@ -44,64 +44,97 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} noindex={entries.length === 0} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="changelog" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{product.name}</div>
+  <section class="wrap page-head">
+    <div class="mono mono-accent">{product.name}</div>
     <h1 class="h-page">{title}</h1>
     {entries.length > 0 ? (
-      <p class="lede" style="margin-top:16px">{description} <a href={`/${slug}/changelog.xml`} class="mono" style="text-decoration:none">{t('changelog.feed')}</a></p>
+      <>
+        <p class="lede">{description}</p>
+        <a class="chip feed" href={`/${slug}/changelog.xml`}>{t('changelog.feed')}</a>
+      </>
     ) : (
-      <p class="lede" style="margin-top:16px">{t('changelog.empty', { name: product.name })}</p>
+      <p class="lede">{t('changelog.empty', { name: product.name })}</p>
     )}
   </section>
   {entries.length > 0 && (
-    <section class="wrap section">
-      <div class="releases">
-        {entries.map((e) => (
-          <article class="release" id={`v${e.name.replace(/\./g, '-')}`}>
-            <div class="release-meta">
-              <h2 class="h-sub">{t('changelog.version', { version: e.name })}</h2>
-              <div class="mono">{e.date ? formatDate(locale, e.date, loc.lang) : ''} · {t('changelog.build', { code: e.code })}</div>
-            </div>
-            <ul>{e.items.map((i) => <li>{i}</li>)}</ul>
-          </article>
-        ))}
-      </div>
+    <section class="wrap section releases">
+      {entries.map((e) => (
+        <article class="release" id={`v${e.name.replace(/\./g, '-')}`}>
+          <div class="release-meta">
+            <h2>{t('changelog.version', { version: e.name })}</h2>
+            <div class="mono">{e.date ? formatDate(locale, e.date, loc.lang) : ''} · {t('changelog.build', { code: e.code })}</div>
+          </div>
+          <ul class="bullets">{e.items.map((i) => <li>{i}</li>)}</ul>
+        </article>
+      ))}
     </section>
   )}
 </Base>
 
 <style>
+  .page-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .page-head + .section,
+  .section + .section {
+    padding-top: 0;
+  }
+
+  .feed {
+    text-decoration: none;
+  }
+  .feed:hover {
+    border-color: var(--accent);
+    color: var(--fg);
+  }
   .releases {
     display: flex;
     flex-direction: column;
+    gap: 56px;
   }
   .release {
     display: grid;
-    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-columns: 300px minmax(0, 1fr);
     gap: 16px 40px;
-    padding-block: 28px;
-    border-top: 1px solid var(--line);
+    scroll-margin-top: 24px;
   }
-  .release:last-child {
-    border-bottom: 1px solid var(--line);
+  .release h2 {
+    margin-bottom: 8px;
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.3;
   }
-  .release-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+  .release .mono {
+    font-size: 12px;
   }
-  .release ul {
-    margin: 0;
-    padding-inline-start: 1.1em;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    color: var(--fg-2);
-    max-width: 64ch;
+  /* The newest release. */
+  .release:first-child h2::before {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-inline-end: 12px;
+    background: var(--accent);
+  }
+  .release .bullets {
+    max-width: 68ch;
+    padding-top: 1px;
   }
   @media (max-width: 860px) {
+    .releases {
+      gap: 48px;
+    }
     .release {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .release .mono {
+      font-size: 13px;
     }
   }
 </style>

@@ -53,7 +53,29 @@
   "home": {
     "title": "DappleByte · 独立系スタジオの Android アプリ",
     "description": "DappleByte は Android アプリをつくっている独立系スタジオです。コントローラーをタッチ操作に変えるキーマッピングアプリ Gamepad Pro、PS5・PS4 向けのリモートプレイ用コントローラー兼ゲーム機ストリーミングアプリ Relaypad、AI 自動化と連続クリック（オートクリッカー）のアプリ WhenDo、スマホを Bluetooth ゲームパッド・タッチパッド・テレビリモコンに変える JoyLink、そしてコントローラーのスティックドリフト・入力遅延・反応しないボタンをチェックする Gamepad Tester Pro を開発しています。このほか、APK の取り出し、アプリのバックアップ、XAPK のインストールができ、新しいスマホへのアプリ移行にも使える Apk Extractor も開発しています。SlopSwipe は、YouTube Shorts、TikTok、Instagram Reels で AI 生成動画を自動でスワイプして飛ばし、スキップごとに理由を表示、ワンタップで元に戻せます。最新アプリの Wasdo は、WASD とマウス視点で Android のタッチ操作ゲームを遊べるキーボード・マウス マッピングアプリで、Google Play で早期アクセス版を公開中です。",
+    "taglineAccent": "ていねいに。",
+    "heroCta": "アプリを見る",
+    "facts": {
+      "apps": "アプリ {count} 本",
+      "accounts": "アカウント登録不要",
+      "subscriptions": "サブスクなし",
+      "email": "メールには必ず返信"
+    },
     "appsHeading": "アプリ",
+    "groups": {
+      "play": {
+        "mark": "コントローラー",
+        "rest": "・キーボード・マウス",
+        "note": "タッチ操作のゲームを、物理デバイスで遊ぶ"
+      },
+      "tools": {
+        "mark": "ふだん使い",
+        "rest": "のツール",
+        "note": "毎日の Android に役立つ小さなアプリ"
+      }
+    },
+    "featured": "おすすめ",
+    "updatesHeading": "最近のアップデート",
     "principlesHeading": "大切にしていること",
     "principles": [
       {

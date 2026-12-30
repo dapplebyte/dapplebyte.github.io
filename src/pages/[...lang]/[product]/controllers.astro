@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import ProductNav from '../../../components/ProductNav.astro';
+import Arrow from '../../../components/Arrow.astro';
 import { DEFAULT_LOCALE } from '../../../i18n/locales';
 import { useT } from '../../../i18n/t';
 import { getProduct, liveProducts } from '../../../lib/content';
@@ -42,62 +43,120 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="controllers" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{name}</div>
+  <section class="wrap section page-head">
+    <div class="mono mono-accent eyebrow">{name}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{lede}</p>
+    <p class="lede">{lede}</p>
   </section>
 
-  <section class="wrap section">
+  <section class="wrap list">
     <ul class="cards">
       {pages.map((p) => (
-        <li class="panel card">
+        <li class="card cut">
           <h2 class="h-sub">{p.name}</h2>
           {p.aliases.length > 0 && <p class="mono aliases">{p.aliases.join(' · ')}</p>}
-          <a href={`${path}${p.id}/`}>{controllerHeading(p)}</a>
+          <a href={`${path}${p.id}/`}>{controllerHeading(p)} <Arrow /></a>
         </li>
       ))}
     </ul>
-    <p class="muted" style="margin-top:24px">Other controllers: how much can be tested depends on what the controller reports; Device Info in the app lists exactly what yours exposes.</p>
+    <p class="muted other">Other controllers: how much can be tested depends on what the controller reports; Device Info in the app lists exactly what yours exposes.</p>
   </section>
 </Base>
 
 <style>
+  .eyebrow {
+    margin-bottom: 14px;
+  }
+  .page-head .lede {
+    margin-top: 16px;
+  }
+  .list {
+    padding-bottom: clamp(44px, 6vw, 80px);
+  }
   .cards {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
+    gap: 24px;
   }
+  /* Two layers, because clip-path would cut off a border: the edge colour, and the surface 1px inside it. */
   .card {
-    padding: 20px;
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: 8px;
+    padding: 26px 24px 24px;
+    background: var(--line-solid);
+    transition: transform 0.22s, background-color 0.22s;
+  }
+  .card::before {
+    --k: calc(var(--cut-card) - 0.6px);
+    content: '';
+    position: absolute;
+    inset: 1px;
+    background: var(--surface);
+    clip-path: polygon(var(--k) 0, 100% 0, 100% calc(100% - var(--k)), calc(100% - var(--k)) 100%, 0 100%, 0 var(--k));
+  }
+  .card > :is(h2, p) {
+    position: relative;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    background: var(--line-solid-hover);
+  }
+  .card h2 {
+    font-size: 22px;
+    line-height: 1.2;
   }
   .aliases {
     font-size: 12px;
-    color: var(--fg-2);
+    line-height: 1.5;
+    color: var(--product);
   }
+  /* The link covers the whole card. */
   .card a {
+    z-index: 1;
     margin-top: auto;
+    padding-top: 18px;
     color: var(--fg);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+  .card a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .card a:focus-visible {
+    outline: none;
+  }
+  .card a:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: -5px;
+  }
+  .card:hover a {
     text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-underline-offset: 3px;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
   }
-  .card a:hover {
-    text-decoration-color: currentColor;
+  .card :global(.arrow) {
+    transition: translate 0.2s;
   }
-  .muted {
-    color: var(--fg-2);
+  .card:hover :global(.arrow) {
+    translate: 3px 0;
+  }
+  .other {
+    margin-top: 28px;
     max-width: 72ch;
   }
   @media (max-width: 860px) {
     .cards {
       grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
     }
   }
 </style>

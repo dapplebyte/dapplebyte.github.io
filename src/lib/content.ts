@@ -21,6 +21,14 @@ export async function getProduct(slug: string): Promise<Product> {
   return entry.data;
 }
 
+export type ProductGroup = Product['group'];
+
+/** Products of one home page group, in the order they are shown there. */
+export function homeGroup(products: Product[], group: ProductGroup): Product[] {
+  const position = (p: Product) => p.homeOrder ?? p.order + 10;
+  return products.filter((p) => p.group === group).sort((a, b) => position(a) - position(b));
+}
+
 /** Locales that have a `<slug>/<locale>` entry in a localized collection. */
 export async function localesFor(collection: 'productCopy' | 'faq' | 'changelog' | 'privacy' | 'guides', slug: string): Promise<string[]> {
   const entries = await getCollection(collection);
@@ -60,6 +68,24 @@ export async function getFaqOrEnglish(slug: string, locale: string): Promise<{ f
   if (own) return { faq: own, fallback: false };
   const en = await getFaq(slug, DEFAULT_LOCALE);
   return en ? { faq: en, fallback: locale !== DEFAULT_LOCALE } : undefined;
+}
+
+export interface LatestRelease {
+  product: Product;
+  release: CollectionEntry<'changelog'>['data']['entries'][number];
+  /** Locale of the release notes: English when the app's are not translated into the requested one. */
+  locale: string;
+}
+
+/** The newest release of each live product, newest first. */
+export async function latestReleases(locale: string, limit: number): Promise<LatestRelease[]> {
+  const out: LatestRelease[] = [];
+  for (const product of await liveProducts()) {
+    const entry = (await getEntry('changelog', `${product.slug}/${locale}`)) ?? (await getEntry('changelog', `${product.slug}/${DEFAULT_LOCALE}`));
+    const release = entry?.data.entries[0];
+    if (entry && release) out.push({ product, release, locale: entry.data.locale });
+  }
+  return out.sort((a, b) => (b.release.date ?? '').localeCompare(a.release.date ?? '')).slice(0, limit);
 }
 
 /** features.json `sectionId`s of a product, in order. */

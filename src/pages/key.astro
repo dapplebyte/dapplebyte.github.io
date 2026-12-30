@@ -46,16 +46,16 @@ const CSP = [
     </select>
   </Fragment>
 
-  <section class="wrap key-intro">
-    <div class="mono mono-accent" style="margin-bottom:14px">Relaypad · RTMP</div>
+  <section class="wrap section page-head">
+    <div class="mono mono-accent eyebrow">Relaypad · RTMP</div>
     <h1 class="h-page" data-i18n="heading">{s.heading}</h1>
-    <p class="lede" style="margin-top:16px" data-i18n="lede">{s.lede}</p>
+    <p class="lede" data-i18n="lede">{s.lede}</p>
   </section>
 
   <section class="wrap key-tool">
     <noscript><p class="key-noscript">{s.noscript}</p></noscript>
     <div class="key-grid">
-      <div class="key-form">
+      <div class="key-form panel">
         <div class="field">
           <label for="key-server" class="field-label">
             <span data-i18n="serverLabel">{s.serverLabel}</span>
@@ -109,13 +109,13 @@ const CSP = [
           <button type="button" id="key-clear" class="key-btn" data-i18n="clear">{s.clear}</button>
         </div>
 
-        <div class="key-note">
+        <div class="key-note cut">
           <p data-i18n="privacy">{s.privacy}</p>
           <p class="key-warn" data-i18n="warning">{s.warning}</p>
         </div>
       </div>
 
-      <div class="key-qr-col">
+      <div class="key-qr-col panel hud">
         <div class="qr-frame" id="key-qr">
           <p class="qr-empty">{s.qrEmpty}</p>
         </div>
@@ -161,22 +161,43 @@ const CSP = [
     white-space: nowrap;
     border: 0;
   }
+  /* The same pill as the language menu of the site header. */
   .key-lang {
+    height: 36px;
+    max-width: 52vw;
+    padding-inline: 14px 32px;
+    appearance: none;
     font-family: var(--font-sans);
     font-size: 15px;
     letter-spacing: 0;
     text-transform: none;
     color: var(--fg);
-    background: var(--surface);
+    /* The arrow: two triangles that make a "v". */
+    --arrow-x: calc(100% - 14px);
+    background:
+      linear-gradient(45deg, transparent 50%, currentColor 50%) calc(var(--arrow-x) - 5px) 55% / 5px 5px no-repeat,
+      linear-gradient(-45deg, transparent 50%, currentColor 50%) var(--arrow-x) 55% / 5px 5px no-repeat,
+      var(--bg);
     border: 1px solid var(--line-2);
-    padding: 6px 10px;
-    max-width: 52vw;
+    border-radius: 999px;
   }
-  .key-intro {
-    padding-block: clamp(36px, 5vw, 56px) clamp(20px, 3vw, 32px);
+  .key-lang option {
+    background: var(--surface);
+  }
+  :global([dir='rtl']) .key-lang {
+    --arrow-x: 19px;
+  }
+  .key-lang:hover {
+    border-color: var(--fg-2);
+  }
+  .eyebrow {
+    margin-bottom: 14px;
+  }
+  .page-head .lede {
+    margin-top: 16px;
   }
   .key-tool {
-    padding-bottom: clamp(40px, 6vw, 72px);
+    --error: #ff8a7a;
   }
   .key-noscript {
     border: 1px solid var(--accent);
@@ -185,15 +206,15 @@ const CSP = [
   }
   .key-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
-    gap: clamp(24px, 4vw, 56px);
-    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 440px);
+    gap: 24px;
   }
   .key-form {
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 24px;
     min-width: 0;
+    padding: clamp(24px, 3.4vw, 40px);
   }
   .field {
     display: flex;
@@ -210,7 +231,7 @@ const CSP = [
   .field-opt {
     font-family: var(--font-mono);
     font-size: 12px;
-    font-weight: 400;
+    font-weight: 500;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--muted);
@@ -229,23 +250,18 @@ const CSP = [
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
     font-size: 16px;
     color: var(--fg);
-    background: var(--bg-deep);
+    background: var(--surface-2);
     border: 1px solid var(--line-2);
+    border-radius: 0;
     padding: 12px 14px;
     text-align: left;
   }
   .field-input::placeholder {
     color: var(--muted);
-    opacity: 0.8;
-  }
-  .field-input:focus-visible,
-  .key-btn:focus-visible,
-  .key-lang:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
+    opacity: 1;
   }
   .field-input[aria-invalid='true'] {
-    border-color: #ff8a7a;
+    border-color: var(--error);
   }
   .field-hint {
     font-size: 14px;
@@ -253,10 +269,11 @@ const CSP = [
   }
   .field-error {
     font-size: 14px;
-    color: #ff8a7a;
+    color: var(--error);
   }
   .key-btn {
     font-family: var(--font-mono);
+    font-weight: 500;
     font-size: 13px;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -268,13 +285,13 @@ const CSP = [
     flex: 0 0 auto;
   }
   .key-btn:hover {
-    border-color: var(--fg-2);
+    border-color: var(--accent);
   }
   .key-note {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-inline-start: 3px solid var(--accent);
-    padding: 16px 18px;
+    --k: 14px;
+    margin-top: auto;
+    padding: 18px 22px;
+    background: var(--surface-2);
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -286,10 +303,14 @@ const CSP = [
     font-weight: 500;
   }
   .key-qr-col {
+    --hud-size: 18px;
+    --hud-inset: 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    justify-content: center;
+    gap: 16px;
+    padding: 48px 40px 32px;
   }
   .qr-frame {
     width: min(100%, 360px);
@@ -298,14 +319,14 @@ const CSP = [
     align-items: center;
     justify-content: center;
     border: 1px dashed var(--line-2);
-    background: var(--surface);
+    background: var(--bg-deep);
     padding: 24px;
     text-align: center;
   }
   /* The code itself always sits on white with its own 4-module quiet zone: a phone cannot read it on the dark page. */
   .qr-frame.is-ready {
-    background: #ffffff;
-    border: 1px solid #ffffff;
+    background: #fff;
+    border: 0;
     padding: 0;
   }
   .qr-frame :global(svg) {
@@ -327,13 +348,32 @@ const CSP = [
   .qr-status.is-ready {
     color: var(--accent);
   }
+  /* Looks like the shared .steps, which is no use here: its items are grids, and step 2 has a <strong> in its text. */
   .key-steps {
-    margin: 20px 0 0;
-    padding-inline-start: 1.4em;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 14px;
     max-width: 68ch;
+    color: var(--fg-2);
+  }
+  .key-steps li {
+    counter-increment: step;
+    position: relative;
+    padding-inline-start: 2.6em;
+  }
+  .key-steps li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    inset-inline-start: 0;
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 0.82em;
+    line-height: 1.95;
+    color: var(--accent);
   }
   .key-steps :global(strong) {
     color: var(--fg);
@@ -342,27 +382,33 @@ const CSP = [
     border-top: 1px solid var(--line);
     padding-block: 28px 36px;
   }
+  .key-footer .fine {
+    max-width: none;
+  }
   .key-footer .fine + .fine {
     margin-top: 6px;
   }
   .key-footer a {
-    color: var(--muted);
+    color: var(--fg-2);
+    text-decoration-color: var(--line-2);
   }
   .key-footer a:hover {
     color: var(--fg);
+    text-decoration-color: var(--accent);
   }
-  /* Tracking breaks Arabic letter joining and crowds Devanagari and Thai marks. */
-  .key-btn:lang(ar),
-  .key-btn:lang(hi),
+  /* Tracking crowds Thai marks. Arabic and Devanagari are dealt with site-wide. */
   .key-btn:lang(th),
-  .field-opt:lang(ar),
-  .field-opt:lang(hi),
   .field-opt:lang(th) {
     letter-spacing: 0;
   }
   @media (max-width: 860px) {
     .key-grid {
       grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .key-qr-col {
+      padding-inline: 24px;
     }
   }
 </style>

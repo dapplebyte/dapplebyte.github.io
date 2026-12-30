@@ -14,7 +14,7 @@ const options = locales.filter((l) => alternates.includes(l.slug));
 ---
 
 <details class="lang">
-  <summary aria-label={label}>{current.lang.toUpperCase()} ▾</summary>
+  <summary aria-label={label}>{current.lang.toUpperCase()}<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.8 3.4 5 6.6l3.2-3.2" /></svg></summary>
   <ul>
     {options.map((l) => (
       <li>
@@ -31,15 +31,38 @@ const options = locales.filter((l) => alternates.includes(l.slug));
     position: relative;
   }
   summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 36px;
+    padding-inline: 14px;
     list-style: none;
     cursor: pointer;
     color: var(--fg);
     border: 1px solid var(--line-2);
-    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 15px;
+    line-height: 1;
+    white-space: nowrap;
     user-select: none;
+  }
+  summary:hover {
+    border-color: var(--fg-2);
   }
   summary::-webkit-details-marker {
     display: none;
+  }
+  summary svg {
+    width: 10px;
+    height: 10px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .lang[open] summary svg {
+    rotate: 180deg;
   }
   ul {
     position: absolute;
@@ -54,10 +77,8 @@ const options = locales.filter((l) => alternates.includes(l.slug));
     max-height: 70vh;
     overflow-y: auto;
     z-index: 50;
-    font-family: var(--font-sans);
+    font-weight: 400;
     font-size: 15px;
-    letter-spacing: 0;
-    text-transform: none;
   }
   li a {
     display: block;
@@ -69,7 +90,16 @@ const options = locales.filter((l) => alternates.includes(l.slug));
     background: var(--surface-2);
     color: var(--fg);
   }
+  li a:focus-visible {
+    outline-offset: -2px;
+  }
   li a[aria-current='page'] {
     color: var(--accent);
+  }
+  @media (max-width: 560px) {
+    summary {
+      padding-inline: 11px;
+      font-size: 14px;
+    }
   }
 </style>

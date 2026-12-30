@@ -41,22 +41,30 @@ const jsonLd = graph(
 
 <Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={[DEFAULT_LOCALE]} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
   <ProductNav locale={locale} product={product} current="presets" />
-  <section class="wrap section">
-    <div class="mono mono-accent" style="margin-bottom:14px">{name}</div>
+  <section class="wrap section page-head">
+    <div class="mono mono-accent eyebrow">{name}</div>
     <h1 class="h-page">{title}</h1>
-    <p class="lede" style="margin-top:16px">{lede}</p>
+    <p class="lede">{lede}</p>
   </section>
 
   {library.categories.map((c) => (
-    <section class="wrap section" id={c.id}>
-      <h2 class="h-section" style="margin-bottom:16px">{c.name}</h2>
+    <section class="wrap split" id={c.id}>
+      <h2 class="h-section">{c.name}</h2>
       <ul class="presets">
         {c.pages.map((p) => (
           <li>
             <a href={`${path}${p.slug}/`}>{p.question}</a>{' '}
             <span class="desc">{p.description}</span>
-            {p.setup.length > 0 && <>{' '}<span class="badge mono">Set up</span></>}
-            {p.pro && <>{' '}<span class="badge mono">Pro</span></>}
+            {(p.setup.length > 0 || p.pro) && (
+              <>
+                {' '}
+                <span class="chips">
+                  {p.setup.length > 0 && <span class="chip">Set up</span>}
+                  {p.setup.length > 0 && p.pro && ' '}
+                  {p.pro && <span class="chip pro">Pro</span>}
+                </span>
+              </>
+            )}
           </li>
         ))}
       </ul>
@@ -64,45 +72,82 @@ const jsonLd = graph(
   ))}
 
   <section class="wrap section">
-    <p class="lede">Questions about permissions, the free resident-task limit or Pro? <a class="inline" href={`/${slug}/faq/`}>Read the {name} FAQ</a>.</p>
-    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} /></div>
+    <p class="lede">Questions about permissions, the free resident-task limit or Pro? <a class="link-plain" href={`/${slug}/faq/`}>Read the {name} FAQ</a>.</p>
+    <div class="actions cta"><PlayCta locale={locale} product={product} /></div>
   </section>
 </Base>
 
 <style>
+  .eyebrow {
+    margin-bottom: 14px;
+  }
+  .page-head .lede {
+    margin-top: 16px;
+  }
+  /* Heading on the left, content on the right, like the updates list of the home page. */
+  .split {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 20px 40px;
+    align-items: start;
+    padding-block: clamp(24px, 3vw, 40px);
+  }
+  .split > .h-section {
+    font-size: clamp(24px, 2.4vw, 30px);
+    overflow-wrap: break-word;
+  }
+  .split :is(p, .bullets, .steps, .related) {
+    max-width: 72ch;
+  }
   .presets {
     margin: 0;
-    padding-inline-start: 1.2em;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    max-width: 80ch;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--line);
   }
-  .presets a,
-  .inline {
+  .presets li {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) 108px;
+    gap: 4px 28px;
+    align-items: baseline;
+    padding-block: 14px;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .presets a {
     color: var(--fg);
     font-weight: 600;
-    text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-underline-offset: 3px;
+    text-decoration-color: var(--line-2);
   }
-  .presets a:hover,
-  .inline:hover {
-    text-decoration-color: currentColor;
+  .presets a:hover {
+    text-decoration-color: var(--accent);
   }
   .desc {
-    display: block;
     color: var(--fg-2);
-    margin-top: 2px;
   }
-  .badge {
-    display: inline-block;
-    margin-top: 6px;
-    margin-inline-end: 6px;
-    padding: 1px 6px;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    font-size: 11px;
-    color: var(--fg-2);
+  .presets .chips {
+    justify-content: flex-end;
+  }
+  .presets .chip {
+    padding: 4px 7px;
+  }
+  .pro {
+    color: var(--accent);
+  }
+  .cta {
+    margin-top: 28px;
+  }
+  @media (max-width: 860px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .presets li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .presets .chips {
+      justify-content: flex-start;
+      margin-top: 4px;
+    }
   }
 </style>

@@ -11,22 +11,77 @@ const { items } = Astro.props;
 <ul class="flow-list">
   {items.map((i) => (
     <li>
-      {i.text}
+      <span class="step cut">{i.text}</span>
       {i.children.length > 0 && <Astro.self items={i.children} />}
     </li>
   ))}
 </ul>
 
 <style>
+  /* Steps joined by a line that runs --rail from the start edge, behind the steps. The page sets --rail,
+     --step-gap and --step (the colour of a step). A nested list hangs off the line of the step above it. */
   .flow-list {
+    --line-w: 2px;
+    --half: 24px;
     margin: 0;
-    padding-inline-start: 1.2em;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    color: var(--fg-2);
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: var(--step-gap);
+  }
+  li {
+    position: relative;
+  }
+  .step {
+    --k: 12px;
+    position: relative;
+    display: block;
+    padding: 11px 18px 11px 20px;
+    background: var(--step);
+    font-size: 16px;
+    line-height: 26px;
+  }
+  li::before,
+  li::after {
+    position: absolute;
+    border: 0 solid var(--line-solid-hover);
+  }
+  /* The line on to the next step, past everything nested in this one. */
+  li:not(:last-child)::before {
+    content: '';
+    inset-block: 0 calc(-1 * var(--step-gap));
+    inset-inline-start: var(--rail);
+    border-inline-start-width: var(--line-w);
   }
   .flow-list .flow-list {
-    margin-top: 6px;
+    margin-top: var(--step-gap);
+    padding-inline-start: calc(var(--rail) + 26px);
+  }
+  .flow-list .flow-list > li::before {
+    content: '';
+    inset-block: calc(-1 * var(--step-gap)) auto;
+    inset-inline-start: -26px;
+    width: 26px;
+    height: calc(var(--step-gap) + var(--half));
+    border-inline-start-width: var(--line-w);
+    border-block-end-width: var(--line-w);
+  }
+  .flow-list .flow-list > li:not(:last-child)::after {
+    content: '';
+    inset-block: 0 calc(-1 * var(--step-gap));
+    inset-inline-start: -26px;
+    border-inline-start-width: var(--line-w);
+  }
+  @media (max-width: 560px) {
+    .flow-list .flow-list {
+      padding-inline-start: 34px;
+    }
+    .flow-list .flow-list > li::before {
+      inset-inline-start: calc(var(--rail) - 34px);
+      width: calc(34px - var(--rail));
+    }
+    .flow-list .flow-list > li:not(:last-child)::after {
+      inset-inline-start: calc(var(--rail) - 34px);
+    }
   }
 </style>

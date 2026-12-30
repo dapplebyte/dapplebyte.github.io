@@ -1,0 +1,27 @@
+---
+/** The small arrow at the end of a link or button. `end` points along the reading direction. */
+interface Props {
+  to?: 'end' | 'down';
+}
+const { to = 'end' } = Astro.props;
+---
+
+<svg class:list={['arrow', to]} viewBox="0 0 16 16" aria-hidden="true"><path d={to === 'down' ? 'M8 2.5V13M3.8 8.8 8 13l4.2-4.2' : 'M2.5 8h10.5M8.8 3.8 13 8l-4.2 4.2'} /></svg>
+
+<style>
+  .arrow {
+    flex: none;
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.14em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  :global([dir='rtl']) .end {
+    scale: -1 1;
+  }
+</style>
