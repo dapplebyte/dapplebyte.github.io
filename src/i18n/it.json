@@ -240,7 +240,12 @@
       "block-allow-lists": "Lista bloccati e lista consentiti personali",
       "skip-reason-undo": "Mostra perché ogni video è stato saltato, con annullamento in un tocco",
       "on-device": "Il contenuto dello schermo viene controllato sul telefono, mai caricato",
-      "screen-time-limits": "Limite di tempo giornaliero e promemoria prima di dormire"
+      "screen-time-limits": "Limite di tempo giornaliero e promemoria prima di dormire",
+      "setup-method": "Cosa serve per la configurazione",
+      "game-presets": "Schemi predefiniti per giochi specifici",
+      "key-combos": "Combinazioni di tasti come Shift + tasto",
+      "moba-cast": "Smart Cast per MOBA",
+      "controllers": "Mappa anche i controller"
     },
     "values": {
       "yes": "Sì",
@@ -250,7 +255,16 @@
       "one-time": "Acquisto singolo",
       "free": "Gratis",
       "subscription": "Abbonamento",
-      "free-with-pro": "Gratis, Pro con acquisto una tantum"
+      "free-with-pro": "Gratis, Pro con acquisto una tantum",
+      "accessibility-only": "Una sola autorizzazione di accessibilità",
+      "wireless-debugging": "Debug wireless",
+      "wireless-debugging-or-pc": "Debug wireless con codice di associazione (Android 11 e versioni successive) o un PC (Android 10 e versioni precedenti)",
+      "on-device-or-pc": "Attivazione sul dispositivo (Android 11 e versioni successive) o un PC tramite USB",
+      "free-in-app": "Installazione gratuita, acquisti in-app",
+      "paid-optional-subscription": "Download a pagamento, abbonamento facoltativo"
+    },
+    "notes": {
+      "own-test": "Dal nostro test di {name} ({version}) del {date}. La sua scheda sullo store non lo indica."
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "Vedi il confronto completo"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Brevi video che mostrano Wasdo su un telefono e un tablet veri: collegare tastiera e mouse, creare una mappatura, la camera con il mouse e i problemi più comuni.",
       "privacyDescription": "Cosa fa Wasdo per Android con i tuoi dati: nessun account, a cosa serve il Servizio di accessibilità, cosa raccolgono gli SDK di analisi e di segnalazione degli arresti anomali e come disattivare la raccolta facoltativa.",
+      "compare": {
+        "description": "Wasdo a confronto con GG Mouse Pro 3, Panda Mouse Pro e K2er, gli altri mappatori di tastiera e mouse per Android: configurazione, root, pubblicità, prezzo e funzioni, solo fatti.",
+        "vsDescription": "{name} e {other} a confronto come mappatori di tastiera e mouse per Android: cosa serve per la configurazione, root, pubblicità, prezzo, schemi predefiniti per i giochi e macro. Per chi cerca un'alternativa a {other}.",
+        "vsIntro": "{name} e {other} permettono entrambe di giocare ai giochi touch su Android con tastiera e mouse. Ecco dove si differenziano, funzione per funzione.",
+        "proNote": "«Sì» significa che l'app ha la funzione, gratuita o a pagamento. In Wasdo gli schemi predefiniti per i giochi, le macro, le combinazioni di tasti e Smart Cast per MOBA fanno parte di Wasdo Pro."
+      },
       "labels": {
         "presets": "Schemi predefiniti"
       },

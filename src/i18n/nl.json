@@ -240,7 +240,12 @@
       "block-allow-lists": "Eigen blokkeerlijst en toestaanlijst",
       "skip-reason-undo": "Laat zien waarom een video is overgeslagen, met terugdraaien in één tik",
       "on-device": "Scherminhoud wordt op de telefoon gecontroleerd, nooit geüpload",
-      "screen-time-limits": "Daglimiet en herinnering voor het slapengaan"
+      "screen-time-limits": "Daglimiet en herinnering voor het slapengaan",
+      "setup-method": "Wat de installatie vraagt",
+      "game-presets": "Kant-en-klare presets voor specifieke games",
+      "key-combos": "Toetscombinaties zoals Shift + toets",
+      "moba-cast": "Smart Cast voor MOBA",
+      "controllers": "Wijst ook gamecontrollers toe"
     },
     "values": {
       "yes": "Ja",
@@ -250,7 +255,16 @@
       "one-time": "Eenmalige aankoop",
       "free": "Gratis",
       "subscription": "Abonnement",
-      "free-with-pro": "Gratis, Pro als eenmalige aankoop"
+      "free-with-pro": "Gratis, Pro als eenmalige aankoop",
+      "accessibility-only": "Eén toegankelijkheidsmachtiging",
+      "wireless-debugging": "Draadloze foutopsporing",
+      "wireless-debugging-or-pc": "Draadloze foutopsporing met een koppelcode (Android 11 en hoger) of een pc (Android 10 en lager)",
+      "on-device-or-pc": "Activering op het apparaat zelf (Android 11 en hoger) of een pc via USB",
+      "free-in-app": "Gratis te installeren, in-app-aankopen",
+      "paid-optional-subscription": "Betaalde download, optioneel abonnement"
+    },
+    "notes": {
+      "own-test": "Uit onze eigen test van {name} ({version}) op {date}. De winkelpagina vermeldt dit niet."
     },
     "vsTitle": "{name} vs. {other}",
     "fullComparison": "Bekijk de volledige vergelijking"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Korte video's van Wasdo op een echte telefoon en tablet: toetsenbord en muis koppelen, een mapping maken, de muiscamera en de meest voorkomende problemen.",
       "privacyDescription": "Wat Wasdo voor Android met je gegevens doet: geen account, waarvoor de toegankelijkheidsservice dient, wat de analyse- en crashrapportage-SDK's verzamelen en hoe je optionele gegevensverzameling uitzet.",
+      "compare": {
+        "description": "Hoe Wasdo zich verhoudt tot GG Mouse Pro 3, Panda Mouse Pro en K2er, de andere toetsenbord- en muis-mappers voor Android: installatie, root, advertenties, prijs en functies, alleen feiten.",
+        "vsDescription": "{name} en {other} vergeleken als toetsenbord- en muis-mappers voor Android: wat de installatie vraagt, root, advertenties, prijs, gamepresets en macro's. Voor wie een alternatief voor {other} zoekt.",
+        "vsIntro": "Met {name} en {other} speel je touchgames op Android met toetsenbord en muis. Hier zie je waarin ze verschillen, functie voor functie.",
+        "proNote": "‘Ja’ betekent dat de app de functie heeft, gratis of betaald. In Wasdo horen kant-en-klare presets voor games, macro's, toetscombinaties en Smart Cast voor MOBA bij Wasdo Pro."
+      },
       "labels": {
         "presets": "Presets"
       },

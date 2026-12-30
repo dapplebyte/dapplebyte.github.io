@@ -240,7 +240,12 @@
       "block-allow-lists": "Your own block list and allow list",
       "skip-reason-undo": "Shows why each video was skipped, with one-tap undo",
       "on-device": "Screen content checked on the phone, never uploaded",
-      "screen-time-limits": "Daily time limit and bedtime reminders"
+      "screen-time-limits": "Daily time limit and bedtime reminders",
+      "setup-method": "What setup needs",
+      "game-presets": "Ready-made layouts for specific games",
+      "key-combos": "Key combinations such as Shift + key",
+      "moba-cast": "MOBA smart cast",
+      "controllers": "Also maps game controllers"
     },
     "values": {
       "yes": "Yes",
@@ -250,7 +255,16 @@
       "one-time": "One-time purchase",
       "free": "Free",
       "subscription": "Subscription",
-      "free-with-pro": "Free, one-time Pro purchase"
+      "free-with-pro": "Free, one-time Pro purchase",
+      "accessibility-only": "One Accessibility permission",
+      "wireless-debugging": "Wireless debugging",
+      "wireless-debugging-or-pc": "Wireless debugging with a pairing code (Android 11+), or a PC (Android 10 and earlier)",
+      "on-device-or-pc": "On-device activation (Android 11+), or a PC over USB",
+      "free-in-app": "Free to install, in-app purchases",
+      "paid-optional-subscription": "Paid download, optional subscription"
+    },
+    "notes": {
+      "own-test": "From our own test of {name} ({version}) on {date}. Its store listing does not say."
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "See the full comparison"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Short videos showing Wasdo on a real phone and tablet: connecting a keyboard and mouse, building a key mapping, mouse look and the most common problems.",
       "privacyDescription": "What Wasdo for Android does with your data: no account, what the Accessibility service is used for, what the analytics and crash reporting SDKs collect, and how to turn optional collection off.",
+      "compare": {
+        "description": "How Wasdo compares with GG Mouse Pro 3, Panda Mouse Pro and K2er, the other keyboard and mouse mappers for Android: setup, root, ads, pricing and features, facts only.",
+        "vsDescription": "{name} and {other} compared as keyboard and mouse mappers for Android: what setup needs, root, ads, pricing, game presets and macros. For anyone looking for an alternative to {other}.",
+        "vsIntro": "{name} and {other} both let you play touch games on Android with a keyboard and mouse. Here is where they differ, feature by feature.",
+        "proNote": "“Yes” means the app has the feature, free or paid. In Wasdo, ready-made game layouts, macros, key combinations and MOBA smart cast are part of Wasdo Pro."
+      },
       "labels": {
         "presets": "Presets"
       },

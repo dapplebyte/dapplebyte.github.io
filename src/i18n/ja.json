@@ -240,7 +240,12 @@
       "block-allow-lists": "自分で管理するブロックリストと許可リスト",
       "skip-reason-undo": "スキップの理由を表示し、ワンタップで元に戻せる",
       "on-device": "画面の内容は端末上で照合し、アップロードしない",
-      "screen-time-limits": "1 日の利用上限と就寝前のリマインダー"
+      "screen-time-limits": "1 日の利用上限と就寝前のリマインダー",
+      "setup-method": "セットアップに必要なもの",
+      "game-presets": "特定のゲーム向けのプリセット",
+      "key-combos": "Shift + キーなどのキーの組み合わせ",
+      "moba-cast": "MOBA のスマートキャスト",
+      "controllers": "ゲームコントローラーの割り当て機能"
     },
     "values": {
       "yes": "あり",
@@ -250,7 +255,16 @@
       "one-time": "買い切り",
       "free": "無料",
       "subscription": "サブスクリプション",
-      "free-with-pro": "無料、Pro は買い切り"
+      "free-with-pro": "無料、Pro は買い切り",
+      "accessibility-only": "ユーザー補助の権限ひとつ",
+      "wireless-debugging": "ワイヤレスデバッグ",
+      "wireless-debugging-or-pc": "ペア設定コードによるワイヤレスデバッグ（Android 11 以降）、または PC（Android 10 以前）",
+      "on-device-or-pc": "端末上でのアクティベーション（Android 11 以降）、または USB 接続の PC",
+      "free-in-app": "無料でインストール、アプリ内購入あり",
+      "paid-optional-subscription": "有料ダウンロード、サブスクリプションは任意"
+    },
+    "notes": {
+      "own-test": "{date}に {name} ({version}) を当方で実際にテストした結果です。ストアページには記載がありません。"
     },
     "vsTitle": "{name} と {other} の比較",
     "fullComparison": "比較表をすべて見る"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "実際のスマートフォンとタブレットで Wasdo を使う短い動画：キーボードとマウスの接続、キーマッピングの作成、マウス視点、よくあるトラブル。",
       "privacyDescription": "Android 版 Wasdo がデータをどう扱うか：アカウント不要、ユーザー補助サービスの用途、分析・クラッシュレポート SDK が収集する情報、任意の収集をオフにする方法。",
+      "compare": {
+        "description": "Wasdo と、Android 用のほかのキーボード・マウス マッピングアプリ GG Mouse Pro 3、Panda Mouse Pro、K2er を比較。セットアップ、root、広告、料金、機能について、事実だけを載せています。",
+        "vsDescription": "Android 用キーボード・マウス マッピングアプリとしての {name} と {other} を比較：セットアップに必要なもの、root、広告、料金、ゲーム別プリセット、マクロ。{other} の代わりになるアプリを探している方へ。",
+        "vsIntro": "{name} と {other} は、どちらも Android のタッチ操作のゲームをキーボードとマウスで遊べるアプリです。違いを機能ごとにまとめました。",
+        "proNote": "「あり」は、無料・有料を問わず、その機能がアプリにあることを示します。Wasdo では、ゲーム向けのプリセット、マクロ、キーの組み合わせ、MOBA のスマートキャストは Wasdo Pro の機能です。"
+      },
       "labels": {
         "presets": "プリセット"
       },

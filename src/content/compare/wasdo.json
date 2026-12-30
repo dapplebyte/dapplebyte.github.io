@@ -1,0 +1,28 @@
+{
+  "slug": "wasdo",
+  "draft": false,
+  "verifiedOn": "2026-12-29",
+  "highlights": ["no-account", "backup-restore", "video-help"],
+  "competitors": [
+    { "id": "gg", "name": "GG Mouse Pro 3", "url": "https://play.google.com/store/apps/details?id=com.zjx.ztezscreenshot" },
+    { "id": "panda", "name": "Panda Mouse Pro", "url": "https://play.google.com/store/apps/details?id=com.panda.mouse" },
+    { "id": "k2er", "name": "K2er", "url": "https://play.google.com/store/apps/details?id=com.k2tap.master" }
+  ],
+  "notes": [
+    { "rows": ["setup-method", "no-root"], "competitor": "gg", "key": "own-test", "version": "3.3.10", "date": "2026-12-22" }
+  ],
+  "rows": [
+    { "id": "platform", "values": { "wasdo": "Android 9+", "gg": "Android 10+", "panda": "Android 7.0+", "k2er": "Android 7.0+" } },
+    { "id": "setup-method", "values": { "wasdo": "accessibility-only", "gg": "wireless-debugging", "panda": "wireless-debugging-or-pc", "k2er": "on-device-or-pc" } },
+    { "id": "no-root", "values": { "wasdo": "yes", "gg": "yes", "panda": "yes", "k2er": "yes" } },
+    { "id": "free-install", "values": { "wasdo": "yes", "gg": "yes", "panda": "no", "k2er": "yes" } },
+    { "id": "no-ads", "values": { "wasdo": "yes", "gg": "yes", "panda": "no", "k2er": "no" } },
+    { "id": "pricing-model", "values": { "wasdo": "free-in-app", "gg": "free-in-app", "panda": "paid-optional-subscription", "k2er": "free-in-app" } },
+    { "id": "game-presets", "values": { "wasdo": "yes", "gg": "unknown", "panda": "yes", "k2er": "unknown" } },
+    { "id": "macros", "values": { "wasdo": "yes", "gg": "yes", "panda": "yes", "k2er": "yes" } },
+    { "id": "turbo", "values": { "wasdo": "yes", "gg": "unknown", "panda": "yes", "k2er": "unknown" } },
+    { "id": "key-combos", "values": { "wasdo": "yes", "gg": "unknown", "panda": "unknown", "k2er": "yes" } },
+    { "id": "moba-cast", "values": { "wasdo": "yes", "gg": "unknown", "panda": "unknown", "k2er": "yes" } },
+    { "id": "controllers", "values": { "wasdo": "no", "gg": "unknown", "panda": "unknown", "k2er": "yes" } }
+  ]
+}

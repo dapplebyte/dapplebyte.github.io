@@ -240,7 +240,12 @@
       "block-allow-lists": "직접 관리하는 차단 목록과 허용 목록",
       "skip-reason-undo": "건너뛴 이유 표시와 한 번 탭으로 되돌리기",
       "on-device": "화면 내용은 휴대폰에서만 확인하고 업로드하지 않음",
-      "screen-time-limits": "하루 사용 한도와 취침 전 알림"
+      "screen-time-limits": "하루 사용 한도와 취침 전 알림",
+      "setup-method": "설정에 필요한 것",
+      "game-presets": "특정 게임용 프리셋",
+      "key-combos": "Shift + 키 같은 키 조합",
+      "moba-cast": "MOBA 스마트 캐스트",
+      "controllers": "게임 컨트롤러 매핑도 지원"
     },
     "values": {
       "yes": "예",
@@ -250,7 +255,16 @@
       "one-time": "일회성 구매",
       "free": "무료",
       "subscription": "구독",
-      "free-with-pro": "무료, Pro는 일회성 구매"
+      "free-with-pro": "무료, Pro는 일회성 구매",
+      "accessibility-only": "접근성 권한 하나",
+      "wireless-debugging": "무선 디버깅",
+      "wireless-debugging-or-pc": "페어링 코드를 쓰는 무선 디버깅(Android 11 이상) 또는 PC(Android 10 이하)",
+      "on-device-or-pc": "기기에서 바로 활성화(Android 11 이상) 또는 USB로 연결한 PC",
+      "free-in-app": "무료 설치, 인앱 구매",
+      "paid-optional-subscription": "유료 다운로드, 구독은 선택 사항"
+    },
+    "notes": {
+      "own-test": "{date}에 {name} ({version}) 버전을 직접 테스트해 확인한 내용이에요. 스토어 페이지에는 나와 있지 않아요."
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "전체 비교 보기"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "실제 휴대폰과 태블릿에서 Wasdo를 보여 주는 짧은 영상: 키보드와 마우스 연결, 키매핑 만들기, 마우스 시점, 자주 생기는 문제.",
       "privacyDescription": "Android용 Wasdo가 데이터를 어떻게 다루는지: 계정 없음, 접근성 서비스의 용도, 분석·비정상 종료 보고 SDK가 수집하는 정보, 선택 수집을 끄는 방법.",
+      "compare": {
+        "description": "Wasdo를 Android용 다른 키보드 마우스 매핑 앱인 GG Mouse Pro 3, Panda Mouse Pro, K2er와 비교했어요. 설정, root, 광고, 가격, 기능에 대해 사실만 담았어요.",
+        "vsDescription": "Android용 키보드 마우스 매핑 앱 {name} vs {other} 비교: 설정에 필요한 것, root, 광고, 가격, 게임 프리셋, 매크로. {other} 대안을 찾는 분을 위한 페이지예요.",
+        "vsIntro": "{name}와 {other} 모두 Android에서 터치 게임을 키보드와 마우스로 플레이하게 해 줘요. 어디가 다른지 기능별로 정리했어요.",
+        "proNote": "‘예’는 무료든 유료든 앱에 그 기능이 있다는 뜻이에요. Wasdo에서 게임용 프리셋, 매크로, 키 조합, MOBA 스마트 캐스트는 Wasdo Pro 기능이에요."
+      },
       "labels": {
         "presets": "프리셋"
       },

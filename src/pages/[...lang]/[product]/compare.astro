@@ -3,9 +3,10 @@ import { getEntry } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import ProductNav from '../../../components/ProductNav.astro';
 import CompareCell from '../../../components/CompareCell.astro';
+import PlayCta from '../../../components/PlayCta.astro';
 import { getLocale, localePath } from '../../../i18n/locales';
 import { useT, formatDate } from '../../../i18n/t';
-import { getProduct, COMPARE_VALUES } from '../../../lib/content';
+import { getProduct, COMPARE_VALUES, compareNoteMark } from '../../../lib/content';
 import { productLangPaths } from '../../../lib/routes';
 import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../lib/jsonld';
 
@@ -20,7 +21,7 @@ export async function getStaticPaths() {
 }
 
 const { locale, slug, alternates } = Astro.props;
-const { t, tp } = useT(locale);
+const { t, tp, pairs } = useT(locale);
 const loc = getLocale(locale);
 const product = await getProduct(slug);
 const compare = (await getEntry('compare', slug))!.data;
@@ -30,6 +31,8 @@ const title = t('compare.title', { name: product.name });
 const description = tp(slug, 'compare.description', { name: product.name });
 const columns = [{ id: slug, name: product.name, url: product.playUrl }, ...compare.competitors];
 const cell = (v: string) => (COMPARE_VALUES.includes(v) ? t(`compare.values.${v}`) : v);
+// Optional line under the table, for products that set `products.<slug>.compare.proNote`.
+const proNote = pairs(`products.${slug}.compare`).find(([key]) => key === 'proNote')?.[1];
 const jsonLd = graph(
   organization(),
   website(loc.lang),
@@ -65,16 +68,23 @@ const jsonLd = graph(
               <th scope="row">{t(`compare.rows.${r.id}`)}</th>
               {columns.map((c) => {
                 const v = r.values[c.id] ?? 'unknown';
-                return <td class={`v-${v}`}><CompareCell value={v} label={cell(v)} /></td>;
+                return <td class={`v-${v}`}><CompareCell value={v} label={cell(v)} mark={compareNoteMark(compare.notes, r.id, c.id)} /></td>;
               })}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
+    {compare.notes.length > 0 && (
+      <ul class="notes">
+        {compare.notes.map((n, i) => <li>{'*'.repeat(i + 1)} {t(`compare.notes.${n.key}`, { name: compare.competitors.find((c) => c.id === n.competitor)!.name, version: n.version, date: formatDate(locale, n.date, loc.lang) })}</li>)}
+      </ul>
+    )}
+    {proNote && <p class="fine" style="margin-top:12px">{proNote}</p>}
     <ul class="sources">
       {compare.competitors.map((c) => c.url && <li><a href={c.url}>{c.name}</a></li>)}
     </ul>
+    <div class="actions" style="margin-top:20px"><PlayCta locale={locale} product={product} campaign="compare" /></div>
   </section>
   {compare.highlights.length > 0 && (
     <section class="wrap section">
@@ -137,6 +147,13 @@ const jsonLd = graph(
     .highlights {
       grid-template-columns: repeat(1, minmax(0, 1fr));
     }
+  }
+  .notes {
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+    color: var(--muted);
   }
   .sources {
     margin: 16px 0 0;

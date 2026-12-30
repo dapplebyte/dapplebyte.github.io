@@ -4,6 +4,7 @@ import { DEFAULT_LOCALE, LOCALE_SLUGS } from '../i18n/locales';
 export type Product = CollectionEntry<'products'>['data'];
 export type ProductCopy = CollectionEntry<'productCopy'>['data'];
 export type Faq = CollectionEntry<'faq'>['data'];
+export type CompareNote = CollectionEntry<'compare'>['data']['notes'][number];
 
 export async function allProducts(): Promise<Product[]> {
   const entries = await getCollection('products');
@@ -75,4 +76,13 @@ export function formatDuration(iso: string): string {
 }
 
 /** compare.json cell values that are translated (`compare.values.<v>`); anything else is shown as written. */
-export const COMPARE_VALUES = ['yes', 'no', 'partial', 'unknown', 'one-time', 'free', 'free-with-pro', 'subscription'];
+export const COMPARE_VALUES = [
+  'yes', 'no', 'partial', 'unknown', 'one-time', 'free', 'free-with-pro', 'subscription',
+  'accessibility-only', 'wireless-debugging', 'wireless-debugging-or-pc', 'on-device-or-pc', 'free-in-app', 'paid-optional-subscription',
+];
+
+/** Footnote mark (`*`, `**`…) of one comparison cell, matching the order of the notes listed under the table. */
+export function compareNoteMark(notes: CompareNote[], row: string, competitor: string): string | undefined {
+  const i = notes.findIndex((n) => n.competitor === competitor && n.rows.includes(row));
+  return i < 0 ? undefined : '*'.repeat(i + 1);
+}

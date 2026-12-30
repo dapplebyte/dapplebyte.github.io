@@ -240,7 +240,12 @@
       "block-allow-lists": "自己的黑名单与白名单",
       "skip-reason-undo": "每次跳过都说明原因，一键撤销",
       "on-device": "屏幕内容只在手机上比对，不上传",
-      "screen-time-limits": "每日时长上限与睡前提醒"
+      "screen-time-limits": "每日时长上限与睡前提醒",
+      "setup-method": "设置时需要什么",
+      "game-presets": "特定游戏的现成预置方案",
+      "key-combos": "组合键（如 Shift + 其他键）",
+      "moba-cast": "MOBA 智能施法",
+      "controllers": "也能映射游戏手柄"
     },
     "values": {
       "yes": "是",
@@ -250,7 +255,16 @@
       "one-time": "一次性买断",
       "free": "免费",
       "subscription": "订阅",
-      "free-with-pro": "免费，Pro 一次性买断"
+      "free-with-pro": "免费，Pro 一次性买断",
+      "accessibility-only": "一项无障碍权限",
+      "wireless-debugging": "无线调试",
+      "wireless-debugging-or-pc": "用配对码开启无线调试（Android 11 及以上），或用电脑（Android 10 及以下）",
+      "on-device-or-pc": "在手机上激活（Android 11 及以上），或用电脑通过 USB 激活",
+      "free-in-app": "免费安装，含应用内购买",
+      "paid-optional-subscription": "付费下载，可选订阅"
+    },
+    "notes": {
+      "own-test": "来自我们在{date}对 {name} ({version}) 的实测，它的商店页没有说明。"
     },
     "vsTitle": "{name} 与 {other} 对比",
     "fullComparison": "查看完整对比"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "在真实手机和平板上演示 Wasdo 的短视频：连接键盘鼠标、创建按键映射、鼠标视角，以及最常见的问题。",
       "privacyDescription": "Android 版 Wasdo 如何处理你的数据：无需账号、无障碍服务用来做什么、统计和崩溃报告 SDK 会收集什么，以及如何关闭可选的数据收集。",
+      "compare": {
+        "description": "Wasdo 与 GG Mouse Pro 3、Panda Mouse Pro、K2er 这几款 Android 键鼠映射工具的对比：设置方式、root、广告、收费与功能，只讲事实。",
+        "vsDescription": "对比 {name} 与 {other} 两款 Android 键鼠映射工具：设置时需要什么、root、广告、收费方式、游戏预置方案与宏。适合正在找 {other} 替代品的人。",
+        "vsIntro": "{name} 与 {other} 都能让你在 Android 上用键盘鼠标玩触屏游戏。下面逐项列出它们的不同之处。",
+        "proNote": "“是”表示应用有这项功能，不论免费还是付费。在 Wasdo 中，游戏的现成预置方案、宏、组合键和 MOBA 智能施法属于 Wasdo Pro。"
+      },
       "labels": {
         "presets": "预置方案"
       },

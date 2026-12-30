@@ -240,7 +240,12 @@
       "block-allow-lists": "Daftar blokir dan daftar izin milikmu sendiri",
       "skip-reason-undo": "Menampilkan alasan setiap video dilewati, bisa diurungkan sekali ketuk",
       "on-device": "Isi layar diperiksa di ponsel, tidak pernah diunggah",
-      "screen-time-limits": "Batas waktu harian dan pengingat sebelum tidur"
+      "screen-time-limits": "Batas waktu harian dan pengingat sebelum tidur",
+      "setup-method": "Yang dibutuhkan untuk penyiapan",
+      "game-presets": "Preset siap pakai untuk game tertentu",
+      "key-combos": "Kombinasi tombol seperti Shift + tombol lain",
+      "moba-cast": "Smart Cast untuk MOBA",
+      "controllers": "Juga memetakan kontroler game"
     },
     "values": {
       "yes": "Ya",
@@ -250,7 +255,16 @@
       "one-time": "Sekali beli",
       "free": "Gratis",
       "subscription": "Langganan",
-      "free-with-pro": "Gratis, Pro sekali beli"
+      "free-with-pro": "Gratis, Pro sekali beli",
+      "accessibility-only": "Satu izin Aksesibilitas",
+      "wireless-debugging": "Wireless debugging",
+      "wireless-debugging-or-pc": "Wireless debugging dengan kode pairing (Android 11 ke atas), atau PC (Android 10 ke bawah)",
+      "on-device-or-pc": "Aktivasi langsung di perangkat (Android 11 ke atas), atau PC lewat USB",
+      "free-in-app": "Gratis dipasang, ada pembelian dalam aplikasi",
+      "paid-optional-subscription": "Unduhan berbayar, langganan opsional"
+    },
+    "notes": {
+      "own-test": "Dari pengujian kami sendiri pada {name} ({version}) tanggal {date}. Halaman tokonya tidak menyebutkan hal ini."
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "Lihat perbandingan lengkap"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Video singkat yang menunjukkan Wasdo di ponsel dan tablet sungguhan: menyambungkan keyboard dan mouse, membuat pemetaan tombol, kamera mouse, dan masalah yang paling sering muncul.",
       "privacyDescription": "Apa yang dilakukan Wasdo untuk Android dengan data Anda: tanpa akun, untuk apa Layanan Aksesibilitas dipakai, apa yang dikumpulkan SDK analitik dan laporan error, dan cara mematikan pengumpulan data opsional.",
+      "compare": {
+        "description": "Perbandingan Wasdo dengan GG Mouse Pro 3, Panda Mouse Pro, dan K2er, aplikasi pemetaan keyboard dan mouse lain untuk Android: penyiapan, root, iklan, harga, dan fitur, hanya fakta.",
+        "vsDescription": "Perbandingan {name} dan {other} sebagai aplikasi pemetaan keyboard dan mouse untuk Android: kebutuhan penyiapan, root, iklan, harga, preset game, dan makro. Untuk yang mencari alternatif {other}.",
+        "vsIntro": "{name} dan {other} sama-sama memungkinkan kamu memainkan game sentuh di Android dengan keyboard dan mouse. Ini perbedaannya, fitur demi fitur.",
+        "proNote": "“Ya” berarti aplikasi memiliki fitur tersebut, baik gratis maupun berbayar. Di Wasdo, preset siap pakai untuk game, makro, kombinasi tombol, dan Smart Cast untuk MOBA termasuk dalam Wasdo Pro."
+      },
       "labels": {
         "presets": "Preset"
       },

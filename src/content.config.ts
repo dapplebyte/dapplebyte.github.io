@@ -162,6 +162,8 @@ const compare = defineCollection({
         values: z.record(z.string(), z.union([z.enum(['yes', 'no', 'partial', 'unknown']), z.string()])),
       }),
     ),
+    /** Footnotes on a competitor's cells, for values that don't come from its store listing (text in `compare.notes`). */
+    notes: z.array(z.object({ rows: z.array(z.string()), competitor: z.string(), key: z.string(), version: z.string(), date: z.string() })).default([]),
   }),
 });
 

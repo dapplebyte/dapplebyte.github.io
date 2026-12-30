@@ -240,7 +240,12 @@
       "block-allow-lists": "自己的黑名單與白名單",
       "skip-reason-undo": "每次跳過都說明原因，一鍵還原",
       "on-device": "畫面內容只在手機上比對，不上傳",
-      "screen-time-limits": "每日時間上限與睡前提醒"
+      "screen-time-limits": "每日時間上限與睡前提醒",
+      "setup-method": "設定時需要什麼",
+      "game-presets": "特定遊戲的現成預置方案",
+      "key-combos": "組合鍵（例如 Shift + 其他鍵）",
+      "moba-cast": "MOBA 智慧施法",
+      "controllers": "遊戲手把映射"
     },
     "values": {
       "yes": "有",
@@ -250,7 +255,16 @@
       "one-time": "一次買斷",
       "free": "免費",
       "subscription": "訂閱",
-      "free-with-pro": "免費，Pro 一次買斷"
+      "free-with-pro": "免費，Pro 一次買斷",
+      "accessibility-only": "一項無障礙權限",
+      "wireless-debugging": "無線偵錯",
+      "wireless-debugging-or-pc": "用配對碼開啟無線偵錯（Android 11 以上），或用電腦（Android 10 以下）",
+      "on-device-or-pc": "在手機上啟用（Android 11 以上），或用電腦透過 USB 啟用",
+      "free-in-app": "免費安裝，有 app 內購買",
+      "paid-optional-subscription": "付費下載，可選訂閱"
+    },
+    "notes": {
+      "own-test": "這是我們在{date}實測 {name} ({version}) 的結果，它的商店頁沒有寫明。"
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "看完整比較"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "在真實手機和平板上示範 Wasdo 的短片：連接鍵盤滑鼠、建立按鍵映射、滑鼠視角，以及最常見的問題。",
       "privacyDescription": "Wasdo Android 版怎麼處理你的資料：沒有帳號、無障礙服務拿來做什麼、分析與當機回報 SDK 會收集什麼，以及怎麼關閉選用的資料收集。",
+      "compare": {
+        "description": "Wasdo 與 GG Mouse Pro 3、Panda Mouse Pro、K2er 這幾款 Android 鍵鼠映射工具的比較：設定方式、root、廣告、收費與功能，只列事實。",
+        "vsDescription": "比較 {name} 與 {other} 兩款 Android 鍵鼠映射工具：設定時需要什麼、root、廣告、收費方式、遊戲預置方案與巨集。適合正在找 {other} 替代品的人。",
+        "vsIntro": "{name} 與 {other} 都能讓你在 Android 上用鍵盤滑鼠玩觸控遊戲。差別逐項列在下面。",
+        "proNote": "「有」表示 app 有這項功能，不論免費或付費。在 Wasdo 裡，遊戲的現成預置方案、巨集、組合鍵與 MOBA 智慧施法屬於 Wasdo Pro。"
+      },
       "labels": {
         "presets": "預置方案"
       },

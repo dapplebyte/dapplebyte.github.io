@@ -240,7 +240,12 @@
       "block-allow-lists": "Kendi engel listeniz ve izin listeniz",
       "skip-reason-undo": "Her videonun neden atlandığını gösterir, tek dokunuşla geri alınır",
       "on-device": "Ekran içeriği telefonda kontrol edilir, asla yüklenmez",
-      "screen-time-limits": "Günlük süre sınırı ve yatmadan önce hatırlatma"
+      "screen-time-limits": "Günlük süre sınırı ve yatmadan önce hatırlatma",
+      "setup-method": "Kurulum için gerekenler",
+      "game-presets": "Belirli oyunlar için hazır düzenler",
+      "key-combos": "Shift + tuş gibi tuş kombinasyonları",
+      "moba-cast": "MOBA için Smart Cast",
+      "controllers": "Oyun kumandalarını da eşler"
     },
     "values": {
       "yes": "Evet",
@@ -250,7 +255,16 @@
       "one-time": "Tek seferlik satın alma",
       "free": "Ücretsiz",
       "subscription": "Abonelik",
-      "free-with-pro": "Ücretsiz, Pro tek seferlik satın alma"
+      "free-with-pro": "Ücretsiz, Pro tek seferlik satın alma",
+      "accessibility-only": "Tek bir Erişilebilirlik izni",
+      "wireless-debugging": "Kablosuz hata ayıklama",
+      "wireless-debugging-or-pc": "Eşleştirme koduyla kablosuz hata ayıklama (Android 11 ve üzeri) veya bilgisayar (Android 10 ve altı)",
+      "on-device-or-pc": "Cihaz üzerinde etkinleştirme (Android 11 ve üzeri) veya USB ile bilgisayar",
+      "free-in-app": "Ücretsiz kurulum, uygulama içi satın alma",
+      "paid-optional-subscription": "Ücretli indirme, isteğe bağlı abonelik"
+    },
+    "notes": {
+      "own-test": "{name} ({version}) ile {date} tarihinde yaptığımız kendi testimizden. Mağaza sayfasında bu bilgi yer almıyor."
     },
     "vsTitle": "{name} ile {other} karşılaştırması",
     "fullComparison": "Karşılaştırmanın tamamını görün"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Wasdo'yu gerçek bir telefon ve tablette gösteren kısa videolar: klavye ve fareyi bağlama, tuş eşleme oluşturma, fareyle kamera ve en sık karşılaşılan sorunlar.",
       "privacyDescription": "Android için Wasdo verilerinizle ne yapar: hesap yok, Erişilebilirlik Hizmeti ne için kullanılır, analiz ve çökme raporlama SDK'ları neler toplar ve isteğe bağlı veri toplama nasıl kapatılır.",
+      "compare": {
+        "description": "Wasdo'nun Android için diğer klavye ve fare tuş eşleme uygulamaları GG Mouse Pro 3, Panda Mouse Pro ve K2er ile karşılaştırması: kurulum, root, reklamlar, fiyatlandırma ve özellikler; yalnızca gerçekler.",
+        "vsDescription": "Android için klavye ve fare tuş eşleme uygulamaları {name} ve {other} karşılaştırılıyor: kurulum için gerekenler, root, reklamlar, fiyatlandırma, hazır oyun düzenleri ve makrolar. {other} alternatifi arayanlar için.",
+        "vsIntro": "{name} ve {other}, Android'de dokunmatik oyunları klavye ve fareyle oynamanızı sağlar. Aralarındaki farklar, özellik özellik.",
+        "proNote": "“Evet”, özelliğin ücretsiz ya da ücretli olarak uygulamada bulunduğu anlamına gelir. Wasdo uygulamasında oyunlar için hazır düzenler, makrolar, tuş kombinasyonları ve MOBA için Smart Cast, Wasdo Pro kapsamındadır."
+      },
       "labels": {
         "presets": "Hazır düzenler"
       },

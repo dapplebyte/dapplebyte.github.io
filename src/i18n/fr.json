@@ -240,7 +240,12 @@
       "block-allow-lists": "Votre liste de blocage et votre liste d'autorisation",
       "skip-reason-undo": "Indique pourquoi chaque vidéo a été passée, annulation d'un geste",
       "on-device": "Contenu de l'écran vérifié sur le téléphone, jamais envoyé",
-      "screen-time-limits": "Limite quotidienne et rappel avant le coucher"
+      "screen-time-limits": "Limite quotidienne et rappel avant le coucher",
+      "setup-method": "Ce que demande l'installation",
+      "game-presets": "Dispositions prédéfinies pour des jeux précis",
+      "key-combos": "Combinaisons de touches comme Shift + touche",
+      "moba-cast": "Smart Cast pour MOBA",
+      "controllers": "Mappe aussi les manettes"
     },
     "values": {
       "yes": "Oui",
@@ -250,7 +255,16 @@
       "one-time": "Achat unique",
       "free": "Gratuit",
       "subscription": "Abonnement",
-      "free-with-pro": "Gratuit, achat Pro unique"
+      "free-with-pro": "Gratuit, achat Pro unique",
+      "accessibility-only": "Une seule autorisation d'accessibilité",
+      "wireless-debugging": "Débogage sans fil",
+      "wireless-debugging-or-pc": "Débogage sans fil avec un code d'association (Android 11 et versions ultérieures) ou un PC (Android 10 et versions antérieures)",
+      "on-device-or-pc": "Activation sur l'appareil (Android 11 et versions ultérieures) ou un PC en USB",
+      "free-in-app": "Installation gratuite, achats intégrés",
+      "paid-optional-subscription": "Téléchargement payant, abonnement facultatif"
+    },
+    "notes": {
+      "own-test": "D'après notre propre test de {name} ({version}) le {date}. Sa fiche sur le Play Store ne le précise pas."
     },
     "vsTitle": "{name} face à {other}",
     "fullComparison": "Voir le comparatif complet"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "De courtes vidéos de Wasdo sur un vrai téléphone et une vraie tablette : connecter un clavier et une souris, créer un mappage, la caméra à la souris, et les problèmes les plus courants.",
       "privacyDescription": "Ce que Wasdo pour Android fait de vos données : pas de compte, à quoi sert le service d'accessibilité, ce que collectent les SDK d'analyse et de rapports de plantage, et comment désactiver la collecte facultative.",
+      "compare": {
+        "description": "Wasdo comparé à GG Mouse Pro 3, Panda Mouse Pro et K2er, les autres mappeurs clavier souris pour Android : installation, root, publicité, prix et fonctionnalités, uniquement des faits.",
+        "vsDescription": "{name} et {other} comparés en tant que mappeurs clavier souris pour Android : ce que demande l'installation, root, publicité, prix, dispositions prédéfinies pour les jeux et macros. Pour ceux qui cherchent une alternative à {other}.",
+        "vsIntro": "{name} et {other} permettent tous deux de jouer aux jeux tactiles sur Android avec un clavier et une souris. Voici en quoi ils diffèrent, fonctionnalité par fonctionnalité.",
+        "proNote": "« Oui » signifie que l'application propose la fonctionnalité, gratuite ou payante. Dans Wasdo, les dispositions prédéfinies pour les jeux, les macros, les combinaisons de touches et Smart Cast pour MOBA font partie de Wasdo Pro."
+      },
       "labels": {
         "presets": "Dispositions prédéfinies"
       },

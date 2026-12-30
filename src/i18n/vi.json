@@ -240,7 +240,12 @@
       "block-allow-lists": "Danh sách chặn và danh sách cho phép của riêng bạn",
       "skip-reason-undo": "Cho biết vì sao mỗi video bị bỏ qua, hoàn tác bằng một chạm",
       "on-device": "Nội dung màn hình được kiểm tra trên điện thoại, không bao giờ tải lên",
-      "screen-time-limits": "Giới hạn thời gian mỗi ngày và nhắc trước giờ ngủ"
+      "screen-time-limits": "Giới hạn thời gian mỗi ngày và nhắc trước giờ ngủ",
+      "setup-method": "Cần gì để thiết lập",
+      "game-presets": "Layout có sẵn cho từng game cụ thể",
+      "key-combos": "Tổ hợp phím như Shift + phím khác",
+      "moba-cast": "Smart Cast cho MOBA",
+      "controllers": "Ánh xạ cả tay cầm chơi game"
     },
     "values": {
       "yes": "Có",
@@ -250,7 +255,16 @@
       "one-time": "Mua một lần",
       "free": "Miễn phí",
       "subscription": "Thuê bao",
-      "free-with-pro": "Miễn phí, Pro mua một lần"
+      "free-with-pro": "Miễn phí, Pro mua một lần",
+      "accessibility-only": "Một quyền Trợ năng",
+      "wireless-debugging": "Gỡ lỗi không dây",
+      "wireless-debugging-or-pc": "Gỡ lỗi không dây bằng mã ghép nối (Android 11 trở lên), hoặc PC (Android 10 trở xuống)",
+      "on-device-or-pc": "Kích hoạt ngay trên thiết bị (Android 11 trở lên), hoặc PC qua USB",
+      "free-in-app": "Cài đặt miễn phí, có mua hàng trong ứng dụng",
+      "paid-optional-subscription": "Tải về có trả phí, thuê bao tùy chọn"
+    },
+    "notes": {
+      "own-test": "Theo thử nghiệm của chính chúng tôi với {name} ({version}) vào {date}. Trang của ứng dụng trên cửa hàng không nêu điều này."
     },
     "vsTitle": "{name} và {other}",
     "fullComparison": "Xem bảng so sánh đầy đủ"
@@ -819,6 +833,12 @@
       },
       "videosDescription": "Video ngắn quay Wasdo trên điện thoại và máy tính bảng thật: kết nối bàn phím và chuột, tạo ánh xạ phím, góc nhìn bằng chuột và các sự cố hay gặp nhất.",
       "privacyDescription": "Wasdo cho Android làm gì với dữ liệu của bạn: không cần tài khoản, Dịch vụ Trợ năng dùng để làm gì, SDK phân tích và báo cáo sự cố thu thập những gì, và cách tắt phần thu thập không bắt buộc.",
+      "compare": {
+        "description": "Wasdo so với GG Mouse Pro 3, Panda Mouse Pro và K2er, các ứng dụng ánh xạ bàn phím và chuột khác cho Android: thiết lập, root, quảng cáo, giá và tính năng, chỉ có dữ kiện.",
+        "vsDescription": "So sánh {name} và {other}, hai ứng dụng ánh xạ bàn phím và chuột cho Android: cần gì để thiết lập, root, quảng cáo, giá, layout có sẵn cho game và macro. Dành cho ai đang tìm ứng dụng thay thế {other}.",
+        "vsIntro": "{name} và {other} đều cho phép chơi game cảm ứng trên Android bằng bàn phím và chuột. Đây là những điểm khác nhau, từng tính năng một.",
+        "proNote": "“Có” nghĩa là ứng dụng có tính năng đó, dù miễn phí hay trả phí. Trong Wasdo, layout có sẵn cho game, macro, tổ hợp phím và Smart Cast cho MOBA thuộc Wasdo Pro."
+      },
       "labels": {
         "presets": "Layout có sẵn"
       },
