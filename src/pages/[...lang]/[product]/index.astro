@@ -16,7 +16,7 @@ import { getEntry } from 'astro:content';
 export const getStaticPaths = productLangPaths;
 
 const { locale, slug, alternates } = Astro.props;
-const { t, tp } = useT(locale);
+const { t, tp, pairs } = useT(locale);
 const loc = getLocale(locale);
 const product = await getProduct(slug);
 const copy = await getCopy(slug, locale);
@@ -28,6 +28,8 @@ const url = new URL(localePath(locale, path), SITE).href;
 const shots = screenshots(slug, locale, product.screenshotCount);
 const langs = (await localesFor('productCopy', slug)).map((s) => getLocale(s).lang);
 const latest = product.versions.at(-1);
+// Products with `answer` copy show it in the hero, with the facts the chips carry elsewhere.
+const answer = pairs(`products.${slug}.answer`).length > 0;
 
 const portrait = product.screenshotOrientation === 'portrait';
 
@@ -58,14 +60,14 @@ const jsonLd = graph(
 
   <section class="grid-bg">
     <div class="wrap section">
-      <ProductHero locale={locale} product={product} copy={copy} level={1} />
-      <div class="chips" style="margin-top:18px">
+      <ProductHero locale={locale} product={product} copy={copy} level={1} answer={answer} />
+      {!answer && <div class="chips" style="margin-top:18px">
         {product.minOs && <span class="chip">{t('facts.minOs', { version: product.minOs })}</span>}
         <span class="chip">{tp(slug, 'kicker')}</span>
         {product.languages && <span class="chip">{t('facts.languages', { count: product.languages })}</span>}
         {product.sourceLicense && <span class="chip">{t('facts.source', { license: product.sourceLicense })}</span>}
         {latest && <span class="chip">{t('facts.version', { version: latest.name })}</span>}
-      </div>
+      </div>}
       {copy.requires && <p class="fine" style="margin-top:14px"><strong>{t('product.requiresLabel')}:</strong> {copy.requires}</p>}
     </div>
   </section>

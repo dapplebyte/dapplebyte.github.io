@@ -1,0 +1,79 @@
+---
+import { getLocale } from '../i18n/locales';
+import { useT, formatDate, formatList } from '../i18n/t';
+import { gamePages } from '../lib/games';
+import type { Product } from '../lib/content';
+
+/**
+ * The product page's plain answer to "what is it, how does it work, what does it cost": `products.<slug>.answer`
+ * plus the fact rows. Shown by ProductHero on the products that have that copy.
+ */
+interface Props {
+  locale: string;
+  product: Product;
+}
+const { locale, product } = Astro.props;
+const { slug } = product;
+const { t, tp } = useT(locale);
+const { lang } = getLocale(locale);
+const latest = product.versions.at(-1);
+const games = gamePages(slug).map((g) => g.name);
+const facts: [string, string | undefined][] = [
+  [t('product.requiresLabel'), product.minOs && t('facts.minOs', { version: product.minOs })],
+  [t('press.facts.currentVersion'), latest && `${latest.name}${latest.date ? ` (${formatDate(locale, latest.date, lang)})` : ''}`],
+  [t('press.facts.languages'), product.languages ? String(product.languages) : undefined],
+  [t('press.facts.price'), tp(slug, 'press.priceValue', { name: product.name })],
+];
+---
+
+<section class="answer">
+  <p class="what">{tp(slug, 'answer.what')}</p>
+  <div>
+    <p>{tp(slug, 'answer.how')}</p>
+    {games.length > 0 && <p>{tp(slug, 'answer.games', { games: formatList(lang, games) })}</p>}
+  </div>
+  <dl>
+    {facts.map(([k, v]) => v && <div><dt>{k}</dt><dd>{v}</dd></div>)}
+  </dl>
+</section>
+
+<style>
+  .answer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px clamp(24px, 4vw, 48px);
+    padding: clamp(22px, 3vw, 36px);
+    color: var(--fg-2);
+    font-size: 16px;
+  }
+  .what {
+    color: var(--fg);
+    font-size: 18px;
+  }
+  .answer p + p {
+    margin-top: 12px;
+  }
+  dl {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, max-content) minmax(0, 1fr);
+    gap: 14px clamp(24px, 4vw, 48px);
+    margin: 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+  }
+  dt {
+    color: var(--muted);
+    font-size: 13px;
+  }
+  dd {
+    margin: 0;
+  }
+  @media (max-width: 860px) {
+    .answer,
+    dl {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

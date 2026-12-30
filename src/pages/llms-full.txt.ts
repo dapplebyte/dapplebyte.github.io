@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getEntry } from 'astro:content';
 import { liveProducts, getCopy, getFaq } from '../lib/content';
 import { SITE } from '../lib/jsonld';
+import { appsAtAGlance } from '../lib/llms';
 import { useT } from '../i18n/t';
 
 // The English product pages and FAQ as one Markdown document.
@@ -9,6 +10,7 @@ export const GET: APIRoute = async () => {
   const { t, tp, list } = useT('en');
   const out: string[] = [];
   out.push('# DappleByte', '', t('site.definition'), '', t('site.tagline'), '');
+  out.push(...(await appsAtAGlance('llms-full.txt', out)));
   out.push('## How we work', '');
   for (const p of list<{ title: string; body: string }>('home.principles')) out.push(`- **${p.title}** ${p.body.replace('{email}', 'hello@dapplebyte.com')}`);
   out.push('');

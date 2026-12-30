@@ -1,5 +1,6 @@
 ---
 import PlayCta from './PlayCta.astro';
+import ProductAnswer from './ProductAnswer.astro';
 import { Image } from 'astro:assets';
 import { useT } from '../i18n/t';
 import type { Product, ProductCopy } from '../lib/content';
@@ -19,12 +20,14 @@ interface Props {
   shot?: number;
   /** The home page's lead product: bigger name, more screenshots. */
   featured?: boolean;
+  /** The product page of a product with `answer` copy: the answer block, which says what the selling points say, takes their place. */
+  answer?: boolean;
 }
-const { locale, product, copy, level = 1, linkTo, kicker, shot = product.heroShot, featured = false } = Astro.props;
+const { locale, product, copy, level = 1, linkTo, kicker, shot = product.heroShot, featured = false, answer = false } = Astro.props;
 const { t, tp, listp } = useT(locale);
 const Heading = `h${level}` as 'h1' | 'h2' | 'h3';
 const iconSrc = `/${product.slug}/icon.png`;
-const points = listp<string>(product.slug, 'heroPoints');
+const points = answer ? [] : listp<string>(product.slug, 'heroPoints');
 const portrait = product.screenshotOrientation === 'portrait';
 const eager = level === 1 || featured;
 // Portrait products show several phone screenshots side by side. Only portrait images are used, so a
@@ -42,7 +45,7 @@ const img = portrait || raw ? undefined : screenshot(product.slug, locale, shot)
 const style = linkTo ? productStyle(product) : undefined;
 ---
 
-<article class:list={['hero-tile', { featured, portrait }]} style={style}>
+<article class:list={['hero-tile', { featured, portrait, 'has-answer': answer }]} style={style}>
   <div class="hero-copy">
     <div class="hero-id">
       <img src={iconSrc} alt="" width={featured ? 72 : 52} height={featured ? 72 : 52} class="hero-icon" />
@@ -68,6 +71,7 @@ const style = linkTo ? productStyle(product) : undefined;
       )}
     </div>
   </div>
+  {answer && <div class="hero-answer"><ProductAnswer locale={locale} product={product} /></div>}
   <div class="hero-media">
     {portrait ? (
       <div class="phones" style={`--count:${phoneShots.length}`}>
@@ -196,8 +200,23 @@ const style = linkTo ? productStyle(product) : undefined;
     --phones-h: clamp(300px, 38vw, 480px);
   }
 
+  /* The answer comes before the image in the HTML and fills a row of its own under both. */
+  .has-answer .hero-copy {
+    justify-content: center;
+  }
+  .hero-answer {
+    grid-area: 2 / 1 / auto / -1;
+    border-top: 1px solid var(--line);
+  }
+
   @media (max-width: 860px) {
+    .hero-answer {
+      grid-area: auto;
+      border-top: 0;
+      border-bottom: 1px solid var(--line);
+    }
     .hero-copy,
+    .hero-answer,
     .hero-media {
       grid-column: span 12;
     }

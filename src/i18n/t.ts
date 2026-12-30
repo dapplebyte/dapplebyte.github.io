@@ -46,6 +46,14 @@ export function useT(locale: string = DEFAULT_LOCALE) {
   return { t, list, tp, tpOr, listp, pairs };
 }
 
+/** "A, B and C" the way each language writes it. */
+export function formatList(lang: string, items: string[]): string {
+  // The CLDR pattern for Thai separates items with spaces only, which runs multi-word names together.
+  if (lang === 'th' && items.length > 1) return `${items.slice(0, -1).join(', ')} และ ${items.at(-1)}`;
+  // en-GB: no comma before "and", like the rest of the site's English.
+  return new Intl.ListFormat(lang === 'en' ? 'en-GB' : lang).format(items);
+}
+
 export function formatDate(locale: string, iso: string | undefined, lang: string): string {
   if (!iso) return '';
   const d = new Date(iso);

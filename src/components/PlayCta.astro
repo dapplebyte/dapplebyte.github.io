@@ -9,13 +9,15 @@ import type { Product } from '../lib/content';
 interface Props {
   locale: string;
   product: Product;
+  /** `utm_campaign` of the store link: which kind of page sent the visitor. */
+  campaign?: string;
 }
-const { locale, product } = Astro.props;
+const { locale, product, campaign = 'product_page' } = Astro.props;
 const { t } = useT(locale);
 
 // Tag the store link so Play Console's acquisition report can tell website traffic apart from
 // in-app cross-promotion and other referrers. The referrer value is itself URL-encoded.
-const referrer = encodeURIComponent('utm_source=dapplebyte&utm_medium=web&utm_campaign=product_page');
+const referrer = encodeURIComponent(`utm_source=dapplebyte&utm_medium=web&utm_campaign=${campaign}`);
 const playHref = product.playUrl ? `${product.playUrl}&referrer=${referrer}` : undefined;
 ---
 

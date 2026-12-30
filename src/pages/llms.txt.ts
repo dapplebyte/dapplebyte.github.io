@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getEntry } from 'astro:content';
 import { liveProducts, getCopy, getFaq } from '../lib/content';
 import { SITE } from '../lib/jsonld';
+import { appsAtAGlance } from '../lib/llms';
 import { useT } from '../i18n/t';
 import { hasPresets } from '../lib/presets';
 import { gamePages } from '../lib/games';
@@ -16,6 +17,7 @@ export const GET: APIRoute = async () => {
   const principles = list<{ title: string; body: string }>('home.principles').map((p) => p.title.replace(/\.$/, ''));
   lines.push(`${principles.join('. ')}. Contact: ${t('site.email')}. Pages exist in 19 languages; English is at the root, other languages under a prefix such as /ja/ or /zh-tw/.`, '');
   lines.push('## Studio', '', `- [About DappleByte](${SITE}/about/): what the studio is and how it works`, `- [Website privacy](${SITE}/privacy/): no cookies, no analytics`, '');
+  lines.push(...(await appsAtAGlance('llms.txt', lines)));
   for (const p of await liveProducts()) {
     const copy = await getCopy(p.slug, 'en');
     const faq = await getFaq(p.slug, 'en');
