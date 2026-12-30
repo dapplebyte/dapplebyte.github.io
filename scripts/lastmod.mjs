@@ -86,7 +86,7 @@ function sources(rest, locale) {
           ];
         return [automations, tpl('presets.astro'), 'src/components/AutomationsHub.astro'];
       }
-      if (sub) return [...gamePageSources(slug, sub, tpl('presets/[slug].astro')), 'src/components/GamePresetPage.astro'];
+      if (sub) return [...gamePageSources(slug, sub, tpl('presets/[slug].astro'), locale), 'src/components/GamePresetPage.astro'];
       return [
         `public/${slug}/presets/v1/latest.json`,
         'src/content/games.json',
@@ -116,10 +116,11 @@ const byVersion = (a, b) => {
 
 /**
  * A game page (`/<slug>/presets/<game slug>/`, see src/lib/games.ts): its facts file, the name tables, the template,
+ * the language file (keyboard and mouse pages only),
  * and the manifest of the oldest library version still online whose files for that game match the current ones.
  * A library release that leaves the game unchanged doesn't move the date.
  */
-function gamePageSources(slug, gameSlug, template) {
+function gamePageSources(slug, gameSlug, template, locale) {
   const out = ['src/content/games.json', 'src/content/game-roles.json', template];
   let games = {};
   try {
@@ -133,6 +134,9 @@ function gamePageSources(slug, gameSlug, template) {
   const root = `public/${slug}/presets/v1`;
   if (!existsSync(`${root}/latest.json`)) return out;
   const latest = JSON.parse(readFileSync(`${root}/latest.json`, 'utf8')).version;
+  const schemes = `${root}/${latest}/games/${gameId}/schemes`;
+  if (existsSync(schemes) && readdirSync(schemes).some((f) => 'bindings' in JSON.parse(readFileSync(`${schemes}/${f}`, 'utf8'))))
+    out.push(`src/content/game-pages/${locale}.json`);
   const files = (v) =>
     JSON.parse(readFileSync(`${root}/${v}/manifest.json`, 'utf8'))
       .files.filter((f) => f.path.startsWith(`games/${gameId}/`))

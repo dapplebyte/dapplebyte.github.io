@@ -1,13 +1,14 @@
 ---
 import GamePresetPage from '../../../../components/GamePresetPage.astro';
 import AutomationPresetPage from '../../../../components/AutomationPresetPage.astro';
+import { DEFAULT_LOCALE } from '../../../../i18n/locales';
 import { liveProducts } from '../../../../lib/content';
-import { gamePages, type GamePage } from '../../../../lib/games';
+import { gamePageLocales, gamePages, type GamePage } from '../../../../lib/games';
 import { automationPages, type AutomationPage } from '../../../../lib/automations';
 
-// English pages under /<product>/presets/: one per game for a product that publishes a preset library
+// Pages under /<product>/presets/: one per game for a product that publishes a preset library
 // (src/lib/games.ts), one per ready-made automation for a product that publishes automations (src/lib/automations.ts).
-// English only for now: other languages come once these pages are indexed and cited.
+// Keyboard and mouse game pages come in every language that has a file in src/content/game-pages/; the rest is English only.
 export async function getStaticPaths() {
   const out = [];
   const live = await liveProducts();
@@ -17,7 +18,14 @@ export async function getStaticPaths() {
       const sister = live
         .filter((o) => o.slug !== p.slug)
         .flatMap((o) => gamePages(o.slug).filter((x) => x.gameId === g.gameId && x.input !== g.input).map((x) => ({ page: x, name: o.name })))[0];
-      out.push({ params: { lang: undefined, product: p.slug, slug: g.slug }, props: { kind: 'game' as const, slug: p.slug, page: g, sister } });
+      for (const locale of gamePageLocales(g)) {
+        const page = gamePages(p.slug, locale).find((x) => x.gameId === g.gameId)!;
+        out.push({
+          params: { lang: locale === DEFAULT_LOCALE ? undefined : locale, product: p.slug, slug: g.slug },
+          // Sister pages are English only, so other languages don't link to them.
+          props: { kind: 'game' as const, slug: p.slug, locale, page, sister: locale === DEFAULT_LOCALE ? sister : undefined },
+        });
+      }
     }
     for (const a of automationPages(p.slug)) {
       out.push({ params: { lang: undefined, product: p.slug, slug: a.slug }, props: { kind: 'automation' as const, slug: p.slug, automation: a } });
@@ -27,9 +35,9 @@ export async function getStaticPaths() {
 }
 
 type Props =
-  | { kind: 'game'; slug: string; page: GamePage; sister?: { page: GamePage; name: string } }
+  | { kind: 'game'; slug: string; locale: string; page: GamePage; sister?: { page: GamePage; name: string } }
   | { kind: 'automation'; slug: string; automation: AutomationPage };
 const props = Astro.props as Props;
 ---
 
-{props.kind === 'game' ? <GamePresetPage slug={props.slug} page={props.page} sister={props.sister} /> : <AutomationPresetPage slug={props.slug} page={props.automation} />}
+{props.kind === 'game' ? <GamePresetPage slug={props.slug} locale={props.locale} page={props.page} sister={props.sister} /> : <AutomationPresetPage slug={props.slug} page={props.automation} />}

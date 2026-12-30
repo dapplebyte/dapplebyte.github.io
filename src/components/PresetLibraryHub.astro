@@ -6,7 +6,7 @@ import { useT, formatDate, type Vars } from '../i18n/t';
 import { getProduct } from '../lib/content';
 import { presetsZipPath, schemeName, type PresetLibrary } from '../lib/presets';
 import { formatSize } from '../lib/rules';
-import { gamePages, templateGameNames } from '../lib/games';
+import { gamePageLocales, gamePages, templateGameNames } from '../lib/games';
 import { graph, organization, website, webPage, breadcrumbs, SITE } from '../lib/jsonld';
 
 // The hub of a product's downloadable preset library (src/lib/presets.ts), rendered by presets.astro.
@@ -33,8 +33,13 @@ const zipHref = presetsZipPath(slug, latest);
 const zipName = latest.zip.split('/').pop();
 const size = formatSize(latest.zipSize, loc.lang);
 const anyBeta = library.games.some((g) => g.beta);
-// Each game with its own preset has an English page with the full key tables (src/lib/games.ts).
-const pageOf = new Map(gamePages(slug).map((g) => [g.gameId, `/${slug}/presets/${g.slug}/`]));
+// Each game with its own preset has a page with the full key tables (src/lib/games.ts), in this language or else in English.
+const pageOf = new Map(
+  gamePages(slug).map((g) => {
+    const pageLocale = gamePageLocales(g).includes(locale) ? locale : DEFAULT_LOCALE;
+    return [g.gameId, { href: localePath(pageLocale, `/${slug}/presets/${g.slug}/`), hreflang: pageLocale === locale ? undefined : 'en' }];
+  }),
+);
 const templateGames = templateGameNames(slug);
 const jsonLd = graph(
   organization(),
@@ -89,7 +94,7 @@ const jsonLd = graph(
                     <tr>
                       <td>
                         {pageOf.has(g.id) ? (
-                          <a class="game" href={pageOf.get(g.id)} hreflang={locale === DEFAULT_LOCALE ? undefined : 'en'}>{g.name}</a>
+                          <a class="game" {...pageOf.get(g.id)}>{g.name}</a>
                         ) : (
                           <span class="game">{g.name}</span>
                         )}
