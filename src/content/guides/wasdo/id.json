@@ -1,0 +1,1076 @@
+{
+  "slug": "wasdo",
+  "locale": "id",
+  "updatedAt": "2026-12-29",
+  "guides": [
+    {
+      "slug": "keyboard-mouse-on-android-without-pc",
+      "question": "Cara main game di HP Android pakai keyboard dan mouse tanpa PC",
+      "description": "HP Android bisa dipasangi keyboard dan mouse USB atau Bluetooth. Aplikasi mapping seperti Wasdo mengubah tombolnya jadi sentuhan, tanpa PC.",
+      "answer": "Sambungkan keyboard dan mouse ke HP, lalu pakai aplikasi mapping yang mengubah tekanan tombol dan gerakan mouse jadi sentuhan. Wasdo, aplikasi mapping keyboard mouse untuk Android buatan DappleByte, melakukannya langsung di HP dengan satu izin Aksesibilitas. Kamu tidak butuh PC, root, atau ADB.",
+      "sections": [
+        {
+          "heading": "Kenapa game sentuh butuh aplikasi mapping",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android mendukung keyboard dan mouse USB maupun Bluetooth, tapi game yang dibuat khusus untuk layar sentuh hanya menunggu jari di layar. Menekan W di game seperti itu tidak ada efeknya sampai ada yang mengubah tombol itu jadi sentuhan."
+            },
+            {
+              "type": "p",
+              "text": "Di Wasdo, kamu menaruh setiap tombol keyboard di atas tombol layar yang harus ditekannya. Saat tombol itu kamu tekan, Wasdo mengirim tap, tahan, turbo, atau swipe di titik tersebut. WASD menggerakkan joystick di layar, dan mouse memutar kamera."
+            }
+          ]
+        },
+        {
+          "heading": "Yang kamu butuhkan",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kamu butuh HP atau tablet Android, keyboard fisik, dan mouse biasa. Sambungkan lewat adaptor atau hub USB-C, receiver 2,4 GHz, atau Bluetooth. Touchpad tidak bisa memutar kamera."
+            }
+          ]
+        },
+        {
+          "heading": "Cara setup",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instal Wasdo dari Google Play, lalu aktifkan Layanan Aksesibilitasnya saat diminta aplikasi.",
+                "Sambungkan keyboard dan mouse sebelum membuka game. Beberapa game memuat ulang saat keyboard dicolokkan.",
+                "Tambahkan game-mu di Wasdo, lalu ketuk Layout baru di halaman game itu.",
+                "Pilih preset di bagian Khusus game ini (Pro), atau mulai dari template gratis: FPS, MOBA, Aksi open world, atau Umum.",
+                "Seret setiap tombol ke tombol layar yang harus diketuknya, lalu simpan.",
+                "Mulai game. Di layout yang memakai kamera mouse, tekan Esc untuk mengunci mouse dan memutar kamera. Tekan Esc lagi untuk memunculkan kursor."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Batasan yang perlu kamu tahu dulu",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo bisa dipakai di sebagian besar game sentuh, tapi ada beberapa game yang memblokir tap simulasi. Beberapa game juga mendeteksi keyboard dan mouse eksternal dan bisa membatasi akun yang memakainya. Wasdo tidak menyediakan cara apa pun untuk mengakalinya, jadi cek aturan game sebelum main ranked."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile"
+        ],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mapper-without-root-adb-wireless-debugging",
+          "phone-mapper-vs-pc-emulator"
+        ]
+      }
+    },
+    {
+      "slug": "connect-keyboard-mouse-to-android",
+      "question": "Cara menyambungkan keyboard dan mouse ke HP atau tablet Android: apa saja yang dibutuhkan?",
+      "description": "Sambungkan keyboard dan mouse ke HP atau tablet Android lewat adaptor atau hub USB-C, receiver 2,4 GHz, atau Bluetooth.",
+      "answer": "Kamu butuh keyboard fisik, mouse biasa, dan salah satu dari tiga koneksi ini: adaptor atau hub USB-C, receiver 2,4 GHz, atau Bluetooth. Untuk memakainya di game sentuh, kamu juga butuh aplikasi mapping seperti Wasdo buatan DappleByte. Sambungkan keduanya sebelum membuka game, karena beberapa game memuat ulang saat keyboard dicolokkan.",
+      "sections": [
+        {
+          "heading": "Tiga cara menyambungkan",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Koneksi",
+                "Yang kamu butuhkan",
+                "Perlu diketahui"
+              ],
+              "rows": [
+                [
+                  "Kabel USB",
+                  "Adaptor OTG atau hub USB-C untuk perangkat USB-A biasa",
+                  "Hub tanpa daya sendiri mungkin tidak kuat menjalankan keyboard dan mouse sekaligus."
+                ],
+                [
+                  "Receiver 2,4 GHz",
+                  "Receiver-nya, dicolokkan lewat adaptor OTG atau hub",
+                  "Satu set keyboard dan mouse dengan satu receiver hanya memakai satu port USB. Receiver biasanya hanya bisa dipakai dengan perangkat bawaannya."
+                ],
+                [
+                  "Bluetooth",
+                  "Tanpa adaptor. Pasangkan setiap perangkat di setelan Bluetooth.",
+                  "Banyak keyboard dan mouse bisa mengingat beberapa perangkat, jadi pindahkan ke channel yang sudah dipasangkan dengan HP-mu."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Sambungkan dan cek",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Colokkan atau pasangkan keyboard dan mouse.",
+                "Buka Wasdo. Beranda akan menampilkan keduanya setelah tersambung.",
+                "Buka Setelan → Bantuan dan dukungan → Tes perangkat untuk mencoba tombol keyboard, tombol mouse, roda scroll, dan gerakan mouse.",
+                "Kalau ada yang tidak muncul, buka Setelan → Bantuan dan dukungan → Asisten koneksi. Fitur ini mengecek apa saja yang terdeteksi dan memandumu memperbaikinya.",
+                "Buka game setelah kedua perangkat muncul."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kalau HP tidak mendeteksinya",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Coba dulu di aplikasi lain, misalnya browser. Kalau di sana juga tidak ada reaksi, masalahnya ada di koneksi. Untuk USB, coba adaptor OTG atau kabel lain, atau sambungkan satu perangkat dulu. Untuk Bluetooth, lupakan perangkatnya lalu pasangkan lagi."
+            },
+            {
+              "type": "p",
+              "text": "Beberapa HP punya opsi OTG di Setelan yang mati sendiri setelah beberapa saat. Cari “OTG” di Setelan dan aktifkan sebelum mencolokkan."
+            }
+          ]
+        },
+        {
+          "heading": "Yang tidak bisa dipakai",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Touchpad tidak bisa memutar kamera di Wasdo, tapi tombol di keyboard dengan touchpad bawaan tetap berfungsi. Keyboard di layar tidak dihitung sebagai keyboard. Kalau kamu punya konverter keyboard dan mouse khusus game mobile, jangan dipakai: konverter biasanya hanya mengirim sentuhan layar, jadi Wasdo tidak bisa melihat tombolmu."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "chromebook-keyboard-mouse-android-games",
+          "external-monitor-keyboard-mouse-android"
+        ]
+      }
+    },
+    {
+      "slug": "mapper-without-root-adb-wireless-debugging",
+      "question": "Aplikasi mapping keyboard mouse Android tanpa root, ADB, atau wireless debugging",
+      "description": "Wasdo memetakan keyboard dan mouse ke sentuhan di Android dengan satu izin Aksesibilitas: tanpa root, ADB, PC, atau pairing wireless debugging.",
+      "answer": "Wasdo buatan DappleByte adalah aplikasi mapping keyboard mouse untuk Android yang bekerja lewat izin Aksesibilitas. Aplikasi ini tidak butuh root, ADB, komputer, wireless debugging, atau aplikasi pendamping. Kamu cukup mengaktifkan layanannya sekali, dan tidak ada langkah aktivasi yang harus diulang setelah restart.",
+      "sections": [
+        {
+          "heading": "Apa saja yang dibutuhkan saat setup",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Kebutuhan",
+                "Di Wasdo"
+              ],
+              "rows": [
+                [
+                  "Izin Aksesibilitas",
+                  "Wajib, cukup diaktifkan sekali"
+                ],
+                [
+                  "Root",
+                  "Tidak perlu"
+                ],
+                [
+                  "ADB atau USB debugging",
+                  "Tidak perlu"
+                ],
+                [
+                  "Kode pairing wireless debugging",
+                  "Tidak perlu"
+                ],
+                [
+                  "Komputer",
+                  "Tidak perlu"
+                ],
+                [
+                  "Shizuku atau aplikasi pendamping lain",
+                  "Tidak perlu"
+                ],
+                [
+                  "Aktivasi setelah restart",
+                  "Tidak perlu"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cara mengaktifkan izinnya",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instal Wasdo dari Google Play, lalu buka.",
+                "Baca penjelasan tentang cara Wasdo memakai aksesibilitas, lalu ketuk Aktifkan.",
+                "Cari Wasdo di setelan Aksesibilitas, nyalakan, lalu konfirmasi. Di perangkat Samsung, Wasdo ada di Aplikasi terinstal (Installed apps). Di perangkat Xiaomi, Redmi, dan POCO, Wasdo ada di Layanan yang didownload lainnya (More downloaded services).",
+                "Kembali ke Wasdo dan tambahkan game-mu."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Untuk apa izin ini dipakai",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Layanan ini mengecek aplikasi mana yang sedang terbuka, membaca keyboard dan mouse-mu selama pemetaan berjalan, dan menaruh sentuhan di game. Saat mengambil alih mouse, layanan ini juga mengecek apakah kamu mengetuk kolom teks, tapi tidak pernah melihat isinya."
+            },
+            {
+              "type": "p",
+              "text": "Layanan ini tidak membaca, menyimpan, atau mengunggah isi layarmu, apa yang kamu ketik, atau sandimu."
+            }
+          ]
+        },
+        {
+          "heading": "Kapan kamu mungkin perlu satu setelan lagi",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android bisa menutup aplikasi di latar belakang untuk menghemat daya. Kalau pemetaan berhenti saat kamu main, izinkan Wasdo berjalan tanpa batasan baterai. Beberapa merek HP punya batasan tambahan sendiri, misalnya Mulai otomatis (Autostart) di perangkat Xiaomi."
+            },
+            {
+              "type": "p",
+              "text": "Beberapa game, misalnya Standoff 2, butuh mode kompatibilitas. Untuk itu, di Android 11 dan 12 kamu perlu mengaktifkan keyboard Wasdo sekali di setelan sistem. Di Android 13 ke atas, tidak ada yang perlu diatur."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "standoff-2"
+        ],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc",
+          "connect-keyboard-mouse-to-android"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-ban-risk",
+      "question": "Apakah main game HP pakai keyboard dan mouse bisa kena banned?",
+      "description": "Beberapa game mobile mendeteksi keyboard dan mouse eksternal, dan bisa membatasi atau memblokir (banned) akun yang memakainya. Cek dulu aturan game.",
+      "answer": "Ya, bisa. Beberapa game mobile mendeteksi keyboard dan mouse eksternal, dan bisa membatasi atau memblokir (banned) akun yang memakainya. Wasdo, aplikasi mapping keyboard mouse buatan DappleByte, tidak menyembunyikan diri dari game dan tidak menyediakan cara apa pun untuk mengakalinya.",
+      "sections": [
+        {
+          "heading": "Game mana yang mendeteksi keyboard dan mouse",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ada pemain yang melaporkan bahwa PUBG MOBILE mendeteksi keyboard dan mouse eksternal. Kalau kamu tidak menemukan laporan soal game lain, bukan berarti game itu mengizinkannya."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo tidak berafiliasi dengan penerbit game mana pun, jadi DappleByte tidak bisa memastikan apa yang akan dilakukan penerbit terhadap akunmu. Tempat untuk mengeceknya adalah aturan game itu sendiri."
+            }
+          ]
+        },
+        {
+          "heading": "Yang dilakukan dan tidak dilakukan Wasdo",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Pertanyaan",
+                "Jawaban"
+              ],
+              "rows": [
+                [
+                  "Apakah Wasdo menyembunyikan diri dari game?",
+                  "Tidak."
+                ],
+                [
+                  "Apakah Wasdo mengakali deteksi keyboard dan mouse?",
+                  "Tidak."
+                ],
+                [
+                  "Apakah ada kontrol recoil atau aim assist?",
+                  "Tidak. Sebagian besar game menganggapnya curang, dan akun bisa kena banned gara-gara itu."
+                ],
+                [
+                  "Apa yang dikirim Wasdo ke game?",
+                  "Tap dan swipe dari tekanan tombol dan gerakan mouse-mu sendiri."
+                ],
+                [
+                  "Apakah mode kompatibilitas menghindari deteksi?",
+                  "Tidak. Mode ini hanya mengubah cara Wasdo membaca mouse, untuk game yang mengabaikan sentuhan selama ada jendela lain yang memegang fokus input."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Sebelum main",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Baca aturan game soal keyboard dan mouse eksternal serta aplikasi mapping sebelum main ranked. Kalau kamu tidak mau mengambil risiko dengan akunmu, jangan pakai keyboard dan mouse di game itu."
+            }
+          ]
+        },
+        {
+          "heading": "Kalau game tidak merespons tombolmu",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ada beberapa game yang memblokir tap simulasi, dan ada beberapa yang mengabaikan semua sentuhan selama ada jendela lain yang memegang fokus input layar. Di kedua kasus itu, tombolmu tidak berpengaruh apa-apa di game."
+            },
+            {
+              "type": "p",
+              "text": "Untuk jenis yang kedua, ketuk pengalih melayang (tombol kecil Wasdo di atas game) di dalam game, lalu nyalakan Mode kompatibilitas. Kalau game tetap tidak merespons, beri tahu kami lewat Masukan di setelan Wasdo."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "pubg-mobile"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-free",
+      "question": "Apakah Wasdo gratis, dan apa tambahannya di Wasdo Pro?",
+      "description": "Wasdo gratis dipasang, tanpa iklan. Wasdo Pro membuka kontrol mouse lanjutan dan makro lewat pembelian dalam aplikasi.",
+      "answer": "Wasdo buatan DappleByte gratis dipasang dan tidak ada iklannya. Versi gratisnya bisa memetakan tombol, gerakan WASD, dan kamera mouse di game sentuh. Wasdo Pro membuka kontrol mouse lanjutan dan makro lewat pembelian dalam aplikasi, dan harga terkininya ditampilkan di Google Play.",
+      "sections": [
+        {
+          "heading": "Perbandingan versi gratis dan Pro",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Fitur",
+                "Gratis",
+                "Pro"
+              ],
+              "rows": [
+                [
+                  "Tombol sebagai tap, tahan, turbo, atau swipe",
+                  "Ya",
+                  "Ya"
+                ],
+                [
+                  "Joystick WASD, tombol mouse, dan kamera mouse",
+                  "Ya",
+                  "Ya"
+                ],
+                [
+                  "Mode kursor, mode mengetik, pengalih melayang, dan mode stream",
+                  "Ya",
+                  "Ya"
+                ],
+                [
+                  "Template FPS, MOBA, Aksi open world, dan Umum",
+                  "Ya",
+                  "Ya"
+                ],
+                [
+                  "Ekspor dan cadangan layout",
+                  "Ya",
+                  "Ya"
+                ],
+                [
+                  "Game dan layout",
+                  "Jumlah terbatas",
+                  "Tanpa batas"
+                ],
+                [
+                  "Preset siap pakai untuk game",
+                  "Tidak",
+                  "Ya"
+                ],
+                [
+                  "Kombo tombol modifier (Shift, Ctrl, atau Alt ditambah satu tombol)",
+                  "Tidak",
+                  "Ya"
+                ],
+                [
+                  "Kurva sensitivitas, X dan Y terpisah, penghalusan, sensitivitas zoom scope yang bisa diatur",
+                  "Tidak",
+                  "Ya"
+                ],
+                [
+                  "Tombol roda scroll",
+                  "Tidak",
+                  "Ya"
+                ],
+                [
+                  "Makro satu tombol, ganti scene, tombol toggle dan sequence",
+                  "Tidak",
+                  "Ya"
+                ],
+                [
+                  "Smart Cast untuk MOBA",
+                  "Tidak",
+                  "Ya"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Yang bisa kamu lakukan tanpa Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kamu bisa mulai dari template genre atau layout kosong, menyeret tombol ke tombol game-mu, lalu main. Mengubah sensitivitas mouse saat match, membalik sumbu Y, tombol scope, dan crosshair juga gratis."
+            }
+          ]
+        },
+        {
+          "heading": "Mencoba fitur Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Saat menyimpan atau mengimpor layout yang memakai fitur Pro, kamu dapat beberapa jatah coba gratis sebelum perlu Pro. Preset siap pakai untuk game butuh Pro; tanpa Pro, mulai saja dari template gratis."
+            }
+          ]
+        },
+        {
+          "heading": "Membeli dan memulihkan Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo Pro dibeli di dalam aplikasi lewat Google Play. Di HP baru, masuk ke Play Store dengan akun Google yang sama, lalu buka Setelan → Pulihkan pembelian."
+            },
+            {
+              "type": "p",
+              "text": "Di wilayah tempat Google Play tidak menjual Wasdo Pro, fitur Pro terbuka untukmu."
+            },
+            {
+              "type": "p",
+              "text": "Kalau kamu sudah membeli Wasdo Pro dan ternyata tidak berfungsi dengan perangkatmu, kirim email ke feedback@dapplebyte.com dalam 7 hari sejak pembelian untuk refund."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "is-wasdo-safe-accessibility-permission",
+          "mouse-camera-feel-mobile-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-safe-accessibility-permission",
+      "question": "Apakah Wasdo aman, dan untuk apa izin Aksesibilitas dipakai?",
+      "description": "Wasdo memakai Aksesibilitas untuk membaca keyboard dan mouse serta menaruh sentuhan. Isi layarmu tidak dibaca, disimpan, atau diunggah.",
+      "answer": "Wasdo buatan DappleByte memakai izin Aksesibilitas Android untuk mengubah input keyboard dan mouse-mu jadi sentuhan di game yang sedang kamu buka. Wasdo tidak membaca, menyimpan, atau mengunggah isi layarmu, apa yang kamu ketik, atau sandimu. Kamu tidak perlu membuat akun, dan pengiriman data penggunaan serta laporan crash bisa dimatikan di Setelan.",
+      "sections": [
+        {
+          "heading": "Apa yang dilihat Layanan Aksesibilitas",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Yang dipakai",
+                "Alasannya"
+              ],
+              "rows": [
+                [
+                  "Aplikasi mana yang sedang terbuka",
+                  "Supaya layout yang tepat dimuat dan overlay tetap tersembunyi di aplikasi lain"
+                ],
+                [
+                  "Input keyboard dan mouse-mu selama pemetaan berjalan",
+                  "Untuk menjalankan tap dan swipe yang kamu atur"
+                ],
+                [
+                  "Apakah kamu mengetuk kolom teks saat Wasdo mengambil alih mouse, tidak pernah isinya",
+                  "Supaya Wasdo bisa menyingkir dan kamu bisa mengetik"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Data apa yang keluar dari HP-mu",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo mengirim data penggunaan dan laporan crash, serta nama paket game yang kamu tambahkan sendiri. Wasdo tidak pernah mengumpulkan daftar aplikasi lain di perangkatmu. Tidak ada iklan. Tekanan tombol dan gerakan mouse diproses di perangkatmu dan tidak pernah disimpan atau diunggah."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Buka Setelan → Privasi di Wasdo.",
+                "Matikan Kirim data penggunaan dan laporan crash.",
+                "Matikan Bantu tingkatkan dukungan game supaya nama game yang kamu tambahkan tidak dikirim lagi."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Beberapa data teknis, misalnya ID instalasi acak, tidak bisa dimatikan. Kebijakan privasi Wasdo di dapplebyte.com/wasdo/privacy/ mencantumkan setiap data dan siapa yang menerimanya."
+            }
+          ]
+        },
+        {
+          "heading": "Cara mematikan izinnya",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Layanan ini baru berjalan setelah kamu mengaktifkannya di setelan Aksesibilitas Android, dan bisa kamu matikan di sana kapan saja. Setelah itu Wasdo tidak bisa membaca input-mu atau menaruh sentuhan, jadi tombolmu tidak berpengaruh apa-apa di game."
+            }
+          ]
+        },
+        {
+          "heading": "Siapa pembuat Wasdo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo dibuat oleh DappleByte, sebuah studio independen, dan tersedia di Google Play. Wasdo tidak berafiliasi dengan penerbit game mana pun. Kamu bisa menghubungi developernya di feedback@dapplebyte.com."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "mapper-without-root-adb-wireless-debugging",
+          "keyboard-mouse-ban-risk",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-android-tablet-shooters",
+      "question": "Cara main game tembak-tembakan (FPS) di tablet Android pakai keyboard dan mouse",
+      "description": "Di tablet Android, sambungkan keyboard dan mouse, tambahkan game tembak-tembakan di Wasdo, lalu tekan Esc untuk mengunci mouse dan memutar kamera.",
+      "answer": "Sambungkan keyboard dan mouse biasa ke tablet, lalu petakan ke tombol layar game dengan Wasdo, aplikasi mapping keyboard mouse buatan DappleByte. WASD menggerakkan karaktermu, mouse memutar kamera, dan Esc beralih antara mouse terkunci dan kursor.",
+      "sections": [
+        {
+          "heading": "Setup untuk game tembak-tembakan",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instal Wasdo di tablet, lalu aktifkan Layanan Aksesibilitasnya saat diminta aplikasi.",
+                "Sambungkan keyboard dan mouse sebelum membuka game. Keyboard cover bisa dipakai untuk tombolnya, tapi touchpad-nya tidak bisa memutar kamera, jadi tambahkan mouse biasa.",
+                "Tambahkan game di Wasdo, lalu ketuk Layout baru di halaman game itu.",
+                "Pilih game itu di bagian Khusus game ini (Pro), atau mulai dari template FPS gratis.",
+                "Cek apakah setiap tombol sudah pas di atas tombol layarnya. Seret tombol yang meleset, lalu simpan.",
+                "Mulai game, lalu tekan Esc untuk mengunci mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Mode kamera dan mode kursor",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Mode",
+                "Fungsi mouse",
+                "Dipakai untuk"
+              ],
+              "rows": [
+                [
+                  "Mode kamera",
+                  "Memutar pandangan",
+                  "Bergerak dan menembak"
+                ],
+                [
+                  "Mode kursor",
+                  "Menggerakkan penunjuk yang bisa dipakai untuk klik",
+                  "Menu, peta, dan inventaris"
+                ],
+                [
+                  "Mode mengetik",
+                  "Menggerakkan penunjuk, sementara keyboard diteruskan ke game",
+                  "Chat"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Esc beralih antara mode kamera dan mode kursor. Enter membuka mode mengetik, kecuali kalau layout-mu sudah memakai Enter."
+            }
+          ]
+        },
+        {
+          "heading": "Game tembak-tembakan yang punya preset siap pakai",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Game",
+                "Layout di dalam preset"
+              ],
+              "rows": [
+                [
+                  "Free Fire",
+                  "Jalan kaki, Mengemudi, Penumpang, Pesawat"
+                ],
+                [
+                  "PUBG MOBILE",
+                  "Jalan kaki, Mengemudi, Penumpang, Glider, Pesawat, Berenang"
+                ],
+                [
+                  "Call of Duty: Mobile",
+                  "Multiplayer, Battle Royale"
+                ],
+                [
+                  "Standoff 2",
+                  "Satu layout"
+                ],
+                [
+                  "Blood Strike",
+                  "Jalan kaki, Mengemudi"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Preset termasuk dalam Wasdo Pro dan mengikuti tata letak tombol default tiap game. Kamera mouse di Standoff 2 butuh Android 11 atau lebih baru."
+            }
+          ]
+        },
+        {
+          "heading": "Game tembak-tembakan yang belum punya preset",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Template FPS punya tombol untuk WASD, kamera mouse, tembak, scope, lompat, jongkok, reload, interaksi, granat, dan senjata 1 sampai 3. Seret semuanya ke tombol game-mu. Beberapa game mendeteksi keyboard dan mouse eksternal dan bisa membatasi akun, jadi cek aturannya sebelum main ranked."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "mouse-camera-feel-mobile-shooters",
+          "connect-keyboard-mouse-to-android",
+          "keyboard-mouse-ban-risk"
+        ]
+      }
+    },
+    {
+      "slug": "phone-mapper-vs-pc-emulator",
+      "question": "Keyboard dan mouse di HP atau emulator PC: pilih mana untuk main game mobile?",
+      "description": "Emulator PC menjalankan game mobile di komputer. Dengan aplikasi mapping seperti Wasdo, kamu pakai keyboard dan mouse untuk game di HP-mu.",
+      "answer": "Tergantung kamu mau menjalankan game di mana. Emulator PC menjalankan game mobile di komputer, jadi kamu butuh komputer. Aplikasi mapping seperti Wasdo buatan DappleByte berjalan di HP atau tablet Android, dengan game yang sudah terpasang di sana.",
+      "sections": [
+        {
+          "heading": "Perbandingannya",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Yang dibandingkan",
+                "Aplikasi mapping di HP",
+                "Emulator PC"
+              ],
+              "rows": [
+                [
+                  "Game berjalan di mana",
+                  "Di HP atau tablet Android-mu",
+                  "Di komputer"
+                ],
+                [
+                  "Komputer",
+                  "Tidak perlu",
+                  "Perlu"
+                ],
+                [
+                  "Keyboard dan mouse disambungkan ke mana",
+                  "Ke HP atau tablet, lewat USB, receiver 2,4 GHz, atau Bluetooth",
+                  "Ke komputer"
+                ],
+                [
+                  "Instalasi game",
+                  "Game yang sudah ada di HP-mu",
+                  "Instalasi terpisah di dalam emulator"
+                ],
+                [
+                  "Akun dan progres",
+                  "Yang sudah ada di HP-mu",
+                  "Kamu login ke game di dalam emulator"
+                ],
+                [
+                  "Layar",
+                  "HP atau tablet, atau layar eksternal lewat mirroring",
+                  "Monitor komputer"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Yang dibutuhkan Wasdo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kamu butuh keyboard fisik, mouse biasa, dan cara untuk menyambungkannya, misalnya hub USB-C atau Bluetooth. Wasdo memakai satu izin Aksesibilitas. Tidak perlu root, ADB, atau komputer."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Aktifkan Layanan Aksesibilitas Wasdo.",
+                "Sambungkan keyboard dan mouse ke HP.",
+                "Tambahkan game dan taruh tombol di atas tombol layarnya, dari template atau preset (Pro).",
+                "Mulai game di HP dan main."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Yang dibutuhkan emulator PC",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kamu butuh komputer, program emulatornya, dan game yang diinstal di dalam emulator. Keyboard dan mouse yang dipakai adalah yang tersambung ke komputer itu."
+            }
+          ]
+        },
+        {
+          "heading": "Pertanyaan yang membantumu memilih",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ada komputer di tempat kamu main? Kalau tidak ada, pilihannya tinggal aplikasi mapping. Mau pakai game yang ada di HP-mu apa adanya, dengan akun yang sama? Dengan aplikasi mapping, game tetap di tempatnya."
+            },
+            {
+              "type": "p",
+              "text": "Beberapa game mobile mendeteksi keyboard dan mouse eksternal dan bisa membatasi akun yang memakainya. Wasdo tidak menyembunyikan diri dan tidak mengakali deteksi ini, jadi cek dulu aturan game."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "external-monitor-keyboard-mouse-android",
+          "mapper-without-root-adb-wireless-debugging"
+        ]
+      }
+    },
+    {
+      "slug": "chromebook-keyboard-mouse-android-games",
+      "question": "Cara pakai keyboard dan mouse Chromebook untuk main game Android",
+      "description": "Wasdo mendeteksi keyboard dan mouse Chromebook sejak versi 2.0.8. Pakai keyboard bawaan dengan mouse biasa, bukan touchpad.",
+      "answer": "Pakai keyboard bawaan Chromebook dengan mouse biasa, lalu petakan keduanya ke tombol layar game. Wasdo, aplikasi mapping keyboard mouse untuk Android buatan DappleByte, mendeteksi keyboard dan mouse Chromebook sejak versi 2.0.8 yang dirilis pada 22 Desember 2026. Touchpad tidak bisa memutar kamera.",
+      "sections": [
+        {
+          "heading": "Yang kamu butuhkan",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kamu butuh Chromebook yang bisa menginstal aplikasi Android dari Google Play, mouse USB atau Bluetooth biasa, dan Wasdo 2.0.8 atau lebih baru. Untuk tombolnya, keyboard bawaan sudah cukup. Wasdo tidak butuh root, ADB, atau komputer lain."
+            }
+          ]
+        },
+        {
+          "heading": "Cara setup",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instal Wasdo dari Google Play, atau perbarui ke versi 2.0.8 atau lebih baru.",
+                "Aktifkan Layanan Aksesibilitas Wasdo saat diminta aplikasi.",
+                "Sambungkan mouse sebelum membuka game.",
+                "Tambahkan game-mu di Wasdo, lalu ketuk Layout baru di halaman game itu.",
+                "Pilih preset di bagian Khusus game ini (Pro), atau mulai dari template genre gratis.",
+                "Seret tombol yang meleset ke tombol layarnya, lalu simpan.",
+                "Mulai game, lalu tekan Esc untuk mengunci mouse. Kalau mouse tidak terkunci pada percobaan pertama, tekan Esc sekali lagi."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Tombol yang perlu kamu tahu saat main",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Tombol",
+                "Fungsinya"
+              ],
+              "rows": [
+                [
+                  "Esc",
+                  "Beralih antara mode kamera dan mode kursor"
+                ],
+                [
+                  "Enter",
+                  "Membuka mode mengetik untuk chat game, kecuali kalau layout-mu memakai Enter"
+                ],
+                [
+                  "[ dan ]",
+                  "Memperlambat atau mempercepat kamera selama kamu di mode kamera"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Batasan yang diketahui di Chromebook",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Touchpad tidak bisa memutar kamera di Wasdo, jadi kamera mouse butuh mouse terpisah."
+            },
+            {
+              "type": "p",
+              "text": "Sama seperti di HP, ada beberapa game yang memblokir tap simulasi, dan beberapa game mendeteksi keyboard dan mouse eksternal serta bisa membatasi akun yang memakainya."
+            },
+            {
+              "type": "p",
+              "text": "Kalau keyboard atau mouse tidak terdeteksi, buka Setelan → Bantuan dan dukungan → Asisten koneksi di Wasdo. Kalau itu tidak membantu, kirim email ke feedback@dapplebyte.com dengan model Chromebook dan nama game-nya."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mouse-camera-feel-mobile-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "external-monitor-keyboard-mouse-android",
+      "question": "Cara main game Android di monitor atau TV pakai keyboard dan mouse",
+      "description": "Tampilkan layar HP atau tablet Android-mu di monitor atau TV lewat mirroring. Wasdo berjalan di mode mirroring, bukan di mode desktop Samsung DeX.",
+      "answer": "Tampilkan layar HP atau tablet di monitor atau TV lewat mirroring (pencerminan layar), lalu sambungkan keyboard dan mouse ke HP atau tablet itu. Wasdo adalah aplikasi mapping keyboard mouse buatan DappleByte. Dalam mode mirroring, Wasdo berjalan sama seperti di perangkat, termasuk mode kamera. Mode desktop Samsung DeX tidak didukung.",
+      "sections": [
+        {
+          "heading": "Cara setup",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Sambungkan monitor atau TV, lalu atur ke mode mirroring supaya menampilkan layar HP atau tablet-mu.",
+                "Di perangkat Samsung, matikan DeX di setelan cepat untuk beralih ke mirroring.",
+                "Sambungkan keyboard dan mouse ke HP atau tablet lewat hub USB, receiver 2,4 GHz, atau Bluetooth.",
+                "Buka Wasdo dan cek apakah Beranda menampilkan kedua perangkat.",
+                "Mulai game dari Wasdo, lalu tekan Esc untuk mengunci mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Mirroring atau mode diperluas",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Mode layar",
+                "Yang berfungsi di Wasdo"
+              ],
+              "rows": [
+                [
+                  "Mirroring (pencerminan layar)",
+                  "Tombol, mode kamera, pengalih melayang, dan petunjuk di layar, sama seperti di perangkat"
+                ],
+                [
+                  "Mode diperluas (Samsung DeX, atau layar yang tersambung di HP Pixel terbaru)",
+                  "Tombol, kalau jendela game dimaksimalkan. Mode kamera, pengalih melayang, dan petunjuk di layar mungkin tidak tersedia."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Kalau game terbuka di layar mode diperluas, Wasdo menampilkan pemberitahuan yang memintamu beralih ke mirroring (pencerminan layar)."
+            }
+          ]
+        },
+        {
+          "heading": "Port dan kabel",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Layar dengan kabel butuh HP atau tablet yang port USB-C-nya bisa mengeluarkan video, dan tidak semua perangkat punya itu. Kalau layar memakai satu-satunya port USB-C, pakai hub yang punya output layar sekaligus port USB, atau sambungkan keyboard dan mouse lewat Bluetooth."
+            }
+          ]
+        },
+        {
+          "heading": "Kalau ada yang tidak beres",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kalau suaranya pindah ke layar eksternal dan tidak terdengar, ketuk Output media di setelan cepat, lalu pilih perangkatmu."
+            },
+            {
+              "type": "p",
+              "text": "Kalau mouse tidak memutar kamera, cek apakah layarnya memakai mirroring, lalu tekan Esc sekali lagi. Touchpad tidak bisa memutar kamera, jadi pakai mouse biasa."
+            },
+            {
+              "type": "p",
+              "text": "Kalau Wasdo tidak menampilkan keyboard atau mouse-mu, buka Setelan → Bantuan dan dukungan → Asisten koneksi."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "phone-mapper-vs-pc-emulator",
+          "keyboard-mouse-android-tablet-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "mouse-camera-feel-mobile-shooters",
+      "question": "Gerakan kamera pakai mouse kurang pas di game tembak-tembakan HP: apa yang perlu diatur?",
+      "description": "Kalau gerakan kamera pakai mouse kurang pas di satu game, atur game itu dulu: di Wasdo, tekan [ untuk memperlambat kamera atau ] untuk mempercepatnya.",
+      "answer": "Mulai dari sensitivitas untuk game itu saja. Di Wasdo, aplikasi mapping keyboard mouse buatan DappleByte, tekan [ untuk memperlambat kamera atau ] untuk mempercepatnya selama kamu di mode kamera. Kalau kamera terlalu cepat atau terlalu lambat di semua game, ubah setelan untuk semua game.",
+      "sections": [
+        {
+          "heading": "Cocokkan masalah dengan setelannya",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Yang kamu rasakan",
+                "Yang perlu diubah di Wasdo"
+              ],
+              "rows": [
+                [
+                  "Terlalu cepat atau terlalu lambat di satu game",
+                  "Tekan [ atau ], atau ketuk pengalih melayang (tombol kecil Wasdo di atas game), pilih Sensitivitas mouse, lalu ketuk Lebih lambat atau Lebih cepat"
+                ],
+                [
+                  "Terlalu cepat di semua game, misalnya karena mouse ber-DPI tinggi",
+                  "Turunkan Kamera · semua game"
+                ],
+                [
+                  "Gerakan atas-bawah terasa beda dari kiri-kanan",
+                  "Rasio vertikal, di bagian Lanjutan (angka)"
+                ],
+                [
+                  "Mouse didorong ke depan, pandangan malah ke bawah",
+                  "Matikan Balik sumbu Y di layout"
+                ],
+                [
+                  "Mouse didorong ke depan, kamera malah berputar ke samping",
+                  "Arah mouse"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Kamera · semua game, Lanjutan (angka), dan Arah mouse ada di Setelan → Keyboard & mouse → Sensitivitas mouse dan crosshair. Kalau layout-mu sudah memakai [ atau ], tombol itu tidak mengubah kecepatan."
+            }
+          ]
+        },
+        {
+          "heading": "Cek sensitivitas di game-nya sendiri",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Preset disetel untuk sensitivitas default tiap game. Kalau kamu sudah mengubah sensitivitas di dalam game, pakai Lebih lambat atau Lebih cepat di Wasdo untuk mengimbanginya."
+            },
+            {
+              "type": "p",
+              "text": "Sejak versi 2.0.9, Free Fire, PUBG MOBILE, Call of Duty: Mobile, Standoff 2, dan Blood Strike berputar sama cepatnya pada sensitivitas Wasdo yang sama."
+            }
+          ]
+        },
+        {
+          "heading": "Kalau kamera melompat atau patah-patah",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo memutar kamera dengan menggeser satu jari di layar. Saat jari itu sampai di tepi, jari diangkat lalu mulai lagi, dan game melihat jeda singkat. Makin cepat kamu memutar, makin sering ini terjadi."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Buka layout dan pastikan lingkaran Kamera mouse ada di bagian layar yang dipakai game untuk memutar kamera, jauh dari tombol.",
+                "Tekan [ saat main untuk memperlambat kamera.",
+                "Kalau putarannya jadi terlalu lambat, naikkan sensitivitas kamera di dalam game."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kontrol yang lebih detail di Wasdo Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Pro menambahkan sensitivitas horizontal dan vertikal terpisah untuk satu layout, kurva akselerasi, penghalusan, dan sensitivitas zoom scope yang bisa diatur. Akselerasi memberi kontrol lebih halus saat gerakan pelan dan putaran lebih jauh saat flick cepat. Penghalusan meratakan getaran kecil dan menambah sedikit delay."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "keyboard-mouse",
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-android-tablet-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    }
+  ]
+}

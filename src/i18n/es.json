@@ -131,7 +131,7 @@
     "all": "Todas las guías de {name}",
     "related": "Relacionado",
     "fromFaq": "Respuestas más completas, una pregunta por página: guías de {name}",
-    "gameLinkKbm": "Cómo jugar a {game} con teclado y mouse",
+    "gameLinkKbm": "Cómo jugar {game} con teclado y mouse",
     "gameLinkPad": "Cómo jugar a {game} con mando"
   },
   "support": {
@@ -251,8 +251,8 @@
       "skip-reason-undo": "Muestra por qué se saltó cada video, y se deshace con un toque",
       "on-device": "El contenido de la pantalla se revisa en el teléfono y nunca se sube",
       "screen-time-limits": "Límite diario de tiempo y aviso antes de dormir",
-      "setup-method": "Qué necesita la configuración",
-      "game-presets": "Esquemas predefinidos para juegos concretos",
+      "setup-method": "Qué se necesita para configurarla",
+      "game-presets": "Esquemas predefinidos para juegos específicos",
       "key-combos": "Combinaciones de teclas como Shift + tecla",
       "moba-cast": "Smart Cast para MOBA",
       "controllers": "También mapea controles de juego"
@@ -845,7 +845,7 @@
       "privacyDescription": "Qué hace Wasdo para Android con tus datos: sin cuenta, para qué se usa el Servicio de Accesibilidad, qué recopilan los SDK de análisis y de informes de fallos, y cómo desactivar la recopilación opcional.",
       "compare": {
         "description": "Cómo se compara Wasdo con GG Mouse Pro 3, Panda Mouse Pro y K2er, los otros mapeadores de teclado y mouse para Android: configuración, root, anuncios, precio y funciones, solo datos.",
-        "vsDescription": "Comparación de {name} y {other} como mapeadores de teclado y mouse para Android: qué necesita la configuración, root, anuncios, precio, esquemas predefinidos para juegos y macros. Para quien busca una alternativa a {other}.",
+        "vsDescription": "Comparación de {name} y {other} como mapeadores de teclado y mouse para Android: qué se necesita para configurarlos, root, anuncios, precio, esquemas predefinidos para juegos y macros. Para quien busca una alternativa a {other}.",
         "vsIntro": "{name} y {other} permiten jugar juegos táctiles en Android con teclado y mouse. Aquí ves en qué se diferencian, función por función.",
         "proNote": "“Sí” significa que la app tiene la función, sea gratis o de pago. En Wasdo, los esquemas predefinidos para juegos, las macros, las combinaciones de teclas y Smart Cast para MOBA forman parte de Wasdo Pro."
       },

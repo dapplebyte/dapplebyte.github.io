@@ -1,0 +1,229 @@
+{
+  "page": {
+    "title": "Cara main {game} di HP Android pakai keyboard dan mouse",
+    "description": {
+      "single": "Mapping keyboard mouse {game} di Android: preset resmi {app} memetakan game ke keyboard dan mouse. Tanpa root, tanpa PC.",
+      "multi": {
+        "other": "Mapping keyboard mouse {game} di Android: preset resmi {app} memetakan {n} layout ke keyboard dan mouse. Tanpa root, tanpa PC."
+      }
+    },
+    "breadcrumbLabel": "Navigasi halaman",
+    "breadcrumb": "Preset {app}",
+    "lead": {
+      "single": "{app}, aplikasi mapping keyboard mouse untuk Android buatan DappleByte, punya preset resmi untuk {game}.",
+      "multi": {
+        "other": "{app}, aplikasi mapping keyboard mouse untuk Android buatan DappleByte, punya preset resmi untuk {game} dengan {n} layout: {scenes}."
+      }
+    },
+    "leadBody": "Aplikasi ini mengubah input keyboard dan mouse USB atau Bluetooth jadi tap di tombol layar game, tanpa root, tanpa ADB, dan tanpa aktivasi. Semuanya berjalan langsung di HP atau tablet: tanpa PC dan tanpa emulator.",
+    "mapped": "Posisi tombolnya dibuat mengikuti tata letak tombol default {game} {version} di {devices}, {date}.",
+    "verified": "Terakhir diuji dalam match pada {date}.",
+    "editionsHeading": {
+      "single": "Versi game yang didukung",
+      "multi": "Versi game yang didukung"
+    },
+    "editionsBody": {
+      "single": "{app} menyediakan preset ini untuk versi game berikut:",
+      "multi": "{app} menyediakan preset {game} yang sama untuk setiap versi game berikut:"
+    },
+    "setupHeading": "Cara setup",
+    "steps": {
+      "install": "Instal {app} dari Google Play, lalu aktifkan Layanan Aksesibilitasnya saat diminta aplikasi. Tidak perlu root, PC, atau ADB.",
+      "connect": "Sambungkan keyboard dan mouse lewat adaptor atau hub USB-C, receiver 2,4 GHz, atau Bluetooth. Lakukan ini sebelum membuka game.",
+      "add": {
+        "single": "Di {app}, tambahkan {game}, lalu di halaman game itu ketuk Layout baru dan pilih {game} di bagian Khusus game ini.",
+        "multi": "Di {app}, tambahkan {game}, lalu di halaman game itu ketuk Layout baru dan pilih {game} di bagian Khusus game ini. Satu set lengkap langsung ditambahkan: {scenes}."
+      },
+      "playWithMouse": "Mulai {game}, lalu tekan Esc untuk mengunci mouse. Sekarang mouse dipakai untuk memutar kamera atau membidik; tekan Esc lagi untuk memunculkan kursor.",
+      "playKeyboardOnly": "Mulai {game} dan langsung main. Preset ini hanya memakai keyboard.",
+      "switch": "Ganti layout dengan tombol F: {list}.",
+      "switchItem": "{key} untuk {scene}"
+    },
+    "tableHeading": "Layout keyboard dan mouse",
+    "tableIntro": "Semua tombol di bawah ini diambil dari preset {app} untuk {game} yang sudah dirilis.",
+    "colAction": "Aksi",
+    "colKey": "Tombol",
+    "switchTo": "Ganti ke {scene}",
+    "aimAndCast": "{action} (bidik dengan mouse, lepas untuk memakainya)",
+    "holdWhileMoving": "Tahan {key} sambil bergerak",
+    "notesHeading": "Perlu diketahui",
+    "notePeripherals": "Ada pemain yang melaporkan bahwa {game} mendeteksi keyboard dan mouse eksternal. Beberapa game membatasi akun yang memakainya, dan {app} tidak menyembunyikan diri atau menyediakan cara apa pun untuk mengakalinya. Cek aturan game sebelum main ranked.",
+    "noteDefaultLayout": "Preset ini mengikuti tata letak tombol default {game}. Kalau kamu pernah memindahkan tombol di setelan kontrol game, kembalikan dulu ke default, atau seret tombol keyboard ke atas tombol game di editor {app}. Setelah preset ditambahkan, semua tombol bisa dipindahkan atau diganti.",
+    "relatedHeading": "Terkait",
+    "relatedPresets": "<a>Semua preset game {app}</a> dan template genre",
+    "relatedFaq": "FAQ {app}",
+    "footerMapped": "Dipetakan {date}",
+    "footerTested": "Terakhir diuji {date}",
+    "footerLibrary": "Pustaka preset {version}",
+    "trademark": "{game} adalah merek dagang milik {owner}. {app} dan DappleByte tidak berafiliasi dengan maupun didukung oleh {owner}."
+  },
+  "keys": {
+    "mouse": "Mouse",
+    "leftClick": "Klik kiri",
+    "rightClick": "Klik kanan",
+    "middleClick": "Klik tengah",
+    "mouse4": "Tombol samping 4 mouse",
+    "mouse5": "Tombol samping 5 mouse",
+    "wheelUp": "Scroll ke atas",
+    "wheelDown": "Scroll ke bawah",
+    "space": "Spasi",
+    "enter": "Enter",
+    "backspace": "Backspace",
+    "tab": "Tab",
+    "esc": "Esc",
+    "delete": "Delete",
+    "capsLock": "Caps Lock",
+    "shift": "Shift",
+    "rightShift": "Shift kanan",
+    "ctrl": "Ctrl",
+    "rightCtrl": "Ctrl kanan",
+    "alt": "Alt",
+    "rightAlt": "Alt kanan"
+  },
+  "actions": {
+    "accelerate": "Gas",
+    "aim": "Bidik (buka scope)",
+    "armor_plate": "Armor plate",
+    "attack": "Tembak",
+    "auto_drive": "Mengemudi otomatis",
+    "backpack": "Tas",
+    "boost": "Boost",
+    "camera": "Lihat sekeliling",
+    "cancel_throw": "Batal lempar",
+    "crouch": "Jongkok",
+    "drop_weapon": "Buang senjata",
+    "emote": "Emote",
+    "execute": "Eksekusi",
+    "fpp_tpp": "Sudut pandang orang pertama / ketiga",
+    "gadget": "Gadget",
+    "glider_down": "Turun",
+    "glider_up": "Naik / gas",
+    "gloo_wall": "Gloo Wall",
+    "grenade": "Granat",
+    "handbrake": "Rem tangan",
+    "heal": "Heal",
+    "horn": "Klakson",
+    "hypercharge": "Hypercharge",
+    "interact": "Interaksi",
+    "interact_at_open_door": "Buka pintu",
+    "jump": "Lompat",
+    "lean_out": "Keluarkan badan dan tembak",
+    "lob_pass": "Umpan lambung",
+    "map": "Peta",
+    "mark": "Tandai",
+    "melee": "Melee",
+    "move": "Gerak",
+    "parachute": "Buka parasut",
+    "pause": "Jeda",
+    "prone": "Tiarap",
+    "reload": "Isi ulang (reload)",
+    "reverse": "Mundur",
+    "scoreboard": "Papan skor",
+    "scorestreak_1": "Scorestreak 1",
+    "scorestreak_2": "Scorestreak 2",
+    "scorestreak_3": "Scorestreak 3",
+    "spray": "Spray (grafiti)",
+    "sprint": "Lari",
+    "steer_left": "Belok kiri",
+    "steer_right": "Belok kanan",
+    "super": "Super",
+    "swim_down": "Menyelam",
+    "swim_up": "Berenang ke atas",
+    "switch_seat": "Pindah kursi",
+    "vehicle_exit": "Turun dari kendaraan",
+    "weapon_1": "Senjata 1",
+    "weapon_2": "Senjata 2",
+    "weapon_pickup": "Ambil senjata"
+  },
+  "scenes": {
+    "default": "Jalan kaki",
+    "vehicle": "Mengemudi",
+    "passenger": "Penumpang",
+    "glider": "Glider",
+    "swim": "Berenang",
+    "plane": "Pesawat"
+  },
+  "games": {
+    "pubgm": {
+      "actions": {
+        "weapon_3": "Pistol",
+        "interact": "Buka pintu",
+        "interact_at_vehicle_enter": "Mengemudi",
+        "interact_at_pickup": "Ambil item pertama",
+        "grenade": "Lemparan",
+        "heal": "Item heal",
+        "enter_passenger": "Naik sebagai penumpang",
+        "brake": "Rem tangan",
+        "auto_drive": "Cruise control",
+        "skydive": "Lompat dari pesawat"
+      }
+    },
+    "freefire": {
+      "actions": {
+        "weapon_3": "Tangan kosong",
+        "interact": "Interaksi (mengemudi, buka, ambil)",
+        "enter_passenger": "Naik sebagai penumpang",
+        "brake": "Rem / mundur",
+        "skydive": "Lompat / menukik"
+      }
+    },
+    "codm": {
+      "scenes": {
+        "default": "Multiplayer",
+        "br": "Battle Royale"
+      },
+      "actions": {
+        "grenade": "Lethal (equipment)",
+        "skill_1": "Operator Skill",
+        "tactical": "Tactical (equipment)",
+        "fire_mode": "Mode tembak (otomatis / tunggal)"
+      }
+    },
+    "bloodstrike": {
+      "actions": {
+        "interact": "Tombol konteks B (buka, naik, parasut)",
+        "interact_at_vehicle_enter": "Tombol konteks A (revive, mengemudi, zipline)",
+        "grenade": "Lemparan",
+        "skill_1": "Skill Striker",
+        "skill_2": "Sub skill",
+        "heal": "Item medis",
+        "brake": "Rem / mundur"
+      }
+    },
+    "standoff2": {
+      "actions": {
+        "weapon_1": "Senjata utama",
+        "weapon_2": "Pistol",
+        "weapon_3": "Pisau",
+        "interact": "Pasang / jinakkan bom",
+        "map": "Peta (tahan)",
+        "cancel": "Batal (scope atau lempar)",
+        "bomb": "C4",
+        "shop": "Menu beli"
+      }
+    },
+    "brawlstars": {
+      "actions": {
+        "attack": "Serang"
+      }
+    },
+    "efootball": {
+      "actions": {
+        "pass": "Umpan / ganti pemain",
+        "through_pass": "Umpan terobosan / Membayangi (match-up)",
+        "shoot": "Tembak / tekel",
+        "sprint": "Lari (dash) / Tekanan (pressure)",
+        "auto_play": "Main otomatis aktif / nonaktif"
+      }
+    },
+    "fcmobile": {
+      "actions": {
+        "pass": "Umpan / ganti pemain",
+        "through_pass": "Umpan terobosan / bek kedua",
+        "shoot": "Tembak / sliding tackle",
+        "sprint": "Sprint & skill / sprint & tekel",
+        "pause": "Menu pertandingan"
+      }
+    }
+  }
+}

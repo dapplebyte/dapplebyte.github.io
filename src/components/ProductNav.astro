@@ -30,19 +30,20 @@ const showPresets = Astro.props.showPresets ?? (hasPresets(product.slug) || (has
 const showControllers = Astro.props.showControllers ?? (hasControllers(product.slug) && locale === DEFAULT_LOCALE);
 const { tpOr } = useT(locale);
 const base = `/${product.slug}`;
+// What the app does and how to use it first; support, privacy and release notes last (the bar scrolls when it overflows).
 const items: { key: Props['current']; path: string }[] = [
   { key: 'overview', path: `${base}/` },
   { key: 'features', path: `${base}/features/` },
-  { key: 'faq', path: `${base}/faq/` },
+  ...(showPresets ? [{ key: 'presets' as const, path: `${base}/presets/` }] : []),
+  ...(showControllers ? [{ key: 'controllers' as const, path: `${base}/controllers/` }] : []),
+  ...(showRules ? [{ key: 'rules' as const, path: `${base}/rules/` }] : []),
   ...(showGuides ? [{ key: 'guides' as const, path: `${base}/guides/` }] : []),
+  { key: 'faq', path: `${base}/faq/` },
   ...(showVideos ? [{ key: 'videos' as const, path: `${base}/videos/` }] : []),
   ...(showCompare ? [{ key: 'compare' as const, path: `${base}/compare/` }] : []),
   { key: 'support', path: `${base}/support/` },
   { key: 'privacy', path: `${base}/privacy/` },
   { key: 'changelog', path: `${base}/changelog/` },
-  ...(showControllers ? [{ key: 'controllers' as const, path: `${base}/controllers/` }] : []),
-  ...(showRules ? [{ key: 'rules' as const, path: `${base}/rules/` }] : []),
-  ...(showPresets ? [{ key: 'presets' as const, path: `${base}/presets/` }] : []),
 ];
 ---
 

@@ -131,7 +131,7 @@
     "all": "Semua panduan {name}",
     "related": "Terkait",
     "fromFaq": "Jawaban lebih lengkap, satu pertanyaan per halaman: panduan {name}",
-    "gameLinkKbm": "Cara main {game} dengan keyboard dan mouse",
+    "gameLinkKbm": "Cara main {game} pakai keyboard dan mouse",
     "gameLinkPad": "Cara main {game} dengan kontroler"
   },
   "support": {
@@ -251,7 +251,7 @@
       "skip-reason-undo": "Menampilkan alasan setiap video dilewati, bisa diurungkan sekali ketuk",
       "on-device": "Isi layar diperiksa di ponsel, tidak pernah diunggah",
       "screen-time-limits": "Batas waktu harian dan pengingat sebelum tidur",
-      "setup-method": "Yang dibutuhkan untuk penyiapan",
+      "setup-method": "Yang dibutuhkan saat setup",
       "game-presets": "Preset siap pakai untuk game tertentu",
       "key-combos": "Kombinasi tombol seperti Shift + tombol lain",
       "moba-cast": "Smart Cast untuk MOBA",
@@ -271,10 +271,10 @@
       "wireless-debugging-or-pc": "Wireless debugging dengan kode pairing (Android 11 ke atas), atau PC (Android 10 ke bawah)",
       "on-device-or-pc": "Aktivasi langsung di perangkat (Android 11 ke atas), atau PC lewat USB",
       "free-in-app": "Gratis dipasang, ada pembelian dalam aplikasi",
-      "paid-optional-subscription": "Unduhan berbayar, langganan opsional"
+      "paid-optional-subscription": "Aplikasi berbayar, langganan opsional"
     },
     "notes": {
-      "own-test": "Dari pengujian kami sendiri pada {name} ({version}) tanggal {date}. Halaman tokonya tidak menyebutkan hal ini."
+      "own-test": "Dari pengujian kami sendiri pada {name} ({version}) tanggal {date}. Halaman Google Play-nya tidak menyebutkan hal ini."
     },
     "vsTitle": "{name} vs {other}",
     "fullComparison": "Lihat perbandingan lengkap"
@@ -813,27 +813,27 @@
         "Cukup izin Aksesibilitas: tanpa root, tanpa ADB, tanpa PC, tanpa perlu aktivasi ulang"
       ],
       "answer": {
-        "what": "Wasdo adalah aplikasi pemetaan keyboard dan mouse untuk Android buatan DappleByte. Sambungkan keyboard dan mouse USB atau Bluetooth ke HP atau tablet, lalu mainkan game sentuh ala PC: WASD untuk bergerak, mouse untuk memutar kamera, tombol untuk skill dan senjata.",
+        "what": "Wasdo adalah aplikasi mapping keyboard mouse untuk Android buatan DappleByte. Sambungkan keyboard dan mouse USB atau Bluetooth ke HP atau tablet, lalu mainkan game sentuh ala PC: WASD untuk bergerak, mouse untuk memutar kamera, tombol untuk skill dan senjata.",
         "how": "Aplikasi ini berjalan langsung di HP dan hanya butuh satu izin Aksesibilitas. Tanpa root, tanpa ADB, tanpa PC, tanpa emulator, dan tanpa perlu pairing ulang wireless debugging setelah restart.",
         "games": "Preset siap pakai untuk {games}, plus template FPS, MOBA, dan RPG untuk game lain."
       },
       "faqDescription": "Jawaban seputar Wasdo: setup dan izin Aksesibilitas, membuat pemetaan tombol, keyboard dan mouse, kontrol kamera, dan Wasdo Pro.",
-      "faqNotFoundBody": "Tulis ke kami dengan menyebutkan model ponsel, keyboard dan mouse, game, dan apa yang terjadi. Setiap pesan dibaca oleh manusia.",
+      "faqNotFoundBody": "Tulis ke kami dengan menyebutkan model HP, keyboard dan mouse, game, dan apa yang terjadi. Setiap pesan dibaca oleh manusia.",
       "support": {
         "beforeItems": [
-          "Di Wasdo, buka Setelan → Asisten koneksi. Fitur ini memeriksa apakah keyboard dan mouse terdeteksi, dan jika tidak, memandu Anda memperbaikinya langkah demi langkah.",
+          "Di Wasdo, buka Setelan → Asisten koneksi. Fitur ini memeriksa apakah keyboard dan mouse terdeteksi, dan jika tidak, memandumu memperbaikinya langkah demi langkah.",
           "Buka FAQ. Sebagian besar pertanyaan soal setup, izin, dan pemetaan sudah terjawab di sana, dengan kata-kata yang sama seperti di aplikasi.",
-          "Catat game apa, keyboard dan mouse apa, dan apa yang terjadi di layar saat Anda menekan tombol. Itulah yang kami butuhkan untuk mereproduksi masalahnya."
+          "Catat game apa, keyboard dan mouse apa, dan apa yang terjadi di layar saat kamu menekan tombol. Itulah yang kami butuhkan untuk mereproduksi masalahnya."
         ],
         "template": {
-          "phone": "Model ponsel atau tablet:",
+          "phone": "Model HP atau tablet:",
           "android": "Versi Android:",
           "devices": "Keyboard dan mouse (model, USB atau Bluetooth):",
           "game": "Game atau aplikasi:",
           "what": "Apa yang terjadi, langkah demi langkah:",
           "pro": "Sudah beli Pro: ya / tidak"
         },
-        "refundBody": "Wasdo gratis dipasang. Jika Anda membeli Wasdo Pro dan ternyata tidak berfungsi dengan perangkat Anda, kirim email ke kami dalam 7 hari sejak pembelian dan kami akan mengembalikan dananya. Ceritakan apa saja yang sudah Anda coba; itu membantu kami memperbaikinya untuk pengguna berikutnya."
+        "refundBody": "Wasdo gratis dipasang. Kalau kamu membeli Wasdo Pro dan ternyata tidak berfungsi dengan perangkatmu, kirim email ke kami dalam 7 hari sejak pembelian dan kami akan mengembalikan dananya. Ceritakan apa saja yang sudah kamu coba; itu membantu kami memperbaikinya untuk pengguna berikutnya."
       },
       "press": {
         "description": "Fakta, aset, dan teks deskripsi standar untuk menulis tentang Wasdo, aplikasi pemetaan keyboard dan mouse untuk Android.",
@@ -841,11 +841,11 @@
         "priceValue": "Gratis dipasang, tanpa iklan. Wasdo Pro membuka kontrol mouse lanjutan dan makro lewat pembelian dalam aplikasi. Harga terkini ditampilkan di Google Play.",
         "assetScreenshots": "Tangkapan layar, 1920 × 1080 PNG, bahasa Inggris"
       },
-      "videosDescription": "Video singkat yang menunjukkan Wasdo di ponsel dan tablet sungguhan: menyambungkan keyboard dan mouse, membuat pemetaan tombol, kamera mouse, dan masalah yang paling sering muncul.",
-      "privacyDescription": "Apa yang dilakukan Wasdo untuk Android dengan data Anda: tanpa akun, untuk apa Layanan Aksesibilitas dipakai, apa yang dikumpulkan SDK analitik dan laporan error, dan cara mematikan pengumpulan data opsional.",
+      "videosDescription": "Video singkat yang menunjukkan Wasdo di HP dan tablet asli: menyambungkan keyboard dan mouse, membuat pemetaan tombol, kamera mouse, dan masalah yang paling sering muncul.",
+      "privacyDescription": "Apa yang dilakukan Wasdo untuk Android dengan datamu: tanpa akun, untuk apa Layanan Aksesibilitas dipakai, apa yang dikumpulkan SDK analitik dan laporan error, dan cara mematikan pengumpulan data opsional.",
       "compare": {
-        "description": "Perbandingan Wasdo dengan GG Mouse Pro 3, Panda Mouse Pro, dan K2er, aplikasi pemetaan keyboard dan mouse lain untuk Android: penyiapan, root, iklan, harga, dan fitur, hanya fakta.",
-        "vsDescription": "Perbandingan {name} dan {other} sebagai aplikasi pemetaan keyboard dan mouse untuk Android: kebutuhan penyiapan, root, iklan, harga, preset game, dan makro. Untuk yang mencari alternatif {other}.",
+        "description": "Perbandingan Wasdo dengan GG Mouse Pro 3, Panda Mouse Pro, dan K2er, aplikasi mapping keyboard mouse lain untuk Android: setup, root, iklan, harga, dan fitur, hanya fakta.",
+        "vsDescription": "Perbandingan {name} dan {other} sebagai aplikasi mapping keyboard mouse untuk Android: kebutuhan setup, root, iklan, harga, preset game, dan makro. Untuk yang mencari alternatif {other}.",
         "vsIntro": "{name} dan {other} sama-sama memungkinkan kamu memainkan game sentuh di Android dengan keyboard dan mouse. Ini perbedaannya, fitur demi fitur.",
         "proNote": "“Ya” berarti aplikasi memiliki fitur tersebut, baik gratis maupun berbayar. Di Wasdo, preset siap pakai untuk game, makro, kombinasi tombol, dan Smart Cast untuk MOBA termasuk dalam Wasdo Pro."
       },
@@ -855,19 +855,19 @@
       "presets": {
         "title": "Preset game {name}",
         "description": "Unduh pustaka preset {name} terbaru: tata letak tombol resmi untuk game yang didukung dan template per jenis game, lengkap dengan langkah impor manual.",
-        "lede": "{name} mengunduh preset baru dengan sendirinya. Halaman ini menampilkan isi pustaka saat ini, dan Anda bisa mengunduhnya di sini jika pembaruan otomatis tidak sampai ke ponsel Anda.",
+        "lede": "{name} mengunduh preset baru dengan sendirinya. Halaman ini menampilkan isi pustaka saat ini, dan kamu bisa mengunduhnya di sini jika pembaruan otomatis tidak sampai ke HP-mu.",
         "download": "Unduh pustaka preset",
         "gamesHeading": "Preset game",
         "gamesBody": "Tata letak tombol yang disesuaikan dengan kontrol layar bawaan tiap game, dengan satu layout untuk tiap situasi, misalnya berjalan kaki atau berkendara.",
         "colPhases": "Layout",
-        "betaNote": "Preset Beta disetel untuk layar yang umum, jadi beberapa tombol mungkin agak meleset di perangkat Anda. Geser saja tombol yang belum pas.",
+        "betaNote": "Preset Beta disetel untuk layar yang umum, jadi beberapa tombol mungkin agak meleset di perangkatmu. Geser saja tombol yang belum pas.",
         "templatesBody": "Titik awal untuk game yang belum punya preset sendiri. Tombol diletakkan di posisi yang biasa dipakai game jenis ini.",
         "step1": "Unduh pustaka preset di atas. Biarkan tetap .zip, tidak perlu diekstrak.",
         "step2": "Di {name}, buka Setelan → Pustaka preset → Impor dari file.",
         "noImport": "Tidak melihat Pustaka preset di Setelan? Perbarui {name} ke versi terbaru terlebih dahulu.",
         "updatesHeading": "Kapan preset diperbarui",
-        "updatesBody": "{name} memeriksa pustaka baru kira-kira sekali sehari. Layout yang Anda tambahkan dari preset dan belum diubah akan beralih ke versi baru dengan sendirinya. Layout yang sudah Anda ubah tidak akan pernah ditimpa: halaman game akan menampilkan Ada layout versi baru, dan dengan Tambahkan versi baru Anda bisa menaruh versi baru di samping milik Anda.",
-        "safetyBody": "Setiap pustaka preset ditandatangani secara digital oleh DappleByte. {name} memverifikasi tanda tangan di ponsel Anda dan hanya menerima file yang kami tandatangani dan lebih baru dari pustaka yang sudah ada. File yang diubah, atau yang lebih lama, akan ditolak dan preset Anda saat ini tetap seperti semula."
+        "updatesBody": "{name} memeriksa pustaka baru kira-kira sekali sehari. Layout yang kamu tambahkan dari preset dan belum diubah akan beralih ke versi baru dengan sendirinya. Layout yang sudah kamu ubah tidak akan pernah ditimpa: halaman game akan menampilkan Ada layout versi baru, dan dengan Tambahkan versi baru kamu bisa menaruh versi baru di samping milikmu.",
+        "safetyBody": "Setiap pustaka preset ditandatangani secara digital oleh DappleByte. {name} memverifikasi tanda tangan di HP-mu dan hanya menerima file yang kami tandatangani dan lebih baru dari pustaka yang sudah ada. File yang diubah, atau yang lebih lama, akan ditolak dan presetmu saat ini tetap seperti semula."
       }
     }
   }

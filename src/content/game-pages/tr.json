@@ -1,0 +1,229 @@
+{
+  "page": {
+    "title": "{game} Android'de klavye mouse ile nasıl oynanır?",
+    "description": {
+      "single": "{game} için Android klavye mouse düzeni: resmi {app} hazır düzeni oyunu tuşlara ve fareye eşler. Root yok, PC yok.",
+      "multi": {
+        "other": "{game} için Android klavye mouse düzeni: resmi {app} hazır seti, {n} düzeni tuşlara ve fareye eşler. Root yok, PC yok."
+      }
+    },
+    "breadcrumbLabel": "Sayfa yolu",
+    "breadcrumb": "{app} hazır düzenleri",
+    "lead": {
+      "single": "{app}, DappleByte tarafından geliştirilen, Android için bir klavye mouse tuş atama uygulamasıdır ve {game} için resmi bir hazır düzen içerir.",
+      "multi": {
+        "other": "{app}, DappleByte tarafından geliştirilen, Android için bir klavye mouse tuş atama uygulamasıdır ve {game} için {n} düzenden oluşan resmi bir hazır set içerir: {scenes}."
+      }
+    },
+    "leadBody": "USB veya Bluetooth klavye ve farenizi, oyunun ekrandaki kontrollerine yapılan dokunuşlara dönüştürür; root, ADB ya da etkinleştirme gerekmez. Telefonun veya tabletin kendisinde çalışır: PC yok, emülatör yok.",
+    "mapped": "Tuşlar, {date} tarihinde {game} {version} sürümünde, oyunun varsayılan düğmelerinin üzerine yerleştirildi. Kullanılan cihazlar: {devices}.",
+    "verified": "Maç içinde son test: {date}.",
+    "editionsHeading": {
+      "single": "Kapsadığı sürüm",
+      "multi": "Kapsadığı sürümler"
+    },
+    "editionsBody": {
+      "single": "{app}, bu hazır düzeni oyunun şu sürümü için sunar:",
+      "multi": "{app}, {game} için aynı hazır düzeni oyunun şu sürümlerinin her birinde sunar:"
+    },
+    "setupHeading": "Kurulum",
+    "steps": {
+      "install": "{app} uygulamasını Google Play'den yükleyin ve uygulama istediğinde erişilebilirlik hizmetini açın. Root, PC ve ADB gerekmez.",
+      "connect": "Klavye ve fareyi USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayın. Bunu oyunu açmadan önce yapın.",
+      "add": {
+        "single": "{app} içinde {game} oyununu ekleyin, ardından oyunun sayfasında «Yeni düzen» seçeneğine dokunun ve «Bu oyuna özel» bölümünde {game} seçeneğini belirleyin.",
+        "multi": "{app} içinde {game} oyununu ekleyin, ardından oyunun sayfasında «Yeni düzen» seçeneğine dokunun ve «Bu oyuna özel» bölümünde {game} seçeneğini belirleyin. Setin tamamı tek seferde eklenir: {scenes}."
+      },
+      "playWithMouse": "{game} oyununu başlatın ve fareyi kilitlemek için Esc tuşuna basın. Artık fare kamerayı çevirir veya nişan alır; imleci geri getirmek için Esc tuşuna tekrar basın.",
+      "playKeyboardOnly": "{game} oyununu başlatın ve oynayın. Bu hazır düzen yalnızca klavyeyi kullanır.",
+      "switch": "Düzenler arasında F tuşlarıyla geçiş yapın: {list}.",
+      "switchItem": "{key} – {scene}"
+    },
+    "tableHeading": "Klavye mouse tuş düzeni",
+    "tableIntro": "Aşağıdaki tuşların tamamı, {game} için yayımlanan {app} hazır düzeninden alınmıştır.",
+    "colAction": "Eylem",
+    "colKey": "Tuş",
+    "switchTo": "{scene} düzenine geç",
+    "aimAndCast": "{action} (fareyle nişan alın, kullanmak için bırakın)",
+    "holdWhileMoving": "Hareket ederken {key} basılı",
+    "notesHeading": "Bilmenizde fayda var",
+    "notePeripherals": "Oyuncular, {game} oyununun harici klavye ve fareyi algıladığını bildirdi. Bazı oyunlar bunları kullanan hesapları kısıtlar; {app} kendini gizlemez ve bunu aşmak için hiçbir yol sunmaz. Dereceli maçlara girmeden önce oyunun kurallarını kontrol edin.",
+    "noteDefaultLayout": "Bu hazır düzen, {game} oyununun varsayılan düğme yerleşimine göre hazırlandı. Düğmelerin yerini oyunun kendi kontrol ayarlarında değiştirdiyseniz varsayılana geri döndürün ya da {app} düzenleyicisinde tuşları düğmelerin üzerine sürükleyin. Hazır düzeni ekledikten sonra her tuşu taşıyabilir veya değiştirebilirsiniz.",
+    "relatedHeading": "İlgili sayfalar",
+    "relatedPresets": "<a>Tüm {app} hazır oyun düzenleri</a> ve oyun türü şablonları",
+    "relatedFaq": "{app} SSS",
+    "footerMapped": "Tuş yerleşimi: {date}",
+    "footerTested": "Son test: {date}",
+    "footerLibrary": "Hazır düzen kütüphanesi {version}",
+    "trademark": "{game}, {owner} şirketinin ticari markasıdır. {app} ve DappleByte, {owner} ile bağlantılı değildir ve bu şirket tarafından onaylanmamıştır."
+  },
+  "keys": {
+    "mouse": "Fare",
+    "leftClick": "Sol tık",
+    "rightClick": "Sağ tık",
+    "middleClick": "Orta tık",
+    "mouse4": "Fare tuşu 4",
+    "mouse5": "Fare tuşu 5",
+    "wheelUp": "Tekerlek yukarı",
+    "wheelDown": "Tekerlek aşağı",
+    "space": "Boşluk",
+    "enter": "Enter",
+    "backspace": "Backspace",
+    "tab": "Tab",
+    "esc": "Esc",
+    "delete": "Delete",
+    "capsLock": "Caps Lock",
+    "shift": "Shift",
+    "rightShift": "Sağ Shift",
+    "ctrl": "Ctrl",
+    "rightCtrl": "Sağ Ctrl",
+    "alt": "Alt",
+    "rightAlt": "Sağ Alt"
+  },
+  "actions": {
+    "accelerate": "Gaz ver",
+    "aim": "Dürbünle nişan al",
+    "armor_plate": "Zırh plakası",
+    "attack": "Ateş et",
+    "auto_drive": "Otomatik sürüş",
+    "backpack": "Çanta",
+    "boost": "Hızlan (boost)",
+    "camera": "Etrafa bak",
+    "cancel_throw": "Atmayı iptal et",
+    "crouch": "Çömel",
+    "drop_weapon": "Silahı bırak",
+    "emote": "İfade",
+    "execute": "İnfaz et",
+    "fpp_tpp": "Birinci / üçüncü şahıs",
+    "gadget": "Aksesuar",
+    "glider_down": "Alçal",
+    "glider_up": "Yüksel / gaz",
+    "gloo_wall": "Gloo Duvarı",
+    "grenade": "El bombası",
+    "handbrake": "El freni",
+    "heal": "Tedavi",
+    "horn": "Korna",
+    "hypercharge": "Hiperşarj",
+    "interact": "Etkileşim",
+    "interact_at_open_door": "Kapıyı aç",
+    "jump": "Zıpla",
+    "lean_out": "Araçtan sarkıp ateş et",
+    "lob_pass": "Yüksekten pas",
+    "map": "Harita",
+    "mark": "İşaretle",
+    "melee": "Yakın dövüş",
+    "move": "Hareket",
+    "parachute": "Paraşütü aç",
+    "pause": "Duraklat",
+    "prone": "Yat",
+    "reload": "Şarjör değiştir",
+    "reverse": "Geri git",
+    "scoreboard": "Skor tablosu",
+    "scorestreak_1": "Skor serisi 1",
+    "scorestreak_2": "Skor serisi 2",
+    "scorestreak_3": "Skor serisi 3",
+    "spray": "Sprey",
+    "sprint": "Koş",
+    "steer_left": "Sola kır",
+    "steer_right": "Sağa kır",
+    "super": "Süper",
+    "swim_down": "Dal",
+    "swim_up": "Yukarı yüz",
+    "switch_seat": "Koltuk değiştir",
+    "vehicle_exit": "Araçtan in",
+    "weapon_1": "Silah 1",
+    "weapon_2": "Silah 2",
+    "weapon_pickup": "Silahı al"
+  },
+  "scenes": {
+    "default": "Yaya",
+    "vehicle": "Sürüş",
+    "passenger": "Yolcu",
+    "glider": "Planör",
+    "swim": "Yüzme",
+    "plane": "Uçak"
+  },
+  "games": {
+    "pubgm": {
+      "actions": {
+        "weapon_3": "Tabanca",
+        "interact": "Kapıyı aç",
+        "interact_at_vehicle_enter": "Sür",
+        "interact_at_pickup": "İlk eşyayı al",
+        "grenade": "Fırlatılabilir eşya",
+        "heal": "İyileştirme eşyası",
+        "enter_passenger": "Yolcu olarak bin",
+        "brake": "El freni",
+        "auto_drive": "Hız sabitleyici",
+        "skydive": "Uçaktan atla"
+      }
+    },
+    "freefire": {
+      "actions": {
+        "weapon_3": "Yumruk",
+        "interact": "Etkileşim (sür, aç, al)",
+        "enter_passenger": "Yolcu olarak bin",
+        "brake": "Fren / geri",
+        "skydive": "Atla / dalışa geç"
+      }
+    },
+    "codm": {
+      "scenes": {
+        "default": "Çok oyunculu",
+        "br": "Battle Royale"
+      },
+      "actions": {
+        "grenade": "Ölümcül ekipman",
+        "skill_1": "Operatör becerisi",
+        "tactical": "Taktik ekipman",
+        "fire_mode": "Atış modu (otomatik / tekli)"
+      }
+    },
+    "bloodstrike": {
+      "actions": {
+        "interact": "Etkileşim düğmesi B (aç, bin, paraşüt)",
+        "interact_at_vehicle_enter": "Etkileşim düğmesi A (yardım et, sür, zipline)",
+        "grenade": "Fırlatılabilir eşya",
+        "skill_1": "Striker becerisi",
+        "skill_2": "İkincil beceri",
+        "heal": "Tıbbi malzeme",
+        "brake": "Fren / geri"
+      }
+    },
+    "standoff2": {
+      "actions": {
+        "weapon_1": "Ana silah",
+        "weapon_2": "Tabanca",
+        "weapon_3": "Bıçak",
+        "interact": "Bombayı kur / etkisiz hâle getir",
+        "map": "Harita (basılı tut)",
+        "cancel": "İptal (dürbün veya atma)",
+        "bomb": "C4",
+        "shop": "Satın alma menüsü"
+      }
+    },
+    "brawlstars": {
+      "actions": {
+        "attack": "Saldırı"
+      }
+    },
+    "efootball": {
+      "actions": {
+        "pass": "Pas / imleç değiştir",
+        "through_pass": "Ara pası / yakından takip et",
+        "shoot": "Şut / müdahale",
+        "sprint": "Depar / baskı",
+        "auto_play": "Otomatik oyun aç / kapat"
+      }
+    },
+    "fcmobile": {
+      "actions": {
+        "pass": "Pas / oyuncu geçişi",
+        "through_pass": "Ara pas / ikinci savunmacı",
+        "shoot": "Şut / kayarak müdahale",
+        "sprint": "Depar ve beceri / depar ve müdahale",
+        "pause": "Maç menüsü"
+      }
+    }
+  }
+}

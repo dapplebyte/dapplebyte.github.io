@@ -1,0 +1,229 @@
+{
+  "page": {
+    "title": "Cómo jugar {game} con teclado y mouse en el celular",
+    "description": {
+      "single": "Esquema de teclado y mouse para {game} en Android: el predefinido oficial de {app} asigna los botones a teclas y mouse. Sin root ni PC.",
+      "multi": {
+        "other": "Esquema de teclado y mouse para {game} en Android: el predefinido oficial de {app} trae {n} esquemas de teclas y mouse. Sin root ni PC."
+      }
+    },
+    "breadcrumbLabel": "Ruta de navegación",
+    "breadcrumb": "Esquemas predefinidos de {app}",
+    "lead": {
+      "single": "{app}, un mapeador de teclado y mouse para Android hecho por DappleByte, incluye un esquema predefinido oficial para {game}.",
+      "multi": {
+        "other": "{app}, un mapeador de teclado y mouse para Android hecho por DappleByte, incluye un predefinido oficial para {game} con {n} esquemas: {scenes}."
+      }
+    },
+    "leadBody": "Convierte un teclado y un mouse USB o Bluetooth en toques sobre los controles en pantalla del juego, sin root, sin ADB y sin activación. Funciona en el propio celular o tablet: sin PC y sin emulador.",
+    "mapped": "Las teclas se colocaron sobre la distribución de botones predeterminada de {game} {version}, en {devices}, el {date}.",
+    "verified": "Última prueba en una partida: {date}.",
+    "editionsHeading": {
+      "single": "Versión que cubre",
+      "multi": "Versiones que cubre"
+    },
+    "editionsBody": {
+      "single": "{app} ofrece el esquema predefinido para esta versión del juego:",
+      "multi": "{app} ofrece el mismo predefinido de {game} para cada una de estas versiones del juego:"
+    },
+    "setupHeading": "Cómo configurarlo",
+    "steps": {
+      "install": "Instala {app} desde Google Play y activa su servicio de accesibilidad cuando la app te lo pida. No necesitas root, PC ni ADB.",
+      "connect": "Conecta un teclado y un mouse con un adaptador o hub USB-C, un receptor de 2.4 GHz o Bluetooth. Hazlo antes de abrir el juego.",
+      "add": {
+        "single": "En {app}, agrega {game}; luego, en su página, toca “Nuevo esquema” y elige {game} en “Para este juego”.",
+        "multi": "En {app}, agrega {game}; luego, en su página, toca “Nuevo esquema” y elige {game} en “Para este juego”. El conjunto completo se agrega de una vez: {scenes}."
+      },
+      "playWithMouse": "Inicia {game} y presiona Esc para bloquear el mouse. Ahora el mouse gira la cámara o apunta; presiona Esc otra vez para recuperar el cursor.",
+      "playKeyboardOnly": "Inicia {game} y juega. Este esquema predefinido usa solo el teclado.",
+      "switch": "Cambia de esquema con las teclas F: {list}.",
+      "switchItem": "{key} para “{scene}”"
+    },
+    "tableHeading": "Esquema de teclado y mouse",
+    "tableIntro": "Todas las teclas de abajo salen del esquema predefinido de {app} publicado para {game}.",
+    "colAction": "Acción",
+    "colKey": "Tecla",
+    "switchTo": "Cambiar a “{scene}”",
+    "aimAndCast": "{action} (apunta con el mouse, suelta para lanzar)",
+    "holdWhileMoving": "Mantén {key} al moverte",
+    "notesHeading": "Ten en cuenta",
+    "notePeripherals": "Hay jugadores que han reportado que {game} detecta teclados y mouse externos. Algunos juegos restringen las cuentas que los usan, y {app} no se oculta ni ofrece ninguna forma de evitarlo. Revisa las reglas del juego antes de jugar partidas clasificatorias.",
+    "noteDefaultLayout": "El esquema predefinido coincide con la distribución de botones predeterminada de {game}. Si moviste botones en los ajustes de controles del juego, vuelve a la distribución predeterminada o arrastra las teclas sobre los botones en el editor de {app}. Después de agregarlo, puedes mover o cambiar cualquier tecla.",
+    "relatedHeading": "Relacionado",
+    "relatedPresets": "<a>Todos los esquemas predefinidos de {app} para juegos</a> y las plantillas por género",
+    "relatedFaq": "Preguntas frecuentes de {app}",
+    "footerMapped": "Mapeado: {date}",
+    "footerTested": "Última prueba: {date}",
+    "footerLibrary": "Biblioteca de esquemas predefinidos {version}",
+    "trademark": "{game} es una marca comercial de {owner}. {app} y DappleByte no están afiliados a {owner} ni cuentan con su respaldo."
+  },
+  "keys": {
+    "mouse": "Mouse",
+    "leftClick": "Clic izquierdo",
+    "rightClick": "Clic derecho",
+    "middleClick": "Clic central",
+    "mouse4": "Botón 4 del mouse",
+    "mouse5": "Botón 5 del mouse",
+    "wheelUp": "Rueda hacia arriba",
+    "wheelDown": "Rueda hacia abajo",
+    "space": "Espacio",
+    "enter": "Enter",
+    "backspace": "Retroceso",
+    "tab": "Tab",
+    "esc": "Esc",
+    "delete": "Supr",
+    "capsLock": "Bloq Mayús",
+    "shift": "Shift",
+    "rightShift": "Shift derecho",
+    "ctrl": "Ctrl",
+    "rightCtrl": "Ctrl derecho",
+    "alt": "Alt",
+    "rightAlt": "Alt derecho"
+  },
+  "actions": {
+    "accelerate": "Acelerar",
+    "aim": "Apuntar con la mira",
+    "armor_plate": "Placa de blindaje",
+    "attack": "Disparar",
+    "auto_drive": "Conducción automática",
+    "backpack": "Mochila",
+    "boost": "Turbo",
+    "camera": "Mirar alrededor",
+    "cancel_throw": "Cancelar lanzamiento",
+    "crouch": "Agacharse",
+    "drop_weapon": "Soltar arma",
+    "emote": "Emote",
+    "execute": "Ejecutar",
+    "fpp_tpp": "Primera / tercera persona",
+    "gadget": "Gadget",
+    "glider_down": "Descender",
+    "glider_up": "Subir / acelerar",
+    "gloo_wall": "Pared gloo",
+    "grenade": "Granada",
+    "handbrake": "Freno de mano",
+    "heal": "Curarse",
+    "horn": "Bocina",
+    "hypercharge": "Hipercarga",
+    "interact": "Interactuar",
+    "interact_at_open_door": "Abrir puerta",
+    "jump": "Saltar",
+    "lean_out": "Asomarse y disparar",
+    "lob_pass": "Pase bombeado",
+    "map": "Mapa",
+    "mark": "Marcar",
+    "melee": "Cuerpo a cuerpo",
+    "move": "Moverse",
+    "parachute": "Abrir paracaídas",
+    "pause": "Pausa",
+    "prone": "Cuerpo a tierra",
+    "reload": "Recargar",
+    "reverse": "Reversa",
+    "scoreboard": "Marcador",
+    "scorestreak_1": "Racha de puntos 1",
+    "scorestreak_2": "Racha de puntos 2",
+    "scorestreak_3": "Racha de puntos 3",
+    "spray": "Grafiti",
+    "sprint": "Correr",
+    "steer_left": "Girar a la izquierda",
+    "steer_right": "Girar a la derecha",
+    "super": "Súper",
+    "swim_down": "Sumergirse",
+    "swim_up": "Nadar hacia arriba",
+    "switch_seat": "Cambiar de asiento",
+    "vehicle_exit": "Bajar del vehículo",
+    "weapon_1": "Arma 1",
+    "weapon_2": "Arma 2",
+    "weapon_pickup": "Recoger arma"
+  },
+  "scenes": {
+    "default": "A pie",
+    "vehicle": "Conducir",
+    "passenger": "Pasajero",
+    "glider": "Planeador",
+    "swim": "Nadar",
+    "plane": "Avión"
+  },
+  "games": {
+    "pubgm": {
+      "actions": {
+        "weapon_3": "Pistola",
+        "interact": "Abrir puerta",
+        "interact_at_vehicle_enter": "Conducir",
+        "interact_at_pickup": "Recoger el primer objeto",
+        "grenade": "Arrojadiza",
+        "heal": "Objeto de curación",
+        "enter_passenger": "Subir como pasajero",
+        "brake": "Freno de mano",
+        "auto_drive": "Control crucero",
+        "skydive": "Saltar del avión"
+      }
+    },
+    "freefire": {
+      "actions": {
+        "weapon_3": "Puños",
+        "interact": "Interactuar (conducir, abrir, recoger)",
+        "enter_passenger": "Subir como pasajero",
+        "brake": "Freno / reversa",
+        "skydive": "Saltar / caer en picada"
+      }
+    },
+    "codm": {
+      "scenes": {
+        "default": "Multijugador",
+        "br": "Battle Royale"
+      },
+      "actions": {
+        "grenade": "Equipo letal",
+        "skill_1": "Habilidad de operador",
+        "tactical": "Equipo táctico",
+        "fire_mode": "Modo de disparo (automático / tiro a tiro)"
+      }
+    },
+    "bloodstrike": {
+      "actions": {
+        "interact": "Botón contextual B (abrir, subir, paracaídas)",
+        "interact_at_vehicle_enter": "Botón contextual A (auxiliar, conducir, tirolesa)",
+        "grenade": "Arrojadiza",
+        "skill_1": "Habilidad del Striker",
+        "skill_2": "Habilidad secundaria",
+        "heal": "Objeto médico",
+        "brake": "Freno / reversa"
+      }
+    },
+    "standoff2": {
+      "actions": {
+        "weapon_1": "Arma principal",
+        "weapon_2": "Pistola",
+        "weapon_3": "Cuchillo",
+        "interact": "Plantar / desactivar la bomba",
+        "map": "Mapa (mantener)",
+        "cancel": "Cancelar (mira o lanzamiento)",
+        "bomb": "C4",
+        "shop": "Menú de compra"
+      }
+    },
+    "brawlstars": {
+      "actions": {
+        "attack": "Atacar"
+      }
+    },
+    "efootball": {
+      "actions": {
+        "pass": "Pase / cambiar de jugador",
+        "through_pass": "Pase en profundidad / emparejamiento",
+        "shoot": "Disparo / entrada",
+        "sprint": "Esprintar / presionar",
+        "auto_play": "Juego automático sí / no"
+      }
+    },
+    "fcmobile": {
+      "actions": {
+        "pass": "Pase / cambiar de jugador",
+        "through_pass": "Pase filtrado / segundo defensor",
+        "shoot": "Tiro / barrida",
+        "sprint": "Sprint y regate / sprint y entrada",
+        "pause": "Menú del partido"
+      }
+    }
+  }
+}

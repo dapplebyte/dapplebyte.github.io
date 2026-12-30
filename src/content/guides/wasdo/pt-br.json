@@ -1,0 +1,1076 @@
+{
+  "slug": "wasdo",
+  "locale": "pt-br",
+  "updatedAt": "2026-12-29",
+  "guides": [
+    {
+      "slug": "keyboard-mouse-on-android-without-pc",
+      "question": "Como jogar no celular Android com teclado e mouse sem PC",
+      "description": "Celulares Android aceitam teclado e mouse USB e Bluetooth. Um app de mapeamento como o Wasdo transforma as teclas em toques, sem PC.",
+      "answer": "Conecte um teclado e um mouse ao celular e use um app de mapeamento que transforme as teclas e o movimento do mouse em toques. O Wasdo, um mapeador de teclado e mouse para Android feito pela DappleByte, faz isso no próprio celular com uma única permissão de acessibilidade. Você não precisa de PC, root nem ADB.",
+      "sections": [
+        {
+          "heading": "Por que jogos de toque precisam de um app de mapeamento",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Android é compatível com teclados e mouses USB e Bluetooth, mas um jogo feito só para toque fica esperando dedos na tela. Apertar W não faz nada em um jogo desses até que algo transforme essa tecla em um toque."
+            },
+            {
+              "type": "p",
+              "text": "No Wasdo, você coloca cada tecla em cima do botão da tela que ela deve apertar. Quando você pressiona a tecla, o Wasdo toca, segura, repete toques rápidos (turbo) ou desliza naquele ponto. O WASD move o joystick da tela, e o mouse gira a câmera."
+            }
+          ]
+        },
+        {
+          "heading": "Do que você precisa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você precisa de um celular ou tablet Android, um teclado físico e um mouse comum. Conecte com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. Um touchpad não consegue girar a câmera."
+            }
+          ]
+        },
+        {
+          "heading": "Como configurar",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instale o Wasdo pelo Google Play e ative o serviço de acessibilidade dele quando o app pedir.",
+                "Conecte o teclado e o mouse antes de abrir o jogo. Alguns jogos recarregam quando um teclado é conectado.",
+                "Adicione seu jogo no Wasdo e, na página dele, toque em “Novo esquema”.",
+                "Escolha um esquema de teclas predefinido em “Para este jogo” (Pro) ou comece com um modelo grátis: FPS, MOBA, Ação em mundo aberto ou Geral.",
+                "Arraste cada tecla até o botão que ela deve tocar e salve.",
+                "Abra o jogo. Em um esquema com “Câmera com mouse”, pressione Esc para travar o mouse e girar a câmera. Pressione Esc de novo para ter o cursor de volta."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Limites que vale conhecer antes",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Wasdo funciona com a maioria dos jogos de toque, mas alguns poucos bloqueiam toques simulados. Alguns jogos também detectam teclados e mouses externos e podem restringir as contas que os usam. O Wasdo não oferece nenhuma forma de contornar isso, então confira as regras do jogo antes de jogar partidas ranqueadas."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile"
+        ],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mapper-without-root-adb-wireless-debugging",
+          "phone-mapper-vs-pc-emulator"
+        ]
+      }
+    },
+    {
+      "slug": "connect-keyboard-mouse-to-android",
+      "question": "Como conectar teclado e mouse no celular ou tablet Android: o que é preciso",
+      "description": "Conecte teclado e mouse no celular ou tablet Android com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth.",
+      "answer": "Você precisa de um teclado físico, um mouse comum e uma destas três conexões: adaptador ou hub USB-C, receptor de 2,4 GHz ou Bluetooth. Para usar os dois em jogos de toque, também precisa de um app de mapeamento como o Wasdo, feito pela DappleByte. Conecte ambos antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado.",
+      "sections": [
+        {
+          "heading": "Três formas de conectar",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Conexão",
+                "Do que você precisa",
+                "Bom saber"
+              ],
+              "rows": [
+                [
+                  "Cabo USB",
+                  "Um adaptador OTG ou um hub USB-C para dispositivos USB-A comuns",
+                  "Um hub sem alimentação própria pode não dar conta do teclado e do mouse juntos."
+                ],
+                [
+                  "Receptor de 2,4 GHz",
+                  "O receptor, ligado por um adaptador OTG ou hub",
+                  "Um kit de teclado e mouse que divide o mesmo receptor ocupa uma porta USB só. Um receptor normalmente só funciona com o dispositivo que veio com ele."
+                ],
+                [
+                  "Bluetooth",
+                  "Nenhum adaptador. Pareie cada dispositivo nas configurações de Bluetooth.",
+                  "Muitos teclados e mouses guardam vários aparelhos na memória, então mude para o canal pareado com o seu celular."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Conecte e confira",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Conecte ou pareie o teclado e o mouse.",
+                "Abra o Wasdo. A tela inicial mostra os dois depois de conectados.",
+                "Abra Configurações → Ajuda e suporte → Teste de dispositivos para testar as teclas, os botões do mouse, a roda de rolagem e o movimento do mouse.",
+                "Se faltar algum, abra Configurações → Ajuda e suporte → Assistente de conexão. Ele verifica o que foi detectado e mostra o passo a passo para resolver.",
+                "Abra o jogo depois que os dois dispositivos aparecerem."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Se o celular não reconhece os dispositivos",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Primeiro, teste os dois em outro app, como o navegador. Se também não acontecer nada lá, o problema está na conexão. No USB, tente outro adaptador OTG ou cabo, ou conecte um dispositivo por vez. No Bluetooth, esqueça o dispositivo e pareie de novo."
+            },
+            {
+              "type": "p",
+              "text": "Alguns celulares têm uma opção de OTG nas configurações que se desativa sozinha depois de um tempo. Pesquise “OTG” nas configurações e ative a opção antes de conectar."
+            }
+          ]
+        },
+        {
+          "heading": "O que não funciona",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Um touchpad não consegue girar a câmera no Wasdo, mas as teclas de um teclado com touchpad integrado continuam funcionando. O teclado da tela não conta como teclado. Se você tem um conversor de teclado e mouse feito para jogos de celular, deixe-o de lado: ele normalmente só envia toques na tela, então o Wasdo não vê suas teclas."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "chromebook-keyboard-mouse-android-games",
+          "external-monitor-keyboard-mouse-android"
+        ]
+      }
+    },
+    {
+      "slug": "mapper-without-root-adb-wireless-debugging",
+      "question": "Mapeador de teclado e mouse para Android sem root, sem ADB e sem depuração sem fio",
+      "description": "O Wasdo transforma teclado e mouse em toques no Android com uma permissão de acessibilidade: sem root, ADB, PC nem depuração sem fio.",
+      "answer": "O Wasdo, feito pela DappleByte, é um mapeador de teclado e mouse para Android que funciona pela permissão de acessibilidade. Ele não precisa de root, ADB, computador, depuração sem fio nem app auxiliar. Você ativa o serviço uma vez só, sem precisar ativar de novo depois de reiniciar o celular.",
+      "sections": [
+        {
+          "heading": "O que a configuração exige",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Requisito",
+                "No Wasdo"
+              ],
+              "rows": [
+                [
+                  "Permissão de acessibilidade",
+                  "Necessária, ativada uma vez só"
+                ],
+                [
+                  "Root",
+                  "Não precisa"
+                ],
+                [
+                  "ADB ou depuração USB",
+                  "Não precisa"
+                ],
+                [
+                  "Código de pareamento da depuração sem fio",
+                  "Não precisa"
+                ],
+                [
+                  "Computador",
+                  "Não precisa"
+                ],
+                [
+                  "Shizuku ou outro app auxiliar",
+                  "Não precisa"
+                ],
+                [
+                  "Ativação depois de reiniciar",
+                  "Não precisa"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Como ativar a permissão",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instale o Wasdo pelo Google Play e abra o app.",
+                "Leia como o Wasdo usa a acessibilidade e toque em “Habilitar”.",
+                "Encontre o Wasdo nas configurações de acessibilidade, ative e confirme. Em dispositivos Samsung, ele fica em “Aplicativos instalados”. Em dispositivos Xiaomi, Redmi e POCO, fica em “Mais serviços baixados”.",
+                "Volte ao Wasdo e adicione seu jogo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Para que a permissão é usada",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O serviço verifica qual app está em primeiro plano, lê seu teclado e mouse enquanto um mapeamento está em execução e faz os toques no jogo. Enquanto controla o mouse, ele também verifica se você tocou em um campo de texto, nunca o que está escrito nele."
+            },
+            {
+              "type": "p",
+              "text": "Ele não lê, não armazena e não envia o que aparece na sua tela, o que você digita nem suas senhas."
+            }
+          ]
+        },
+        {
+          "heading": "Quando pode ser preciso mais um ajuste",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Android pode fechar apps em segundo plano para economizar energia. Se o mapeamento parar enquanto você joga, deixe o Wasdo rodar sem limites de bateria. Algumas marcas de celular têm limites próprios, como a “Inicialização automática” nos aparelhos Xiaomi."
+            },
+            {
+              "type": "p",
+              "text": "Alguns poucos jogos, como o Standoff 2, precisam do modo de compatibilidade. No Android 11 e 12, você ativa o teclado do Wasdo uma vez nas configurações do sistema para usá-lo. No Android 13 ou mais recente, não é preciso configurar nada."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "standoff-2"
+        ],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc",
+          "connect-keyboard-mouse-to-android"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-ban-risk",
+      "question": "Jogar com teclado e mouse no celular dá ban?",
+      "description": "Alguns jogos de celular detectam teclado e mouse externos e podem restringir ou banir as contas que os usam. Confira antes as regras do jogo.",
+      "answer": "Sim, pode acontecer. Alguns jogos de celular detectam teclado e mouse externos e podem restringir ou banir as contas que os usam. O Wasdo, o mapeador de teclado e mouse feito pela DappleByte, não se esconde dos jogos e não oferece nenhuma forma de contornar isso.",
+      "sections": [
+        {
+          "heading": "Quais jogos detectam teclado e mouse",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Jogadores relataram que o PUBG MOBILE detecta teclados e mouses externos. Se você não encontrar relatos sobre outro jogo, isso não quer dizer que ele permita o uso."
+            },
+            {
+              "type": "p",
+              "text": "O Wasdo não tem vínculo com nenhuma publicadora de jogos, então a DappleByte não tem como dizer o que uma publicadora vai fazer com a sua conta. O lugar para conferir são as regras do próprio jogo."
+            }
+          ]
+        },
+        {
+          "heading": "O que o Wasdo faz e o que não faz",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Pergunta",
+                "Resposta"
+              ],
+              "rows": [
+                [
+                  "O Wasdo se esconde dos jogos?",
+                  "Não."
+                ],
+                [
+                  "Ele contorna a detecção de teclado e mouse?",
+                  "Não."
+                ],
+                [
+                  "Ele tem controle de recuo ou assistência de mira?",
+                  "Não. A maioria dos jogos considera isso trapaça, e pode levar ao banimento da conta."
+                ],
+                [
+                  "O que ele envia ao jogo?",
+                  "Toques e deslizes gerados pelas teclas que você aperta e pelos movimentos do seu mouse."
+                ],
+                [
+                  "O modo de compatibilidade evita a detecção?",
+                  "Não. Ele só muda a forma como o Wasdo lê o mouse, para jogos que ignoram os toques enquanto outra janela está com o foco de entrada."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Antes de jogar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Antes de entrar em partidas ranqueadas, leia o que as regras do jogo dizem sobre teclados e mouses externos e apps de mapeamento. Isso vale para todo mobilador, ou seja, quem joga no celular com teclado e mouse. Se não quer arriscar a conta, não use teclado e mouse nesse jogo."
+            }
+          ]
+        },
+        {
+          "heading": "Se um jogo ignora suas teclas",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Alguns poucos jogos bloqueiam toques simulados, e outros ignoram todos os toques enquanto outra janela está com o foco de entrada da tela. Nos dois casos, suas teclas não fazem nada no jogo."
+            },
+            {
+              "type": "p",
+              "text": "No segundo caso, toque no botão flutuante dentro do jogo e ative o “Modo de compatibilidade”. Se o jogo ainda não responder, conte para a gente em “Enviar feedback”, nas configurações do Wasdo."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "pubg-mobile"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-free",
+      "question": "O Wasdo é grátis? O que vem no Wasdo Pro?",
+      "description": "O Wasdo é grátis para instalar, sem anúncios. O Wasdo Pro libera controles avançados de mouse e macros com uma compra no app.",
+      "answer": "O Wasdo, feito pela DappleByte, é grátis para instalar e não tem anúncios. A versão grátis mapeia teclas, movimento com WASD e câmera com mouse em jogos de toque. O Wasdo Pro libera controles avançados de mouse e macros com uma compra no app, e o Google Play mostra o preço atual.",
+      "sections": [
+        {
+          "heading": "Comparação entre grátis e Pro",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Recurso",
+                "Grátis",
+                "Pro"
+              ],
+              "rows": [
+                [
+                  "Teclas como toque, segurar, toque rápido (turbo) ou deslizar",
+                  "Sim",
+                  "Sim"
+                ],
+                [
+                  "Joystick WASD, botões do mouse e câmera com mouse",
+                  "Sim",
+                  "Sim"
+                ],
+                [
+                  "Modo cursor, modo digitação, botão flutuante e modo streaming",
+                  "Sim",
+                  "Sim"
+                ],
+                [
+                  "Modelos FPS, MOBA, Ação em mundo aberto e Geral",
+                  "Sim",
+                  "Sim"
+                ],
+                [
+                  "Exportação e backup de esquemas",
+                  "Sim",
+                  "Sim"
+                ],
+                [
+                  "Jogos e esquemas",
+                  "Quantidade limitada",
+                  "Ilimitados"
+                ],
+                [
+                  "Esquemas de teclas predefinidos para jogos",
+                  "Não",
+                  "Sim"
+                ],
+                [
+                  "Combinações com modificadores (Shift, Ctrl ou Alt mais uma tecla)",
+                  "Não",
+                  "Sim"
+                ],
+                [
+                  "Curvas de sensibilidade, X e Y separados, suavização e sensibilidade própria para o zoom da mira",
+                  "Não",
+                  "Sim"
+                ],
+                [
+                  "Teclas da roda do mouse",
+                  "Não",
+                  "Sim"
+                ],
+                [
+                  "Macros de uma tecla, troca de cena, teclas Toggle e de sequência",
+                  "Não",
+                  "Sim"
+                ],
+                [
+                  "Smart Cast para MOBA",
+                  "Não",
+                  "Sim"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "O que dá para fazer sem o Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você pode começar com um modelo de gênero ou um esquema em branco, arrastar as teclas até os botões do seu jogo e jogar. Mudar a sensibilidade do mouse durante a partida, inverter o eixo Y, a tecla da mira (zoom) e a mira fixa na tela (crosshair) também são grátis."
+            }
+          ]
+        },
+        {
+          "heading": "Como testar os recursos Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ao salvar ou importar um esquema que usa um recurso Pro, você tem alguns testes grátis antes de precisar do Pro. Os esquemas predefinidos para jogos precisam do Pro; sem ele, comece com um modelo grátis."
+            }
+          ]
+        },
+        {
+          "heading": "Como comprar e restaurar o Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você compra o Wasdo Pro dentro do app, pelo Google Play. Em um celular novo, entre na Play Store com a mesma conta do Google e vá em Configurações → Restaurar compra."
+            },
+            {
+              "type": "p",
+              "text": "Nas regiões onde o Google Play não vende o Wasdo Pro, os recursos Pro ficam liberados para você."
+            },
+            {
+              "type": "p",
+              "text": "Se você comprou o Wasdo Pro e ele não funciona com a sua configuração, mande um e-mail para feedback@dapplebyte.com em até 7 dias após a compra para receber o reembolso."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "is-wasdo-safe-accessibility-permission",
+          "mouse-camera-feel-mobile-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-safe-accessibility-permission",
+      "question": "O Wasdo é seguro? Para que serve a permissão de acessibilidade",
+      "description": "O Wasdo usa a acessibilidade para ler seu teclado e mouse e fazer toques. Ele não lê, não armazena e não envia o conteúdo da sua tela.",
+      "answer": "O Wasdo, feito pela DappleByte, usa a permissão de acessibilidade do Android para transformar os comandos do seu teclado e mouse em toques no jogo que está na sua frente. Ele não lê, não armazena e não envia o que aparece na sua tela, o que você digita nem suas senhas. Você não cria conta e pode desativar os relatórios de uso e de falhas nas configurações.",
+      "sections": [
+        {
+          "heading": "O que o serviço de acessibilidade observa",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "O que ele usa",
+                "Por quê"
+              ],
+              "rows": [
+                [
+                  "Qual app está em primeiro plano",
+                  "Para carregar o esquema certo e manter a sobreposição oculta nos outros apps"
+                ],
+                [
+                  "Os comandos do seu teclado e mouse enquanto um mapeamento está em execução",
+                  "Para fazer os toques e deslizes que você configurou"
+                ],
+                [
+                  "Se você tocou em um campo de texto enquanto o Wasdo controla o mouse, nunca o que está escrito nele",
+                  "Para sair da frente e deixar você digitar"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "O que sai do seu celular",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Wasdo envia relatórios de uso e de falhas e os nomes de pacote dos jogos que você mesmo adiciona. Ele nunca coleta uma lista dos outros apps do seu aparelho. Não tem anúncios. As teclas pressionadas e os movimentos do mouse são processados no seu aparelho e nunca são armazenados nem enviados."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Abra Configurações → Privacidade no Wasdo.",
+                "Desative “Enviar relatórios de uso e de falhas”.",
+                "Desative “Ajude a melhorar o suporte a jogos” para parar de enviar os nomes dos jogos que você adiciona."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Alguns dados técnicos, como um ID de instalação aleatório, não são opcionais. A política de privacidade do Wasdo em dapplebyte.com/wasdo/privacy/ lista cada item e quem o recebe."
+            }
+          ]
+        },
+        {
+          "heading": "Como desativar a permissão",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O serviço só começa a funcionar depois que você o ativa nas configurações de acessibilidade do Android, e você pode desativá-lo ali a qualquer momento. A partir daí, o Wasdo não consegue ler seus comandos nem fazer toques, então suas teclas não fazem nada no jogo."
+            }
+          ]
+        },
+        {
+          "heading": "Quem faz o Wasdo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Wasdo é feito pela DappleByte, um estúdio independente, e está disponível no Google Play. Ele não tem vínculo com nenhuma publicadora de jogos. Você pode falar com o desenvolvedor em feedback@dapplebyte.com."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "mapper-without-root-adb-wireless-debugging",
+          "keyboard-mouse-ban-risk",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-android-tablet-shooters",
+      "question": "Como jogar jogos de tiro no tablet Android com teclado e mouse",
+      "description": "No tablet Android, conecte teclado e mouse, adicione o jogo de tiro no Wasdo e pressione Esc para travar o mouse e girar a câmera.",
+      "answer": "Conecte um teclado e um mouse comum ao tablet e mapeie os dois para os botões do jogo de tiro na tela com o Wasdo, um mapeador de teclado e mouse feito pela DappleByte. O WASD move seu personagem, o mouse gira a câmera e o Esc alterna entre o mouse travado e um cursor.",
+      "sections": [
+        {
+          "heading": "Como configurar um jogo de tiro",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instale o Wasdo no tablet e ative o serviço de acessibilidade dele quando o app pedir.",
+                "Conecte o teclado e o mouse antes de abrir o jogo. Uma capa com teclado serve para as teclas, mas o touchpad dela não consegue girar a câmera, então adicione um mouse comum.",
+                "Adicione o jogo no Wasdo e, na página dele, toque em “Novo esquema”.",
+                "Escolha o jogo em “Para este jogo” (Pro) ou comece com o modelo FPS grátis.",
+                "Confira se cada tecla está em cima do botão certo. Arraste as que estiverem fora do lugar e salve.",
+                "Abra o jogo e pressione Esc para travar o mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Modo câmera e modo cursor",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Modo",
+                "O que o mouse faz",
+                "Quando usar"
+              ],
+              "rows": [
+                [
+                  "Modo câmera",
+                  "Gira a visão",
+                  "Andar e atirar"
+                ],
+                [
+                  "Modo cursor",
+                  "Move um ponteiro para você clicar",
+                  "Menus, mapas e inventário"
+                ],
+                [
+                  "Modo digitação",
+                  "Move um ponteiro enquanto o teclado vai para o jogo",
+                  "Chat"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "O Esc alterna entre o modo câmera e o modo cursor. O Enter abre o modo digitação, a menos que seu esquema já use o Enter."
+            }
+          ]
+        },
+        {
+          "heading": "Jogos de tiro com esquema de teclas predefinido",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Jogo",
+                "Esquemas incluídos"
+              ],
+              "rows": [
+                [
+                  "Free Fire (FF)",
+                  "A pé, Dirigir, Passageiro, Avião"
+                ],
+                [
+                  "PUBG MOBILE",
+                  "A pé, Dirigir, Passageiro, Planador, Avião, Nadar"
+                ],
+                [
+                  "Call of Duty: Mobile",
+                  "Multijogador, Battle Royale"
+                ],
+                [
+                  "Standoff 2",
+                  "Um esquema"
+                ],
+                [
+                  "Blood Strike",
+                  "A pé, Dirigir"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Os esquemas predefinidos fazem parte do Wasdo Pro e seguem o layout padrão de botões de cada jogo. A câmera com mouse no Standoff 2 precisa do Android 11 ou mais recente."
+            }
+          ]
+        },
+        {
+          "heading": "Jogos de tiro sem esquema predefinido",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O modelo FPS tem teclas para WASD, câmera com mouse, atirar, mira, pular, agachar, recarregar, interagir, granada e armas 1 a 3. Arraste-as até os botões do seu jogo. Alguns jogos detectam teclados e mouses externos e podem restringir contas, então confira as regras antes das partidas ranqueadas."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "mouse-camera-feel-mobile-shooters",
+          "connect-keyboard-mouse-to-android",
+          "keyboard-mouse-ban-risk"
+        ]
+      }
+    },
+    {
+      "slug": "phone-mapper-vs-pc-emulator",
+      "question": "Teclado e mouse no celular ou emulador no PC: qual usar para jogos de celular?",
+      "description": "Um emulador roda o jogo de celular no computador. Um app de mapeamento como o Wasdo permite usar teclado e mouse no jogo do seu celular.",
+      "answer": "Depende de onde você quer que o jogo rode. Um emulador de PC roda o jogo de celular em um computador, então você precisa de um computador. Um app de mapeamento como o Wasdo, feito pela DappleByte, funciona no celular ou tablet Android, com o jogo que você já tem instalado nele.",
+      "sections": [
+        {
+          "heading": "Lado a lado",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "O que comparar",
+                "App de mapeamento no celular",
+                "Emulador de PC"
+              ],
+              "rows": [
+                [
+                  "Onde o jogo roda",
+                  "No seu celular ou tablet Android",
+                  "Em um computador"
+                ],
+                [
+                  "Computador",
+                  "Não precisa",
+                  "Precisa"
+                ],
+                [
+                  "Onde o teclado e o mouse são conectados",
+                  "No celular ou tablet, por USB, receptor de 2,4 GHz ou Bluetooth",
+                  "No computador"
+                ],
+                [
+                  "Instalação do jogo",
+                  "A que já está no seu celular",
+                  "Outra instalação, dentro do emulador"
+                ],
+                [
+                  "Conta e progresso",
+                  "Os que já estão no seu celular",
+                  "Você entra na conta do jogo dentro do emulador"
+                ],
+                [
+                  "Tela",
+                  "A do celular ou tablet, ou uma tela que o espelha",
+                  "O monitor do computador"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Do que o Wasdo precisa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você precisa de um teclado físico, um mouse comum e uma forma de conectá-los, como um hub USB-C ou Bluetooth. O Wasdo usa uma única permissão de acessibilidade. Ele não precisa de root, ADB nem computador."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Ative o serviço de acessibilidade do Wasdo.",
+                "Conecte o teclado e o mouse ao celular.",
+                "Adicione o jogo e coloque as teclas em cima dos botões dele, a partir de um modelo ou de um esquema de teclas predefinido (Pro).",
+                "Abra o jogo no celular e jogue."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Do que um emulador de PC precisa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você precisa de um computador, do programa do emulador e do jogo instalado dentro do emulador. O teclado e o mouse são os que estão conectados a esse computador."
+            }
+          ]
+        },
+        {
+          "heading": "Perguntas para decidir",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tem um computador onde você joga? Se não tem, a opção que sobra é o app de mapeamento. Você quer usar o jogo do jeito que está no seu celular, com a mesma conta? Um app de mapeamento deixa o jogo onde ele está."
+            },
+            {
+              "type": "p",
+              "text": "Alguns jogos de celular detectam teclados e mouses externos e podem restringir as contas que os usam. O Wasdo não se esconde nem contorna isso, então confira antes as regras do jogo."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "external-monitor-keyboard-mouse-android",
+          "mapper-without-root-adb-wireless-debugging"
+        ]
+      }
+    },
+    {
+      "slug": "chromebook-keyboard-mouse-android-games",
+      "question": "Como usar o teclado e o mouse do Chromebook em jogos de Android",
+      "description": "O Wasdo detecta teclado e mouse no Chromebook desde a versão 2.0.8. Use o teclado integrado com um mouse comum, não o touchpad.",
+      "answer": "Use o teclado integrado do Chromebook com um mouse comum e mapeie os dois para os botões do jogo na tela. O Wasdo, um mapeador de teclado e mouse para Android feito pela DappleByte, detecta teclados e mouses de Chromebook desde a versão 2.0.8, lançada em 22 de dezembro de 2026. O touchpad não consegue girar a câmera.",
+      "sections": [
+        {
+          "heading": "Do que você precisa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Você precisa de um Chromebook que possa instalar apps Android pelo Google Play, um mouse comum USB ou Bluetooth e o Wasdo 2.0.8 ou mais recente. O teclado integrado já basta para as teclas. O Wasdo não precisa de root, ADB nem de outro computador."
+            }
+          ]
+        },
+        {
+          "heading": "Como configurar",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Instale o Wasdo pelo Google Play ou atualize para a versão 2.0.8 ou mais recente.",
+                "Ative o serviço de acessibilidade do Wasdo quando o app pedir.",
+                "Conecte o mouse antes de abrir o jogo.",
+                "Adicione seu jogo no Wasdo e, na página dele, toque em “Novo esquema”.",
+                "Escolha um esquema de teclas predefinido em “Para este jogo” (Pro) ou comece com um modelo de gênero grátis.",
+                "Arraste até o botão certo as teclas que estiverem fora do lugar e salve.",
+                "Abra o jogo e pressione Esc para travar o mouse. Se o mouse não travar na primeira vez, pressione Esc de novo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Teclas úteis durante o jogo",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Tecla",
+                "O que faz"
+              ],
+              "rows": [
+                [
+                  "Esc",
+                  "Alterna entre o modo câmera e o modo cursor"
+                ],
+                [
+                  "Enter",
+                  "Abre o modo digitação para o chat do jogo, a menos que seu esquema use o Enter"
+                ],
+                [
+                  "[ e ]",
+                  "Deixam a câmera mais lenta ou mais rápida enquanto você está no modo câmera"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Limites conhecidos no Chromebook",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O touchpad não consegue girar a câmera no Wasdo, então a câmera com mouse precisa de um mouse separado."
+            },
+            {
+              "type": "p",
+              "text": "Assim como no celular, alguns poucos jogos bloqueiam toques simulados, e alguns jogos detectam teclados e mouses externos e podem restringir as contas que os usam."
+            },
+            {
+              "type": "p",
+              "text": "Se o teclado ou o mouse não for detectado, abra Configurações → Ajuda e suporte → Assistente de conexão no Wasdo. Se não resolver, mande um e-mail para feedback@dapplebyte.com com o modelo do seu Chromebook e o jogo."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mouse-camera-feel-mobile-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "external-monitor-keyboard-mouse-android",
+      "question": "Como jogar jogos de Android no monitor ou na TV com teclado e mouse",
+      "description": "Espelhe o celular ou tablet Android no monitor ou na TV. O Wasdo funciona no modo espelhamento, não no modo desktop do Samsung DeX.",
+      "answer": "Espelhe seu celular ou tablet no monitor ou na TV e conecte o teclado e o mouse ao celular ou tablet. Quando a tela externa espelha o aparelho, o Wasdo, o mapeador de teclado e mouse feito pela DappleByte, funciona do mesmo jeito que no aparelho, inclusive o modo câmera. O modo desktop do Samsung DeX não é compatível.",
+      "sections": [
+        {
+          "heading": "Como configurar",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Conecte o monitor ou a TV e configure para espelhar seu celular ou tablet.",
+                "Em um dispositivo Samsung, desative o DeX nas configurações rápidas para mudar para o espelhamento.",
+                "Conecte o teclado e o mouse ao celular ou tablet com um hub USB, um receptor de 2,4 GHz ou por Bluetooth.",
+                "Abra o Wasdo e confira se a tela inicial mostra os dois dispositivos.",
+                "Inicie o jogo pelo Wasdo e pressione Esc para travar o mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Espelhamento ou modo estendido",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Modo da tela",
+                "O que funciona no Wasdo"
+              ],
+              "rows": [
+                [
+                  "Espelhamento de tela",
+                  "Teclas, modo câmera, botão flutuante e avisos na tela, como no aparelho"
+                ],
+                [
+                  "Modo estendido (Samsung DeX ou uma tela conectada em celulares Pixel recentes)",
+                  "Teclas, se a janela do jogo estiver maximizada. O modo câmera, o botão flutuante e os avisos na tela podem não estar disponíveis."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Se um jogo abrir em uma tela estendida, o Wasdo mostra um aviso pedindo para mudar para o espelhamento de tela."
+            }
+          ]
+        },
+        {
+          "heading": "Portas e cabos",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Uma tela com cabo precisa de um celular ou tablet com porta USB-C que transmita vídeo, e nem todo aparelho tem isso. Se a tela ocupar a única porta USB-C, use um hub com saída de vídeo e portas USB, ou conecte o teclado e o mouse por Bluetooth."
+            }
+          ]
+        },
+        {
+          "heading": "Se algo não estiver certo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Se o som for para a tela externa e você não conseguir ouvir, toque em “Saída de mídia” nas configurações rápidas e escolha seu aparelho."
+            },
+            {
+              "type": "p",
+              "text": "Se o mouse não girar a câmera, confira se a tela está no modo espelhamento e pressione Esc mais uma vez. Um touchpad não consegue girar a câmera, então use um mouse comum."
+            },
+            {
+              "type": "p",
+              "text": "Se o Wasdo não mostrar seu teclado ou mouse, abra Configurações → Ajuda e suporte → Assistente de conexão."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "phone-mapper-vs-pc-emulator",
+          "keyboard-mouse-android-tablet-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "mouse-camera-feel-mobile-shooters",
+      "question": "Sensibilidade do mouse ruim em jogo de tiro no celular: o que ajustar",
+      "description": "Se a câmera do mouse está estranha em um jogo de tiro, ajuste primeiro esse jogo: no Wasdo, pressione [ para deixá-la mais lenta ou ] para acelerar.",
+      "answer": "Comece pela sensibilidade desse jogo. No Wasdo, o mapeador de teclado e mouse feito pela DappleByte, pressione [ para deixar a câmera mais lenta ou ] para deixá-la mais rápida enquanto está no modo câmera. Se a câmera estiver rápida ou lenta demais em todos os jogos, mude o ajuste que vale para todos.",
+      "sections": [
+        {
+          "heading": "Qual ajuste resolve cada problema",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "O que você percebe",
+                "O que mudar no Wasdo"
+              ],
+              "rows": [
+                [
+                  "Rápida ou lenta demais em um jogo",
+                  "Pressione [ ou ], ou toque no botão flutuante, escolha “Sensibilidade do mouse” e toque em “Mais devagar” ou “Mais rápido”"
+                ],
+                [
+                  "Rápida demais em todos os jogos, por exemplo com um mouse de DPI alto",
+                  "Diminua “Câmera · todos os jogos”"
+                ],
+                [
+                  "A velocidade na vertical é diferente da horizontal",
+                  "“Proporção vertical”, em “Avançado (valores)”"
+                ],
+                [
+                  "Empurrar o mouse para a frente faz olhar para baixo",
+                  "Desative “Inverter eixo Y” no esquema"
+                ],
+                [
+                  "Empurrar o mouse para a frente gira a câmera para o lado",
+                  "“Direção do mouse”"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "“Câmera · todos os jogos”, “Avançado (valores)” e “Direção do mouse” ficam em Configurações → Teclado e mouse → Sensibilidade do mouse e mira. Se o seu esquema já usa [ ou ], essas teclas não mudam a velocidade."
+            }
+          ]
+        },
+        {
+          "heading": "Confira a sensibilidade do próprio jogo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Os esquemas de teclas predefinidos são ajustados para a sensibilidade padrão de cada jogo. Se você mudou a sensibilidade dentro do jogo, use “Mais devagar” ou “Mais rápido” no Wasdo para compensar."
+            },
+            {
+              "type": "p",
+              "text": "Desde a versão 2.0.9, a câmera gira na mesma velocidade em Free Fire, PUBG MOBILE, Call of Duty: Mobile, Standoff 2 e Blood Strike com a mesma sensibilidade no Wasdo."
+            }
+          ]
+        },
+        {
+          "heading": "Se a câmera pula ou trava",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Wasdo gira a câmera deslizando um dedo pela tela. Quando esse dedo chega à borda, ele é levantado e recomeça, e o jogo vê uma pequena interrupção. Quanto mais rápido você gira, mais isso acontece."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Abra o esquema e confira se o círculo “Câmera com mouse” está na parte da tela que o jogo usa para girar a câmera, longe dos botões.",
+                "Pressione [ durante o jogo para deixar a câmera mais lenta.",
+                "Se depois disso ela girar devagar demais, aumente a sensibilidade da câmera no jogo."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Ajustes mais finos no Wasdo Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "O Pro acrescenta sensibilidade horizontal e vertical separadas por esquema, uma curva de aceleração, suavização e sensibilidade própria para o zoom da mira. A aceleração dá mais precisão em movimentos lentos e gira mais em movimentos rápidos. A suavização reduz a tremedeira e adiciona um pequeno atraso."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "keyboard-mouse",
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-android-tablet-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    }
+  ]
+}

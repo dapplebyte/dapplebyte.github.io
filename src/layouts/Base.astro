@@ -138,6 +138,19 @@ const accentStyle = product || accent ? productStyle({ accent: accent ?? product
     line-height: 1.75;
   }
 
+  /* The mono face has no Arabic: the fallback is a typewriter face that stretches every word. */
+  html:lang(ar) {
+    --font-mono: var(--font-sans);
+  }
+
+  /* Letter spacing pulls joined scripts apart: Arabic letters stop connecting, Devanagari conjuncts split. */
+  :lang(ar),
+  :lang(ar) *,
+  :lang(hi),
+  :lang(hi) * {
+    letter-spacing: 0 !important;
+  }
+
   a {
     color: var(--accent);
     text-underline-offset: 3px;

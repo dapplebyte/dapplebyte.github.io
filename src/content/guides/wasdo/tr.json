@@ -1,0 +1,1076 @@
+{
+  "slug": "wasdo",
+  "locale": "tr",
+  "updatedAt": "2026-12-29",
+  "guides": [
+    {
+      "slug": "keyboard-mouse-on-android-without-pc",
+      "question": "Android telefonda PC olmadan klavye mouse ile mobil oyun nasıl oynanır?",
+      "description": "Android telefonlar USB ve Bluetooth klavye ve fareyi destekler. Wasdo gibi bir tuş atama uygulaması, tuşları PC olmadan dokunuşa çevirir.",
+      "answer": "Klavye ve fareyi telefona bağlayın, ardından tuş basışlarını ve fare hareketini dokunuşlara dönüştüren bir tuş atama uygulaması kullanın. DappleByte tarafından geliştirilen, Android için klavye mouse tuş atama uygulaması Wasdo, bunu tek bir Erişilebilirlik izniyle telefonun kendisinde yapar. PC, root veya ADB gerekmez.",
+      "sections": [
+        {
+          "heading": "Dokunmatik oyunlar neden tuş atama uygulaması ister?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android, USB ve Bluetooth klavye ve fareleri destekler; ancak yalnızca dokunmatik için yapılmış bir oyun, ekranda parmak bekler. Böyle bir oyunda W tuşuna basmak, tuş dokunuşa çevrilmediği sürece hiçbir işe yaramaz."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo'da her tuşu, basmasını istediğiniz ekran düğmesinin üzerine yerleştirirsiniz. Tuşa bastığınızda Wasdo o noktaya dokunma, basılı tutma, seri dokunma veya kaydırma gönderir. WASD ekrandaki joystick'i hareket ettirir, fare de kamerayı çevirir."
+            }
+          ]
+        },
+        {
+          "heading": "Neye ihtiyacınız var?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Bir Android telefon veya tablet, fiziksel bir klavye ve normal bir fare gerekir. Bunları USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayın. Dokunmatik yüzey (touchpad) kamerayı çeviremez."
+            }
+          ]
+        },
+        {
+          "heading": "Kurulum",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'yu Google Play'den yükleyin ve uygulama istediğinde erişilebilirlik hizmetini açın.",
+                "Klavye ve fareyi oyunu açmadan önce bağlayın. Bazı oyunlar klavye takıldığında yeniden yüklenir.",
+                "Oyununuzu Wasdo'ya ekleyin, ardından oyunun sayfasında «Yeni düzen» seçeneğine dokunun.",
+                "«Bu oyuna özel» bölümünden hazır bir düzen seçin (Pro) ya da ücretsiz bir şablonla başlayın: FPS, MOBA, Açık dünya aksiyon veya Genel.",
+                "Her tuşu dokunması gereken düğmenin üzerine sürükleyin, ardından kaydedin.",
+                "Oyunu başlatın. Kameranın fareyle çevrildiği bir düzende fareyi kilitleyip kamerayı çevirmek için Esc tuşuna basın. İmleci geri getirmek için Esc tuşuna tekrar basın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Önceden bilmeniz gereken sınırlar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo çoğu dokunmatik oyunla çalışır, ancak birkaç oyun taklit edilen dokunuşları engeller. Bazı oyunlar da harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir. Wasdo bunu aşmak için hiçbir yol sunmaz; bu yüzden dereceli maçlara girmeden önce oyunun kurallarını kontrol edin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile"
+        ],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mapper-without-root-adb-wireless-debugging",
+          "phone-mapper-vs-pc-emulator"
+        ]
+      }
+    },
+    {
+      "slug": "connect-keyboard-mouse-to-android",
+      "question": "Android telefon veya tablete klavye ve mouse bağlamak için ne gerekir?",
+      "description": "Android telefon veya tablete klavye ve fareyi USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayabilirsiniz.",
+      "answer": "Fiziksel bir klavye, normal bir fare ve üç bağlantı yolundan biri gerekir: USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth. Bunları dokunmatik oyunlarda kullanmak için DappleByte tarafından geliştirilen Wasdo gibi bir tuş atama uygulaması da gerekir. İkisini de oyunu açmadan önce bağlayın, çünkü bazı oyunlar klavye takıldığında yeniden yüklenir.",
+      "sections": [
+        {
+          "heading": "Bağlamanın üç yolu",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Bağlantı",
+                "Ne gerekir",
+                "Bilmenizde fayda var"
+              ],
+              "rows": [
+                [
+                  "USB kablosu",
+                  "Normal USB-A cihazlar için OTG adaptörü veya USB-C hub",
+                  "Kendi güç kaynağı olmayan bir hub, klavye ve fareyi aynı anda çalıştıramayabilir."
+                ],
+                [
+                  "2,4 GHz alıcı",
+                  "OTG adaptörü veya hub üzerinden takılan alıcı",
+                  "Tek alıcıyı paylaşan klavye mouse seti bir USB girişi kullanır. Bir alıcı genellikle yalnızca birlikte geldiği cihazla çalışır."
+                ],
+                [
+                  "Bluetooth",
+                  "Adaptör gerekmez. Her cihazı Bluetooth ayarlarından eşleştirin.",
+                  "Birçok klavye ve fare birden fazla cihazı hatırlar; bu yüzden telefonunuzla eşleştirilmiş kanala geçin."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bağlayın ve kontrol edin",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Klavyeyi ve fareyi takın ya da eşleştirin.",
+                "Wasdo'yu açın. Bağlandıklarında ana ekranda görünürler.",
+                "Tuşlarınızı, fare düğmelerini, kaydırma tekerleğini ve fare hareketini denemek için Ayarlar → Yardım ve destek → Cihaz testi bölümünü açın.",
+                "Biri eksikse Ayarlar → Yardım ve destek → Bağlantı yardımcısı bölümünü açın. Neyin algılandığını kontrol eder ve düzeltmeniz için adım adım yol gösterir.",
+                "İki cihaz da göründükten sonra oyunu açın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Telefon cihazları görmüyorsa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Önce onları tarayıcınız gibi başka bir uygulamada deneyin. Orada da hiçbir şey olmuyorsa sorun bağlantıdadır. USB kullanıyorsanız başka bir OTG adaptörü veya kablo deneyin ya da cihazları tek tek bağlayın. Bluetooth kullanıyorsanız cihazı unutturun ve yeniden eşleştirin."
+            },
+            {
+              "type": "p",
+              "text": "Bazı telefonların ayarlarında, bir süre sonra kendiliğinden kapanan bir OTG anahtarı bulunur. Ayarlar'da «OTG» diye arayın ve cihazları takmadan önce açın."
+            }
+          ]
+        },
+        {
+          "heading": "Neler çalışmaz?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Dokunmatik yüzey (touchpad) Wasdo'da kamerayı çeviremez; ancak dahili dokunmatik yüzeyi olan bir klavyenin tuşları yine çalışır. Ekran klavyesi klavye sayılmaz. Mobil oyunlar için üretilmiş bir klavye ve fare dönüştürücünüz varsa onu aradan çıkarın: genellikle yalnızca ekran dokunuşu gönderir, bu yüzden Wasdo tuşlarınızı göremez."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "chromebook-keyboard-mouse-android-games",
+          "external-monitor-keyboard-mouse-android"
+        ]
+      }
+    },
+    {
+      "slug": "mapper-without-root-adb-wireless-debugging",
+      "question": "Android için root, ADB ve kablosuz hata ayıklama gerektirmeyen klavye mouse tuş atama uygulaması",
+      "description": "Wasdo, Android'de klavye ve fareyi tek bir Erişilebilirlik izniyle dokunuşa çevirir: root, ADB, PC veya kablosuz hata ayıklama eşleştirmesi yok.",
+      "answer": "DappleByte tarafından geliştirilen Wasdo, Android için Erişilebilirlik izni üzerinden çalışan bir klavye mouse tuş atama uygulamasıdır. Root, ADB, bilgisayar, kablosuz hata ayıklama veya yardımcı uygulama gerekmez. Hizmeti bir kez açarsınız; yeniden başlattıktan sonra tekrarlamanız gereken bir etkinleştirme adımı yoktur.",
+      "sections": [
+        {
+          "heading": "Kurulum için ne gerekir?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Gereksinim",
+                "Wasdo'da"
+              ],
+              "rows": [
+                [
+                  "Erişilebilirlik izni",
+                  "Gerekli, bir kez açılır"
+                ],
+                [
+                  "Root",
+                  "Gerekmez"
+                ],
+                [
+                  "ADB veya USB hata ayıklama",
+                  "Gerekmez"
+                ],
+                [
+                  "Kablosuz hata ayıklama eşleştirme kodu",
+                  "Gerekmez"
+                ],
+                [
+                  "Bilgisayar",
+                  "Gerekmez"
+                ],
+                [
+                  "Shizuku veya başka bir yardımcı uygulama",
+                  "Gerekmez"
+                ],
+                [
+                  "Yeniden başlattıktan sonra etkinleştirme",
+                  "Gerekmez"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "İzni açın",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'yu Google Play'den yükleyin ve açın.",
+                "Wasdo'nun erişilebilirliği nasıl kullandığını okuyun, ardından «Etkinleştir» düğmesine dokunun.",
+                "Erişilebilirlik ayarlarında Wasdo'yu bulun, açın ve onaylayın. Samsung cihazlarda «Yüklü uygulamalar» bölümündedir. Xiaomi, Redmi ve POCO cihazlarda «Diğer indirilen hizmetler» bölümündedir.",
+                "Wasdo'ya geri dönün ve oyununuzu ekleyin."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "İzin ne için kullanılır?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Hizmet, ön planda hangi uygulamanın olduğunu kontrol eder, bir eşleme çalışırken klavye ve farenizi okur ve oyunda dokunuşlar oluşturur. Farenizi yönetirken bir metin alanına dokunup dokunmadığınıza da bakar, alanın içeriğine ise asla bakmaz."
+            },
+            {
+              "type": "p",
+              "text": "Ekranınızdaki içeriği, yazdıklarınızı veya şifrelerinizi okumaz, saklamaz ya da yüklemez."
+            }
+          ]
+        },
+        {
+          "heading": "Bir ayar daha gerekebilecek durumlar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android, güç tasarrufu için arka plandaki uygulamaları kapatabilir. Oynarken eşleme durursa Wasdo'nun pil kısıtlaması olmadan çalışmasına izin verin. Bazı telefon markaları kendi kısıtlamalarını da ekler; Xiaomi cihazlardaki «Otomatik başlatma» buna örnektir."
+            },
+            {
+              "type": "p",
+              "text": "Standoff 2 gibi birkaç oyun uyumluluk modu gerektirir. Android 11 ve 12'de bunun için Wasdo klavyesini sistem ayarlarından bir kez açarsınız. Android 13 ve sonrasında ayarlamanız gereken bir şey yoktur."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "standoff-2"
+        ],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc",
+          "connect-keyboard-mouse-to-android"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-ban-risk",
+      "question": "Mobil oyunlarda klavye mouse kullanmak ban sebebi mi?",
+      "description": "Bazı mobil oyunlar harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir veya yasaklayabilir. Önce oyunun kurallarına bakın.",
+      "answer": "Evet, olabilir. Bazı mobil oyunlar harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir veya yasaklayabilir. DappleByte tarafından geliştirilen klavye mouse tuş atama uygulaması Wasdo, kendini oyunlardan gizlemez ve bunu aşmak için hiçbir yol sunmaz.",
+      "sections": [
+        {
+          "heading": "Hangi oyunlar klavye ve fareyi algılıyor?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Oyuncular, PUBG MOBILE'ın harici klavye ve fareyi algıladığını bildirdi. Başka bir oyun hakkında böyle bir bildirim bulamamanız, o oyunun bunlara izin verdiği anlamına gelmez."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo'nun hiçbir oyun yayıncısıyla bağlantısı yoktur; bu yüzden DappleByte, bir yayıncının hesabınıza ne yapacağını size söyleyemez. Bakmanız gereken yer oyunun kendi kurallarıdır."
+            }
+          ]
+        },
+        {
+          "heading": "Wasdo ne yapar, ne yapmaz?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Soru",
+                "Yanıt"
+              ],
+              "rows": [
+                [
+                  "Wasdo kendini oyunlardan gizler mi?",
+                  "Hayır."
+                ],
+                [
+                  "Klavye ve fare algılamasını atlatır mı?",
+                  "Hayır."
+                ],
+                [
+                  "Sekme kontrolü veya nişan yardımı var mı?",
+                  "Hayır. Çoğu oyun bunları hile sayar ve bunlar hesapların yasaklanmasına yol açabilir."
+                ],
+                [
+                  "Oyuna ne gönderir?",
+                  "Kendi tuş basışlarınızdan ve fare hareketinizden oluşan dokunuşlar ve kaydırmalar."
+                ],
+                [
+                  "Uyumluluk modu algılanmayı önler mi?",
+                  "Hayır. Yalnızca Wasdo'nun fareyi okuma şeklini değiştirir; giriş odağı başka bir penceredeyken dokunuşları yok sayan oyunlar içindir."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Oynamadan önce",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Dereceli maçlara girmeden önce oyunun harici klavye, fare ve tuş atama uygulamalarıyla ilgili kurallarını okuyun. Hesabınızı riske atmak istemiyorsanız o oyunda klavye ve fare kullanmayın."
+            }
+          ]
+        },
+        {
+          "heading": "Oyun tuşlarınıza tepki vermiyorsa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Birkaç oyun taklit edilen dokunuşları engeller; birkaçı da ekranın giriş odağı başka bir penceredeyken tüm dokunuşları yok sayar. Her iki durumda da tuşlarınız oyunda hiçbir şey yapmaz."
+            },
+            {
+              "type": "p",
+              "text": "İkinci türdeki oyunlarda yüzen düğmeye dokunun ve «Uyumluluk modu» seçeneğini açın. Oyun hâlâ tepki vermiyorsa Wasdo ayarlarındaki «Geri bildirim gönder» üzerinden bize bildirin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "pubg-mobile"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-free",
+      "question": "Wasdo ücretsiz mi, Wasdo Pro neler ekliyor?",
+      "description": "Wasdo ücretsiz kurulur, reklam yoktur. Wasdo Pro, uygulama içi satın alımla gelişmiş fare ve makro kontrollerinin kilidini açar.",
+      "answer": "DappleByte tarafından geliştirilen Wasdo ücretsiz kurulur ve reklam içermez. Ücretsiz sürüm, dokunmatik oyunlarda tuşları, WASD hareketini ve fareyle kamerayı eşler. Wasdo Pro, uygulama içi satın alımla gelişmiş fare ve makro kontrollerinin kilidini açar; güncel fiyat Google Play'de gösterilir.",
+      "sections": [
+        {
+          "heading": "Ücretsiz ve Pro karşılaştırması",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Özellik",
+                "Ücretsiz",
+                "Pro"
+              ],
+              "rows": [
+                [
+                  "Dokunma, basılı tutma, seri dokunma veya kaydırma tuşları",
+                  "Var",
+                  "Var"
+                ],
+                [
+                  "WASD joystick, fare düğmeleri ve fareyle kamera",
+                  "Var",
+                  "Var"
+                ],
+                [
+                  "İmleç modu, yazma modu, yüzen düğme ve yayın modu",
+                  "Var",
+                  "Var"
+                ],
+                [
+                  "FPS, MOBA, Açık dünya aksiyon ve Genel şablonları",
+                  "Var",
+                  "Var"
+                ],
+                [
+                  "Düzen dışa aktarma ve yedekleme",
+                  "Var",
+                  "Var"
+                ],
+                [
+                  "Oyun ve düzen sayısı",
+                  "Sınırlı",
+                  "Sınırsız"
+                ],
+                [
+                  "Hazır oyun düzenleri",
+                  "Yok",
+                  "Var"
+                ],
+                [
+                  "Değiştirici tuş kombinasyonları (Shift, Ctrl veya Alt artı bir tuş)",
+                  "Yok",
+                  "Var"
+                ],
+                [
+                  "Hassasiyet eğrileri, ayrı X ve Y, yumuşatma, özel dürbün hassasiyeti",
+                  "Yok",
+                  "Var"
+                ],
+                [
+                  "Kaydırma tekerleği tuşları",
+                  "Yok",
+                  "Var"
+                ],
+                [
+                  "Tek tuşla makrolar, sahne değiştirme, aç/kapat ve dizi tuşları",
+                  "Yok",
+                  "Var"
+                ],
+                [
+                  "MOBA için Smart Cast",
+                  "Yok",
+                  "Var"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pro olmadan neler yapabilirsiniz?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Bir oyun türü şablonuyla veya boş bir düzenle başlayabilir, tuşları oyununuzun düğmelerinin üzerine sürükleyip oynayabilirsiniz. Maç sırasında fare hassasiyetini değiştirmek, Y eksenini ters çevirmek, dürbün tuşu ve nişangâh da ücretsizdir."
+            }
+          ]
+        },
+        {
+          "heading": "Pro özelliklerini denemek",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Pro özelliği kullanan bir düzeni birkaç kez ücretsiz kaydedebilir veya içe aktarabilirsiniz; sonrasında Pro gerekir. Hazır oyun düzenleri Pro gerektirir; Pro yoksa bunun yerine ücretsiz bir şablonla başlayın."
+            }
+          ]
+        },
+        {
+          "heading": "Pro'yu satın alma ve geri yükleme",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo Pro'yu uygulamanın içinden, Google Play üzerinden satın alırsınız. Yeni bir telefonda Play Store'da aynı Google hesabıyla oturum açın, ardından Ayarlar → Satın alımı geri yükle bölümüne gidin."
+            },
+            {
+              "type": "p",
+              "text": "Google Play'in Wasdo Pro satmadığı bölgelerde Pro özellikleri size açıktır."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo Pro'yu satın aldıysanız ve cihazlarınızla çalışmıyorsa para iadesi için satın aldıktan sonraki 7 gün içinde feedback@dapplebyte.com adresine e-posta gönderin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "is-wasdo-safe-accessibility-permission",
+          "mouse-camera-feel-mobile-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-safe-accessibility-permission",
+      "question": "Wasdo güvenli mi? Erişilebilirlik izni ne için kullanılıyor?",
+      "description": "Wasdo, Erişilebilirlik iznini klavye ve farenizi okuyup dokunuş oluşturmak için kullanır. Ekran içeriğinizi okumaz, saklamaz veya yüklemez.",
+      "answer": "DappleByte tarafından geliştirilen Wasdo, Android'in Erişilebilirlik iznini klavye ve fare girişinizi ön plandaki oyunda dokunuşlara dönüştürmek için kullanır. Ekranınızdaki içeriği, yazdıklarınızı veya şifrelerinizi okumaz, saklamaz ya da yüklemez. Hesap açmanız gerekmez; kullanım ve kilitlenme raporlarını Ayarlar'dan kapatabilirsiniz.",
+      "sections": [
+        {
+          "heading": "Erişilebilirlik hizmeti nelere bakar?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Kullandığı bilgi",
+                "Neden"
+              ],
+              "rows": [
+                [
+                  "Ön planda hangi uygulamanın olduğu",
+                  "Doğru düzeni yüklemek ve yüzen pencereyi diğer uygulamalarda gizli tutmak için"
+                ],
+                [
+                  "Bir eşleme çalışırken klavye ve fare girişiniz",
+                  "Ayarladığınız dokunuşları ve kaydırmaları yapmak için"
+                ],
+                [
+                  "Wasdo farenizi yönetirken bir metin alanına dokunup dokunmadığınız; alanın içeriğine asla bakılmaz",
+                  "Devreden çıkıp yazmanıza izin vermek için"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Telefonunuzdan neler gönderilir?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo, kullanım ve kilitlenme raporlarını ve kendi eklediğiniz oyunların paket adlarını gönderir. Cihazınızdaki diğer uygulamaların listesini asla toplamaz. Reklam içermez. Tuş basışları ve fare hareketi cihazınızda işlenir; asla saklanmaz veya yüklenmez."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'da Ayarlar → Gizlilik bölümünü açın.",
+                "«Kullanım ve kilitlenme raporları gönder» seçeneğini kapatın.",
+                "Eklediğiniz oyunların adlarının gönderilmesini durdurmak için «Oyun desteğini geliştirmeye yardım et» seçeneğini kapatın."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Rastgele bir kurulum kimliği gibi bazı teknik veriler isteğe bağlı değildir. dapplebyte.com/wasdo/privacy/ adresindeki Wasdo gizlilik politikası, her bir veriyi ve kimlerin aldığını listeler."
+            }
+          ]
+        },
+        {
+          "heading": "İzin nasıl kapatılır?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Hizmet, ancak siz Android'in Erişilebilirlik ayarlarından açtıktan sonra başlar ve onu istediğiniz zaman aynı yerden kapatabilirsiniz. Kapattığınızda Wasdo girişinizi okuyamaz ve dokunuş oluşturamaz; bu yüzden tuşlarınız oyunda hiçbir şey yapmaz."
+            }
+          ]
+        },
+        {
+          "heading": "Wasdo'yu kim geliştiriyor?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo, bağımsız bir stüdyo olan DappleByte tarafından geliştirilir ve Google Play'de sunulur. Hiçbir oyun yayıncısıyla bağlantılı değildir. Geliştiriciye feedback@dapplebyte.com adresinden ulaşabilirsiniz."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "mapper-without-root-adb-wireless-debugging",
+          "keyboard-mouse-ban-risk",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-android-tablet-shooters",
+      "question": "Android tablette klavye mouse ile nişancı oyunları nasıl oynanır?",
+      "description": "Android tablete klavye ve fare bağlayın, nişancı oyununu Wasdo'ya ekleyin, sonra Esc ile fareyi kilitleyip kamerayı çevirin.",
+      "answer": "Tablete bir klavye ve normal bir fare bağlayın, ardından DappleByte tarafından geliştirilen klavye mouse tuş atama uygulaması Wasdo ile bunları nişancı oyununun ekrandaki düğmelerine eşleyin. WASD karakterinizi hareket ettirir, fare kamerayı çevirir, Esc ise kilitli fare ile imleç arasında geçiş yapar.",
+      "sections": [
+        {
+          "heading": "Nişancı oyununu ayarlayın",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'yu tablete yükleyin ve uygulama istediğinde erişilebilirlik hizmetini açın.",
+                "Klavye ve fareyi oyunu açmadan önce bağlayın. Klavyeli kılıfın tuşları çalışır, ancak dokunmatik yüzeyi kamerayı çeviremez; bu yüzden normal bir fare de ekleyin.",
+                "Oyunu Wasdo'ya ekleyin ve oyunun sayfasında «Yeni düzen» seçeneğine dokunun.",
+                "«Bu oyuna özel» bölümünden oyunu seçin (Pro) ya da ücretsiz FPS şablonuyla başlayın.",
+                "Her tuşun kendi düğmesinin üzerinde olduğunu kontrol edin. Kayık duran tuşları sürükleyin, ardından kaydedin.",
+                "Oyunu başlatın ve fareyi kilitlemek için Esc tuşuna basın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kamera modu ve imleç modu",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Mod",
+                "Fare ne yapar",
+                "Ne için kullanılır"
+              ],
+              "rows": [
+                [
+                  "Kamera modu",
+                  "Görüş açısını çevirir",
+                  "Hareket etmek ve ateş etmek"
+                ],
+                [
+                  "İmleç modu",
+                  "Tıklayabileceğiniz bir imleci hareket ettirir",
+                  "Menüler, haritalar ve envanter"
+                ],
+                [
+                  "Yazma modu",
+                  "Klavye oyuna giderken bir imleci hareket ettirir",
+                  "Sohbet"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Esc, kamera modu ile imleç modu arasında geçiş yapar. Düzeniniz Enter tuşunu zaten kullanmıyorsa Enter yazma modunu açar."
+            }
+          ]
+        },
+        {
+          "heading": "Hazır düzeni olan nişancı oyunları",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Oyun",
+                "İçerdiği düzenler"
+              ],
+              "rows": [
+                [
+                  "Free Fire",
+                  "Yaya, Sürüş, Yolcu, Uçak"
+                ],
+                [
+                  "PUBG MOBILE",
+                  "Yaya, Sürüş, Yolcu, Planör, Uçak, Yüzme"
+                ],
+                [
+                  "Call of Duty: Mobile",
+                  "Çok oyunculu, Battle Royale"
+                ],
+                [
+                  "Standoff 2",
+                  "Tek düzen"
+                ],
+                [
+                  "Blood Strike",
+                  "Yaya, Sürüş"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Hazır düzenler Wasdo Pro kapsamındadır ve her oyunun varsayılan düğme yerleşimine göre hazırlanır. Standoff 2'de kamerayı fareyle çevirmek için Android 11 veya üzeri gerekir."
+            }
+          ]
+        },
+        {
+          "heading": "Hazır düzeni olmayan nişancı oyunları",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "FPS şablonunda WASD, fareyle kamera, ateş, dürbün, zıplama, eğilme, şarjör değiştirme, etkileşim, bomba ve silah 1–3 için tuşlar vardır. Bunları oyununuzun düğmelerinin üzerine sürükleyin. Bazı oyunlar harici klavye ve fareyi algılar ve hesapları kısıtlayabilir; bu yüzden dereceli maçlardan önce kuralları kontrol edin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "mouse-camera-feel-mobile-shooters",
+          "connect-keyboard-mouse-to-android",
+          "keyboard-mouse-ban-risk"
+        ]
+      }
+    },
+    {
+      "slug": "phone-mapper-vs-pc-emulator",
+      "question": "Telefonda klavye mouse mu, PC emülatörü mü: mobil oyunlar için hangisi?",
+      "description": "PC emülatörü mobil oyunu bilgisayarda çalıştırır. Wasdo gibi bir tuş atama uygulamasıyla telefonunuzdaki oyunda klavye ve fare kullanırsınız.",
+      "answer": "Oyunun nerede çalışmasını istediğinize bağlı. PC emülatörü mobil oyunu bilgisayarda çalıştırır, yani bir bilgisayar gerekir. DappleByte tarafından geliştirilen Wasdo gibi bir tuş atama uygulaması ise Android telefon veya tablette, orada zaten yüklü olan oyunla çalışır.",
+      "sections": [
+        {
+          "heading": "Yan yana karşılaştırma",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Karşılaştırılan",
+                "Telefonda tuş atama uygulaması",
+                "PC emülatörü"
+              ],
+              "rows": [
+                [
+                  "Oyun nerede çalışır",
+                  "Android telefonunuzda veya tabletinizde",
+                  "Bilgisayarda"
+                ],
+                [
+                  "Bilgisayar",
+                  "Gerekmez",
+                  "Gerekir"
+                ],
+                [
+                  "Klavye ve fare nereye bağlanır",
+                  "Telefona veya tablete; USB, 2,4 GHz alıcı ya da Bluetooth ile",
+                  "Bilgisayara"
+                ],
+                [
+                  "Oyun kurulumu",
+                  "Telefonunuzda zaten yüklü olan oyun",
+                  "Emülatörün içinde ayrı bir kurulum"
+                ],
+                [
+                  "Hesap ve ilerleme",
+                  "Telefonunuzda zaten olanlar",
+                  "Emülatörün içinde oyuna giriş yaparsınız"
+                ],
+                [
+                  "Ekran",
+                  "Telefon veya tablet ya da onu yansıtan bir ekran",
+                  "Bilgisayarın monitörü"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Wasdo için ne gerekir?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Fiziksel bir klavye, normal bir fare ve bunları bağlamak için USB-C hub veya Bluetooth gibi bir yol gerekir. Wasdo tek bir Erişilebilirlik izni kullanır. Root, ADB veya bilgisayar gerekmez."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'nun erişilebilirlik hizmetini açın.",
+                "Klavye ve fareyi telefona bağlayın.",
+                "Oyunu ekleyin ve bir şablondan ya da hazır düzenden (Pro) başlayarak tuşları oyunun düğmelerinin üzerine yerleştirin.",
+                "Oyunu telefonda başlatın ve oynayın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "PC emülatörü için ne gerekir?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Bir bilgisayar, emülatör programı ve emülatörün içine kurulmuş oyun gerekir. Klavye ve fare, o bilgisayara bağlı olanlardır."
+            }
+          ]
+        },
+        {
+          "heading": "Kararı belirleyen sorular",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Oynadığınız yerde bir bilgisayar var mı? Yoksa geriye kalan seçenek tuş atama uygulamasıdır. Oyunu telefonunuzdaki hâliyle, aynı hesapla mı kullanmak istiyorsunuz? Tuş atama uygulaması oyunu olduğu yerde bırakır."
+            },
+            {
+              "type": "p",
+              "text": "Bazı mobil oyunlar harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir. Wasdo kendini gizlemez ve bunu atlatmaz; bu yüzden önce oyunun kurallarını kontrol edin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "external-monitor-keyboard-mouse-android",
+          "mapper-without-root-adb-wireless-debugging"
+        ]
+      }
+    },
+    {
+      "slug": "chromebook-keyboard-mouse-android-games",
+      "question": "Chromebook'ta Android oyunları klavye ve mouse ile nasıl oynanır?",
+      "description": "Wasdo, 2.0.8 sürümünden beri Chromebook klavye ve farelerini algılar. Yerleşik klavyeyi touchpad ile değil, normal bir fareyle kullanın.",
+      "answer": "Chromebook'un yerleşik klavyesini normal bir fareyle kullanın ve ikisini de oyunun ekrandaki düğmelerine eşleyin. DappleByte tarafından geliştirilen, Android için klavye mouse tuş atama uygulaması Wasdo, 22 Aralık 2026'da yayımlanan 2.0.8 sürümünden beri Chromebook klavye ve farelerini algılar. Dokunmatik yüzey (touchpad) kamerayı çeviremez.",
+      "sections": [
+        {
+          "heading": "Neye ihtiyacınız var?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Google Play'den Android uygulaması yükleyebilen bir Chromebook, normal bir USB veya Bluetooth fare ve Wasdo 2.0.8 veya üzeri gerekir. Tuşlar için yerleşik klavye yeterlidir. Wasdo için root, ADB veya başka bir bilgisayar gerekmez."
+            }
+          ]
+        },
+        {
+          "heading": "Kurulum",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Wasdo'yu Google Play'den yükleyin ya da 2.0.8 veya üzeri bir sürüme güncelleyin.",
+                "Uygulama istediğinde Wasdo'nun erişilebilirlik hizmetini açın.",
+                "Fareyi oyunu açmadan önce bağlayın.",
+                "Oyununuzu Wasdo'ya ekleyin ve oyunun sayfasında «Yeni düzen» seçeneğine dokunun.",
+                "«Bu oyuna özel» bölümünden hazır bir düzen seçin (Pro) ya da ücretsiz bir oyun türü şablonuyla başlayın.",
+                "Kayık duran tuşları kendi düğmelerinin üzerine sürükleyin, ardından kaydedin.",
+                "Oyunu başlatın ve fareyi kilitlemek için Esc tuşuna basın. Fare ilk seferde kilitlenmezse Esc tuşuna tekrar basın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Oyunda bilmeniz gereken tuşlar",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Tuş",
+                "Ne yapar"
+              ],
+              "rows": [
+                [
+                  "Esc",
+                  "Kamera modu ile imleç modu arasında geçiş yapar"
+                ],
+                [
+                  "Enter",
+                  "Düzeniniz Enter tuşunu kullanmıyorsa oyun sohbeti için yazma modunu açar"
+                ],
+                [
+                  "[ ve ]",
+                  "Kamera modundayken kamerayı yavaşlatır veya hızlandırır"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Chromebook'larda bilinen sınırlar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Dokunmatik yüzey (touchpad) Wasdo'da kamerayı çeviremez; bu yüzden kamera için ayrı bir fare gerekir."
+            },
+            {
+              "type": "p",
+              "text": "Telefonlarda olduğu gibi, birkaç oyun taklit edilen dokunuşları engeller; bazı oyunlar da harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir."
+            },
+            {
+              "type": "p",
+              "text": "Klavye veya fare algılanmıyorsa Wasdo'da Ayarlar → Yardım ve destek → Bağlantı yardımcısı bölümünü açın. Bu işe yaramazsa Chromebook modelinizi ve oyunu yazarak feedback@dapplebyte.com adresine e-posta gönderin."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mouse-camera-feel-mobile-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "external-monitor-keyboard-mouse-android",
+      "question": "Android oyunları monitörde veya TV'de klavye mouse ile nasıl oynanır?",
+      "description": "Android telefonunuzu veya tabletinizi monitöre ya da TV'ye yansıtın. Wasdo, Samsung DeX masaüstü modunda değil, ekran yansıtmada çalışır.",
+      "answer": "Telefonunuzu veya tabletinizi monitöre ya da TV'ye yansıtın, klavye ve fareyi ise telefona veya tablete bağlayın. Ekran cihazınızı yansıttığında, DappleByte tarafından geliştirilen klavye mouse tuş atama uygulaması Wasdo, kamera modu dahil cihazdaki gibi çalışır. Samsung DeX masaüstü modu desteklenmez.",
+      "sections": [
+        {
+          "heading": "Kurulum",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Monitörü veya TV'yi bağlayın ve telefonunuzu ya da tabletinizi yansıtacak şekilde ayarlayın.",
+                "Samsung cihazlarda yansıtmaya geçmek için hızlı ayarlardan DeX'i kapatın.",
+                "Klavye ve fareyi USB hub, 2,4 GHz alıcı veya Bluetooth ile telefona ya da tablete bağlayın.",
+                "Wasdo'yu açın ve ana ekranda iki cihazın da göründüğünü kontrol edin.",
+                "Oyunu Wasdo'dan başlatın, ardından fareyi kilitlemek için Esc tuşuna basın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Ekran yansıtma mı, genişletilmiş mod mu?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Ekran modu",
+                "Wasdo'da neler çalışır"
+              ],
+              "rows": [
+                [
+                  "Ekran yansıtma",
+                  "Cihazdaki gibi tuşlar, kamera modu, yüzen düğme ve ekrandaki ipuçları"
+                ],
+                [
+                  "Genişletilmiş mod (Samsung DeX veya yeni Pixel telefonlarda bağlı ekran)",
+                  "Oyun penceresi ekranı kaplıyorsa tuşlar. Kamera modu, yüzen düğme ve ekrandaki ipuçları kullanılamayabilir."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Oyun genişletilmiş bir ekranda açılırsa Wasdo, ekran yansıtmaya geçmenizi isteyen bir bildirim gösterir."
+            }
+          ]
+        },
+        {
+          "heading": "Bağlantı noktaları ve kablolar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Kablolu ekran için USB-C girişi görüntü çıkışı verebilen bir telefon veya tablet gerekir; bu özellik her cihazda yoktur. Ekran tek USB-C girişini kullanıyorsa hem görüntü çıkışı hem de USB girişleri olan bir hub kullanın ya da klavye ve fareyi Bluetooth ile bağlayın."
+            }
+          ]
+        },
+        {
+          "heading": "Bir şeyler ters giderse",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ses ekrana gidiyor ve siz duyamıyorsanız hızlı ayarlarda «Medya çıkışı» seçeneğine dokunup cihazınızı seçin."
+            },
+            {
+              "type": "p",
+              "text": "Fare kamerayı çevirmiyorsa ekranın yansıtma modunda olduğunu kontrol edin, ardından Esc tuşuna bir kez daha basın. Dokunmatik yüzey (touchpad) kamerayı çeviremez; bu yüzden normal bir fare kullanın."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo klavyenizi veya farenizi göstermiyorsa Ayarlar → Yardım ve destek → Bağlantı yardımcısı bölümünü açın."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "phone-mapper-vs-pc-emulator",
+          "keyboard-mouse-android-tablet-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "mouse-camera-feel-mobile-shooters",
+      "question": "Mobil nişancı oyununda mouse hassasiyeti tuhaf geliyorsa neyi ayarlamalı?",
+      "description": "Mouse hassasiyeti tek bir nişancı oyununda tuhaf geliyorsa önce o oyunu ayarlayın: Wasdo'da [ kamerayı yavaşlatır, ] hızlandırır.",
+      "answer": "Önce o oyunun hassasiyetinden başlayın. DappleByte tarafından geliştirilen klavye mouse tuş atama uygulaması Wasdo'da kamera modundayken kamerayı yavaşlatmak için [ tuşuna, hızlandırmak için ] tuşuna basın. Kamera her oyunda çok hızlı veya çok yavaşsa bunun yerine tüm oyunlar için geçerli ayarı değiştirin.",
+      "sections": [
+        {
+          "heading": "Sorununuza uyan ayarı bulun",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Fark ettiğiniz",
+                "Wasdo'da neyi değiştirmeli"
+              ],
+              "rows": [
+                [
+                  "Tek bir oyunda çok hızlı veya çok yavaş",
+                  "[ veya ] tuşuna basın ya da yüzen düğmeye dokunun, «Fare hassasiyeti» seçeneğini seçin ve «Daha yavaş» veya «Daha hızlı» düğmesine dokunun"
+                ],
+                [
+                  "Her oyunda çok hızlı, örneğin yüksek DPI'lı bir fareyle",
+                  "«Kamera · tüm oyunlar» değerini düşürün"
+                ],
+                [
+                  "Yukarı-aşağı hareket, sağa-sola hareketten farklı geliyor",
+                  "«Gelişmiş (sayılar)» altındaki «Dikey oran»"
+                ],
+                [
+                  "Fareyi ileri itince kamera aşağı bakıyor",
+                  "Düzende «Y eksenini ters çevir» seçeneğini kapatın"
+                ],
+                [
+                  "Fareyi ileri itince kamera yana dönüyor",
+                  "«Fare yönü»"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "«Kamera · tüm oyunlar», «Gelişmiş (sayılar)» ve «Fare yönü», Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh sayfasındadır. Düzeniniz [ veya ] tuşunu zaten kullanıyorsa bu tuşlar hızı değiştirmez."
+            }
+          ]
+        },
+        {
+          "heading": "Oyunun kendi hassasiyetini kontrol edin",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Hazır düzenler her oyunun varsayılan hassasiyetine göre ayarlanmıştır. Oyunun içindeki hassasiyeti değiştirdiyseniz aradaki farkı Wasdo'da «Daha yavaş» veya «Daha hızlı» ile kapatın."
+            },
+            {
+              "type": "p",
+              "text": "2.0.9 sürümünden beri Free Fire, PUBG MOBILE, Call of Duty: Mobile, Standoff 2 ve Blood Strike'ta kamera, aynı Wasdo hassasiyetinde eşit hızda döner."
+            }
+          ]
+        },
+        {
+          "heading": "Kamera zıplıyor veya takılıyorsa",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo kamerayı, ekranda bir parmak kaydırarak çevirir. Bu parmak kenara ulaştığında kalkar ve yeniden başlar; oyun da kısa bir kesinti görür. Ne kadar hızlı dönerseniz bu o kadar sık olur."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Düzeni açın ve «Fareyle kamera» dairesinin, oyunun kamerayı çevirmek için kullandığı ekran bölümünde ve düğmelerden uzakta olduğunu kontrol edin.",
+                "Kamerayı yavaşlatmak için oynarken [ tuşuna basın.",
+                "Bundan sonra dönüş çok yavaş gelirse oyundaki kamera hassasiyetini artırın."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Wasdo Pro'daki daha ince ayarlar",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Pro; bir düzen için ayrı yatay ve dikey hassasiyet, ivme eğrisi, yumuşatma ve özel dürbün hassasiyeti ekler. İvme, yavaş hareketlerde daha hassas kontrol, hızlı hareketlerde daha geniş dönüş sağlar. Yumuşatma titremeyi azaltır, ancak biraz gecikme ekler."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "keyboard-mouse",
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-android-tablet-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    }
+  ]
+}

@@ -131,7 +131,7 @@
     "all": "Tüm {name} rehberleri",
     "related": "İlgili sayfalar",
     "fromFaq": "Daha ayrıntılı yanıtlar, her sayfada bir soru: {name} rehberleri",
-    "gameLinkKbm": "{game} klavye ve fareyle nasıl oynanır",
+    "gameLinkKbm": "{game} klavye mouse ile nasıl oynanır",
     "gameLinkPad": "{game} kumandayla nasıl oynanır"
   },
   "support": {
@@ -274,7 +274,7 @@
       "paid-optional-subscription": "Ücretli indirme, isteğe bağlı abonelik"
     },
     "notes": {
-      "own-test": "{name} ({version}) ile {date} tarihinde yaptığımız kendi testimizden. Mağaza sayfasında bu bilgi yer almıyor."
+      "own-test": "Kaynak: {date} tarihinde {name} ({version}) ile yaptığımız test. Mağaza sayfasında bu bilgi yer almıyor."
     },
     "vsTitle": "{name} ile {other} karşılaştırması",
     "fullComparison": "Karşılaştırmanın tamamını görün"
@@ -813,8 +813,8 @@
         "Yalnızca Erişilebilirlik izni: root yok, ADB yok, PC yok, yeniden etkinleştirme yok"
       ],
       "answer": {
-        "what": "Wasdo, DappleByte tarafından geliştirilen, Android için bir klavye ve fare tuş eşleme uygulamasıdır. USB veya Bluetooth klavye ve fareyi telefonunuza ya da tabletinize bağlayın, dokunmatik oyunları PC'deki gibi oynayın: WASD ile hareket, fareyle kamera, tuşlarla yetenek ve silah.",
-        "how": "Telefonun kendisinde çalışır ve yalnızca bir Erişilebilirlik izni gerektirir. Root, ADB, PC ve emülatör gerekmez; yeniden başlattıktan sonra kablosuz hata ayıklamayı tekrar eşleştirmek de gerekmez.",
+        "what": "Wasdo, DappleByte tarafından geliştirilen, Android için bir klavye mouse tuş atama uygulamasıdır. USB veya Bluetooth klavye ve fareyi telefonunuza ya da tabletinize bağlayın, dokunmatik oyunları PC'deki gibi oynayın: WASD ile hareket, fareyle kamera, tuşlarla yetenek ve silah.",
+        "how": "Telefonun kendisinde çalışır ve tek bir Erişilebilirlik izni gerektirir. Root, ADB, PC ve emülatör gerekmez; yeniden başlattıktan sonra kablosuz hata ayıklamayı tekrar eşleştirmek de gerekmez.",
         "games": "{games} için hazır düzenler, diğer oyunlar için de FPS, MOBA ve RPG şablonları."
       },
       "faqDescription": "Wasdo hakkında yanıtlar: kurulum ve Erişilebilirlik izni, tuş eşleme oluşturma, klavye ve fare, kamera kontrolü ve Wasdo Pro.",
@@ -833,7 +833,7 @@
           "what": "Ne oldu, adım adım:",
           "pro": "Pro satın alındı mı: evet / hayır"
         },
-        "refundBody": "Wasdo ücretsiz kurulur. Wasdo Pro satın aldıysanız ve sizin kurulumunuzla çalışmıyorsa satın aldıktan sonraki 7 gün içinde bize e-posta gönderin, ücretini iade edelim. Neleri denediğinizi anlatın; sorunu bir sonraki kişi için düzeltmemize yardımcı olur."
+        "refundBody": "Wasdo ücretsiz kurulur. Wasdo Pro satın aldıysanız ve cihazlarınızla çalışmıyorsa satın aldıktan sonraki 7 gün içinde bize e-posta gönderin, ücretini iade edelim. Neleri denediğinizi anlatın; sorunu bir sonraki kişi için düzeltmemize yardımcı olur."
       },
       "press": {
         "description": "Android için klavye ve fare tuş eşleme uygulaması Wasdo hakkında yazmak için bilgiler, görseller ve hazır tanıtım metni.",
@@ -844,9 +844,9 @@
       "videosDescription": "Wasdo'yu gerçek bir telefon ve tablette gösteren kısa videolar: klavye ve fareyi bağlama, tuş eşleme oluşturma, fareyle kamera ve en sık karşılaşılan sorunlar.",
       "privacyDescription": "Android için Wasdo verilerinizle ne yapar: hesap yok, Erişilebilirlik Hizmeti ne için kullanılır, analiz ve çökme raporlama SDK'ları neler toplar ve isteğe bağlı veri toplama nasıl kapatılır.",
       "compare": {
-        "description": "Wasdo'nun Android için diğer klavye ve fare tuş eşleme uygulamaları GG Mouse Pro 3, Panda Mouse Pro ve K2er ile karşılaştırması: kurulum, root, reklamlar, fiyatlandırma ve özellikler; yalnızca gerçekler.",
-        "vsDescription": "Android için klavye ve fare tuş eşleme uygulamaları {name} ve {other} karşılaştırılıyor: kurulum için gerekenler, root, reklamlar, fiyatlandırma, hazır oyun düzenleri ve makrolar. {other} alternatifi arayanlar için.",
-        "vsIntro": "{name} ve {other}, Android'de dokunmatik oyunları klavye ve fareyle oynamanızı sağlar. Aralarındaki farklar, özellik özellik.",
+        "description": "Wasdo'nun Android için diğer klavye mouse tuş atama uygulamaları GG Mouse Pro 3, Panda Mouse Pro ve K2er ile karşılaştırması: kurulum, root, reklamlar, fiyatlandırma ve özellikler; yalnızca gerçekler.",
+        "vsDescription": "Android için klavye mouse tuş atama uygulamaları {name} ve {other} karşılaştırılıyor: kurulum için gerekenler, root, reklamlar, fiyatlandırma, hazır oyun düzenleri ve makrolar. {other} alternatifi arayanlar için.",
+        "vsIntro": "{name} ve {other}, ikisi de Android'de dokunmatik oyunları klavye ve fareyle oynamanızı sağlar. Aralarındaki farkları aşağıda özellik özellik görebilirsiniz.",
         "proNote": "“Evet”, özelliğin ücretsiz ya da ücretli olarak uygulamada bulunduğu anlamına gelir. Wasdo uygulamasında oyunlar için hazır düzenler, makrolar, tuş kombinasyonları ve MOBA için Smart Cast, Wasdo Pro kapsamındadır."
       },
       "labels": {
