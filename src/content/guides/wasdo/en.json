@@ -1,0 +1,1076 @@
+{
+  "slug": "wasdo",
+  "locale": "en",
+  "updatedAt": "2026-12-29",
+  "guides": [
+    {
+      "slug": "keyboard-mouse-on-android-without-pc",
+      "question": "How to play mobile games with a keyboard and mouse on an Android phone without a PC",
+      "description": "Android phones accept USB and Bluetooth keyboards and mice. A mapping app such as Wasdo turns the keys into touches, with no PC.",
+      "answer": "Connect a keyboard and mouse to the phone, then use a mapping app that turns key presses and mouse movement into touches. Wasdo, a keyboard and mouse mapper for Android made by DappleByte, does this on the phone itself with one Accessibility permission. You don't need a PC, root or ADB.",
+      "sections": [
+        {
+          "heading": "Why touch games need a mapping app",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android supports USB and Bluetooth keyboards and mice, but a game built only for touch waits for fingers on the screen. Pressing W does nothing in such a game until something turns that key into a touch."
+            },
+            {
+              "type": "p",
+              "text": "In Wasdo you place each key over the on-screen button it should press. When you press the key, Wasdo sends a tap, hold, turbo or swipe at that spot. WASD moves the on-screen joystick, and the mouse turns the camera."
+            }
+          ]
+        },
+        {
+          "heading": "What you need",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You need an Android phone or tablet, a physical keyboard and a regular mouse. Connect them with a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth. A touchpad can't turn the camera."
+            }
+          ]
+        },
+        {
+          "heading": "Set it up",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Install Wasdo from Google Play and turn on its accessibility service when the app asks.",
+                "Connect the keyboard and mouse before you open the game. Some games reload when a keyboard is plugged in.",
+                "Add your game in Wasdo, then tap New layout on its page.",
+                "Pick a preset under Made for this game (Pro), or start from a free template: FPS, MOBA, Open-world action or General.",
+                "Drag each key onto the button it should tap, then save.",
+                "Start the game. In a layout with mouse look, press Esc to lock the mouse and turn the camera. Press Esc again to get the cursor back."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Limits to know first",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo works with most touch games, but a few games block simulated taps. Some games also detect external keyboards and mice and may restrict accounts that use them. Wasdo does not provide any way around that, so check the game's rules before you play ranked matches."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile"
+        ],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mapper-without-root-adb-wireless-debugging",
+          "phone-mapper-vs-pc-emulator"
+        ]
+      }
+    },
+    {
+      "slug": "connect-keyboard-mouse-to-android",
+      "question": "What you need to connect a keyboard and mouse to an Android phone or tablet",
+      "description": "Connect a keyboard and mouse to an Android phone or tablet with a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth.",
+      "answer": "You need a physical keyboard, a regular mouse and one of three connections: a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth. To use them in touch games, you also need a mapping app such as Wasdo, made by DappleByte. Connect both before you open the game, because some games reload when a keyboard is plugged in.",
+      "sections": [
+        {
+          "heading": "Three ways to connect",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Connection",
+                "What you need",
+                "Good to know"
+              ],
+              "rows": [
+                [
+                  "USB cable",
+                  "An OTG adapter or a USB-C hub for regular USB-A devices",
+                  "A hub without its own power may not run a keyboard and mouse together."
+                ],
+                [
+                  "2.4 GHz receiver",
+                  "The receiver, plugged in through an OTG adapter or hub",
+                  "A keyboard and mouse set that shares one receiver takes one USB port. A receiver usually only works with the device it came with."
+                ],
+                [
+                  "Bluetooth",
+                  "No adapter. Pair each device in Bluetooth settings.",
+                  "Many keyboards and mice remember several devices, so switch to the channel paired with your phone."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Connect and check",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Plug in or pair the keyboard and the mouse.",
+                "Open Wasdo. The home screen shows them once they're connected.",
+                "Open Settings → Help & support → Device test to try your keys, mouse buttons, scroll wheel and mouse movement.",
+                "If one is missing, open Settings → Help & support → Connection helper. It checks what is detected and walks you through fixing it.",
+                "Open the game after both devices show up."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "If the phone doesn't see them",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "First try them in another app, such as your browser. If nothing happens there either, the problem is in the connection. With USB, try another OTG adapter or cable, or connect one device at a time. With Bluetooth, forget the device and pair it again."
+            },
+            {
+              "type": "p",
+              "text": "Some phones have an OTG switch in Settings that turns itself off after a while. Search Settings for “OTG” and turn it on before you plug in."
+            }
+          ]
+        },
+        {
+          "heading": "What doesn't work",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A touchpad can't turn the camera in Wasdo, although the keys on a keyboard with a built-in touchpad still work. The on-screen keyboard doesn't count as a keyboard. If you have a keyboard and mouse converter made for mobile games, leave it out: it usually sends only screen touches, so Wasdo can't see your keys."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "chromebook-keyboard-mouse-android-games",
+          "external-monitor-keyboard-mouse-android"
+        ]
+      }
+    },
+    {
+      "slug": "mapper-without-root-adb-wireless-debugging",
+      "question": "Keyboard and mouse mapper for Android without root, ADB or wireless debugging",
+      "description": "Wasdo maps a keyboard and mouse to touch on Android with one Accessibility permission: no root, ADB, PC or wireless debugging pairing.",
+      "answer": "Wasdo, made by DappleByte, is a keyboard and mouse mapper for Android that works through the Accessibility permission. It doesn't need root, ADB, a computer, wireless debugging or a helper app. You turn the service on once, and there is no activation step to repeat after a restart.",
+      "sections": [
+        {
+          "heading": "What setup requires",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Requirement",
+                "With Wasdo"
+              ],
+              "rows": [
+                [
+                  "Accessibility permission",
+                  "Required, turned on once"
+                ],
+                [
+                  "Root",
+                  "Not needed"
+                ],
+                [
+                  "ADB or USB debugging",
+                  "Not needed"
+                ],
+                [
+                  "Wireless debugging pairing code",
+                  "Not needed"
+                ],
+                [
+                  "Computer",
+                  "Not needed"
+                ],
+                [
+                  "Shizuku or another helper app",
+                  "Not needed"
+                ],
+                [
+                  "Activation after a restart",
+                  "Not needed"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Turn on the permission",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Install Wasdo from Google Play and open it.",
+                "Read how Wasdo uses accessibility, then tap Enable.",
+                "Find Wasdo in Accessibility settings, turn it on and confirm. On Samsung devices it is under Installed apps. On Xiaomi, Redmi and POCO devices it is under More downloaded services.",
+                "Go back to Wasdo and add your game."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What the permission is used for",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The service checks which app is in front, reads your keyboard and mouse while a mapping is running, and places touches in the game. While it handles your mouse, it also checks whether you tapped a text field, never what is in it."
+            },
+            {
+              "type": "p",
+              "text": "It does not read, store or upload what is on your screen, what you type or your passwords."
+            }
+          ]
+        },
+        {
+          "heading": "When you may need one more setting",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Android may close apps in the background to save power. If mapping stops while you play, let Wasdo run without battery limits. Some phone brands add their own limits, such as Autostart on Xiaomi devices."
+            },
+            {
+              "type": "p",
+              "text": "A few games, such as Standoff 2, need compatibility mode. On Android 11 and 12 you turn on the Wasdo keyboard once in system settings for it. On Android 13 and later there is nothing to set up."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "standoff-2"
+        ],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc",
+          "connect-keyboard-mouse-to-android"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-ban-risk",
+      "question": "Can you get banned for using a keyboard and mouse in mobile games",
+      "description": "Some mobile games detect an external keyboard and mouse and may restrict or ban accounts that use them. Check the game's rules first.",
+      "answer": "Yes, it can happen. Some mobile games detect an external keyboard and mouse and may restrict or ban accounts that use them. Wasdo, the keyboard and mouse mapper made by DappleByte, does not hide itself from games and provides no way around this.",
+      "sections": [
+        {
+          "heading": "Which games detect a keyboard and mouse",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Players have reported that PUBG MOBILE detects external keyboards and mice. If you find no reports about another game, that does not mean the game allows them."
+            },
+            {
+              "type": "p",
+              "text": "Wasdo isn't affiliated with any game publisher, so DappleByte can't tell you what a publisher will do with your account. The game's own rules are the place to check."
+            }
+          ]
+        },
+        {
+          "heading": "What Wasdo does and doesn't do",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Question",
+                "Answer"
+              ],
+              "rows": [
+                [
+                  "Does Wasdo hide itself from games?",
+                  "No."
+                ],
+                [
+                  "Does it bypass detection of keyboards and mice?",
+                  "No."
+                ],
+                [
+                  "Does it have recoil control or aim assist?",
+                  "No. Most games treat these as cheating, and they can get accounts banned."
+                ],
+                [
+                  "What does it send to the game?",
+                  "Taps and swipes made from your own key presses and mouse movement."
+                ],
+                [
+                  "Does compatibility mode avoid detection?",
+                  "No. It only changes how Wasdo reads the mouse, for games that ignore touches while another window holds the input focus."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Before you play",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Read the game's rules on external keyboards, mice and mapping apps before you play ranked matches. If you aren't willing to risk the account, don't use a keyboard and mouse in that game."
+            }
+          ]
+        },
+        {
+          "heading": "If a game ignores your keys",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A few games block simulated taps, and a few ignore every touch while another window holds the screen's input focus. In both cases your keys do nothing in the game."
+            },
+            {
+              "type": "p",
+              "text": "For the second kind, tap the floating pill in the game and turn on Compatibility mode. If a game still doesn't respond, tell us through Feedback in Wasdo's settings."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "pubg-mobile"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "is-wasdo-safe-accessibility-permission",
+          "keyboard-mouse-on-android-without-pc"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-free",
+      "question": "Is Wasdo free, and what does Wasdo Pro add",
+      "description": "Wasdo is free to install, with no ads. Wasdo Pro unlocks advanced mouse and macro controls with an in-app purchase.",
+      "answer": "Wasdo, made by DappleByte, is free to install and has no ads. The free version maps keys, WASD movement and mouse look in touch games. Wasdo Pro unlocks advanced mouse and macro controls with an in-app purchase, and Google Play shows the current price.",
+      "sections": [
+        {
+          "heading": "Free and Pro compared",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Feature",
+                "Free",
+                "Pro"
+              ],
+              "rows": [
+                [
+                  "Keys as tap, hold, turbo or swipe",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "WASD joystick, mouse buttons and mouse look",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Cursor mode, typing mode, floating pill and stream mode",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "FPS, MOBA, Open-world action and General templates",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Layout export and backup",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Games and layouts",
+                  "Limited number",
+                  "Unlimited"
+                ],
+                [
+                  "Ready-made game presets",
+                  "No",
+                  "Yes"
+                ],
+                [
+                  "Modifier combos (Shift, Ctrl or Alt plus a key)",
+                  "No",
+                  "Yes"
+                ],
+                [
+                  "Sensitivity curves, separate X and Y, smoothing, custom scope sensitivity",
+                  "No",
+                  "Yes"
+                ],
+                [
+                  "Scroll wheel keys",
+                  "No",
+                  "Yes"
+                ],
+                [
+                  "One-key macros, scene switching, toggle and sequence keys",
+                  "No",
+                  "Yes"
+                ],
+                [
+                  "MOBA smart cast",
+                  "No",
+                  "Yes"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What you can do without Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You can start from a genre template or a blank layout, drag the keys onto your game's buttons and play. Changing mouse sensitivity during a match, inverting the Y axis, the scope key and the crosshair are also free."
+            }
+          ]
+        },
+        {
+          "heading": "Trying Pro features",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "When you save or import a layout that uses a Pro feature, you get a few free tries before you need Pro. Ready-made game presets need Pro; without it, start from a free template instead."
+            }
+          ]
+        },
+        {
+          "heading": "Buying and restoring Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You buy Wasdo Pro in the app through Google Play. On a new phone, sign in to the Play Store with the same Google account, then go to Settings → Restore purchase."
+            },
+            {
+              "type": "p",
+              "text": "In regions where Google Play doesn't sell Wasdo Pro, Pro features are open to you."
+            },
+            {
+              "type": "p",
+              "text": "If you bought Wasdo Pro and it doesn't work with your setup, email feedback@dapplebyte.com within 7 days of the purchase for a refund."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "is-wasdo-safe-accessibility-permission",
+          "mouse-camera-feel-mobile-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "is-wasdo-safe-accessibility-permission",
+      "question": "Is Wasdo safe: what the Accessibility permission is used for",
+      "description": "Wasdo uses Accessibility to read your keyboard and mouse and place touches. It doesn't read, store or upload your screen content.",
+      "answer": "Wasdo, made by DappleByte, uses Android's Accessibility permission to turn your keyboard and mouse input into touches in the game in front of you. It doesn't read, store or upload what is on your screen, what you type or your passwords. You don't create an account, and you can turn off usage and crash reports in Settings.",
+      "sections": [
+        {
+          "heading": "What the accessibility service looks at",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "What it uses",
+                "Why"
+              ],
+              "rows": [
+                [
+                  "Which app is in front",
+                  "To load the right layout and keep the overlay hidden in other apps"
+                ],
+                [
+                  "Your keyboard and mouse input while a mapping is running",
+                  "To perform the taps and swipes you set up"
+                ],
+                [
+                  "Whether you tapped a text field while Wasdo is handling your mouse, never what is in it",
+                  "To step aside and let you type"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What leaves your phone",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo sends usage and crash reports, and the package names of games you add yourself. It never collects a list of the other apps on your device. It has no ads. Key presses and mouse movement are handled on your device and are never stored or uploaded."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Open Settings → Privacy in Wasdo.",
+                "Turn off Send usage and crash reports.",
+                "Turn off Help improve game support to stop sending the names of games you add."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Some technical data, such as a random installation ID, is not optional. The Wasdo privacy policy at dapplebyte.com/wasdo/privacy/ lists each item and who receives it."
+            }
+          ]
+        },
+        {
+          "heading": "How to turn the permission off",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The service starts only after you turn it on in Android's Accessibility settings, and you can turn it off there at any time. Wasdo then can't read your input or place touches, so your keys do nothing in the game."
+            }
+          ]
+        },
+        {
+          "heading": "Who makes Wasdo",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo is made by DappleByte, an independent studio, and is available on Google Play. It isn't affiliated with any game publisher. You can reach the developer at feedback@dapplebyte.com."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup"
+        ],
+        "guides": [
+          "mapper-without-root-adb-wireless-debugging",
+          "keyboard-mouse-ban-risk",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "keyboard-mouse-android-tablet-shooters",
+      "question": "How to play mobile shooters with a keyboard and mouse on an Android tablet",
+      "description": "On an Android tablet, connect a keyboard and mouse, add the shooter in Wasdo, then press Esc to lock the mouse and turn the camera.",
+      "answer": "Connect a keyboard and a regular mouse to the tablet, then map them to the shooter's on-screen buttons with Wasdo, a keyboard and mouse mapper made by DappleByte. WASD moves your character, the mouse turns the camera, and Esc switches between the locked mouse and a cursor.",
+      "sections": [
+        {
+          "heading": "Set up a shooter",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Install Wasdo on the tablet and turn on its accessibility service when the app asks.",
+                "Connect the keyboard and mouse before you open the game. A keyboard cover works for the keys, but its touchpad can't turn the camera, so add a regular mouse.",
+                "Add the game in Wasdo and tap New layout on its page.",
+                "Pick the game under Made for this game (Pro), or start from the free FPS template.",
+                "Check that each key sits on its button. Drag any key that is off, then save.",
+                "Start the game and press Esc to lock the mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Camera mode and cursor mode",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Mode",
+                "What the mouse does",
+                "Use it for"
+              ],
+              "rows": [
+                [
+                  "Camera mode",
+                  "Turns the view",
+                  "Moving and shooting"
+                ],
+                [
+                  "Cursor mode",
+                  "Moves a pointer you can click with",
+                  "Menus, maps and inventory"
+                ],
+                [
+                  "Typing mode",
+                  "Moves a pointer while the keyboard goes to the game",
+                  "Chat"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Esc switches between camera and cursor mode. Enter opens typing mode, unless your layout already uses Enter."
+            }
+          ]
+        },
+        {
+          "heading": "Shooters with a ready-made preset",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Game",
+                "Layouts in the preset"
+              ],
+              "rows": [
+                [
+                  "Free Fire",
+                  "On foot, Vehicle, Passenger, Plane"
+                ],
+                [
+                  "PUBG MOBILE",
+                  "On foot, Vehicle, Passenger, Glider, Plane, Swim"
+                ],
+                [
+                  "Call of Duty: Mobile",
+                  "Multiplayer, Battle Royale"
+                ],
+                [
+                  "Standoff 2",
+                  "One layout"
+                ],
+                [
+                  "Blood Strike",
+                  "On foot, Vehicle"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Presets are part of Wasdo Pro and match each game's default button layout. Mouse look in Standoff 2 needs Android 11 or later."
+            }
+          ]
+        },
+        {
+          "heading": "Shooters without a preset",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The FPS template has keys for WASD, mouse look, fire, scope, jump, crouch, reload, interact, grenade and weapons 1 to 3. Drag them onto your game's buttons. Some games detect external keyboards and mice and may restrict accounts, so check the rules before ranked matches."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "mapping",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "mouse-camera-feel-mobile-shooters",
+          "connect-keyboard-mouse-to-android",
+          "keyboard-mouse-ban-risk"
+        ]
+      }
+    },
+    {
+      "slug": "phone-mapper-vs-pc-emulator",
+      "question": "Keyboard and mouse on the phone or a PC emulator: which to use for mobile games",
+      "description": "A PC emulator runs the mobile game on a computer. A mapping app such as Wasdo lets you use a keyboard and mouse with the game on your phone.",
+      "answer": "It depends on where you want the game to run. A PC emulator runs the mobile game on a computer, so you need a computer. A mapping app such as Wasdo, made by DappleByte, works on the Android phone or tablet, with the game you already have installed there.",
+      "sections": [
+        {
+          "heading": "Side by side",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "What to compare",
+                "Mapping app on the phone",
+                "PC emulator"
+              ],
+              "rows": [
+                [
+                  "Where the game runs",
+                  "On your Android phone or tablet",
+                  "On a computer"
+                ],
+                [
+                  "Computer",
+                  "Not needed",
+                  "Needed"
+                ],
+                [
+                  "Where the keyboard and mouse connect",
+                  "To the phone or tablet, by USB, 2.4 GHz receiver or Bluetooth",
+                  "To the computer"
+                ],
+                [
+                  "Game install",
+                  "The copy already on your phone",
+                  "A separate copy inside the emulator"
+                ],
+                [
+                  "Account and progress",
+                  "The ones already on your phone",
+                  "You sign in to the game inside the emulator"
+                ],
+                [
+                  "Screen",
+                  "The phone or tablet, or a display that mirrors it",
+                  "The computer's monitor"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What Wasdo needs",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You need a physical keyboard, a regular mouse and a way to connect them, such as a USB-C hub or Bluetooth. Wasdo uses one Accessibility permission. It doesn't need root, ADB or a computer."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Turn on Wasdo's accessibility service.",
+                "Connect the keyboard and mouse to the phone.",
+                "Add the game and place keys over its buttons, from a template or a preset (Pro).",
+                "Start the game on the phone and play."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What a PC emulator needs",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You need a computer, the emulator program, and the game installed inside the emulator. The keyboard and mouse are the ones connected to that computer."
+            }
+          ]
+        },
+        {
+          "heading": "Questions that settle it",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Is there a computer where you play? Without one, the mapping app is the option that remains. Do you want to use the game as it is on your phone, with the same account? A mapping app leaves the game where it is."
+            },
+            {
+              "type": "p",
+              "text": "Some mobile games detect external keyboards and mice and may restrict accounts that use them. Wasdo doesn't hide itself or bypass this, so check the game's rules first."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "mapping"
+        ],
+        "guides": [
+          "keyboard-mouse-on-android-without-pc",
+          "external-monitor-keyboard-mouse-android",
+          "mapper-without-root-adb-wireless-debugging"
+        ]
+      }
+    },
+    {
+      "slug": "chromebook-keyboard-mouse-android-games",
+      "question": "How to use a Chromebook's keyboard and mouse in Android games",
+      "description": "Wasdo detects Chromebook keyboards and mice since version 2.0.8. Use the built-in keyboard with a regular mouse, not the touchpad.",
+      "answer": "Use the Chromebook's built-in keyboard with a regular mouse, and map both to the game's on-screen buttons. Wasdo, a keyboard and mouse mapper for Android made by DappleByte, detects Chromebook keyboards and mice since version 2.0.8, released on December 22, 2026. The touchpad can't turn the camera.",
+      "sections": [
+        {
+          "heading": "What you need",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "You need a Chromebook that can install Android apps from Google Play, a regular USB or Bluetooth mouse, and Wasdo 2.0.8 or later. The built-in keyboard is enough for the keys. Wasdo doesn't need root, ADB or another computer."
+            }
+          ]
+        },
+        {
+          "heading": "Set it up",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Install Wasdo from Google Play, or update it to 2.0.8 or later.",
+                "Turn on Wasdo's accessibility service when the app asks.",
+                "Connect the mouse before you open the game.",
+                "Add your game in Wasdo and tap New layout on its page.",
+                "Pick a preset under Made for this game (Pro), or start from a free genre template.",
+                "Drag any key that is off onto its button, then save.",
+                "Start the game and press Esc to lock the mouse. If the mouse doesn't lock the first time, press Esc again."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Keys to know in a game",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Key",
+                "What it does"
+              ],
+              "rows": [
+                [
+                  "Esc",
+                  "Switches between camera mode and cursor mode"
+                ],
+                [
+                  "Enter",
+                  "Opens typing mode for the game chat, unless your layout uses Enter"
+                ],
+                [
+                  "[ and ]",
+                  "Slow down or speed up the camera while you are in camera mode"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Known limits on Chromebooks",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The touchpad can't turn the camera in Wasdo, so mouse look needs a separate mouse."
+            },
+            {
+              "type": "p",
+              "text": "As on phones, a few games block simulated taps, and some games detect external keyboards and mice and may restrict accounts that use them."
+            },
+            {
+              "type": "p",
+              "text": "If the keyboard or mouse isn't detected, open Settings → Help & support → Connection helper in Wasdo. If that doesn't help, email feedback@dapplebyte.com with your Chromebook model and the game."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "setup",
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "mouse-camera-feel-mobile-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    },
+    {
+      "slug": "external-monitor-keyboard-mouse-android",
+      "question": "How to play Android games on a monitor or TV with a keyboard and mouse",
+      "description": "Mirror your Android phone or tablet to the monitor or TV. Wasdo works in mirroring mode, not in Samsung DeX desktop mode.",
+      "answer": "Mirror your phone or tablet to the monitor or TV, and connect the keyboard and mouse to the phone or tablet. When the display mirrors your device, Wasdo, the keyboard and mouse mapper made by DappleByte, works as it does on the device, camera mode included. Samsung DeX desktop mode is not supported.",
+      "sections": [
+        {
+          "heading": "Set it up",
+          "blocks": [
+            {
+              "type": "steps",
+              "items": [
+                "Connect the monitor or TV and set it to mirror your phone or tablet.",
+                "On a Samsung device, turn off DeX in Quick settings to switch to mirroring.",
+                "Connect the keyboard and mouse to the phone or tablet with a USB hub, a 2.4 GHz receiver or Bluetooth.",
+                "Open Wasdo and check that the home screen shows both devices.",
+                "Start the game from Wasdo, then press Esc to lock the mouse."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Mirroring or extended mode",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "Display mode",
+                "What works in Wasdo"
+              ],
+              "rows": [
+                [
+                  "Screen mirroring",
+                  "Keys, camera mode, the floating pill and on-screen hints, as on the device"
+                ],
+                [
+                  "Extended mode (Samsung DeX, or a connected display on recent Pixel phones)",
+                  "Keys, if the game window is maximized. Camera mode, the floating pill and on-screen hints may not be available."
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "If a game opens on an extended display, Wasdo shows a notice that asks you to switch to screen mirroring."
+            }
+          ]
+        },
+        {
+          "heading": "Ports and cables",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "A wired display needs a phone or tablet whose USB-C port can output video, and not every device has that. If the display takes the only USB-C port, use a hub that has both a display output and USB ports, or connect the keyboard and mouse over Bluetooth."
+            }
+          ]
+        },
+        {
+          "heading": "If something is off",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "If the sound goes to the display and you can't hear it, tap Media output in Quick settings and pick your device."
+            },
+            {
+              "type": "p",
+              "text": "If the mouse doesn't turn the camera, check that the display is mirroring, then press Esc once more. A touchpad can't turn the camera, so use a regular mouse."
+            },
+            {
+              "type": "p",
+              "text": "If Wasdo doesn't show your keyboard or mouse, open Settings → Help & support → Connection helper."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [],
+        "faq": [
+          "keyboard-mouse"
+        ],
+        "guides": [
+          "connect-keyboard-mouse-to-android",
+          "phone-mapper-vs-pc-emulator",
+          "keyboard-mouse-android-tablet-shooters"
+        ]
+      }
+    },
+    {
+      "slug": "mouse-camera-feel-mobile-shooters",
+      "question": "Mouse camera feels off in a mobile shooter: what to adjust",
+      "description": "If the mouse camera feels off in one mobile shooter, adjust that game first: in Wasdo, press [ to slow the camera down or ] to speed it up.",
+      "answer": "Start with the sensitivity of that one game. In Wasdo, the keyboard and mouse mapper made by DappleByte, press [ to slow the camera down or ] to speed it up while you are in camera mode. If the camera is too fast or too slow in every game, change the all-games setting instead.",
+      "sections": [
+        {
+          "heading": "Match the problem to a setting",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                "What you notice",
+                "What to change in Wasdo"
+              ],
+              "rows": [
+                [
+                  "Too fast or too slow in one game",
+                  "Press [ or ], or tap the floating pill, choose Mouse sensitivity and tap Slower or Faster"
+                ],
+                [
+                  "Too fast in every game, for example with a high-DPI mouse",
+                  "Turn down Camera · all games"
+                ],
+                [
+                  "Up and down feels different from left and right",
+                  "Vertical ratio, under Advanced (numbers)"
+                ],
+                [
+                  "Pushing the mouse forward looks down",
+                  "Turn off Invert Y axis in the layout"
+                ],
+                [
+                  "Pushing the mouse forward turns the camera sideways",
+                  "Mouse direction"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Camera · all games, Advanced (numbers) and Mouse direction are in Settings → Keyboard & mouse → Mouse sensitivity & crosshair. If your layout already uses [ or ], those keys don't change the speed."
+            }
+          ]
+        },
+        {
+          "heading": "Check the game's own sensitivity",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Presets are tuned for each game's default sensitivity. If you changed the sensitivity inside the game, use Slower or Faster in Wasdo to make up for it."
+            },
+            {
+              "type": "p",
+              "text": "Since version 2.0.9, Free Fire, PUBG MOBILE, Call of Duty: Mobile, Standoff 2 and Blood Strike turn equally fast at the same Wasdo sensitivity."
+            }
+          ]
+        },
+        {
+          "heading": "If the camera jumps or stutters",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wasdo turns the camera by sliding a finger across the screen. When that finger reaches the edge, it lifts and starts over, and the game sees a short break. The faster you turn, the more often this happens."
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Open the layout and check that the Mouse look circle sits on the part of the screen the game uses to turn the camera, away from buttons.",
+                "Press [ while you play to slow the camera down.",
+                "If turning then feels too slow, raise the camera sensitivity in the game."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Finer controls in Wasdo Pro",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Pro adds separate horizontal and vertical sensitivity for a layout, an acceleration curve, smoothing and custom scope sensitivity. Acceleration gives finer control on slow moves and turns farther on fast flicks. Smoothing evens out jitter and adds a little delay."
+            }
+          ]
+        }
+      ],
+      "related": {
+        "games": [
+          "free-fire",
+          "pubg-mobile",
+          "call-of-duty-mobile",
+          "standoff-2",
+          "blood-strike"
+        ],
+        "faq": [
+          "keyboard-mouse",
+          "pro"
+        ],
+        "guides": [
+          "keyboard-mouse-android-tablet-shooters",
+          "is-wasdo-free"
+        ]
+      }
+    }
+  ]
+}

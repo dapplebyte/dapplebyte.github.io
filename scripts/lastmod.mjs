@@ -60,6 +60,8 @@ function sources(rest, locale) {
       return [copy, `src/content/features/${slug}.json`, tpl(sub ? 'features/[feature].astro' : 'features/index.astro')];
     case 'faq':
       return [faq, tpl(sub ? 'faq/[section].astro' : 'faq/index.astro')];
+    case 'guides':
+      return [`src/content/guides/${slug}/${locale}.json`, tpl(sub ? 'guides/[guide].astro' : 'guides/index.astro')];
     case 'changelog':
       return [product, `src/content/changelog/${slug}/${locale}.json`, tpl('changelog.astro')];
     case 'privacy':

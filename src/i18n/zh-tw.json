@@ -33,6 +33,7 @@
     "overview": "總覽",
     "features": "功能",
     "faq": "常見問題",
+    "guides": "指南",
     "videos": "影片",
     "compare": "比較",
     "support": "支援",
@@ -123,6 +124,15 @@
     "notFoundCta": "前往支援",
     "allSections": "全部分區",
     "linkToQuestion": "這一題的連結"
+  },
+  "guides": {
+    "title": "{name} 指南",
+    "intro": "每一頁回答一個在 Android 上使用 {name} 的問題。",
+    "all": "{name} 全部指南",
+    "related": "相關內容",
+    "fromFaq": "更完整的解答，一頁一題：{name} 指南",
+    "gameLinkKbm": "怎麼用鍵盤和滑鼠玩 {game}",
+    "gameLinkPad": "怎麼用手把玩 {game}"
   },
   "support": {
     "title": "{name} 支援",

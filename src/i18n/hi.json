@@ -33,6 +33,7 @@
     "overview": "परिचय",
     "features": "फ़ीचर",
     "faq": "सामान्य प्रश्न",
+    "guides": "गाइड",
     "videos": "वीडियो",
     "compare": "तुलना",
     "support": "सहायता",
@@ -123,6 +124,15 @@
     "notFoundCta": "सहायता पर जाएँ",
     "allSections": "सभी सेक्शन",
     "linkToQuestion": "इस सवाल का लिंक"
+  },
+  "guides": {
+    "title": "{name} गाइड",
+    "intro": "हर पेज Android पर {name} के इस्तेमाल से जुड़े एक सवाल का जवाब देता है।",
+    "all": "सभी {name} गाइड",
+    "related": "इससे जुड़े पेज",
+    "fromFaq": "विस्तार से जवाब, हर पेज पर एक सवाल: {name} गाइड",
+    "gameLinkKbm": "कीबोर्ड और माउस से {game} कैसे खेलें",
+    "gameLinkPad": "कंट्रोलर से {game} कैसे खेलें"
   },
   "support": {
     "title": "{name} सहायता",

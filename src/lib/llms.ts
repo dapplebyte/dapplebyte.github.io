@@ -5,6 +5,7 @@ import { useT } from '../i18n/t';
 import { hasPresets } from './presets';
 import { gamePages } from './games';
 import { hasAutomations } from './automations';
+import { getGuides } from './guides';
 
 /** Some readers only take the start of a text file: every app's essentials have to end within this many bytes. */
 const MAX_BYTES = 10000;
@@ -37,6 +38,7 @@ export async function appsAtAGlance(file: string, before: string[]): Promise<str
     if (games.length) lines.push(`  - Games with a ready-made preset: ${games.join(', ')}`);
     const links = [
       `[FAQ](${url}faq/)`,
+      (await getGuides(p.slug, 'en')) && `[Guides](${url}guides/)`,
       hasPresets(p.slug) && `[Game presets](${url}presets/)`,
       hasAutomations(p.slug) && `[Ready-made automations](${url}presets/)`,
       compare && !compare.draft && `[Compared with other apps](${url}compare/)`,

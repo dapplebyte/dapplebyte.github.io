@@ -3,9 +3,10 @@ import { getEntry } from 'astro:content';
 import { liveProducts, getCopy, getFaq } from '../lib/content';
 import { SITE } from '../lib/jsonld';
 import { appsAtAGlance } from '../lib/llms';
+import { getGuides, guideMarkdown } from '../lib/guides';
 import { useT } from '../i18n/t';
 
-// The English product pages and FAQ as one Markdown document.
+// The English product pages, guides and FAQ as one Markdown document.
 export const GET: APIRoute = async () => {
   const { t, tp, list } = useT('en');
   const out: string[] = [];
@@ -40,6 +41,14 @@ export const GET: APIRoute = async () => {
         for (const e of s.entries) {
           out.push(`### ${e.q}`, '', ...e.a.flatMap((a) => [a, '']));
         }
+      }
+    }
+    const guides = (await getGuides(p.slug, 'en'))?.guides ?? [];
+    if (guides.length) {
+      out.push(`# ${p.name} guides`, '');
+      for (const g of guides) {
+        out.push(`## ${g.question}`, '', `${SITE}/${p.slug}/guides/${g.slug}/`, '', g.answer, '');
+        for (const s of g.sections) out.push(`### ${s.heading}`, '', ...s.blocks.flatMap((b) => [...guideMarkdown(b), '']));
       }
     }
     if (log?.entries.length) {

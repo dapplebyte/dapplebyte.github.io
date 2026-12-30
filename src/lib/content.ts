@@ -22,7 +22,7 @@ export async function getProduct(slug: string): Promise<Product> {
 }
 
 /** Locales that have a `<slug>/<locale>` entry in a localized collection. */
-export async function localesFor(collection: 'productCopy' | 'faq' | 'changelog' | 'privacy', slug: string): Promise<string[]> {
+export async function localesFor(collection: 'productCopy' | 'faq' | 'changelog' | 'privacy' | 'guides', slug: string): Promise<string[]> {
   const entries = await getCollection(collection);
   const have = new Set(entries.filter((e) => e.data.slug === slug).map((e) => e.data.locale));
   return LOCALE_SLUGS.filter((l) => have.has(l));

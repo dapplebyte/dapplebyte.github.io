@@ -33,6 +33,7 @@
     "overview": "Ringkasan",
     "features": "Fitur",
     "faq": "FAQ",
+    "guides": "Panduan",
     "videos": "Video",
     "compare": "Perbandingan",
     "support": "Dukungan",
@@ -123,6 +124,15 @@
     "notFoundCta": "Ke halaman dukungan",
     "allSections": "Semua bagian",
     "linkToQuestion": "Tautan ke pertanyaan ini"
+  },
+  "guides": {
+    "title": "Panduan {name}",
+    "intro": "Setiap halaman menjawab satu pertanyaan tentang penggunaan {name} di Android.",
+    "all": "Semua panduan {name}",
+    "related": "Terkait",
+    "fromFaq": "Jawaban lebih lengkap, satu pertanyaan per halaman: panduan {name}",
+    "gameLinkKbm": "Cara main {game} dengan keyboard dan mouse",
+    "gameLinkPad": "Cara main {game} dengan kontroler"
   },
   "support": {
     "title": "Dukungan {name}",

@@ -33,6 +33,7 @@
     "overview": "Présentation",
     "features": "Fonctionnalités",
     "faq": "FAQ",
+    "guides": "Guides",
     "videos": "Vidéos",
     "compare": "Comparatif",
     "support": "Assistance",
@@ -123,6 +124,15 @@
     "notFoundCta": "Aller à l'assistance",
     "allSections": "Toutes les rubriques",
     "linkToQuestion": "Lien vers cette question"
+  },
+  "guides": {
+    "title": "Guides {name}",
+    "intro": "Chaque page répond à une question sur l'utilisation de {name} sur Android.",
+    "all": "Tous les guides {name}",
+    "related": "À lire aussi",
+    "fromFaq": "Des réponses plus détaillées, une question par page : guides {name}",
+    "gameLinkKbm": "Comment jouer à {game} au clavier et à la souris",
+    "gameLinkPad": "Comment jouer à {game} à la manette"
   },
   "support": {
     "title": "Assistance {name}",

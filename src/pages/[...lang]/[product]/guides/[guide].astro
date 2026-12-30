@@ -1,0 +1,157 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import ProductNav from '../../../../components/ProductNav.astro';
+import PlayCta from '../../../../components/PlayCta.astro';
+import GuideText from '../../../../components/GuideText.astro';
+import { getLocale, localePath, DEFAULT_LOCALE } from '../../../../i18n/locales';
+import { useT, formatDate } from '../../../../i18n/t';
+import { getProduct, getFaqOrEnglish, liveProducts } from '../../../../lib/content';
+import { gamePage } from '../../../../lib/games';
+import { getGuides, guideLocales, gamePageLocale, type GuideBlock } from '../../../../lib/guides';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../../lib/jsonld';
+
+// One question, one page (src/lib/guides.ts).
+export async function getStaticPaths() {
+  const out = [];
+  for (const p of await liveProducts()) {
+    const alternates = await guideLocales(p.slug);
+    for (const locale of alternates) {
+      const { guides, updatedAt } = (await getGuides(p.slug, locale))!;
+      for (const guide of guides) {
+        out.push({
+          params: { lang: locale === DEFAULT_LOCALE ? undefined : locale, product: p.slug, guide: guide.slug },
+          props: { locale, slug: p.slug, alternates, guide, updatedAt, all: guides },
+        });
+      }
+    }
+  }
+  return out;
+}
+
+const { locale, slug, alternates, guide, updatedAt, all } = Astro.props;
+const { t } = useT(locale);
+const loc = getLocale(locale);
+const product = await getProduct(slug);
+const name = product.name;
+const hub = `/${slug}/guides/`;
+const path = `${hub}${guide.slug}/`;
+const url = new URL(localePath(locale, path), SITE).href;
+const { question, description } = guide;
+// The product name goes in the title unless the question already has it or the title gets too long.
+const longTitle = `${question} · ${name} · ${t('site.name')}`;
+const title = question.includes(name) || longTitle.length > 80 ? `${question} · ${t('site.name')}` : longTitle;
+
+const games = guide.related.games.map((s) => {
+  const page = gamePage(slug, s)!;
+  const lang = gamePageLocale(page.input, locale);
+  return {
+    href: localePath(lang, `/${slug}/presets/${s}/`),
+    text: t(page.input === 'controller' ? 'guides.gameLinkPad' : 'guides.gameLinkKbm', { game: page.name }),
+    english: lang !== locale,
+  };
+});
+const faq = (await getFaqOrEnglish(slug, locale))?.faq;
+const faqSections = guide.related.faq.map((id) => faq?.sections.find((s) => s.id === id)).filter((s) => !!s);
+const guides = guide.related.guides.map((s) => all.find((g) => g.slug === s)!);
+/** Tables of three or more columns with sentences in them scroll sideways on a phone instead of squeezing. */
+const isWide = (b: GuideBlock) => b.type === 'table' && b.head.length > 2 && b.rows.some((r) => r.slice(1).some((c) => c.length > 24));
+
+const jsonLd = graph(
+  organization(),
+  website(loc.lang),
+  { ...webPage(url, question, description, loc.lang, updatedAt), mentions: { '@id': `${SITE}/${slug}/#app` } },
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL(localePath(locale, '/'), SITE).href },
+    { name, url: new URL(localePath(locale, `/${slug}/`), SITE).href },
+    { name: t('labels.guides'), url: new URL(localePath(locale, hub), SITE).href },
+    { name: question, url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={title} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="guides" />
+  <section class="wrap section">
+    <div class="mono mono-accent" style="margin-bottom:14px">
+      <a href={localePath(locale, hub)} style="color:inherit;text-decoration:none">{t('guides.title', { name })}</a>
+    </div>
+    <h1 class="h-page">{question}</h1>
+    <p class="lede" style="margin-top:16px"><GuideText locale={locale} text={guide.answer} /></p>
+  </section>
+
+  {guide.sections.map((s) => (
+    <section class="wrap section">
+      <h2 class="h-section" style="margin-bottom:16px">{s.heading}</h2>
+      <div class="prose blocks">
+        {s.blocks.map((b) => (
+          b.type === 'p' ? (
+            <p><GuideText locale={locale} text={b.text} /></p>
+          ) : b.type === 'steps' ? (
+            <ol>{b.items.map((i) => <li><GuideText locale={locale} text={i} /></li>)}</ol>
+          ) : (
+            <div class="table-scroll">
+              <table class:list={{ wide: isWide(b) }}>
+                <thead>
+                  <tr>{b.head.map((c) => <th scope="col">{c}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {b.rows.map((r) => <tr>{r.map((c) => <td><GuideText locale={locale} text={c} /></td>)}</tr>)}
+                </tbody>
+              </table>
+            </div>
+          )
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:12px">{t('product.getHeading', { name })}</h2>
+    <p class="lede" style="margin-bottom:20px">{product.playUrl ? t('product.getBody') : t('product.getBodySoon')}</p>
+    <div class="actions"><PlayCta locale={locale} product={product} campaign={`guide_${guide.slug}`} /></div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="h-section" style="margin-bottom:16px">{t('guides.related')}</h2>
+    <ul class="related">
+      {guides.map((g) => <li><a href={localePath(locale, `${hub}${g.slug}/`)}>{g.question}</a></li>)}
+      {games.map((g) => <li><a href={g.href} hreflang={g.english ? 'en' : undefined}>{g.text}</a>{g.english && ` (${getLocale(DEFAULT_LOCALE).name})`}</li>)}
+      {faqSections.map((s) => <li><a href={localePath(locale, `/${slug}/faq/${s.id}/`)}>{t('faq.sectionTitle', { section: s.title, name })}</a></li>)}
+      <li><a href={localePath(locale, hub)}>{t('guides.all', { name })}</a></li>
+    </ul>
+    <p class="fine" style="margin-top:28px">{t('labels.lastUpdated', { date: formatDate(locale, updatedAt, loc.lang) })}</p>
+  </section>
+</Base>
+
+<style>
+  .blocks {
+    color: var(--fg-2);
+  }
+  .blocks > :last-child,
+  .blocks > .table-scroll > table {
+    margin-bottom: 0;
+  }
+  .blocks > .table-scroll + * {
+    margin-top: 1em;
+  }
+  .blocks > * + .table-scroll {
+    margin-top: 1.2em;
+  }
+  .wide {
+    min-width: 600px;
+  }
+  .related {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--fg-2);
+    max-width: 72ch;
+  }
+  .related a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>
