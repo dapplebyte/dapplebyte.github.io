@@ -33,6 +33,7 @@
     "overview": "概要",
     "features": "機能",
     "faq": "よくある質問",
+    "guides": "ガイド",
     "videos": "動画",
     "compare": "比較",
     "support": "サポート",
@@ -123,6 +124,15 @@
     "notFoundCta": "サポートへ",
     "allSections": "すべてのセクション",
     "linkToQuestion": "この質問へのリンク"
+  },
+  "guides": {
+    "title": "{name} ガイド",
+    "intro": "Android での {name} の使い方について、1 ページにつき 1 つの質問に答えます。",
+    "all": "{name} のすべてのガイド",
+    "related": "関連ページ",
+    "fromFaq": "さらに詳しい回答（1 ページに 1 つの質問）：{name} ガイド",
+    "gameLinkKbm": "{game} をキーボードとマウスで遊ぶ方法",
+    "gameLinkPad": "{game} をコントローラーで遊ぶ方法"
   },
   "support": {
     "title": "{name} サポート",

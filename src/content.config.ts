@@ -183,4 +183,56 @@ const features = defineCollection({
   }),
 });
 
-export const collections = { products, productCopy, faq, changelog, privacy, videos, compare, features };
+const pageSlug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+const text = z.string().trim().min(1);
+
+/**
+ * Question pages, one per guide (src/lib/guides.ts). Hand-written; other languages mirror the English file block by
+ * block (scripts/check-guides.mjs). Unknown fields fail the build, so working notes can't end up here. Id: `<slug>/<locale>`.
+ */
+const guides = defineCollection({
+  loader: glob({ pattern: '*/*.json', base: './src/content/guides', generateId: byPath }),
+  schema: z
+    .object({
+      slug: z.string(),
+      locale: z.string(),
+      /** Day the text last changed, shown on the pages. */
+      updatedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+      guides: z
+        .array(
+          z
+            .object({
+              slug: pageSlug,
+              question: text,
+              description: text,
+              /** First paragraph: the direct answer. */
+              answer: text,
+              sections: z
+                .array(
+                  z
+                    .object({
+                      heading: text,
+                      blocks: z
+                        .array(
+                          z.discriminatedUnion('type', [
+                            z.object({ type: z.literal('p'), text }).strict(),
+                            z.object({ type: z.literal('steps'), items: z.array(text).min(1) }).strict(),
+                            z.object({ type: z.literal('table'), head: z.array(text).min(2), rows: z.array(z.array(text)).min(1) }).strict(),
+                          ]),
+                        )
+                        .min(1),
+                    })
+                    .strict(),
+                )
+                .min(1),
+              /** Slugs: game pages, FAQ sections and other guides of the same product. */
+              related: z.object({ games: z.array(pageSlug), faq: z.array(z.string()), guides: z.array(pageSlug) }).strict(),
+            })
+            .strict(),
+        )
+        .min(1),
+    })
+    .strict(),
+});
+
+export const collections = { products, productCopy, faq, changelog, privacy, videos, compare, features, guides };

@@ -1,0 +1,92 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import ProductNav from '../../../../components/ProductNav.astro';
+import { getLocale, localePath, DEFAULT_LOCALE } from '../../../../i18n/locales';
+import { useT, formatDate } from '../../../../i18n/t';
+import { getProduct, liveProducts } from '../../../../lib/content';
+import { getGuides, guideLocales } from '../../../../lib/guides';
+import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../../lib/jsonld';
+
+// Every question page of a product (src/lib/guides.ts), in the languages that have them.
+export async function getStaticPaths() {
+  const out = [];
+  for (const p of await liveProducts()) {
+    const alternates = await guideLocales(p.slug);
+    for (const locale of alternates) {
+      out.push({ params: { lang: locale === DEFAULT_LOCALE ? undefined : locale, product: p.slug }, props: { locale, slug: p.slug, alternates } });
+    }
+  }
+  return out;
+}
+
+const { locale, slug, alternates } = Astro.props;
+const { t } = useT(locale);
+const loc = getLocale(locale);
+const product = await getProduct(slug);
+const { guides, updatedAt } = (await getGuides(slug, locale))!;
+const path = `/${slug}/guides/`;
+const url = new URL(localePath(locale, path), SITE).href;
+const title = t('guides.title', { name: product.name });
+const description = t('guides.intro', { name: product.name });
+const jsonLd = graph(
+  organization(),
+  website(loc.lang),
+  { ...webPage(url, title, description, loc.lang, updatedAt), mentions: { '@id': `${SITE}/${slug}/#app` } },
+  breadcrumbs([
+    { name: t('nav.home'), url: new URL(localePath(locale, '/'), SITE).href },
+    { name: product.name, url: new URL(localePath(locale, `/${slug}/`), SITE).href },
+    { name: t('labels.guides'), url },
+  ]),
+);
+---
+
+<Base locale={locale} path={path} title={`${title} · ${t('site.name')}`} description={description} alternates={alternates} jsonLd={jsonLd} accent={product.accent} productSlug={slug} ogImage={`/og/${slug}.png`}>
+  <ProductNav locale={locale} product={product} current="guides" />
+  <section class="wrap section">
+    <div class="mono mono-accent" style="margin-bottom:14px">{product.name} · {t('faq.questionsCount', { count: guides.length })}</div>
+    <h1 class="h-page">{title}</h1>
+    <p class="lede" style="margin-top:16px">{description}</p>
+  </section>
+  <section class="wrap section">
+    <ul class="guides">
+      {guides.map((g) => (
+        <li>
+          <h2 class="h-sub"><a href={localePath(locale, `${path}${g.slug}/`)}>{g.question}</a></h2>
+          <p>{g.description}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="fine" style="margin-top:32px">{t('labels.lastUpdated', { date: formatDate(locale, updatedAt, loc.lang) })}</p>
+  </section>
+</Base>
+
+<style>
+  .guides {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 80ch;
+  }
+  .guides li {
+    padding-block: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .guides li:first-child {
+    padding-top: 0;
+  }
+  .guides h2 {
+    line-height: 1.3;
+    margin-bottom: 6px;
+  }
+  .guides h2 a {
+    color: var(--fg);
+    text-decoration: none;
+  }
+  .guides h2 a:hover {
+    color: var(--accent);
+  }
+  .guides p {
+    font-size: 15px;
+    color: var(--fg-2);
+  }
+</style>

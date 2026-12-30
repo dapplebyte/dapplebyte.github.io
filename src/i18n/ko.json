@@ -33,6 +33,7 @@
     "overview": "개요",
     "features": "기능",
     "faq": "자주 묻는 질문",
+    "guides": "가이드",
     "videos": "동영상",
     "compare": "비교",
     "support": "지원",
@@ -123,6 +124,15 @@
     "notFoundCta": "지원 페이지로 가기",
     "allSections": "모든 섹션",
     "linkToQuestion": "이 질문 링크"
+  },
+  "guides": {
+    "title": "{name} 가이드",
+    "intro": "페이지마다 Android용 {name} 사용에 관한 질문 하나에 답해요.",
+    "all": "{name} 전체 가이드",
+    "related": "관련 페이지",
+    "fromFaq": "더 자세한 답변, 페이지마다 질문 하나: {name} 가이드",
+    "gameLinkKbm": "키보드와 마우스로 {game} 플레이하는 방법",
+    "gameLinkPad": "컨트롤러로 {game} 플레이하는 방법"
   },
   "support": {
     "title": "{name} 지원",

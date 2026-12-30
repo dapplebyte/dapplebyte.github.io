@@ -33,6 +33,7 @@
     "overview": "Overzicht",
     "features": "Functies",
     "faq": "FAQ",
+    "guides": "Handleidingen",
     "videos": "Video's",
     "compare": "Vergelijking",
     "support": "Support",
@@ -123,6 +124,15 @@
     "notFoundCta": "Naar support",
     "allSections": "Alle secties",
     "linkToQuestion": "Link naar deze vraag"
+  },
+  "guides": {
+    "title": "Handleidingen voor {name}",
+    "intro": "Elke pagina beantwoordt één vraag over het gebruik van {name} op Android.",
+    "all": "Alle handleidingen voor {name}",
+    "related": "Gerelateerd",
+    "fromFaq": "Uitgebreidere antwoorden, één vraag per pagina: handleidingen voor {name}",
+    "gameLinkKbm": "{game} spelen met toetsenbord en muis",
+    "gameLinkPad": "{game} spelen met een controller"
   },
   "support": {
     "title": "Support voor {name}",

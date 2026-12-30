@@ -8,6 +8,7 @@ import { hasPresets } from '../lib/presets';
 import { gamePages } from '../lib/games';
 import { automationLibrary } from '../lib/automations';
 import { controllerPages, controllerHeading } from '../lib/controllers';
+import { getGuides } from '../lib/guides';
 
 // https://llmstxt.org — a short, plain-text map of the site for language models.
 export const GET: APIRoute = async () => {
@@ -39,6 +40,11 @@ export const GET: APIRoute = async () => {
       lines.push(`- [FAQ](${SITE}/${p.slug}/faq/): ${faq.sections.reduce((n, s) => n + s.entries.length, 0)} questions in ${faq.sections.length} sections`);
       for (const s of faq.sections) lines.push(`  - [${s.title}](${SITE}/${p.slug}/faq/${s.id}/): ${s.entries.length} questions`);
     }
+    const guides = (await getGuides(p.slug, 'en'))?.guides ?? [];
+    if (guides.length) {
+      lines.push(`- [Guides](${SITE}/${p.slug}/guides/): ${guides.length} questions, one page each`);
+      for (const g of guides) lines.push(`  - [${g.question}](${SITE}/${p.slug}/guides/${g.slug}/): ${g.description}`);
+    }
     lines.push(`- [Support](${SITE}/${p.slug}/support/): how to get help, what to include, refunds`);
     lines.push(`- [Privacy policy](${SITE}/${p.slug}/privacy/)`);
     if (log?.entries.length) lines.push(`- [Release notes](${SITE}/${p.slug}/changelog/)`);
@@ -66,6 +72,6 @@ export const GET: APIRoute = async () => {
     if (p.sourceUrl) lines.push(`- [Source code](${p.sourceUrl})`);
     lines.push('');
   }
-  lines.push('## Full text', '', `- [llms-full.txt](${SITE}/llms-full.txt): the English product pages and FAQ in one file`, '');
+  lines.push('## Full text', '', `- [llms-full.txt](${SITE}/llms-full.txt): the English product pages, guides and FAQ in one file`, '');
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

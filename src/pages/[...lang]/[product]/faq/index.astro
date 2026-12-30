@@ -4,6 +4,7 @@ import ProductNav from '../../../../components/ProductNav.astro';
 import { getLocale, localePath } from '../../../../i18n/locales';
 import { useT, formatDate } from '../../../../i18n/t';
 import { getProduct, getFaqOrEnglish, localesFor, liveProducts } from '../../../../lib/content';
+import { getGuides } from '../../../../lib/guides';
 import { graph, organization, website, webPage, breadcrumbs, SITE } from '../../../../lib/jsonld';
 import { DEFAULT_LOCALE } from '../../../../i18n/locales';
 
@@ -26,6 +27,7 @@ const { t, tp } = useT(locale);
 const loc = getLocale(locale);
 const product = await getProduct(slug);
 const { faq, fallback } = (await getFaqOrEnglish(slug, locale))!;
+const guides = await getGuides(slug, locale);
 const faqLang = getLocale(faq.locale);
 const path = `/${slug}/faq/`;
 const url = new URL(localePath(locale, path), SITE).href;
@@ -71,6 +73,7 @@ const jsonLd = graph(
     <h2 class="h-sub" style="margin-bottom:8px">{t('faq.notFoundHeading')}</h2>
     <p class="lede" style="margin-bottom:18px">{tp(slug, 'faqNotFoundBody')}</p>
     <a class="button" href={localePath(locale, `/${slug}/support/`)}>{t('faq.notFoundCta')}</a>
+    {guides && <p style="margin-top:18px"><a href={localePath(locale, `/${slug}/guides/`)}>{t('guides.fromFaq', { name: product.name })} →</a></p>}
     <p class="fine" style="margin-top:24px">{t('labels.lastUpdated', { date: formatDate(locale, faq.extractedAt, loc.lang) })}</p>
   </section>
 </Base>
