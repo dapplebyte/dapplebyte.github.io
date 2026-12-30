@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Warum wird die Bedienungshilfe-Berechtigung benötigt? Ist das sicher?",
           "a": [
-            "Die Bedienungshilfe ermöglicht Wasdo, deine Tastatur und Maus zu lesen, während eine Zuordnung läuft, und Berührungen im Spiel im Vordergrund auszuführen – auch außerhalb der App. Zuordnungen funktionieren erst nach der Aktivierung. Wasdo nutzt sie nur, um die von dir eingerichteten Aktionen auszuführen – es liest, speichert und überträgt weder deine Bildschirminhalte noch das, was du tippst, oder deine Passwörter."
+            "Die Bedienungshilfe ermöglicht Wasdo, deine Tastatur und Maus zu lesen, während eine Zuordnung läuft, und Berührungen im Spiel im Vordergrund auszuführen – auch außerhalb der App. Zuordnungen funktionieren erst nach der Aktivierung. Wenn du „Am PC spielen“ nutzt, führt sie auch in Wasdo und in den Spielen, die du hinzugefügt hast, Berührungen aus, und zwar dort, wo du mit der Maus deines Computers klickst. Nur dafür nutzt Wasdo sie – es liest, speichert und überträgt weder deine Bildschirminhalte noch das, was du tippst, oder deine Passwörter."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Braucht Wasdo Root, einen PC oder eine Aktivierung?",
           "a": [
-            "Nein. Wasdo arbeitet über die Bedienungshilfe von Android. Kein Root, kein Computer, kein ADB oder kabelloses Debugging und keine Hilfs-App. Du schaltest die Bedienungshilfe einmal ein; nach einem Neustart musst du nichts erneut aktivieren."
+            "Nein. Wasdo arbeitet über die Bedienungshilfe von Android. Kein Root, kein Computer, kein ADB oder kabelloses Debugging und keine Hilfs-App. Du schaltest die Bedienungshilfe einmal ein; nach einem Neustart musst du nichts erneut aktivieren. Wenn du die Tastatur und Maus deines Computers nutzen möchtest, geht das auch, ist aber optional (siehe „Kann ich mit der Tastatur und Maus meines Computers spielen?“)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Was brauche ich, um mit Wasdo zu spielen?",
           "a": [
-            "Eine echte Tastatur und eine echte Maus. Verbinde sie über einen USB-C-Adapter oder Hub, einen 2,4-GHz-Empfänger oder per Bluetooth. Die Bildschirmtastatur zählt nicht, und mit einem Touchpad lässt sich die Kamera nicht drehen. Verbinde sie, bevor du das Spiel öffnest, denn manche Spiele laden neu, wenn eine Tastatur angeschlossen wird. Wenn du einen Tastatur-Maus-Konverter für Handyspiele nutzt, lass ihn weg und verbinde Tastatur und Maus direkt mit dem Handy. Ein Konverter sendet meist nur Bildschirmberührungen, deshalb sieht Wasdo deine Tasten nicht. Um zu prüfen, ob Wasdo beide erkennt, tippe unten auf „Gerätetest“. Auf einem Chromebook nutzt du die eingebaute Tastatur mit einer normalen Maus. Wird die Maus beim ersten Druck auf Esc nicht gesperrt, drücke noch einmal."
+            "Eine echte Tastatur und eine echte Maus. Wenn dein Computer im selben WLAN ist, kannst du seine Tastatur und Maus nutzen (siehe „Kann ich mit der Tastatur und Maus meines Computers spielen?“). Sonst verbinde sie über einen USB-C-Adapter oder Hub, einen 2,4-GHz-Empfänger oder per Bluetooth mit dem Handy. Die Bildschirmtastatur zählt nicht, und mit einem Touchpad lässt sich die Kamera nicht drehen. Verbinde sie, bevor du das Spiel öffnest, denn manche Spiele laden neu, wenn eine Tastatur angeschlossen wird. Wenn du einen Tastatur-Maus-Konverter für Handyspiele nutzt, lass ihn weg und verbinde Tastatur und Maus direkt mit dem Handy. Ein Konverter sendet meist nur Bildschirmberührungen, deshalb sieht Wasdo deine Tasten nicht. Um zu prüfen, ob Wasdo beide erkennt, tippe unten auf „Gerätetest“. Auf einem Chromebook nutzt du die eingebaute Tastatur mit einer normalen Maus. Wird die Maus beim ersten Druck auf Esc nicht gesperrt, drücke noch einmal."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Manche Spiele ignorieren jede Berührung, solange ein anderes Fenster den Eingabefokus des Bildschirms hält – und genau so fixiert Wasdo normalerweise die Maus. Standoff 2 ist eines davon. Für diese Spiele nutzt Wasdo den Kompatibilitätsmodus: Die Maus wird dann über einen eigenen Tastaturdienst gelesen, sodass das Spiel den Fokus behält und wieder reagiert.",
             "• Bei Spielen, von denen wir wissen, dass sie ihn brauchen, schaltet sich der Kompatibilitätsmodus von selbst ein und sagt dir einmal Bescheid.",
-            "• Reagiert ein anderes Spiel nicht mehr, sobald die Zuordnung an ist, öffne das Spiel, tippe auf den schwebenden Umschalter und schalte Kompatibilitätsmodus ein. Ausschalten geht genauso.",
+            "• Reagiert ein anderes Spiel nicht mehr, sobald die Zuordnung an ist, öffne das Spiel, tippe auf den schwebenden Umschalter, wähle „Mehr“ und schalte Kompatibilitätsmodus ein. Ausschalten geht genauso.",
             "Während du spielst, wechselt deine Tastatur zu Wasdo und wieder zurück, wenn du schreibst, die Zuordnung pausierst oder das Spiel verlässt. Die Wasdo-Tastatur blendet keine Tasten zum Tippen ein und liest nicht mit, was du eingibst. Alles andere funktioniert wie gewohnt: Mit Esc wechselst du weiterhin zwischen Kameramodus und Cursormodus. Die Maus kommt erst bei Wasdo an, wenn das Spiel sie selbst fixiert, meist zu Beginn einer Runde; in den Menüs des Spiels klickst du mit dem normalen Systemzeiger.",
             "Unter Android 13 und neuer musst du nichts einrichten. Unter Android 11 und 12 schaltest du die Wasdo-Tastatur einmalig in den Systemeinstellungen ein, wenn du dazu aufgefordert wirst. Unter Android 10 und älter ist der Kompatibilitätsmodus nicht verfügbar."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Was kann der schwebende Umschalter?",
           "a": [
-            "Der Umschalter ist deine Steuerzentrale im Spiel. Tippe darauf, um das Panel zu öffnen: Wechsle zwischen Layouts, schalte zwischen Cursor-, Kamera- und Schreibmodus um, verschiebe mit „Tasten bearbeiten“ Tasten über dem Spiel, pausiere die Zuordnung, passe die Empfindlichkeit an oder aktiviere den Streaming-Modus. In „Tasten bearbeiten“ kannst du außerdem auf „Taste hinzufügen“ tippen, um eine neue Taste anzulegen, oder auf eine Taste tippen, um sie zu löschen. Zieh ihn an eine beliebige Stelle; leg ihn am Bildschirmrand ab, um ihn einzuklappen, oder auf dem ✕ unten, um ihn auszublenden, bis du das Spiel wieder öffnest. Um das Panel über die Tastatur zu öffnen, belege eine Taste unter Einstellungen → Tastatur & Maus → Ingame-Panel. Siehst du den Umschalter im Spiel nicht, schließ Tastatur oder Maus an oder starte das Spiel über Wasdo."
+            "Der Umschalter ist deine Steuerzentrale im Spiel. Tippe darauf, um das Panel zu öffnen: Wechsle zwischen Layouts, schalte zwischen Cursor-, Kamera- und Schreibmodus um, pausiere die Zuordnung, passe die Empfindlichkeit an oder aktiviere den Streaming-Modus. Tippe auf „Tasten bearbeiten“, um das Layout direkt über dem Spiel zu bearbeiten: Tasten verschieben, hinzufügen oder löschen, ihre Funktion ändern und Layouts wechseln oder hinzufügen. Änderungen werden sofort gespeichert. Zieh den Umschalter an eine beliebige Stelle; leg ihn am Bildschirmrand ab, um ihn einzuklappen, oder auf dem ✕ unten, um ihn auszublenden, bis du das Spiel wieder öffnest. Um das Panel über die Tastatur zu öffnen, belege eine Taste unter Einstellungen → Tastatur & Maus → Ingame-Panel. Siehst du den Umschalter im Spiel nicht, schließ Tastatur oder Maus an oder starte das Spiel über Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Kann ich Wasdo nutzen, wenn ich mein Handy vom Computer aus steuere (zum Beispiel mit scrcpy)?",
           "a": [
-            "Ja. Tastatur und Maus deines Computers tauchen auf dem Handy nicht als verbundene Geräte auf, deshalb zeigt der Startbildschirm eventuell „Keine Tastatur“ an. Drücke in Wasdo eine beliebige Buchstabentaste, dann erkennt es deine Tastatur. Danach fügst du wie gewohnt dein Spiel hinzu und richtest die Zuordnung ein. Der Kameramodus braucht eine Maus, die relative Bewegungen sendet. Im Standardmodus von scrcpy arbeitet die Maus mit absoluten Koordinaten, daher kann der Kameramodus sie eventuell nicht fixieren. Starte scrcpy mit --mouse=uhid (oder -M), um eine physische Maus zu simulieren. Andere Tools zur Bildschirmspiegelung funktionieren unter Umständen anders."
+            "Ja. Tastatur und Maus deines Computers tauchen auf dem Handy nicht als verbundene Geräte auf, deshalb zeigt der Startbildschirm eventuell „Keine Tastatur“ an. Drücke in Wasdo eine beliebige Buchstabentaste, dann erkennt es deine Tastatur. Danach fügst du wie gewohnt dein Spiel hinzu und richtest die Zuordnung ein. Der Kameramodus braucht eine Maus, die relative Bewegungen sendet. Im Standardmodus von scrcpy arbeitet die Maus mit absoluten Koordinaten, daher kann der Kameramodus sie eventuell nicht fixieren. Starte scrcpy mit --mouse=uhid (oder -M), um eine physische Maus zu simulieren. Andere Tools zur Bildschirmspiegelung funktionieren unter Umständen anders.",
+            "Du kannst dir solche Tools auch sparen: „Am PC spielen“ in Wasdo nutzt die Tastatur und Maus deines Computers und kann den Handybildschirm anzeigen, direkt im Browser."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Einmal drücken zum Einschalten, noch einmal zum Ausschalten (Ducken, Sprinten): Tippe auf eine Taste, öffne ihre Einstellungen und schalte „Toggle“ ein.",
             "• Schnellwechsel oder eine Kombo: Tippe auf eine Taste und wähle „In Makro umwandeln“, dann spielt ein einziger Druck die ganze Folge aus Tipp- und Wischgesten ab. Soll stattdessen jeder Druck nur den nächsten Punkt antippen, tippe auf + und füge eine „Sequenz“-Taste hinzu.",
             "• Eine Taste, die zu einem anderen Layout desselben Spiels wechselt, etwa fürs Fahren: Tippe auf + und füge eine „Szene“-Taste hinzu.",
+            "• Aus einem Rad für Waffen, Granaten oder Items wählen: Tippe auf + und füge auf dieser Schaltfläche eine „Auswahlrad“-Taste hinzu. Halte die Taste, bis sich das Rad öffnet, wähle mit der Maus und lass dann los.",
             "Wasdo wiederholt nur, was du selbst eingerichtet hast. Es gleicht keinen Rückstoß aus und zielt nicht für dich."
           ]
         },
@@ -252,6 +254,89 @@
             "• Zum Anpassen öffne dein Layout und tippe auf „MOBA-Einstellungen“: Heldenposition, Zielbereich, Schlachtfeld-Rahmen, Maustasten tauschen und Sofort wirken für alle Fähigkeiten. Im Hochformat findest du das unter „Layout-Einstellungen“.",
             "• Spiele, in denen sich dein Held über den Bildschirm bewegt (zum Beispiel Brawl Stars), laufen besser mit ausgeschaltetem MOBA-Modus, wobei jede Fähigkeit auf „Der Mausbewegung folgen“ steht."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Kann ich mit der Tastatur und Maus meines Computers spielen?",
+          "a": [
+            "Ja. „Am PC spielen“ sendet ihre Eingaben von deinem Computer über dein eigenes Netzwerk an dieses Handy. Du brauchst kein Kabel und musst auf dem Computer nichts installieren.",
+            "1. Verbinde das Handy und den Computer mit demselben WLAN.",
+            "2. Öffne in Wasdo „Am PC spielen“ und schalte „Computer-Verbindung zulassen“ ein.",
+            "3. Öffne auf dem Computer wasdo.app in Chrome, Edge oder Firefox und klicke neben deinem Handy auf „Verbinden“.",
+            "4. Tippe auf dem Handy auf „Zulassen“ und starte dort dein Spiel. Die Tastatur funktioniert sofort. Um die Maus zu nutzen, klicke einmal auf die Seite auf dem Computer.",
+            "Du kannst das Spiel auch vom Computer aus starten, denn seine Maus funktioniert auch in Wasdo (siehe „Kann ich den Computer auch außerhalb meiner Spiele nutzen?“).",
+            "Die Tastatur und Maus des Computers zu nutzen ist kostenlos. Der Barrierefreiheitsdienst muss eingeschaltet sein, genau wie bei einer Tastatur, die direkt am Handy hängt."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Kann ich den Handybildschirm auf meinem Computer sehen? Kostet das etwas?",
+          "a": [
+            "Ja. Schalte in „Am PC spielen“ die Option „Spiel am Computer anzeigen“ ein oder klicke auf der Seite am Computer auf „Handybildschirm anzeigen“. Android fragt dann auf dem Handy nach deiner Zustimmung, und nur du kannst sie geben: Klicks vom Computer kommen in diesem Fenster nicht an. Wenn du die Schaltfläche nicht siehst, scrolle in dem Fenster nach unten.",
+            "Die Übertragung ist bis 720p mit 30 fps kostenlos. Für eine höhere Auflösung, Bildrate oder Bitrate brauchst du Pro.",
+            "Alles auf dem Handybildschirm ist auch am Computer zu sehen, auch Benachrichtigungen und andere Apps. Der Ton läuft weiter auf dem Handy, und es wird nichts aufgezeichnet. Der Handybildschirm muss an bleiben: Wird er gesperrt, stoppt das Bild."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mein Computer findet mein Handy nicht. Was kann ich tun?",
+          "a": [
+            "1. Prüfe, ob beide im selben WLAN sind und „Computer-Verbindung zulassen“ eingeschaltet ist. WLAN für Gäste, in Schulen und in Büros trennt Geräte oft voneinander. Nutze dein WLAN zu Hause oder verbinde den Computer mit dem Hotspot des Handys.",
+            "2. Schalte VPN und Proxy auf beiden Geräten aus. Wenn du sie anlassen musst, öffne in „Am PC spielen“ den Bereich „Andere Verbindungswege“ und gib den Verbindungscode auf wasdo.app ein.",
+            "3. Klappt es immer noch nicht oder hast du kein Internet? Gib die Handy-Adresse, die an derselben Stelle steht, im Browser des Computers ein.",
+            "4. Wird dein Handy angezeigt, aber die Verbindung klappt nicht, lass den Browser in der Firewall des Computers zu. Auf einem Mac musst du ihn auch unter Systemeinstellungen → Datenschutz & Sicherheit → Lokales Netzwerk zulassen.",
+            "„Keine Verbindung?“ ganz unten in „Am PC spielen“ prüft die Handy-Seite für dich."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Beim Spielen vom Computer aus hakt es. Wie wird es flüssiger?",
+          "a": [
+            "1. Nutze 5-GHz-WLAN und bleib nah am Router. Verbinde den Computer wenn möglich per Netzwerkkabel mit dem Router.",
+            "2. Wähle unter „Am PC spielen“ → „Übertragungsoptionen“ eine niedrigere Auflösung.",
+            "3. Wenn das Handy heiß wird, senkt Wasdo die Bildqualität, bis es abgekühlt ist. „Handy bei der Übertragung dimmen“ hilft, es kühl zu halten.",
+            "4. Das Bild kommt am Computer immer einen Moment später an als auf dem Handy selbst. Schalte bei Shootern und anderen schnellen Spielen die Übertragung aus und schau auf das Handy, während du mit der Tastatur und Maus des Computers spielst."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Warum funktionieren Esc und manche anderen Tasten nicht, wenn ich die Handy-Adresse nutze?",
+          "a": [
+            "Browser schränken Seiten ein, die kein https nutzen, und die Seite unter der Handy-Adresse gehört dazu. Esc pausiert die Seite, statt an das Spiel zu gehen, manche Tastenkürzel behält der Browser, und die Maus kann sich weniger flüssig anfühlen.",
+            "Öffne lieber wasdo.app, wenn dein Handy dort gefunden wird. Wenn nicht, versuche es dort zuerst mit dem Verbindungscode.",
+            "Wenn du die Handy-Adresse nutzen musst, wähle unter Einstellungen → Tastatur & Maus eine andere „Taste für Kameramodus“, denn Esc ist die Standardtaste."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Ist „Am PC spielen“ privat? Wer kann sich verbinden?",
+          "a": [
+            "Deine Tasten, deine Maus und das Bild gehen direkt zwischen deinem Computer und deinem Handy hin und her, verschlüsselt und in deinem eigenen Netzwerk. Sie laufen nicht über unsere Server. wasdo.app hilft den beiden nur, sich zu finden und die Verbindung zu starten.",
+            "• Solange „Computer-Verbindung zulassen“ aus ist, kann sich nichts verbinden.",
+            "• Ein neuer Computer kommt erst hinein, wenn du auf dem Handy auf „Zulassen“ tippst. Ein gemerkter Computer verbindet sich ohne Nachfrage; entfernen kannst du ihn unter „Gemerkte Computer“.",
+            "• Ein verbundener Computer kann nur Wasdo und die Spiele nutzen, die du dort hinzugefügt hast. Klicks an anderen Stellen, zum Beispiel auf dem Startbildschirm, in den Einstellungen oder in anderen Apps, werden nicht weitergeleitet. Berechtigungsanfragen musst du weiterhin auf dem Handy antippen.",
+            "• Lass nur einen Computer zu, den du selbst benutzt, und nur in einem WLAN, dem du vertraust.",
+            "Hier geht es um deine Privatsphäre, nicht um Spielregeln. Manche Spiele schränken das Spielen mit Tastatur und Maus ein, egal wie du sie verbindest (siehe „Welche Spiele können mein Konto sperren?“)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Kann ich das Spiel auf meinem Computer hören?",
+          "a": [
+            "Noch nicht. „Am PC spielen“ überträgt nur das Bild. Der Ton des Spiels läuft weiter auf deinem Handy, nutze also den Lautsprecher des Handys oder schließe Kopfhörer am Handy an."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Kann ich den Computer auch außerhalb meiner Spiele nutzen?",
+          "a": [
+            "In Wasdo ja. Ein verbundener Computer funktioniert in Wasdo selbst und in den Spielen, die du hinzugefügt hast. Du kannst also ein Spiel auswählen, es starten und deine Tasten ändern, ohne das Handy anzufassen. Der Startbildschirm, die Einstellungen, Benachrichtigungen und andere Apps reagieren nicht auf den Computer. Nutze dafür das Handy.",
+            "• Ein Linksklick tippt, gedrückt halten und bewegen zieht, und das Mausrad scrollt.",
+            "• Rechtsklick oder Esc geht zurück. Mittelklick oder Home (Pos1) öffnet Wasdo, egal wo du gerade bist. Wenn nichts passiert, hat dein Handy das blockiert. Öffne Wasdo dann auf dem Handy.",
+            "• Text eingeben kannst du mit der Tastatur des Computers noch nicht. Klicke stattdessen auf die Tasten der Bildschirmtastatur des Handys.",
+            "• Berechtigungsanfragen, das Fenster zur Bildschirmfreigabe, den Sperrbildschirm und die Bestätigungen von Wasdo selbst musst du weiterhin auf dem Handy antippen.",
+            "Sobald dein Spiel startet, übernimmt wie gewohnt dein Layout."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Was ist in Wasdo Pro enthalten?",
           "a": [
-            "Mit Pro bekommst du unbegrenzte Spiele und Layouts, fertige Presets für beliebte Spiele, Modifikator-Kombinationen (Shift, Ctrl oder Alt plus eine Taste), Maus-Empfindlichkeitskurven mit getrennter X- und Y-Empfindlichkeit, Glättung und Zielfernrohr-Zoom, Mausrad-Tasten, Ein-Tasten-Makros, Szenenwechsel, Toggle- und Sequenztasten sowie MOBA-Smart-Cast. Du kannst sie vorher ausprobieren: Wenn du ein Layout speicherst oder importierst, das eine Pro-Funktion nutzt, hast du ein paar Gratis-Versuche, bevor du Pro brauchst. Es ist ein einmaliger Kauf über Google Play: kein Abo und keine Werbung."
+            "Mit Pro bekommst du unbegrenzte Spiele und Layouts, fertige Presets für beliebte Spiele, Modifikator-Kombinationen (Shift, Ctrl oder Alt plus eine Taste), Maus-Empfindlichkeitskurven mit getrennter X- und Y-Empfindlichkeit, Glättung und Zielfernrohr-Zoom, Mausrad-Tasten, Ein-Tasten-Makros, Szenenwechsel, Toggle- und Sequenztasten, MOBA-Smart-Cast, Auswahlrad sowie Bildschirmübertragung in höherer Qualität bei „Am PC spielen“. Du kannst sie vorher ausprobieren: Wenn du ein Layout speicherst oder importierst, das eine Pro-Funktion nutzt, hast du ein paar Gratis-Versuche, bevor du Pro brauchst. Es ist ein einmaliger Kauf über Google Play: kein Abo und keine Werbung."
           ]
         },
         {

@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Vì sao cần quyền Trợ năng? Có an toàn không?",
           "a": [
-            "Dịch vụ Trợ năng cho phép Wasdo đọc bàn phím và chuột khi ánh xạ đang chạy và đặt thao tác chạm vào game đang mở, kể cả bên ngoài ứng dụng. Ánh xạ phím chỉ hoạt động sau khi bật dịch vụ này. Wasdo chỉ dùng nó để thực hiện đúng thao tác bạn đã cài — không đọc, lưu hay tải lên nội dung trên màn hình, những gì bạn gõ hay mật khẩu của bạn."
+            "Dịch vụ Trợ năng cho phép Wasdo đọc bàn phím và chuột khi ánh xạ đang chạy và đặt thao tác chạm vào game đang mở, kể cả bên ngoài ứng dụng. Ánh xạ phím chỉ hoạt động sau khi bật dịch vụ này. Nếu bạn dùng “Chơi bằng PC”, dịch vụ này cũng đặt thao tác chạm trong Wasdo và trong các game bạn đã thêm, tại chỗ chuột của máy tính nhấp vào. Wasdo chỉ dùng nó cho những việc đó — không đọc, lưu hay tải lên nội dung trên màn hình, những gì bạn gõ hay mật khẩu của bạn."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Wasdo có cần root, máy tính hay kích hoạt gì không?",
           "a": [
-            "Không. Wasdo hoạt động qua Dịch vụ Trợ năng của Android. Không cần root, không cần máy tính, không cần ADB hay gỡ lỗi không dây, cũng không cần ứng dụng hỗ trợ nào. Bạn chỉ cần bật dịch vụ một lần; khởi động lại máy cũng không phải kích hoạt lại."
+            "Không. Wasdo hoạt động qua Dịch vụ Trợ năng của Android. Không cần root, không cần máy tính, không cần ADB hay gỡ lỗi không dây, cũng không cần ứng dụng hỗ trợ nào. Bạn chỉ cần bật dịch vụ một lần; khởi động lại máy cũng không phải kích hoạt lại. Nếu muốn dùng bàn phím và chuột của máy tính thì vẫn được, nhưng không bắt buộc (xem “Tôi có chơi bằng bàn phím và chuột của máy tính được không?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Cần chuẩn bị gì để chơi bằng Wasdo?",
           "a": [
-            "Một bàn phím thật và một con chuột thật. Kết nối bằng bộ chuyển USB-C hoặc hub, đầu thu 2.4 GHz hoặc Bluetooth. Bàn phím ảo trên màn hình không tính, còn bàn di chuột thì không xoay được góc nhìn. Hãy kết nối trước khi mở game, vì một số game sẽ tải lại khi cắm bàn phím vào. Nếu bạn dùng bộ chuyển đổi bàn phím chuột (converter) dành cho game di động, hãy bỏ nó ra và kết nối bàn phím và chuột thẳng với điện thoại. Converter thường chỉ gửi thao tác chạm màn hình nên Wasdo không nhận được phím bấm của bạn. Muốn kiểm tra Wasdo đã nhận cả hai chưa, hãy chạm “Kiểm tra thiết bị” bên dưới. Trên Chromebook, hãy dùng bàn phím có sẵn cùng với chuột thường. Nếu chuột không khóa ở lần bấm Esc đầu tiên, hãy bấm lại."
+            "Một bàn phím thật và một con chuột thật. Nếu máy tính ở cùng Wi-Fi, bạn có thể dùng bàn phím và chuột của máy tính (xem “Tôi có chơi bằng bàn phím và chuột của máy tính được không?”). Nếu không, hãy kết nối chúng với điện thoại bằng bộ chuyển USB-C hoặc hub, đầu thu 2.4 GHz hoặc Bluetooth. Bàn phím ảo trên màn hình không tính, còn bàn di chuột thì không xoay được góc nhìn. Hãy kết nối trước khi mở game, vì một số game sẽ tải lại khi cắm bàn phím vào. Nếu bạn dùng bộ chuyển đổi bàn phím chuột (converter) dành cho game di động, hãy bỏ nó ra và kết nối bàn phím và chuột thẳng với điện thoại. Converter thường chỉ gửi thao tác chạm màn hình nên Wasdo không nhận được phím bấm của bạn. Muốn kiểm tra Wasdo đã nhận cả hai chưa, hãy chạm “Kiểm tra thiết bị” bên dưới. Trên Chromebook, hãy dùng bàn phím có sẵn cùng với chuột thường. Nếu chuột không khóa ở lần bấm Esc đầu tiên, hãy bấm lại."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Một số game sẽ bỏ qua mọi thao tác chạm khi có cửa sổ khác giữ tiêu điểm nhập của màn hình, mà Wasdo thường khóa chuột theo cách này. Standoff 2 là một trong số đó. Với những game này, Wasdo dùng chế độ tương thích: chuột được đọc qua dịch vụ bàn phím của riêng Wasdo, nên game vẫn giữ được tiêu điểm và phản hồi trở lại.",
             "• Với những game mà chúng tôi biết là cần, chế độ tương thích sẽ tự bật và báo cho bạn một lần.",
-            "• Với các game khác bị mất phản hồi khi đang bật ánh xạ, hãy mở game, chạm nút nổi rồi bật Chế độ tương thích. Muốn tắt thì làm tương tự.",
+            "• Với các game khác bị mất phản hồi khi đang bật ánh xạ, hãy mở game, chạm nút nổi, chọn Tùy chọn khác rồi bật Chế độ tương thích. Muốn tắt thì làm tương tự.",
             "Trong lúc chơi, bàn phím của bạn được chuyển sang Wasdo và trở lại như cũ khi bạn gõ chữ, tạm dừng ánh xạ hoặc thoát game. Bàn phím Wasdo không có giao diện gõ chữ và không đọc nội dung bạn nhập. Mọi thứ khác vẫn hoạt động như bình thường: Esc vẫn chuyển qua lại giữa Chế độ góc nhìn và Chế độ con trỏ. Chuột chỉ đến được Wasdo khi chính game khóa chuột, thường là lúc trận đấu bắt đầu; trong menu của game, bạn nhấp bằng con trỏ hệ thống như bình thường.",
             "Từ Android 13 trở lên, bạn không cần cài đặt gì. Trên Android 11 và 12, bạn cần bật bàn phím Wasdo một lần trong cài đặt hệ thống khi được hỏi. Chế độ tương thích không có trên Android 10 trở xuống."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Nút nổi làm được những gì?",
           "a": [
-            "Nút nổi là trung tâm điều khiển của bạn trong game. Chạm vào nút để mở bảng điều khiển: đổi layout, chuyển giữa chế độ con trỏ, góc nhìn và gõ chữ, di chuyển phím ngay trên game bằng Sửa phím, tạm dừng ánh xạ, chỉnh độ nhạy hoặc bật Chế độ stream. Trong Sửa phím, bạn cũng có thể chạm Thêm phím để thêm phím mới, hoặc chạm vào một phím để xóa. Kéo nút đi bất cứ đâu; thả vào mép màn hình để thu gọn, hoặc thả vào dấu ✕ ở dưới cùng để ẩn cho đến khi bạn mở lại game. Muốn mở bảng điều khiển bằng bàn phím, hãy gán một phím trong Cài đặt → Bàn phím và chuột → Bảng điều khiển trong game. Nếu không thấy nút nổi trong game, hãy kết nối bàn phím hoặc chuột, hoặc mở game từ Wasdo."
+            "Nút nổi là trung tâm điều khiển của bạn trong game. Chạm vào nút để mở bảng điều khiển: đổi layout, chuyển giữa chế độ con trỏ, góc nhìn và gõ chữ, tạm dừng ánh xạ, chỉnh độ nhạy hoặc bật Chế độ stream. Chạm Sửa phím để sửa layout ngay trên game: kéo, thêm hoặc xóa phím, đổi chức năng của phím, đổi hoặc thêm layout. Sửa đến đâu lưu đến đó. Kéo nút nổi đi bất cứ đâu; thả vào mép màn hình để thu gọn, hoặc thả vào dấu ✕ ở dưới cùng để ẩn cho đến khi bạn mở lại game. Muốn mở bảng điều khiển bằng bàn phím, hãy gán một phím trong Cài đặt → Bàn phím và chuột → Bảng điều khiển trong game. Nếu không thấy nút nổi trong game, hãy kết nối bàn phím hoặc chuột, hoặc mở game từ Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Tôi điều khiển điện thoại bằng máy tính (ví dụ dùng scrcpy), có dùng Wasdo được không?",
           "a": [
-            "Được. Bàn phím và chuột của máy tính không hiện là thiết bị đã kết nối trên điện thoại, nên màn hình chính có thể báo “Chưa có bàn phím”. Hãy bấm một phím chữ bất kỳ trong Wasdo để Wasdo nhận ra bàn phím của bạn, rồi thêm game và bắt đầu ánh xạ phím như bình thường. Chế độ góc nhìn cần chuột gửi chuyển động tương đối. Ở chế độ mặc định của scrcpy, chuột dùng tọa độ tuyệt đối, nên chế độ góc nhìn có thể không khóa được chuột. Hãy khởi động scrcpy với --mouse=uhid (hoặc -M) để giả lập chuột vật lý. Các công cụ chiếu màn hình khác có thể hoạt động theo cách khác."
+            "Được. Bàn phím và chuột của máy tính không hiện là thiết bị đã kết nối trên điện thoại, nên màn hình chính có thể báo “Chưa có bàn phím”. Hãy bấm một phím chữ bất kỳ trong Wasdo để Wasdo nhận ra bàn phím của bạn, rồi thêm game và bắt đầu ánh xạ phím như bình thường. Chế độ góc nhìn cần chuột gửi chuyển động tương đối. Ở chế độ mặc định của scrcpy, chuột dùng tọa độ tuyệt đối, nên chế độ góc nhìn có thể không khóa được chuột. Hãy khởi động scrcpy với --mouse=uhid (hoặc -M) để giả lập chuột vật lý. Các công cụ chiếu màn hình khác có thể hoạt động theo cách khác.",
+            "Bạn cũng có thể bỏ qua công cụ chiếu màn hình: “Chơi bằng PC” trong Wasdo dùng bàn phím và chuột của máy tính, và có thể hiện màn hình điện thoại, ngay trong trình duyệt."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Nhấn một lần để bật, nhấn lần nữa để tắt (ngồi, chạy nhanh): chạm vào một phím, mở phần cài đặt của phím đó rồi bật Toggle.",
             "• Đổi súng nhanh hoặc combo: chạm vào một phím rồi chọn “Chuyển thành macro”, một lần nhấn sẽ chạy cả chuỗi thao tác chạm và vuốt. Nếu muốn mỗi lần nhấn chỉ chạm một điểm, hãy chạm + rồi thêm phím Chuỗi.",
             "• Phím chuyển sang một layout khác của cùng game, ví dụ khi lái xe: chạm + rồi thêm phím Cảnh.",
+            "• Chọn từ vòng chọn vũ khí, lựu đạn hoặc vật phẩm: chạm + rồi thêm phím Vòng chọn lên nút đó. Giữ phím đến khi vòng chọn mở ra, di chuột để chọn rồi thả ra.",
             "Wasdo chỉ lặp lại những gì bạn đã cài. Ứng dụng không giảm giật hay ngắm hộ bạn."
           ]
         },
@@ -252,6 +254,89 @@
             "• Muốn tinh chỉnh, hãy mở layout rồi chạm Cài đặt MOBA: vị trí tướng, phạm vi ngắm, khung chiến trường, đổi nút chuột và tung chiêu nhanh mọi kỹ năng. Khi màn hình dọc, mục này nằm trong Cài đặt layout.",
             "• Với game mà tướng chạy khắp màn hình (ví dụ Brawl Stars), nên tắt Chế độ MOBA và đặt từng kỹ năng sang Theo chuyển động chuột."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Tôi có chơi bằng bàn phím và chuột của máy tính được không?",
+          "a": [
+            "Được. “Chơi bằng PC” gửi tín hiệu bàn phím và chuột từ máy tính tới điện thoại này qua mạng của chính bạn. Không cần dây, máy tính cũng không cần cài gì.",
+            "1. Cho điện thoại và máy tính vào cùng một Wi-Fi.",
+            "2. Trong Wasdo, mở “Chơi bằng PC” rồi bật “Cho phép máy tính kết nối”.",
+            "3. Trên máy tính, mở wasdo.app bằng Chrome, Edge hoặc Firefox rồi nhấp “Kết nối” bên cạnh điện thoại của bạn.",
+            "4. Chạm “Cho phép” trên điện thoại và mở game ở đó. Bàn phím dùng được ngay. Để dùng chuột, hãy nhấp một lần vào trang trên máy tính.",
+            "Bạn cũng có thể mở game từ máy tính: chuột của máy tính dùng được cả trong Wasdo (xem “Tôi có dùng máy tính ở ngoài game được không?”).",
+            "Dùng bàn phím và chuột của máy tính là miễn phí. Dịch vụ Trợ năng vẫn phải bật, giống như khi cắm bàn phím vào điện thoại."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Tôi có xem được màn hình điện thoại trên máy tính không? Có mất phí không?",
+          "a": [
+            "Được. Trong “Chơi bằng PC”, bật “Hiện game trên máy tính”, hoặc nhấp “Hiện màn hình điện thoại” trên trang ở máy tính. Android sẽ hỏi ý bạn trên điện thoại, và chỉ bạn mới cho phép được: cú nhấp từ máy tính không tới được hộp thoại đó. Nếu không thấy nút, hãy cuộn xuống trong hộp thoại đó.",
+            "Truyền màn hình miễn phí ở mức tối đa 720p, 30 fps. Độ phân giải, tốc độ khung hình hoặc bitrate cao hơn cần Pro.",
+            "Mọi thứ trên màn hình điện thoại đều hiện trên máy tính, kể cả thông báo và ứng dụng khác. Âm thanh vẫn phát trên điện thoại và không có gì bị ghi lại. Màn hình điện thoại phải luôn bật: nếu màn hình khóa, hình sẽ dừng."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Máy tính không tìm thấy điện thoại của tôi. Tôi nên làm gì?",
+          "a": [
+            "1. Kiểm tra cả hai máy ở cùng Wi-Fi và “Cho phép máy tính kết nối” đang bật. Wi-Fi khách, trường học và công ty thường tách các thiết bị khỏi nhau. Hãy dùng Wi-Fi ở nhà, hoặc cho máy tính bắt điểm phát sóng của điện thoại.",
+            "2. Tắt VPN hoặc proxy trên cả hai máy. Nếu cần để bật, hãy mở “Cách kết nối khác” trong “Chơi bằng PC” rồi nhập mã kết nối trên wasdo.app.",
+            "3. Vẫn không thấy, hoặc không có internet? Hãy nhập địa chỉ điện thoại, hiện ở cùng chỗ đó, vào trình duyệt của máy tính.",
+            "4. Nếu thấy điện thoại trong danh sách nhưng không kết nối được, hãy cho phép trình duyệt trong tường lửa của máy tính. Trên máy Mac, cho phép thêm trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Mạng cục bộ.",
+            "Mục “Không kết nối được?” ở cuối trang “Chơi bằng PC” sẽ kiểm tra giúp bạn phía điện thoại."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Chơi từ máy tính bị giật, trễ. Làm sao cho mượt hơn?",
+          "a": [
+            "1. Dùng Wi-Fi 5 GHz và ở gần router. Nếu được, hãy nối máy tính với router bằng cáp mạng.",
+            "2. Trong “Chơi bằng PC” → “Tùy chọn truyền màn hình”, chọn độ phân giải thấp hơn.",
+            "3. Khi điện thoại nóng lên, Wasdo sẽ giảm chất lượng hình cho đến khi máy nguội. Bật “Làm tối điện thoại khi truyền màn hình” giúp máy mát hơn.",
+            "4. Hình trên máy tính luôn chậm hơn màn hình điện thoại một chút. Với game bắn súng và các game nhịp độ nhanh, hãy tắt truyền màn hình và nhìn vào điện thoại trong khi dùng bàn phím và chuột của máy tính."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Vì sao Esc và một số phím khác không hoạt động khi tôi dùng địa chỉ điện thoại?",
+          "a": [
+            "Trình duyệt giới hạn những trang không dùng https, và trang ở địa chỉ điện thoại là một trong số đó. Esc sẽ tạm dừng trang thay vì vào game, một số phím tắt bị trình duyệt giữ lại, và chuột có thể kém mượt hơn.",
+            "Khi wasdo.app tìm thấy điện thoại của bạn, hãy dùng trang đó. Nếu không tìm thấy, hãy thử nhập mã kết nối ở đó trước.",
+            "Nếu buộc phải dùng địa chỉ điện thoại, hãy chọn một Phím chuyển chế độ góc nhìn khác trong Cài đặt → Bàn phím và chuột, vì phím mặc định là Esc."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "“Chơi bằng PC” có riêng tư không? Ai có thể kết nối?",
+          "a": [
+            "Phím bấm, chuột và hình ảnh đi thẳng giữa máy tính và điện thoại của bạn, được mã hóa và nằm trong mạng của chính bạn. Chúng không đi qua máy chủ của chúng tôi. wasdo.app chỉ giúp hai máy tìm thấy nhau và bắt đầu kết nối.",
+            "• Khi “Cho phép máy tính kết nối” đang tắt, không máy nào kết nối được.",
+            "• Máy tính mới chỉ vào được sau khi bạn chạm “Cho phép” trên điện thoại. Máy tính bạn đã chọn ghi nhớ sẽ kết nối mà không hỏi, và bạn có thể xóa máy đó trong “Máy tính đã ghi nhớ”.",
+            "• Máy tính đã kết nối chỉ dùng được Wasdo và các game bạn đã thêm vào Wasdo. Cú nhấp ở bất kỳ chỗ nào khác, như màn hình chính, cài đặt và ứng dụng khác, sẽ không được chuyển tới. Với các yêu cầu cấp quyền, bạn vẫn phải tự chạm trên điện thoại.",
+            "• Chỉ cho phép máy tính chính bạn đang dùng, trên Wi-Fi bạn tin tưởng.",
+            "Điều này nói về quyền riêng tư của bạn, không phải về luật của game. Một số game hạn chế chơi bằng bàn phím và chuột, dù bạn kết nối bằng cách nào (xem “Những game nào có thể khóa tài khoản của tôi?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Tôi có nghe được tiếng game trên máy tính không?",
+          "a": [
+            "Chưa được. “Chơi bằng PC” chỉ gửi hình. Âm thanh của game vẫn phát trên điện thoại, nên hãy dùng loa điện thoại hoặc cắm tai nghe vào điện thoại."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Tôi có dùng máy tính ở ngoài game được không?",
+          "a": [
+            "Trong Wasdo thì được. Máy tính đã kết nối dùng được trong chính Wasdo và trong các game bạn đã thêm, nên bạn có thể chọn game, mở game và đổi phím mà không cần chạm vào điện thoại. Màn hình chính, cài đặt, thông báo và ứng dụng khác không phản hồi máy tính. Hãy dùng điện thoại cho những chỗ đó.",
+            "• Nhấp chuột trái là chạm, giữ rồi di chuyển là kéo, con lăn là cuộn.",
+            "• Nhấp chuột phải hoặc Esc để quay lại. Nhấp chuột giữa hoặc Home để mở Wasdo, dù bạn đang ở đâu. Nếu không thấy gì xảy ra thì điện thoại đã chặn lại. Hãy mở Wasdo trên điện thoại.",
+            "• Chưa gõ được chữ bằng bàn phím của máy tính. Hãy nhấp vào các phím trên bàn phím của chính điện thoại.",
+            "• Với yêu cầu cấp quyền, hộp thoại chia sẻ màn hình, màn hình khóa và các bước xác nhận của chính Wasdo, bạn vẫn phải tự chạm trên điện thoại.",
+            "Khi game bắt đầu, layout của bạn hoạt động như bình thường."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Wasdo Pro gồm những gì?",
           "a": [
-            "Pro mở khóa game và layout không giới hạn, layout dựng sẵn cho các game phổ biến, tổ hợp phím bổ trợ (Shift, Ctrl hoặc Alt cộng một phím), đường cong độ nhạy chuột với độ nhạy riêng cho trục X và Y, làm mượt và độ nhạy khi mở ống ngắm, phím con lăn chuột, macro một phím, chuyển cảnh, phím Toggle và phím chuỗi, cùng Smart Cast cho MOBA. Bạn có thể dùng thử trước: khi lưu hoặc nhập layout có dùng tính năng Pro, bạn có vài lượt dùng thử miễn phí trước khi cần đến Pro. Đây là giao dịch mua một lần qua Google Play: không gói đăng ký, không quảng cáo."
+            "Pro mở khóa game và layout không giới hạn, layout dựng sẵn cho các game phổ biến, tổ hợp phím bổ trợ (Shift, Ctrl hoặc Alt cộng một phím), đường cong độ nhạy chuột với độ nhạy riêng cho trục X và Y, làm mượt và độ nhạy khi mở ống ngắm, phím con lăn chuột, macro một phím, chuyển cảnh, phím Toggle và phím chuỗi, Smart Cast cho MOBA, phím vòng chọn, cùng truyền màn hình chất lượng cao hơn trong “Chơi bằng PC”. Bạn có thể dùng thử trước: khi lưu hoặc nhập layout có dùng tính năng Pro, bạn có vài lượt dùng thử miễn phí trước khi cần đến Pro. Đây là giao dịch mua một lần qua Google Play: không gói đăng ký, không quảng cáo."
           ]
         },
         {

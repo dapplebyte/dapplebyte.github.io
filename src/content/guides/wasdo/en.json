@@ -1,7 +1,7 @@
 {
   "slug": "wasdo",
   "locale": "en",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "guides": [
     {
       "slug": "keyboard-mouse-on-android-without-pc",
@@ -510,6 +510,10 @@
                 [
                   "Whether you tapped a text field while Wasdo is handling your mouse, never what is in it",
                   "To step aside and let you type"
+                ],
+                [
+                  "With Play from PC: the keyboard, mouse and clicks of the computer you allowed, only in Wasdo and in games you added",
+                  "To play with your computer's keyboard and mouse"
                 ]
               ]
             }
@@ -533,6 +537,10 @@
             {
               "type": "p",
               "text": "Some technical data, such as a random installation ID, is not optional. The Wasdo privacy policy at dapplebyte.com/wasdo/privacy/ lists each item and who receives it."
+            },
+            {
+              "type": "p",
+              "text": "Play from PC (since version 2.2.1.0) is off until you turn it on. Keys, mouse and picture go straight between your computer and your phone over your own network, encrypted, and don't pass through our servers. So that the two can find each other, the pairing service at wasdo.app handles your public IP address, phone model, a connection code and a random device ID."
             }
           ]
         },
@@ -719,7 +727,7 @@
                 ],
                 [
                   "Where the keyboard and mouse connect",
-                  "To the phone or tablet, by USB, 2.4 GHz receiver or Bluetooth",
+                  "To the phone or tablet, by USB, 2.4 GHz receiver or Bluetooth, or to your computer with Play from PC",
                   "To the computer"
                 ],
                 [
@@ -756,6 +764,15 @@
                 "Add the game and place keys over its buttons, from a template or a preset (Pro).",
                 "Start the game on the phone and play."
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Use your computer's keyboard and mouse without an emulator",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Since version 2.2.1.0, Wasdo has Play from PC. The game keeps running on your phone. You open wasdo.app in the computer's browser, tap Allow on the phone, and the computer's keyboard and mouse control the game over your own network. The page can also show the phone's screen: free up to 720p at 30 fps, higher quality with Pro. Sound stays on the phone."
             }
           ]
         },

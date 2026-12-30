@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Kenapa butuh izin Aksesibilitas? Apakah aman?",
           "a": [
-            "Layanan Aksesibilitas memungkinkan Wasdo membaca keyboard dan mouse-mu selama pemetaan berjalan dan menaruh sentuhan di game yang sedang terbuka, bahkan di luar aplikasi. Pemetaan baru berfungsi setelah layanan ini diaktifkan. Wasdo hanya memakainya untuk menjalankan aksi yang kamu atur — tidak membaca, menyimpan, atau mengunggah isi layarmu, apa yang kamu ketik, atau sandimu."
+            "Layanan Aksesibilitas memungkinkan Wasdo membaca keyboard dan mouse-mu selama pemetaan berjalan dan menaruh sentuhan di game yang sedang terbuka, bahkan di luar aplikasi. Pemetaan baru berfungsi setelah layanan ini diaktifkan. Kalau kamu memakai “Main dari PC”, layanan ini juga menaruh sentuhan di Wasdo dan di game yang kamu tambahkan, di tempat mouse komputermu mengklik. Wasdo hanya memakainya untuk itu — tidak membaca, menyimpan, atau mengunggah isi layarmu, apa yang kamu ketik, atau sandimu."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Apakah Wasdo butuh root, PC, atau aktivasi?",
           "a": [
-            "Tidak. Wasdo bekerja lewat Layanan Aksesibilitas Android. Tanpa root, tanpa komputer, tanpa ADB atau proses debug nirkabel, dan tanpa aplikasi bantu. Kamu cukup menyalakan layanannya sekali; tidak ada langkah aktivasi yang harus diulang setelah HP dinyalakan ulang."
+            "Tidak. Wasdo bekerja lewat Layanan Aksesibilitas Android. Tanpa root, tanpa komputer, tanpa ADB atau proses debug nirkabel, dan tanpa aplikasi bantu. Kamu cukup menyalakan layanannya sekali; tidak ada langkah aktivasi yang harus diulang setelah HP dinyalakan ulang. Kalau mau pakai keyboard dan mouse komputermu juga bisa, tapi itu opsional (lihat “Bisakah aku main pakai keyboard dan mouse komputerku?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Apa saja yang kubutuhkan untuk main dengan Wasdo?",
           "a": [
-            "Keyboard fisik dan mouse fisik. Hubungkan lewat adaptor USB-C atau hub, receiver 2,4 GHz, atau Bluetooth. Keyboard di layar tidak dihitung, dan touchpad tidak bisa memutar kamera. Hubungkan dulu sebelum membuka game, karena beberapa game memuat ulang saat keyboard dicolokkan. Kalau kamu pakai konverter keyboard dan mouse khusus game mobile, jangan pakai konverternya dan sambungkan keyboard dan mouse langsung ke HP. Konverter biasanya hanya mengirim sentuhan layar, jadi Wasdo tidak bisa melihat tombolmu. Untuk mengecek apakah Wasdo mendeteksi keduanya, ketuk “Tes perangkat” di bawah. Di Chromebook, pakai keyboard bawaan dengan mouse biasa. Kalau mouse tidak terkunci saat pertama kali kamu menekan Esc, tekan sekali lagi."
+            "Keyboard fisik dan mouse fisik. Kalau komputermu ada di Wi-Fi yang sama, kamu bisa memakai keyboard dan mouse-nya (lihat “Bisakah aku main pakai keyboard dan mouse komputerku?”). Kalau tidak, hubungkan ke HP lewat adaptor USB-C atau hub, receiver 2,4 GHz, atau Bluetooth. Keyboard di layar tidak dihitung, dan touchpad tidak bisa memutar kamera. Hubungkan dulu sebelum membuka game, karena beberapa game memuat ulang saat keyboard dicolokkan. Kalau kamu pakai konverter keyboard dan mouse khusus game mobile, jangan pakai konverternya dan sambungkan keyboard dan mouse langsung ke HP. Konverter biasanya hanya mengirim sentuhan layar, jadi Wasdo tidak bisa melihat tombolmu. Untuk mengecek apakah Wasdo mendeteksi keduanya, ketuk “Tes perangkat” di bawah. Di Chromebook, pakai keyboard bawaan dengan mouse biasa. Kalau mouse tidak terkunci saat pertama kali kamu menekan Esc, tekan sekali lagi."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Beberapa game mengabaikan semua sentuhan selama ada jendela lain yang memegang fokus input layar, padahal begitulah cara Wasdo biasanya mengunci mouse. Standoff 2 salah satunya. Untuk game seperti ini, Wasdo memakai mode kompatibilitas: mouse dibaca lewat layanan keyboard milik Wasdo sendiri, jadi game tetap memegang fokus dan kembali merespons.",
             "• Untuk game yang sudah kami ketahui membutuhkannya, mode kompatibilitas aktif sendiri dan kamu akan diberi tahu sekali.",
-            "• Untuk game lain yang berhenti merespons saat pemetaan aktif, buka game-nya, ketuk pengalih melayang, lalu nyalakan Mode kompatibilitas. Cara mematikannya juga sama.",
+            "• Untuk game lain yang berhenti merespons saat pemetaan aktif, buka game-nya, ketuk pengalih melayang, pilih Lainnya, lalu nyalakan Mode kompatibilitas. Cara mematikannya juga sama.",
             "Selama kamu main, keyboard-mu dialihkan ke Wasdo dan dikembalikan saat kamu mengetik, menjeda pemetaan, atau keluar dari game. Keyboard Wasdo tidak punya layar ketik dan tidak membaca apa yang kamu ketik. Selebihnya tetap berjalan seperti biasa: Esc tetap beralih antara Mode kamera dan Mode kursor. Mouse baru sampai ke Wasdo setelah game sendiri menguncinya, biasanya saat pertandingan dimulai; di menu game, kamu mengklik dengan penunjuk sistem biasa.",
             "Di Android 13 ke atas, tidak ada yang perlu diatur. Di Android 11 dan 12, kamu perlu mengaktifkan keyboard Wasdo sekali di setelan sistem saat diminta. Mode kompatibilitas tidak tersedia di Android 10 ke bawah."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Apa saja yang bisa dilakukan pengalih melayang?",
           "a": [
-            "Pengalih melayang adalah pusat kontrolmu di dalam game. Ketuk untuk membuka panel: ganti layout, beralih antara mode kursor, kamera, dan mengetik, pindahkan tombol di atas game dengan Edit tombol, jeda pemetaan, atur sensitivitas, atau nyalakan mode stream. Di Edit tombol, kamu juga bisa ketuk Tambah tombol untuk menambah tombol baru, atau ketuk tombol untuk menghapusnya. Seret ke mana saja; lepaskan di tepi layar untuk menyelipkannya ke samping, atau di ✕ di bagian bawah untuk menyembunyikannya sampai kamu membuka game lagi. Untuk membuka panel dari keyboard, pasang tombol di Setelan → Keyboard & mouse → Panel dalam game. Kalau pengalih melayang tidak muncul di game, sambungkan keyboard atau mouse, atau mulai game dari Wasdo."
+            "Pengalih melayang adalah pusat kontrolmu di dalam game. Ketuk untuk membuka panel: ganti layout, beralih antara mode kursor, kamera, dan mengetik, jeda pemetaan, atur sensitivitas, atau nyalakan mode stream. Ketuk Edit tombol untuk mengedit layout langsung di atas game: seret tombol, tambah atau hapus tombol, ubah fungsi tombol, serta ganti atau tambah layout. Perubahan langsung tersimpan. Seret pengalih melayang ke mana saja; lepaskan di tepi layar untuk menyelipkannya ke samping, atau di ✕ di bagian bawah untuk menyembunyikannya sampai kamu membuka game lagi. Untuk membuka panel dari keyboard, pasang tombol di Setelan → Keyboard & mouse → Panel dalam game. Kalau pengalih melayang tidak muncul di game, sambungkan keyboard atau mouse, atau mulai game dari Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Bisakah aku pakai Wasdo saat mengontrol HP dari komputer (misalnya dengan scrcpy)?",
           "a": [
-            "Bisa. Keyboard dan mouse di komputermu tidak muncul sebagai perangkat yang terhubung di HP, jadi Beranda mungkin menampilkan “Tidak ada keyboard”. Tekan tombol huruf apa saja di dalam Wasdo, nanti Wasdo akan mengenali keyboard-mu, lalu tambahkan game-mu dan mulai pemetaan seperti biasa. Mode kamera butuh mouse yang mengirim gerakan relatif. Di mode default scrcpy, mouse memakai koordinat absolut, jadi mode kamera mungkin tidak bisa mengunci mouse. Jalankan scrcpy dengan --mouse=uhid (atau -M) supaya mouse disimulasikan sebagai mouse fisik. Aplikasi mirroring lain mungkin bekerja dengan cara yang berbeda."
+            "Bisa. Keyboard dan mouse di komputermu tidak muncul sebagai perangkat yang terhubung di HP, jadi Beranda mungkin menampilkan “Tidak ada keyboard”. Tekan tombol huruf apa saja di dalam Wasdo, nanti Wasdo akan mengenali keyboard-mu, lalu tambahkan game-mu dan mulai pemetaan seperti biasa. Mode kamera butuh mouse yang mengirim gerakan relatif. Di mode default scrcpy, mouse memakai koordinat absolut, jadi mode kamera mungkin tidak bisa mengunci mouse. Jalankan scrcpy dengan --mouse=uhid (atau -M) supaya mouse disimulasikan sebagai mouse fisik. Aplikasi mirroring lain mungkin bekerja dengan cara yang berbeda.",
+            "Kamu juga bisa main tanpa aplikasi mirroring: “Main dari PC” di Wasdo memakai keyboard dan mouse komputermu, dan bisa menampilkan layar HP, langsung di browser."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Tekan sekali untuk tetap aktif, tekan lagi untuk berhenti (jongkok, lari): ketuk sebuah tombol, buka setelannya, lalu nyalakan “Toggle”.",
             "• Quick switch atau kombo: ketuk sebuah tombol lalu pilih “Jadikan makro”, dan sekali tekan menjalankan seluruh rangkaian tap dan swipe. Kalau mau satu titik per tekanan, ketuk + lalu tambahkan tombol “Sequence”.",
             "• Tombol untuk beralih ke layout lain dari game yang sama, misalnya saat menyetir: ketuk + lalu tambahkan tombol “Scene”.",
+            "• Memilih dari menu melingkar senjata, granat, atau item: ketuk + lalu tambahkan tombol “Menu melingkar” di tombol game itu. Tahan sampai menunya terbuka, gerakkan mouse untuk memilih, lalu lepas.",
             "Wasdo hanya mengulang apa yang kamu atur. Wasdo tidak mengontrol recoil atau membidik untukmu."
           ]
         },
@@ -252,6 +254,89 @@
             "• Untuk menyetel, buka layout-mu lalu ketuk Setelan MOBA: posisi hero, jangkauan bidik, bingkai medan tempur, tukar tombol mouse, dan quick cast semua skill. Dalam posisi potret, ada di Setelan layout.",
             "• Untuk game yang hero-nya bergerak ke mana-mana di layar (misalnya Brawl Stars), sebaiknya matikan Mode MOBA dan atur setiap skill ke Ikuti gerakan mouse."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Bisakah aku main pakai keyboard dan mouse komputerku?",
+          "a": [
+            "Bisa. “Main dari PC” mengirim input keyboard dan mouse dari komputermu ke HP ini lewat jaringanmu sendiri. Tanpa kabel, dan tidak ada yang perlu diinstal di komputer.",
+            "1. Sambungkan HP dan komputer ke Wi-Fi yang sama.",
+            "2. Di Wasdo, buka “Main dari PC” lalu nyalakan “Izinkan komputer terhubung”.",
+            "3. Di komputer, buka wasdo.app di Chrome, Edge, atau Firefox, lalu klik “Hubungkan” di samping HP-mu.",
+            "4. Ketuk “Izinkan” di HP dan buka game-mu di sana. Keyboard langsung berfungsi. Untuk memakai mouse, klik halaman di komputer sekali.",
+            "Kamu juga bisa membuka game dari komputer: mouse-nya juga berfungsi di Wasdo (lihat “Bisakah aku memakai komputer di luar game juga?”).",
+            "Memakai keyboard dan mouse komputer itu gratis. Layanan Aksesibilitas tetap harus aktif, sama seperti saat keyboard dicolokkan ke HP."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Bisakah aku melihat layar HP di komputer? Apakah berbayar?",
+          "a": [
+            "Bisa. Di “Main dari PC”, nyalakan “Tampilkan game di komputer”, atau klik “Tampilkan layar HP” di halaman pada komputer. Android lalu meminta persetujuanmu di HP, dan hanya kamu yang bisa mengizinkannya: klik dari komputer tidak sampai ke kotak itu. Kalau tombolnya tidak terlihat, gulir ke bawah di kotak itu.",
+            "Streaming gratis sampai 720p pada 30 fps. Resolusi, frame rate, atau bitrate yang lebih tinggi butuh Pro.",
+            "Semua yang ada di layar HP muncul di komputer, termasuk notifikasi dan aplikasi lain. Suara tetap diputar di HP, dan tidak ada yang direkam. Layar HP harus tetap menyala: kalau terkunci, gambarnya berhenti."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Komputerku tidak menemukan HP-ku. Apa yang harus kulakukan?",
+          "a": [
+            "1. Pastikan keduanya ada di Wi-Fi yang sama, dan “Izinkan komputer terhubung” menyala. Wi-Fi tamu, sekolah, dan kantor sering memisahkan perangkat. Pakai Wi-Fi rumahmu, atau sambungkan komputer ke hotspot HP.",
+            "2. Matikan VPN atau proxy di kedua perangkat. Kalau harus tetap aktif, buka “Cara lain untuk terhubung” di “Main dari PC” lalu ketik kode koneksinya di wasdo.app.",
+            "3. Masih belum bisa, atau tidak ada internet? Ketik alamat HP, yang tampil di tempat yang sama, di browser komputer.",
+            "4. Kalau HP-mu ada di daftar tapi tidak mau terhubung, izinkan browser di firewall komputer. Di Mac, izinkan juga di Pengaturan Sistem → Privasi & Keamanan → Jaringan Lokal.",
+            "“Tidak bisa terhubung?” di bagian bawah “Main dari PC” akan mengecek sisi HP untukmu."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Main dari komputer terasa lag. Bagaimana supaya lebih mulus?",
+          "a": [
+            "1. Pakai Wi-Fi 5 GHz dan tetap dekat dengan router. Kalau bisa, hubungkan komputer ke router dengan kabel jaringan.",
+            "2. Di “Main dari PC” → “Opsi streaming”, pilih resolusi yang lebih rendah.",
+            "3. Saat HP panas, Wasdo menurunkan kualitas gambar sampai suhunya turun. Menyalakan “Redupkan HP saat streaming” membantu HP tetap adem.",
+            "4. Gambar selalu sampai di komputer sedikit lebih lambat daripada di layar HP. Untuk game tembak-tembakan dan game cepat lainnya, matikan streaming dan lihat ke HP sambil memakai keyboard dan mouse komputer."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Kenapa Esc dan beberapa tombol lain tidak berfungsi saat aku memakai alamat HP?",
+          "a": [
+            "Browser membatasi halaman yang tidak memakai https, dan halaman di alamat HP termasuk salah satunya. Esc akan menjeda halaman, bukan masuk ke game, beberapa pintasan ditahan browser, dan mouse bisa terasa kurang mulus.",
+            "Pakai wasdo.app saja selama HP-mu bisa ditemukan di sana. Kalau tidak bisa, coba dulu kode koneksi di sana.",
+            "Kalau terpaksa memakai alamat HP, pilih Tombol ganti mode kamera lain di Setelan → Keyboard & mouse, karena default-nya Esc."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Apakah privasiku terjaga di “Main dari PC”? Siapa yang bisa terhubung?",
+          "a": [
+            "Tombol, mouse, dan gambarmu berjalan langsung antara komputer dan HP-mu, terenkripsi dan di dalam jaringanmu sendiri. Semuanya tidak melewati server kami. wasdo.app hanya membantu keduanya saling menemukan dan memulai koneksi.",
+            "• Tidak ada yang bisa terhubung selama “Izinkan komputer terhubung” mati.",
+            "• Komputer baru hanya bisa masuk setelah kamu mengetuk “Izinkan” di HP. Komputer yang kamu pilih untuk diingat akan terhubung tanpa bertanya, dan kamu bisa menghapusnya di “Komputer yang diingat”.",
+            "• Komputer yang terhubung hanya bisa memakai Wasdo dan game yang kamu tambahkan ke Wasdo. Klik di tempat lain, seperti layar utama, setelan, dan aplikasi lain, tidak diteruskan. Permintaan izin tetap harus kamu ketuk di HP.",
+            "• Izinkan hanya komputer yang sedang kamu pakai sendiri, di Wi-Fi yang kamu percaya.",
+            "Ini soal privasimu, bukan soal aturan game. Beberapa game membatasi permainan dengan keyboard dan mouse, apa pun cara menghubungkannya (lihat “Game apa saja yang bisa memblokir akunku?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Bisakah aku mendengar suara game di komputer?",
+          "a": [
+            "Belum bisa. “Main dari PC” hanya mengirim gambar. Suara game tetap diputar di HP-mu, jadi pakai speaker HP atau colokkan headphone ke HP."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Bisakah aku memakai komputer di luar game juga?",
+          "a": [
+            "Di Wasdo, bisa. Komputer yang terhubung berfungsi di Wasdo sendiri dan di game yang kamu tambahkan, jadi kamu bisa memilih game, membukanya, dan mengubah tombol tanpa menyentuh HP. Layar utama, setelan, notifikasi, dan aplikasi lain tidak merespons komputer. Untuk itu, pakai HP-nya langsung.",
+            "• Klik kiri untuk mengetuk, tahan sambil digerakkan untuk menyeret, dan roda mouse untuk scroll.",
+            "• Klik kanan atau Esc untuk kembali. Klik tengah atau Home untuk membuka Wasdo, di layar mana pun kamu berada. Kalau tidak terjadi apa-apa, berarti HP-mu memblokirnya. Buka Wasdo di HP.",
+            "• Kamu belum bisa mengetik teks dengan keyboard komputer. Klik saja tombol di keyboard HP-nya sendiri.",
+            "• Permintaan izin, kotak berbagi layar, layar kunci, dan konfirmasi dari Wasdo sendiri tetap harus kamu ketuk di HP.",
+            "Begitu game-mu mulai, layout-mu bekerja seperti biasa."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Apa saja isi Wasdo Pro?",
           "a": [
-            "Pro membuka game dan layout tanpa batas, layout siap pakai untuk game populer, kombo tombol modifier (Shift, Ctrl, atau Alt ditambah satu tombol), kurva sensitivitas mouse dengan sensitivitas X dan Y terpisah, penghalusan dan zoom scope, tombol roda scroll, makro satu tombol, ganti scene, tombol toggle dan sequence, serta Smart Cast untuk MOBA. Kamu bisa mencobanya dulu: saat menyimpan atau mengimpor layout yang memakai fitur Pro, kamu dapat beberapa jatah coba gratis sebelum perlu Pro. Cukup sekali beli lewat Google Play: tanpa langganan dan tanpa iklan."
+            "Pro membuka game dan layout tanpa batas, layout siap pakai untuk game populer, kombo tombol modifier (Shift, Ctrl, atau Alt ditambah satu tombol), kurva sensitivitas mouse dengan sensitivitas X dan Y terpisah, penghalusan dan zoom scope, tombol roda scroll, makro satu tombol, ganti scene, tombol toggle dan sequence, Smart Cast untuk MOBA, tombol menu melingkar, serta streaming layar berkualitas lebih tinggi di “Main dari PC”. Kamu bisa mencobanya dulu: saat menyimpan atau mengimpor layout yang memakai fitur Pro, kamu dapat beberapa jatah coba gratis sebelum perlu Pro. Cukup sekali beli lewat Google Play: tanpa langganan dan tanpa iklan."
           ]
         },
         {

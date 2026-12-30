@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Waarom is de toegankelijkheidsmachtiging nodig? Is het veilig?",
           "a": [
-            "Met de toegankelijkheidsdienst kan Wasdo je toetsenbord en muis lezen terwijl een toewijzing actief is en aanrakingen plaatsen in de game op de voorgrond, ook buiten de app. Toewijzingen werken pas nadat je de dienst hebt ingeschakeld. Wasdo gebruikt hem alleen om de acties uit te voeren die jij hebt ingesteld — hij leest, bewaart of verstuurt niet wat er op je scherm staat, wat je typt of je wachtwoorden."
+            "Met de toegankelijkheidsdienst kan Wasdo je toetsenbord en muis lezen terwijl een toewijzing actief is en aanrakingen plaatsen in de game op de voorgrond, ook buiten de app. Toewijzingen werken pas nadat je de dienst hebt ingeschakeld. Als je “Spelen via pc” gebruikt, plaatst hij ook aanrakingen in Wasdo en in de games die je hebt toegevoegd, op de plek waar je met de muis van je computer klikt. Alleen daarvoor gebruikt Wasdo hem — hij leest, bewaart of verstuurt niet wat er op je scherm staat, wat je typt of je wachtwoorden."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Heeft Wasdo root, een pc of activering nodig?",
           "a": [
-            "Nee. Wasdo werkt via de toegankelijkheidsdienst van Android. Geen root, geen computer, geen ADB of draadloze foutopsporing en geen hulp-app. Je zet de dienst één keer aan; na een herstart hoef je niets opnieuw te activeren."
+            "Nee. Wasdo werkt via de toegankelijkheidsdienst van Android. Geen root, geen computer, geen ADB of draadloze foutopsporing en geen hulp-app. Je zet de dienst één keer aan; na een herstart hoef je niets opnieuw te activeren. Wil je het toetsenbord en de muis van je computer gebruiken, dan kan dat, maar het hoeft niet (zie “Kan ik spelen met het toetsenbord en de muis van mijn computer?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Wat heb ik nodig om met Wasdo te spelen?",
           "a": [
-            "Een echt toetsenbord en een echte muis. Sluit ze aan met een USB-C-adapter of hub, een 2,4GHz-ontvanger of via Bluetooth. Het schermtoetsenbord telt niet mee, en met een touchpad kun je de camera niet draaien. Sluit ze aan voordat je de game opent, want sommige games laden opnieuw als er een toetsenbord wordt aangesloten. Gebruik je een converter voor toetsenbord en muis die voor mobiele games is gemaakt, laat hem dan weg en verbind het toetsenbord en de muis rechtstreeks met de telefoon. Een converter stuurt meestal alleen schermaanrakingen door, dus Wasdo ziet je toetsen niet. Wil je controleren of Wasdo ze allebei ziet, tik dan hieronder op “Apparaattest”. Gebruik op een Chromebook het ingebouwde toetsenbord met een gewone muis. Wordt de muis niet vergrendeld als je voor het eerst op Esc drukt, druk dan nog een keer."
+            "Een echt toetsenbord en een echte muis. Zit je computer op dezelfde wifi, dan kun je het toetsenbord en de muis daarvan gebruiken (zie “Kan ik spelen met het toetsenbord en de muis van mijn computer?”). Sluit ze anders aan op de telefoon met een USB-C-adapter of hub, een 2,4GHz-ontvanger of via Bluetooth. Het schermtoetsenbord telt niet mee, en met een touchpad kun je de camera niet draaien. Sluit ze aan voordat je de game opent, want sommige games laden opnieuw als er een toetsenbord wordt aangesloten. Gebruik je een converter voor toetsenbord en muis die voor mobiele games is gemaakt, laat hem dan weg en verbind het toetsenbord en de muis rechtstreeks met de telefoon. Een converter stuurt meestal alleen schermaanrakingen door, dus Wasdo ziet je toetsen niet. Wil je controleren of Wasdo ze allebei ziet, tik dan hieronder op “Apparaattest”. Gebruik op een Chromebook het ingebouwde toetsenbord met een gewone muis. Wordt de muis niet vergrendeld als je voor het eerst op Esc drukt, druk dan nog een keer."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Sommige games negeren elke aanraking zolang een ander venster de invoerfocus van het scherm vasthoudt, en juist zo vergrendelt Wasdo normaal de muis. Standoff 2 is er een van. Voor deze games gebruikt Wasdo de compatibiliteitsmodus: de muis wordt dan via een eigen toetsenbordservice gelezen, zodat de game de focus houdt en weer reageert.",
             "• Voor games waarvan we weten dat ze hem nodig hebben, gaat de compatibiliteitsmodus vanzelf aan en krijg je daar één keer een melding van.",
-            "• Reageert een andere game niet meer zodra de toewijzing aan staat, open dan de game, tik op de zwevende wisselaar en zet Compatibiliteitsmodus aan. Uitzetten gaat op dezelfde manier.",
+            "• Reageert een andere game niet meer zodra de toewijzing aan staat, open dan de game, tik op de zwevende wisselaar, kies Meer en zet Compatibiliteitsmodus aan. Uitzetten gaat op dezelfde manier.",
             "Tijdens het spelen schakelt je toetsenbord over naar Wasdo, en weer terug als je typt, de toewijzing pauzeert of de game verlaat. Het Wasdo-toetsenbord toont geen toetsen op het scherm en leest niet mee met wat je typt. Verder werkt alles zoals altijd: met Esc wissel je nog steeds tussen cameramodus en cursormodus. De muis komt pas bij Wasdo aan als de game hem zelf vergrendelt, meestal als een potje begint; in de menu's van de game klik je met de gewone systeemcursor.",
             "Op Android 13 en hoger hoef je niets in te stellen. Op Android 11 en 12 zet je het Wasdo-toetsenbord één keer aan in de systeeminstellingen als daarom gevraagd wordt. De compatibiliteitsmodus is niet beschikbaar op Android 10 en ouder."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Wat kan de zwevende wisselaar?",
           "a": [
-            "De wisselaar is je bedieningscentrum in de game. Tik erop om het paneel te openen: wissel van indeling, schakel tussen cursor-, camera- en typmodus, verplaats toetsen boven de game met “Toetsen bewerken”, pauzeer de toewijzing, pas de gevoeligheid aan of zet de streammodus aan. In “Toetsen bewerken” kun je ook op “Toets toevoegen” tikken om een nieuwe toets te maken, of op een toets tikken om hem te verwijderen. Sleep hem waarheen je maar wilt; zet hem op een schermrand neer om hem weg te klappen, of op de ✕ onderaan om hem te verbergen tot je de game opnieuw opent. Wil je het paneel met je toetsenbord openen, wijs dan een toets toe in Instellingen → Toetsenbord en muis → Gamepaneel. Zie je de wisselaar niet in de game? Sluit je toetsenbord of muis aan, of start de game vanuit Wasdo."
+            "De wisselaar is je bedieningscentrum in de game. Tik erop om het paneel te openen: wissel van indeling, schakel tussen cursor-, camera- en typmodus, pauzeer de toewijzing, pas de gevoeligheid aan of zet de streammodus aan. Tik op “Toetsen bewerken” om de indeling direct boven de game te bewerken: versleep toetsen, voeg ze toe of verwijder ze, verander wat een toets doet en wissel van indeling of voeg er een toe. Wijzigingen worden meteen opgeslagen. Sleep de wisselaar waarheen je maar wilt; zet hem op een schermrand neer om hem weg te klappen, of op de ✕ onderaan om hem te verbergen tot je de game opnieuw opent. Wil je het paneel met je toetsenbord openen, wijs dan een toets toe in Instellingen → Toetsenbord en muis → Gamepaneel. Zie je de wisselaar niet in de game? Sluit je toetsenbord of muis aan, of start de game vanuit Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Kan ik Wasdo gebruiken als ik mijn telefoon vanaf een computer bedien (bijvoorbeeld met scrcpy)?",
           "a": [
-            "Ja. Het toetsenbord en de muis van je computer verschijnen op je telefoon niet als verbonden apparaten, dus op het startscherm kan “Geen toetsenbord” staan. Druk in Wasdo op een willekeurige lettertoets, dan herkent Wasdo je toetsenbord. Daarna voeg je zoals altijd je game toe en stel je de toewijzing in. Cameramodus heeft een muis nodig die relatieve bewegingen doorgeeft. In de standaardmodus van scrcpy gebruikt de muis absolute coördinaten, waardoor cameramodus de muis misschien niet kan vergrendelen. Start scrcpy met --mouse=uhid (of -M) om een fysieke muis te simuleren. Andere tools voor schermspiegeling werken mogelijk anders."
+            "Ja. Het toetsenbord en de muis van je computer verschijnen op je telefoon niet als verbonden apparaten, dus op het startscherm kan “Geen toetsenbord” staan. Druk in Wasdo op een willekeurige lettertoets, dan herkent Wasdo je toetsenbord. Daarna voeg je zoals altijd je game toe en stel je de toewijzing in. Cameramodus heeft een muis nodig die relatieve bewegingen doorgeeft. In de standaardmodus van scrcpy gebruikt de muis absolute coördinaten, waardoor cameramodus de muis misschien niet kan vergrendelen. Start scrcpy met --mouse=uhid (of -M) om een fysieke muis te simuleren. Andere tools voor schermspiegeling werken mogelijk anders.",
+            "Je kunt zulke tools ook overslaan: “Spelen via pc” in Wasdo gebruikt het toetsenbord en de muis van je computer en kan het telefoonscherm tonen, gewoon in de browser."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Eén keer drukken om aan te zetten, nog een keer om te stoppen (bukken, sprinten): tik op een toets, open de instellingen ervan en zet “Toggle” aan.",
             "• Snel wisselen of een combo: tik op een toets en kies “Omzetten in macro”; één druk speelt dan de hele serie tikken en vegen af. Wil je liever dat elke druk alleen op het volgende punt tikt, tik dan op + en voeg een “Reeks”-toets toe.",
             "• Een toets die naar een andere indeling van dezelfde game wisselt, bijvoorbeeld voor rijden: tik op + en voeg een “Scène”-toets toe.",
+            "• Kiezen uit een wiel met wapens, granaten of items: tik op + en voeg op die knop een “Keuzewiel”-toets toe. Houd de toets ingedrukt tot het wiel opengaat, kies met de muis en laat dan los.",
             "Wasdo herhaalt alleen wat jij hebt ingesteld. Het compenseert geen terugslag en mikt niet voor je."
           ]
         },
@@ -252,6 +254,89 @@
             "• Om bij te stellen open je je indeling en tik je op “MOBA-instellingen”: heldpositie, richtbereik, het slagveldkader, muisknoppen omwisselen en direct casten voor alle vaardigheden. In staande stand vind je dit onder “Instellingen van indeling”.",
             "• Games waarin je held over het scherm beweegt (bijvoorbeeld Brawl Stars) werken beter met MOBA-modus uit, met elke vaardigheid op “Muisbeweging volgen”."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Kan ik spelen met het toetsenbord en de muis van mijn computer?",
+          "a": [
+            "Ja. “Spelen via pc” stuurt de invoer ervan via je eigen netwerk van je computer naar deze telefoon. Je hebt geen kabel nodig en hoeft niets op de computer te installeren.",
+            "1. Verbind de telefoon en de computer met dezelfde wifi.",
+            "2. Open in Wasdo “Spelen via pc” en zet “Computer laten verbinden” aan.",
+            "3. Open op de computer wasdo.app in Chrome, Edge of Firefox en klik naast je telefoon op “Verbinden”.",
+            "4. Tik op de telefoon op “Toestaan” en start daar je game. Het toetsenbord werkt meteen. Wil je de muis gebruiken, klik dan één keer op de pagina op de computer.",
+            "Je kunt de game ook vanaf de computer starten: de muis daarvan werkt ook in Wasdo (zie “Kan ik de computer ook buiten mijn games gebruiken?”).",
+            "Het toetsenbord en de muis van de computer gebruiken is gratis. De toegankelijkheidsservice moet aanstaan, net als bij een toetsenbord dat op de telefoon is aangesloten."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Kan ik het telefoonscherm op mijn computer zien? Kost dat iets?",
+          "a": [
+            "Ja. Zet in “Spelen via pc” de optie “Game op je computer tonen” aan, of klik op de pagina op de computer op “Telefoonscherm tonen”. Android vraagt dan op de telefoon om je toestemming, en alleen jij kunt die geven: klikken vanaf de computer komen in dat venster niet aan. Zie je de knop niet, scrol dan omlaag in dat venster.",
+            "Streamen is gratis tot 720p met 30 fps. Voor een hogere resolutie, framesnelheid of bitsnelheid heb je Pro nodig.",
+            "Alles op het telefoonscherm is ook op de computer te zien, ook meldingen en andere apps. Het geluid blijft op de telefoon en er wordt niets opgenomen. Het telefoonscherm moet aan blijven: wordt het vergrendeld, dan stopt het beeld."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mijn computer vindt mijn telefoon niet. Wat kan ik doen?",
+          "a": [
+            "1. Controleer of beide op dezelfde wifi zitten en of “Computer laten verbinden” aanstaat. Wifi voor gasten, op school en op kantoor houdt apparaten vaak gescheiden. Gebruik je wifi thuis of verbind de computer met de hotspot van de telefoon.",
+            "2. Zet een VPN of proxy uit op beide apparaten. Moet die aan blijven, open dan “Andere manieren om te verbinden” in “Spelen via pc” en typ de verbindingscode op wasdo.app.",
+            "3. Nog steeds niets, of geen internet? Typ het telefoonadres, dat op dezelfde plek staat, in de browser van de computer.",
+            "4. Staat je telefoon in de lijst maar lukt verbinden niet, sta de browser dan toe in de firewall van de computer. Op een Mac moet je hem ook toestaan bij Systeeminstellingen → Privacy en beveiliging → Lokaal netwerk.",
+            "“Lukt verbinden niet?” onderaan “Spelen via pc” controleert de telefoonkant voor je."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Spelen vanaf mijn computer hapert. Hoe maak ik het soepeler?",
+          "a": [
+            "1. Gebruik 5GHz-wifi en blijf dicht bij de router. Sluit de computer als het kan met een netwerkkabel aan op de router.",
+            "2. Kies bij “Spelen via pc” → “Streamopties” een lagere resolutie.",
+            "3. Wordt de telefoon heet, dan verlaagt Wasdo de beeldkwaliteit tot hij is afgekoeld. “Telefoon dimmen tijdens het streamen” aanzetten helpt om hem koel te houden.",
+            "4. Het beeld komt op de computer altijd iets later aan dan op het scherm van de telefoon zelf. Zet het streamen bij shooters en andere snelle games uit en kijk naar de telefoon terwijl je het toetsenbord en de muis van de computer gebruikt."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Waarom werken Esc en sommige andere toetsen niet als ik het telefoonadres gebruik?",
+          "a": [
+            "Browsers beperken pagina's die geen https gebruiken, en de pagina op het telefoonadres is er zo een. Esc pauzeert de pagina in plaats van naar de game te gaan, sommige sneltoetsen blijven bij de browser en de muis kan minder soepel aanvoelen.",
+            "Open liever wasdo.app als je telefoon daar gevonden wordt. Lukt dat niet, probeer daar dan eerst de verbindingscode.",
+            "Moet je het telefoonadres gebruiken, kies dan een andere “Toets voor cameramodus” via Instellingen → Toetsenbord en muis, want standaard is dat Esc."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Is “Spelen via pc” privé? Wie kan er verbinden?",
+          "a": [
+            "Je toetsen, muis en beeld gaan rechtstreeks tussen je computer en je telefoon, versleuteld en binnen je eigen netwerk. Ze gaan niet via onze servers. wasdo.app helpt de twee alleen om elkaar te vinden en de verbinding te starten.",
+            "• Er kan niets verbinden zolang “Computer laten verbinden” uitstaat.",
+            "• Een nieuwe computer komt er pas in als je op de telefoon op “Toestaan” tikt. Een computer die je hebt laten onthouden, verbindt zonder te vragen; je kunt hem verwijderen bij “Onthouden computers”.",
+            "• Een verbonden computer kan alleen Wasdo gebruiken en de games die je daarin hebt toegevoegd. Klikken op andere plekken, zoals het startscherm, de instellingen en andere apps, worden niet doorgegeven. Op rechtenverzoeken moet je nog steeds zelf op de telefoon tikken.",
+            "• Sta alleen een computer toe die je zelf gebruikt, op wifi die je vertrouwt.",
+            "Dit gaat over je privacy, niet over de regels van games. Sommige games beperken het spelen met toetsenbord en muis, hoe je ook verbindt (zie “Welke games kunnen mijn account blokkeren?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Kan ik de game op mijn computer horen?",
+          "a": [
+            "Nog niet. “Spelen via pc” stuurt alleen het beeld door. Het geluid van de game blijft op je telefoon, dus gebruik de luidspreker van de telefoon of sluit een koptelefoon aan op de telefoon."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Kan ik de computer ook buiten mijn games gebruiken?",
+          "a": [
+            "In Wasdo wel. Een verbonden computer werkt in Wasdo zelf en in de games die je hebt toegevoegd, dus je kunt een game kiezen, starten en je toetsen aanpassen zonder de telefoon aan te raken. Het startscherm, de instellingen, meldingen en andere apps reageren niet op de computer. Gebruik daarvoor de telefoon.",
+            "• Linksklikken is tikken, ingedrukt houden en bewegen is slepen, en met het scrollwiel scrol je.",
+            "• Rechtsklikken of Esc gaat terug. Middelklikken of Home opent Wasdo, waar je ook bent. Gebeurt er niets, dan heeft je telefoon het geblokkeerd. Open Wasdo dan op de telefoon.",
+            "• Tekst typen met het toetsenbord van de computer kan nog niet. Klik in plaats daarvan op de toetsen van het schermtoetsenbord van de telefoon.",
+            "• Op rechtenverzoeken, het venster voor schermdeling, het vergrendelscherm en de bevestigingen van Wasdo zelf moet je nog steeds zelf op de telefoon tikken.",
+            "Zodra je game start, neemt je indeling het zoals gewoonlijk over."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Wat zit er in Wasdo Pro?",
           "a": [
-            "Pro ontgrendelt onbeperkt games en indelingen, kant-en-klare presets voor populaire games, combinaties met modificatietoetsen (Shift, Ctrl of Alt plus een toets), muisgevoeligheidscurves met aparte X- en Y-gevoeligheid, afvlakking en vizierzoom, scrollwieltoetsen, macro's met één toets, scènewissel, toggle- en reekstoetsen, en Smart Cast voor MOBA. Je kunt ze eerst uitproberen: als je een indeling opslaat of importeert die een Pro-functie gebruikt, krijg je een paar gratis pogingen voordat je Pro nodig hebt. Het is een eenmalige aankoop via Google Play: geen abonnement en geen advertenties."
+            "Pro ontgrendelt onbeperkt games en indelingen, kant-en-klare presets voor populaire games, combinaties met modificatietoetsen (Shift, Ctrl of Alt plus een toets), muisgevoeligheidscurves met aparte X- en Y-gevoeligheid, afvlakking en vizierzoom, scrollwieltoetsen, macro's met één toets, scènewissel, toggle- en reekstoetsen, Smart Cast voor MOBA, keuzewiel en schermstreaming in hogere kwaliteit bij “Spelen via pc”. Je kunt ze eerst uitproberen: als je een indeling opslaat of importeert die een Pro-functie gebruikt, krijg je een paar gratis pogingen voordat je Pro nodig hebt. Het is een eenmalige aankoop via Google Play: geen abonnement en geen advertenties."
           ]
         },
         {

@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Por que ele precisa da permissão de acessibilidade? É seguro?",
           "a": [
-            "O serviço de acessibilidade permite que o Wasdo leia seu teclado e mouse enquanto um mapeamento está em execução e faça toques no jogo que está na sua frente, mesmo fora do app. Os mapeamentos só funcionam depois que ele é ativado. O Wasdo só o usa para executar as ações que você configurou — ele não lê, armazena nem envia o que aparece na sua tela, o que você digita ou suas senhas."
+            "O serviço de acessibilidade permite que o Wasdo leia seu teclado e mouse enquanto um mapeamento está em execução e faça toques no jogo que está na sua frente, mesmo fora do app. Os mapeamentos só funcionam depois que ele é ativado. Se você usar o “Jogar pelo PC”, ele também faz toques no Wasdo e nos jogos que você adicionou, onde o mouse do seu computador clicar. O Wasdo só o usa para isso — ele não lê, armazena nem envia o que aparece na sua tela, o que você digita ou suas senhas."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "O Wasdo precisa de root, PC ou ativação?",
           "a": [
-            "Não. O Wasdo funciona pelo serviço de acessibilidade do Android. Sem root, sem computador, sem ADB ou depuração por Wi-Fi e sem app auxiliar. Você ativa o serviço uma vez só; não há nenhuma etapa de ativação para repetir depois de reiniciar."
+            "Não. O Wasdo funciona pelo serviço de acessibilidade do Android. Sem root, sem computador, sem ADB ou depuração por Wi-Fi e sem app auxiliar. Você ativa o serviço uma vez só; não há nenhuma etapa de ativação para repetir depois de reiniciar. Se quiser usar o teclado e o mouse do seu computador, você pode, mas é opcional (veja “Posso jogar com o teclado e o mouse do meu computador?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Do que eu preciso para jogar com o Wasdo?",
           "a": [
-            "Um teclado físico e um mouse físico. Conecte com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. O teclado da tela não conta, e um touchpad não consegue girar a câmera. Conecte antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado. Se você usa um conversor de teclado e mouse feito para jogos de celular, deixe-o de lado e conecte o teclado e o mouse direto no celular. Um conversor normalmente só envia toques na tela, então o Wasdo não vê suas teclas. Para conferir se o Wasdo reconhece os dois, toque em Teste de dispositivos aqui embaixo. No Chromebook, use o teclado integrado com um mouse comum. Se o mouse não travar na primeira vez que você pressionar Esc, pressione de novo."
+            "Um teclado físico e um mouse físico. Se o seu computador está no mesmo Wi-Fi, você pode usar o teclado e o mouse dele (veja “Posso jogar com o teclado e o mouse do meu computador?”). Se não, conecte-os ao celular com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. O teclado da tela não conta, e um touchpad não consegue girar a câmera. Conecte antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado. Se você usa um conversor de teclado e mouse feito para jogos de celular, deixe-o de lado e conecte o teclado e o mouse direto no celular. Um conversor normalmente só envia toques na tela, então o Wasdo não vê suas teclas. Para conferir se o Wasdo reconhece os dois, toque em Teste de dispositivos aqui embaixo. No Chromebook, use o teclado integrado com um mouse comum. Se o mouse não travar na primeira vez que você pressionar Esc, pressione de novo."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Alguns jogos ignoram todos os toques enquanto outra janela está com o foco de entrada da tela, e é assim que o Wasdo normalmente trava o mouse. Standoff 2 é um deles. Nesses jogos, o Wasdo usa o modo de compatibilidade: ele passa a ler o mouse pelo próprio serviço de teclado, assim o jogo mantém o foco e volta a responder.",
             "• Nos jogos que sabemos que precisam dele, o modo de compatibilidade é ativado automaticamente e avisa você uma vez.",
-            "• Em qualquer outro jogo que pare de responder com o mapeamento ativado, abra o jogo, toque no botão flutuante e ative o “Modo de compatibilidade”. Para desativar, é no mesmo lugar.",
+            "• Em qualquer outro jogo que pare de responder com o mapeamento ativado, abra o jogo, toque no botão flutuante, escolha “Mais” e ative o “Modo de compatibilidade”. Para desativar, é no mesmo lugar.",
             "Enquanto você joga, seu teclado muda para o Wasdo e volta ao normal quando você digita, pausa o mapeamento ou sai do jogo. O teclado do Wasdo não tem tela de digitação e não lê o que você digita. Todo o resto funciona normalmente: o Esc continua alternando entre o modo câmera e o modo cursor. O mouse chega ao Wasdo quando o próprio jogo o trava, geralmente quando a partida começa; nos menus do jogo, você clica com o ponteiro normal do sistema.",
             "No Android 13 ou mais recente não é preciso configurar nada. No Android 11 e 12, você ativa o teclado do Wasdo uma vez nas configurações do sistema quando for solicitado. O modo de compatibilidade não está disponível no Android 10 ou anterior."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "O que o botão flutuante faz?",
           "a": [
-            "O botão flutuante é sua central de controle dentro do jogo. Toque nele para abrir o painel: troque de esquema, alterne entre os modos cursor, câmera e digitação, mova as teclas por cima do jogo com Editar teclas, pause o mapeamento, ajuste a sensibilidade ou ative o modo streaming. Em Editar teclas, você também pode tocar em Adicionar tecla para criar uma tecla nova, ou tocar numa tecla para excluí-la. Arraste-o para qualquer lugar; solte-o na borda da tela para recolhê-lo, ou no ✕ embaixo para ocultá-lo até você abrir o jogo de novo. Para abrir o painel pelo teclado, defina uma tecla em Configurações → Teclado e mouse → Painel no jogo. Se o botão flutuante não aparecer no jogo, conecte o teclado ou o mouse, ou inicie o jogo pelo Wasdo."
+            "O botão flutuante é sua central de controle dentro do jogo. Toque nele para abrir o painel: troque de esquema, alterne entre os modos cursor, câmera e digitação, pause o mapeamento, ajuste a sensibilidade ou ative o modo streaming. Toque em Editar teclas para editar o esquema direto por cima do jogo: arraste, adicione ou exclua teclas, mude o que uma tecla faz e troque de esquema ou adicione outros. As alterações são salvas na hora. Arraste o botão flutuante para qualquer lugar; solte-o na borda da tela para recolhê-lo, ou no ✕ embaixo para ocultá-lo até você abrir o jogo de novo. Para abrir o painel pelo teclado, defina uma tecla em Configurações → Teclado e mouse → Painel no jogo. Se o botão flutuante não aparecer no jogo, conecte o teclado ou o mouse, ou inicie o jogo pelo Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Posso usar o Wasdo quando controlo o celular pelo computador (por exemplo, com o scrcpy)?",
           "a": [
-            "Sim. O teclado e o mouse do computador não aparecem como dispositivos conectados no celular, então a tela inicial pode mostrar “Nenhum teclado”. Pressione qualquer tecla de letra dentro do Wasdo para ele reconhecer seu teclado; depois adicione seu jogo e crie o mapeamento como sempre. O modo câmera precisa de um mouse que envie movimento relativo. No modo padrão do scrcpy, o mouse usa coordenadas absolutas, então o modo câmera pode não conseguir travá-lo. Inicie o scrcpy com --mouse=uhid (ou -M) para simular um mouse físico. Outras ferramentas de espelhamento podem funcionar de outro jeito."
+            "Sim. O teclado e o mouse do computador não aparecem como dispositivos conectados no celular, então a tela inicial pode mostrar “Nenhum teclado”. Pressione qualquer tecla de letra dentro do Wasdo para ele reconhecer seu teclado; depois adicione seu jogo e crie o mapeamento como sempre. O modo câmera precisa de um mouse que envie movimento relativo. No modo padrão do scrcpy, o mouse usa coordenadas absolutas, então o modo câmera pode não conseguir travá-lo. Inicie o scrcpy com --mouse=uhid (ou -M) para simular um mouse físico. Outras ferramentas de espelhamento podem funcionar de outro jeito.",
+            "Você também pode dispensar essas ferramentas: o “Jogar pelo PC”, no Wasdo, usa o teclado e o mouse do seu computador e pode mostrar a tela do celular, direto no navegador."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Apertar uma vez para manter ligado e de novo para parar (agachar, correr): toque em uma tecla, abra as configurações dela e ative Toggle.",
             "• Troca rápida ou combo: toque em uma tecla e escolha Transformar em macro; um único aperto executa toda a série de toques e deslizes. Para tocar um ponto por aperto, toque em + e adicione uma tecla de Sequência.",
             "• Uma tecla que muda para outro esquema do mesmo jogo, como para dirigir: toque em + e adicione uma tecla de Cena.",
+            "• Escolher em um menu radial de armas, granadas ou itens: toque em + e adicione uma tecla de Menu radial nesse botão. Segure a tecla até o menu abrir, mova o mouse para escolher e solte.",
             "O Wasdo só repete o que você configurou. Ele não controla o recuo nem mira por você."
           ]
         },
@@ -252,6 +254,89 @@
             "• Para ajustar, abra seu esquema e toque em “Configurações MOBA”: posição do herói, área de mira, moldura do campo de batalha, inverter botões do mouse e lançamento rápido em todas as habilidades. Na vertical, fica em “Configurações do esquema”.",
             "• Em jogos em que o herói anda pela tela (como Brawl Stars), é melhor desligar o modo MOBA e colocar cada habilidade em “Seguir o movimento do mouse”."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Posso jogar com o teclado e o mouse do meu computador?",
+          "a": [
+            "Sim. O “Jogar pelo PC” os envia do seu computador para este celular pela sua própria rede. Não tem cabo nem nada para instalar no computador.",
+            "1. Coloque o celular e o computador no mesmo Wi-Fi.",
+            "2. No Wasdo, abra “Jogar pelo PC” e ative “Permitir conexão de um computador”.",
+            "3. No computador, abra wasdo.app no Chrome, Edge ou Firefox e clique em “Conectar” ao lado do seu celular.",
+            "4. Toque em “Permitir” no celular e abra seu jogo nele. O teclado funciona na hora. Para usar o mouse, clique uma vez na página do computador.",
+            "Você também pode abrir o jogo pelo computador: o mouse dele também funciona no Wasdo (veja “Posso usar o computador fora dos jogos também?”).",
+            "Usar o teclado e o mouse do computador é grátis. O serviço de acessibilidade precisa estar ativado, assim como com um teclado conectado ao celular."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Posso ver a tela do celular no computador? Tem algum custo?",
+          "a": [
+            "Sim. No “Jogar pelo PC”, ative “Mostrar o jogo no computador” ou clique em “Mostrar tela do celular” na página do computador. O Android pede então sua permissão no celular, e só você pode dar: os cliques do computador não chegam a essa caixa. Se não achar o botão, role para baixo nessa caixa.",
+            "A transmissão é grátis até 720p a 30 fps. Resolução, taxa de quadros ou taxa de bits maiores precisam do Pro.",
+            "Tudo o que está na tela do celular aparece no computador, inclusive notificações e outros apps. O som continua saindo no celular, e nada é gravado. A tela do celular precisa ficar ligada: se ela for bloqueada, a imagem para."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Meu computador não encontra meu celular. O que faço?",
+          "a": [
+            "1. Confira se os dois estão no mesmo Wi-Fi e se “Permitir conexão de um computador” está ativado. Wi-Fi de visitantes, escolas e escritórios costuma isolar os dispositivos. Use o Wi-Fi de casa ou conecte o computador ao ponto de acesso do celular.",
+            "2. Desative qualquer VPN ou proxy nos dois dispositivos. Se precisar deixar ativado, abra “Outras formas de conectar” no “Jogar pelo PC” e digite o código de conexão no wasdo.app.",
+            "3. Ainda nada, ou está sem internet? Digite no navegador do computador o endereço do celular, que aparece no mesmo lugar.",
+            "4. Se o celular aparece na lista mas não conecta, permita o navegador no firewall do computador. No Mac, permita também em Ajustes do Sistema → Privacidade e Segurança → Rede Local.",
+            "“Não conecta?”, no fim do “Jogar pelo PC”, verifica o lado do celular para você."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Jogar pelo computador está com atraso. Como deixar mais fluido?",
+          "a": [
+            "1. Use um Wi-Fi de 5 GHz e fique perto do roteador. Se puder, ligue o computador ao roteador com um cabo de rede.",
+            "2. Em “Jogar pelo PC” → “Opções de transmissão”, escolha uma resolução menor.",
+            "3. Quando o celular esquenta, o Wasdo reduz a qualidade da imagem até ele esfriar. Ativar “Escurecer o celular durante a transmissão” ajuda a não esquentar.",
+            "4. A imagem sempre chega ao computador um instante depois da tela do próprio celular. Em jogos de tiro e outros jogos rápidos, desative a transmissão e olhe para o celular enquanto usa o teclado e o mouse do computador."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Por que o Esc e algumas outras teclas não funcionam quando uso o endereço do celular?",
+          "a": [
+            "Os navegadores limitam páginas que não usam https, e a página do endereço do celular é uma delas. O Esc pausa a página em vez de ir para o jogo, alguns atalhos ficam com o navegador e o mouse pode ficar menos fluido.",
+            "Abra o wasdo.app sempre que ele conseguir encontrar seu celular. Se não conseguir, tente antes o código de conexão por lá.",
+            "Se precisar mesmo usar o endereço do celular, escolha outra tecla do modo câmera em Configurações → Teclado e mouse, porque o Esc é a tecla padrão."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "O “Jogar pelo PC” é privado? Quem pode se conectar?",
+          "a": [
+            "As teclas, o mouse e a imagem vão direto entre o seu computador e o seu celular, criptografados e dentro da sua própria rede. Eles não passam pelos nossos servidores. O wasdo.app só ajuda os dois a se encontrarem e a iniciar a conexão.",
+            "• Nada consegue se conectar enquanto “Permitir conexão de um computador” está desativado.",
+            "• Um computador novo só entra depois que você toca em “Permitir” no celular. Um computador que você escolheu lembrar se conecta sem perguntar, e você pode removê-lo em “Computadores lembrados”.",
+            "• Um computador conectado só pode usar o Wasdo e os jogos que você adicionou a ele. Cliques em qualquer outro lugar, como a tela inicial, as configurações e outros apps, não são repassados. Os pedidos de permissão ainda precisam do seu toque no celular.",
+            "• Só permita um computador que você mesmo esteja usando, em um Wi-Fi em que você confia.",
+            "Isso é sobre a sua privacidade, não sobre as regras dos jogos. Alguns jogos restringem o uso de teclado e mouse, não importa como você conecte (veja “Quais jogos podem me banir?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Posso ouvir o jogo no computador?",
+          "a": [
+            "Ainda não. O “Jogar pelo PC” envia só a imagem. O som do jogo continua saindo no celular, então use o alto-falante do celular ou conecte fones de ouvido nele."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Posso usar o computador fora dos jogos também?",
+          "a": [
+            "No Wasdo, sim. Um computador conectado funciona no próprio Wasdo e nos jogos que você adicionou, então dá para escolher um jogo, abrir e mudar suas teclas sem encostar no celular. A tela inicial, as configurações, as notificações e outros apps não respondem ao computador. Para isso, use o celular.",
+            "• O botão esquerdo toca, segurá-lo enquanto move o mouse arrasta, e a rodinha rola a tela.",
+            "• O botão direito ou Esc volta. O botão do meio ou Home abre o Wasdo, onde quer que você esteja. Se nada acontecer, é porque o celular bloqueou. Abra o Wasdo no celular.",
+            "• Ainda não dá para digitar texto com o teclado do computador. Clique nas teclas do teclado do próprio celular.",
+            "• Os pedidos de permissão, a caixa de compartilhamento de tela, a tela de bloqueio e as confirmações do próprio Wasdo ainda precisam do seu toque no celular.",
+            "Quando o jogo começa, seu esquema assume como sempre."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "O que o Wasdo Pro inclui?",
           "a": [
-            "O Pro libera jogos e esquemas ilimitados, esquemas prontos para jogos populares, combinações com modificadores (Shift, Ctrl ou Alt mais uma tecla), curvas de sensibilidade do mouse com sensibilidade X e Y separadas, suavização e zoom da mira, teclas da roda do mouse, macros de uma tecla, troca de cena, teclas Toggle e de sequência, e Smart Cast para MOBA. Dá para experimentar antes: ao salvar ou importar um esquema que usa um recurso Pro, você ganha alguns testes grátis antes de precisar do Pro. É uma compra única pelo Google Play: sem assinatura e sem anúncios."
+            "O Pro libera jogos e esquemas ilimitados, esquemas prontos para jogos populares, combinações com modificadores (Shift, Ctrl ou Alt mais uma tecla), curvas de sensibilidade do mouse com sensibilidade X e Y separadas, suavização e zoom da mira, teclas da roda do mouse, macros de uma tecla, troca de cena, teclas Toggle e de sequência, Smart Cast para MOBA, menu radial e transmissão de tela com mais qualidade no “Jogar pelo PC”. Dá para experimentar antes: ao salvar ou importar um esquema que usa um recurso Pro, você ganha alguns testes grátis antes de precisar do Pro. É uma compra única pelo Google Play: sem assinatura e sem anúncios."
           ]
         },
         {

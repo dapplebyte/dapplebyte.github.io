@@ -1,7 +1,7 @@
 {
   "slug": "wasdo",
   "locale": "es",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "guides": [
     {
       "slug": "keyboard-mouse-on-android-without-pc",
@@ -510,6 +510,10 @@
                 [
                   "Si tocaste un campo de texto mientras Wasdo maneja tu mouse, nunca lo que contiene",
                   "Para hacerse a un lado y dejarte escribir"
+                ],
+                [
+                  "Con Jugar desde PC: el teclado, el ratón y los clics del ordenador que autorizaste, solo en Wasdo y en los juegos que añadiste",
+                  "Para jugar con el teclado y el ratón de tu ordenador"
                 ]
               ]
             }
@@ -533,6 +537,10 @@
             {
               "type": "p",
               "text": "Algunos datos técnicos, como un ID de instalación aleatorio, no son opcionales. La política de privacidad de Wasdo, en dapplebyte.com/wasdo/privacy/, detalla cada dato y quién lo recibe."
+            },
+            {
+              "type": "p",
+              "text": "Jugar desde PC (desde la versión 2.2.1.0) está desactivado hasta que lo actives. Las teclas, el ratón y la imagen van directamente entre tu ordenador y tu teléfono por tu propia red, cifrados, y no pasan por nuestros servidores. Para que los dos se encuentren, el servicio de emparejamiento de wasdo.app usa tu dirección IP pública, el modelo del teléfono, un código de conexión y un ID de dispositivo aleatorio."
             }
           ]
         },
@@ -719,7 +727,7 @@
                 ],
                 [
                   "Dónde se conectan el teclado y el mouse",
-                  "Al celular o tablet, por USB, receptor de 2.4 GHz o Bluetooth",
+                  "Al teléfono o la tableta, por USB, receptor de 2,4 GHz o Bluetooth, o a tu ordenador con Jugar desde PC",
                   "A la computadora"
                 ],
                 [
@@ -756,6 +764,15 @@
                 "Agrega el juego y coloca teclas sobre sus botones, a partir de una plantilla o de un esquema predefinido (Pro).",
                 "Inicia el juego en el celular y juega."
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Usa el teclado y el ratón de tu ordenador sin emulador",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Desde la versión 2.2.1.0, Wasdo incluye Jugar desde PC. El juego sigue funcionando en tu teléfono. Abres wasdo.app en el navegador del ordenador, tocas Permitir en el teléfono y el teclado y el ratón del ordenador controlan el juego por tu propia red. La página también puede mostrar la pantalla del teléfono: gratis hasta 720p a 30 fps, con más calidad en Pro. El sonido se queda en el teléfono."
             }
           ]
         },

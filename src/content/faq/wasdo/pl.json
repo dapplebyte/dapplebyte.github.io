@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Dlaczego potrzebne jest uprawnienie ułatwień dostępu? Czy to bezpieczne?",
           "a": [
-            "Usługa ułatwień dostępu pozwala Wasdo odczytywać klawiaturę i mysz w czasie działania mapowania i wykonywać dotknięcia w grze na pierwszym planie, także poza aplikacją. Mapowania działają dopiero po jej włączeniu. Wasdo używa jej tylko do wykonywania ustawionych przez Ciebie akcji — nie odczytuje, nie zapisuje ani nie wysyła zawartości ekranu, wpisywanego tekstu ani haseł."
+            "Usługa ułatwień dostępu pozwala Wasdo odczytywać klawiaturę i mysz w czasie działania mapowania i wykonywać dotknięcia w grze na pierwszym planie, także poza aplikacją. Mapowania działają dopiero po jej włączeniu. Jeśli używasz „Graj z PC”, usługa wykonuje też dotknięcia w Wasdo i w dodanych przez ciebie grach, tam gdzie klikniesz myszą komputera. Wasdo używa jej tylko do tego — nie odczytuje, nie zapisuje ani nie wysyła zawartości ekranu, wpisywanego tekstu ani haseł."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Czy Wasdo wymaga roota, komputera lub aktywacji?",
           "a": [
-            "Nie. Wasdo działa przez usługę ułatwień dostępu Androida. Bez roota, bez komputera, bez ADB czy debugowania bezprzewodowego i bez aplikacji pomocniczych. Usługę włączasz raz; po ponownym uruchomieniu telefonu nie trzeba niczego aktywować od nowa."
+            "Nie. Wasdo działa przez usługę ułatwień dostępu Androida. Bez roota, bez komputera, bez ADB czy debugowania bezprzewodowego i bez aplikacji pomocniczych. Usługę włączasz raz; po ponownym uruchomieniu telefonu nie trzeba niczego aktywować od nowa. Jeśli chcesz używać klawiatury i myszy komputera, możesz, ale nie jest to konieczne (zobacz „Czy mogę grać klawiaturą i myszą komputera?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Czego potrzebuję, żeby grać z Wasdo?",
           "a": [
-            "Fizyczna klawiatura i fizyczna mysz. Podłącz je przez przejściówkę USB-C lub hub, odbiornik 2,4 GHz albo Bluetooth. Klawiatura ekranowa się nie liczy, a touchpadem nie obrócisz kamery. Podłącz je przed uruchomieniem gry, bo niektóre gry przeładowują się po podłączeniu klawiatury. Jeśli używasz konwertera klawiatury i myszy do gier mobilnych, pomiń go i podłącz klawiaturę i mysz bezpośrednio do telefonu. Konwerter zwykle wysyła tylko dotknięcia ekranu, więc Wasdo nie widzi twoich klawiszy. Aby sprawdzić, czy Wasdo widzi oba urządzenia, dotknij przycisku „Test urządzeń” poniżej. Na Chromebooku używaj wbudowanej klawiatury i zwykłej myszy. Jeśli po pierwszym naciśnięciu Esc mysz się nie zablokuje, naciśnij go ponownie."
+            "Fizyczna klawiatura i fizyczna mysz. Jeśli komputer jest w tej samej sieci Wi-Fi, możesz używać jego klawiatury i myszy (zobacz „Czy mogę grać klawiaturą i myszą komputera?”). W przeciwnym razie podłącz je do telefonu przez przejściówkę USB-C lub hub, odbiornik 2,4 GHz albo Bluetooth. Klawiatura ekranowa się nie liczy, a touchpadem nie obrócisz kamery. Podłącz je przed uruchomieniem gry, bo niektóre gry przeładowują się po podłączeniu klawiatury. Jeśli używasz konwertera klawiatury i myszy do gier mobilnych, pomiń go i podłącz klawiaturę i mysz bezpośrednio do telefonu. Konwerter zwykle wysyła tylko dotknięcia ekranu, więc Wasdo nie widzi twoich klawiszy. Aby sprawdzić, czy Wasdo widzi oba urządzenia, dotknij przycisku „Test urządzeń” poniżej. Na Chromebooku używaj wbudowanej klawiatury i zwykłej myszy. Jeśli po pierwszym naciśnięciu Esc mysz się nie zablokuje, naciśnij go ponownie."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Niektóre gry ignorują każde dotknięcie, gdy inne okno trzyma fokus wprowadzania na ekranie, a właśnie w ten sposób Wasdo zwykle blokuje mysz. Jedną z nich jest Standoff 2. W takich grach Wasdo używa trybu zgodności: odczytuje wtedy mysz przez własną usługę klawiatury, więc gra zachowuje fokus i znów reaguje.",
             "• W grach, o których wiemy, że go potrzebują, tryb zgodności włącza się sam i raz o tym informuje.",
-            "• Jeśli inna gra przestaje reagować przy włączonym mapowaniu, otwórz grę, dotknij pływającego przełącznika i włącz Tryb zgodności. Wyłącza się go w ten sam sposób.",
+            "• Jeśli inna gra przestaje reagować przy włączonym mapowaniu, otwórz grę, dotknij pływającego przełącznika, wybierz Więcej i włącz Tryb zgodności. Wyłącza się go w ten sam sposób.",
             "Podczas gry klawiatura przełącza się na Wasdo, a wraca do poprzedniej, gdy piszesz, wstrzymujesz mapowanie lub wychodzisz z gry. Klawiatura Wasdo nie wyświetla klawiszy na ekranie i nie odczytuje tego, co wpisujesz. Wszystko inne działa jak zwykle: Esc nadal przełącza między trybem kamery a trybem kursora. Mysz trafia do Wasdo dopiero wtedy, gdy gra sama ją zablokuje, zwykle na początku meczu; w menu gry klikasz zwykłym kursorem systemowym.",
             "Na Androidzie 13 i nowszych nie trzeba niczego ustawiać. Na Androidzie 11 i 12 przy pierwszym użyciu trzeba raz włączyć klawiaturę Wasdo w ustawieniach systemu. Tryb zgodności nie jest dostępny na Androidzie 10 i starszych."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Co potrafi pływający przełącznik?",
           "a": [
-            "Przełącznik to Twoje centrum sterowania w grze. Dotknij go, aby otworzyć panel: przełączaj układy, przechodź między trybem kursora, kamery i pisania, przesuwaj klawisze nad grą za pomocą opcji „Edytuj klawisze”, wstrzymuj mapowanie, dostosowuj czułość lub włączaj tryb streamowania. W trybie „Edytuj klawisze” możesz też dotknąć „Dodaj klawisz”, aby utworzyć nowy klawisz, albo dotknąć klawisza, aby go usunąć. Przeciągnij go w dowolne miejsce; upuść go przy krawędzi ekranu, aby go schować, albo na ✕ na dole, aby ukryć go do ponownego otwarcia gry. Aby otwierać panel z klawiatury, przypisz klawisz w sekcji Ustawienia → Klawiatura i mysz → Panel w grze. Jeśli nie widzisz przełącznika w grze, podłącz klawiaturę lub mysz albo uruchom grę z Wasdo."
+            "Przełącznik to Twoje centrum sterowania w grze. Dotknij go, aby otworzyć panel: przełączaj układy, przechodź między trybem kursora, kamery i pisania, wstrzymuj mapowanie, dostosowuj czułość lub włączaj tryb streamowania. Dotknij „Edytuj klawisze”, aby edytować układ bezpośrednio nad grą: przeciągaj, dodawaj i usuwaj klawisze, zmieniaj ich działanie oraz przełączaj i dodawaj układy. Zmiany zapisują się na bieżąco. Przeciągnij przełącznik w dowolne miejsce; upuść go przy krawędzi ekranu, aby go schować, albo na ✕ na dole, aby ukryć go do ponownego otwarcia gry. Aby otwierać panel z klawiatury, przypisz klawisz w sekcji Ustawienia → Klawiatura i mysz → Panel w grze. Jeśli nie widzisz przełącznika w grze, podłącz klawiaturę lub mysz albo uruchom grę z Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Czy mogę używać Wasdo, gdy steruję telefonem z komputera (na przykład przez scrcpy)?",
           "a": [
-            "Tak. Klawiatura i mysz komputera nie są widoczne w telefonie jako podłączone urządzenia, więc na ekranie głównym może się pojawić „Brak klawiatury”. Naciśnij w Wasdo dowolny klawisz z literą, a aplikacja rozpozna klawiaturę. Potem jak zwykle dodaj grę i ustaw mapowanie. Tryb kamery wymaga myszy, która wysyła ruch względny. W domyślnym trybie scrcpy mysz używa współrzędnych bezwzględnych, więc tryb kamery może nie zablokować myszy. Uruchom scrcpy z opcją --mouse=uhid (lub -M), aby zasymulować fizyczną mysz. Inne narzędzia do dublowania ekranu mogą działać inaczej."
+            "Tak. Klawiatura i mysz komputera nie są widoczne w telefonie jako podłączone urządzenia, więc na ekranie głównym może się pojawić „Brak klawiatury”. Naciśnij w Wasdo dowolny klawisz z literą, a aplikacja rozpozna klawiaturę. Potem jak zwykle dodaj grę i ustaw mapowanie. Tryb kamery wymaga myszy, która wysyła ruch względny. W domyślnym trybie scrcpy mysz używa współrzędnych bezwzględnych, więc tryb kamery może nie zablokować myszy. Uruchom scrcpy z opcją --mouse=uhid (lub -M), aby zasymulować fizyczną mysz. Inne narzędzia do dublowania ekranu mogą działać inaczej.",
+            "Możesz też obejść się bez takich narzędzi: „Graj z PC” w Wasdo używa klawiatury i myszy komputera i może pokazywać ekran telefonu, prosto w przeglądarce."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Naciśnij raz, aby włączyć, i jeszcze raz, aby wyłączyć (kucanie, sprint): dotknij klawisza, otwórz jego ustawienia i włącz „Tryb przełączania”.",
             "• Szybka zmiana broni lub kombo: dotknij klawisza i wybierz „Zmień w makro”, a jedno naciśnięcie odtworzy cały ciąg dotknięć i przesunięć. Jeśli każde naciśnięcie ma dotykać tylko kolejnego punktu, dotknij + i dodaj klawisz „Sekwencja”.",
             "• Klawisz przełączający na inny układ tej samej gry, np. do jazdy: dotknij + i dodaj klawisz „Scena”.",
+            "• Wybór z koła broni, granatów lub przedmiotów: dotknij + i dodaj na tym przycisku klawisz „Wybór z koła”. Przytrzymaj klawisz, aż koło się otworzy, wybierz ruchem myszy, a potem puść.",
             "Wasdo powtarza tylko to, co ustawisz. Nie kontroluje odrzutu i nie celuje za Ciebie."
           ]
         },
@@ -252,6 +254,89 @@
             "• Aby coś dopasować, otwórz układ i dotknij „Ustawienia MOBA”: pozycja bohatera, zakres celowania, ramka pola bitwy, zamiana przycisków myszy i szybkie rzucanie wszystkich umiejętności. W pionie znajdziesz to w sekcji „Ustawienia układu”.",
             "• Gry, w których bohater porusza się po całym ekranie (np. Brawl Stars), działają lepiej, gdy „Tryb MOBA” jest wyłączony, a każda umiejętność ustawiona na „Za ruchem myszy”."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Czy mogę grać klawiaturą i myszą komputera?",
+          "a": [
+            "Tak. „Graj z PC” przesyła sygnały z nich z komputera na ten telefon przez twoją własną sieć. Nie potrzeba kabla ani niczego instalować na komputerze.",
+            "1. Połącz telefon i komputer z tą samą siecią Wi-Fi.",
+            "2. W Wasdo otwórz „Graj z PC” i włącz „Zezwalaj na połączenie z komputera”.",
+            "3. Na komputerze otwórz wasdo.app w Chrome, Edge lub Firefox i kliknij „Połącz” obok swojego telefonu.",
+            "4. Na telefonie dotknij „Zezwól” i uruchom na nim grę. Klawiatura działa od razu. Aby używać myszy, kliknij raz stronę na komputerze.",
+            "Grę możesz też uruchomić z komputera: jego mysz działa również w Wasdo (zobacz „Czy mogę używać komputera także poza grami?”).",
+            "Używanie klawiatury i myszy komputera jest bezpłatne. Usługa ułatwień dostępu musi być włączona, tak samo jak przy klawiaturze podłączonej do telefonu."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Czy mogę widzieć ekran telefonu na komputerze? Czy to coś kosztuje?",
+          "a": [
+            "Tak. W „Graj z PC” włącz „Pokaż grę na komputerze” albo na stronie na komputerze kliknij „Pokaż ekran telefonu”. Android zapyta wtedy na telefonie o zgodę i tylko ty możesz jej udzielić: kliknięcia z komputera nie docierają do tego okna. Jeśli nie widzisz przycisku, przewiń to okno w dół.",
+            "Streaming jest bezpłatny do 720p przy 30 fps. Wyższa rozdzielczość, liczba klatek lub przepływność wymaga Pro.",
+            "Wszystko, co jest na ekranie telefonu, widać na komputerze, także powiadomienia i inne aplikacje. Dźwięk nadal odtwarza telefon, a nic nie jest nagrywane. Ekran telefonu musi pozostać włączony: gdy się zablokuje, obraz się zatrzyma."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Komputer nie znajduje mojego telefonu. Co zrobić?",
+          "a": [
+            "1. Sprawdź, czy oba urządzenia są w tej samej sieci Wi-Fi i czy „Zezwalaj na połączenie z komputera” jest włączone. Wi-Fi dla gości, w szkole i w biurze często oddziela urządzenia od siebie. Użyj domowego Wi-Fi albo połącz komputer z hotspotem telefonu.",
+            "2. Wyłącz VPN i proxy na obu urządzeniach. Jeśli muszą pozostać włączone, otwórz „Inne sposoby połączenia” w „Graj z PC” i wpisz kod połączenia na wasdo.app.",
+            "3. Nadal nic albo nie masz internetu? Wpisz adres telefonu, podany w tym samym miejscu, w przeglądarce komputera.",
+            "4. Jeśli telefon jest na liście, ale nie można się z nim połączyć, zezwól przeglądarce na dostęp w zaporze komputera. Na Macu zezwól jej też w Ustawienia systemowe → Prywatność i ochrona → Sieć lokalna.",
+            "„Nie można się połączyć?” na dole „Graj z PC” sprawdzi za ciebie wszystko po stronie telefonu."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Gra z komputera się przycina. Jak sprawić, żeby działała płynniej?",
+          "a": [
+            "1. Używaj Wi-Fi 5 GHz i trzymaj się blisko routera. Jeśli możesz, podłącz komputer do routera kablem sieciowym.",
+            "2. W „Graj z PC” → „Opcje streamingu” wybierz niższą rozdzielczość.",
+            "3. Gdy telefon się nagrzeje, Wasdo obniża jakość obrazu, aż ostygnie. Włączenie „Przyciemniaj telefon podczas streamingu” pomaga utrzymać go chłodnym.",
+            "4. Obraz zawsze dociera na komputer chwilę później niż na ekran telefonu. W strzelankach i innych szybkich grach wyłącz streaming i patrz na telefon, używając klawiatury i myszy komputera."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Dlaczego Esc i niektóre inne klawisze nie działają, gdy używam adresu telefonu?",
+          "a": [
+            "Przeglądarki ograniczają strony, które nie używają https, a strona pod adresem telefonu jest jedną z nich. Esc wstrzymuje stronę, zamiast trafiać do gry, niektóre skróty zatrzymuje przeglądarka, a mysz może działać mniej płynnie.",
+            "Gdy wasdo.app znajduje twój telefon, lepiej korzystaj z tej strony. Jeśli go nie znajduje, najpierw spróbuj tam kodu połączenia.",
+            "Jeśli musisz używać adresu telefonu, wybierz inny klawisz trybu kamery w Ustawienia → Klawiatura i mysz, bo domyślnie jest nim Esc."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Czy „Graj z PC” zapewnia prywatność? Kto może się połączyć?",
+          "a": [
+            "Klawisze, mysz i obraz przesyłane są bezpośrednio między komputerem a telefonem, zaszyfrowane i wewnątrz twojej własnej sieci. Nie przechodzą przez nasze serwery. wasdo.app tylko pomaga urządzeniom się odnaleźć i rozpocząć połączenie.",
+            "• Gdy „Zezwalaj na połączenie z komputera” jest wyłączone, nic nie może się połączyć.",
+            "• Nowy komputer połączy się dopiero wtedy, gdy dotkniesz „Zezwól” na telefonie. Zapamiętany komputer łączy się bez pytania, a usunąć go możesz w „Zapamiętane komputery”.",
+            "• Połączony komputer może używać tylko Wasdo i dodanych w nim gier. Kliknięcia w innych miejscach, takich jak ekran główny, ustawienia i inne aplikacje, nie są przekazywane. Prośby o uprawnienia nadal wymagają twojego dotknięcia na telefonie.",
+            "• Zezwalaj tylko na komputer, którego używasz osobiście, i tylko w sieci Wi-Fi, której ufasz.",
+            "Chodzi tu o twoją prywatność, a nie o zasady gier. Niektóre gry ograniczają grę klawiaturą i myszą bez względu na sposób połączenia (zobacz „Które gry mogą zablokować moje konto?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Czy mogę słyszeć grę na komputerze?",
+          "a": [
+            "Jeszcze nie. „Graj z PC” przesyła tylko obraz. Dźwięk gry nadal odtwarza telefon, więc użyj jego głośnika albo podłącz słuchawki do telefonu."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Czy mogę używać komputera także poza grami?",
+          "a": [
+            "W Wasdo tak. Połączony komputer działa w samym Wasdo i w dodanych przez ciebie grach, więc możesz wybrać grę, uruchomić ją i zmienić klawisze bez dotykania telefonu. Ekran główny, ustawienia, powiadomienia i inne aplikacje na niego nie reagują. Do nich użyj telefonu.",
+            "• Lewy przycisk to dotknięcie, przytrzymanie go podczas ruchu to przeciąganie, a kółko przewija.",
+            "• Prawy przycisk lub Esc cofa. Środkowy przycisk lub Home otwiera Wasdo, gdziekolwiek jesteś. Jeśli nic się nie dzieje, telefon to zablokował. Otwórz Wasdo na telefonie.",
+            "• Nie można jeszcze pisać tekstu na klawiaturze komputera. Klikaj klawisze na klawiaturze telefonu.",
+            "• Prośby o uprawnienia, okno udostępniania ekranu, ekran blokady i potwierdzenia samego Wasdo nadal wymagają twojego dotknięcia na telefonie.",
+            "Gdy gra się uruchomi, jak zwykle zacznie działać twój układ."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Co zawiera Wasdo Pro?",
           "a": [
-            "Pro odblokowuje nieograniczone gry i układy, gotowe układy do popularnych gier, kombinacje z modyfikatorami (Shift, Ctrl lub Alt plus klawisz), krzywe czułości myszy z osobną czułością X i Y, wygładzanie i czułość przy przybliżeniu celownika, klawisze kółka myszy, makra jednym klawiszem, przełączanie scen, klawisze przełączające i sekwencje oraz Smart Cast w grach MOBA. Możesz je najpierw wypróbować: gdy zapisujesz lub importujesz układ korzystający z funkcji Pro, dostajesz kilka bezpłatnych prób, zanim Pro będzie potrzebne. To jednorazowy zakup przez Google Play: bez subskrypcji i bez reklam."
+            "Pro odblokowuje nieograniczone gry i układy, gotowe układy do popularnych gier, kombinacje z modyfikatorami (Shift, Ctrl lub Alt plus klawisz), krzywe czułości myszy z osobną czułością X i Y, wygładzanie i czułość przy przybliżeniu celownika, klawisze kółka myszy, makra jednym klawiszem, przełączanie scen, klawisze przełączające i sekwencje, Smart Cast w grach MOBA, wybór z koła oraz streaming ekranu w wyższej jakości w „Graj z PC”. Możesz je najpierw wypróbować: gdy zapisujesz lub importujesz układ korzystający z funkcji Pro, dostajesz kilka bezpłatnych prób, zanim Pro będzie potrzebne. To jednorazowy zakup przez Google Play: bez subskrypcji i bez reklam."
           ]
         },
         {

@@ -1,7 +1,7 @@
 {
   "slug": "wasdo",
   "locale": "tr",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "guides": [
     {
       "slug": "keyboard-mouse-on-android-without-pc",
@@ -510,6 +510,10 @@
                 [
                   "Wasdo farenizi yönetirken bir metin alanına dokunup dokunmadığınız; alanın içeriğine asla bakılmaz",
                   "Devreden çıkıp yazmanıza izin vermek için"
+                ],
+                [
+                  "PC'den oyna ile: izin verdiğiniz bilgisayarın klavyesi, faresi ve tıklamaları, yalnızca Wasdo'da ve eklediğiniz oyunlarda",
+                  "Bilgisayarınızın klavyesi ve faresiyle oynamanız için"
                 ]
               ]
             }
@@ -533,6 +537,10 @@
             {
               "type": "p",
               "text": "Rastgele bir kurulum kimliği gibi bazı teknik veriler isteğe bağlı değildir. dapplebyte.com/wasdo/privacy/ adresindeki Wasdo gizlilik politikası, her bir veriyi ve kimlerin aldığını listeler."
+            },
+            {
+              "type": "p",
+              "text": "PC'den oyna (2.2.1.0 sürümünden itibaren) siz açana kadar kapalıdır. Tuşlar, fare ve görüntü kendi ağınız üzerinden doğrudan bilgisayarınızla telefonunuz arasında şifreli olarak gider, sunucularımızdan geçmez. İki cihazın birbirini bulabilmesi için wasdo.app'teki eşleştirme hizmeti genel IP adresinizi, telefon modelinizi, bir bağlantı kodunu ve rastgele bir cihaz kimliğini işler."
             }
           ]
         },
@@ -719,7 +727,7 @@
                 ],
                 [
                   "Klavye ve fare nereye bağlanır",
-                  "Telefona veya tablete; USB, 2,4 GHz alıcı ya da Bluetooth ile",
+                  "Telefona veya tablete USB, 2,4 GHz alıcı ya da Bluetooth ile; PC'den oyna ile bilgisayarınıza",
                   "Bilgisayara"
                 ],
                 [
@@ -756,6 +764,15 @@
                 "Oyunu ekleyin ve bir şablondan ya da hazır düzenden (Pro) başlayarak tuşları oyunun düğmelerinin üzerine yerleştirin.",
                 "Oyunu telefonda başlatın ve oynayın."
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Emülatör olmadan bilgisayarınızın klavye ve faresini kullanın",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "2.2.1.0 sürümünden itibaren Wasdo'da PC'den oyna var. Oyun telefonunuzda çalışmaya devam eder. Bilgisayarın tarayıcısında wasdo.app adresini açar, telefonda İzin ver'e dokunursunuz; bilgisayarın klavyesi ve faresi oyunu kendi ağınız üzerinden kontrol eder. Sayfa telefonun ekranını da gösterebilir: 30 fps'de 720p'ye kadar ücretsiz, daha yüksek kalite Pro ile. Ses telefonda kalır."
             }
           ]
         },

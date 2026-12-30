@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Erişilebilirlik izni neden gerekli? Güvenli mi?",
           "a": [
-            "Erişilebilirlik hizmeti, Wasdo'nun bir tuş eşlemesi çalışırken klavye ve farenizi okumasını ve ön plandaki oyunda dokunuşlar oluşturmasını sağlar – uygulama dışındayken bile. Eşlemeler yalnızca hizmeti etkinleştirdikten sonra çalışır. Wasdo bunu yalnızca ayarladığınız işlemleri gerçekleştirmek için kullanır; ekranınızdaki içeriği, yazdıklarınızı veya şifrelerinizi okumaz, saklamaz ya da yüklemez."
+            "Erişilebilirlik hizmeti, Wasdo'nun bir tuş eşlemesi çalışırken klavye ve farenizi okumasını ve ön plandaki oyunda dokunuşlar oluşturmasını sağlar – uygulama dışındayken bile. Eşlemeler yalnızca hizmeti etkinleştirdikten sonra çalışır. «PC'den oyna» özelliğini kullanırsanız Wasdo'da ve eklediğiniz oyunlarda da, bilgisayarınızın faresinin tıkladığı yerde dokunuşlar oluşturur. Wasdo hizmeti yalnızca bunlar için kullanır; ekranınızdaki içeriği, yazdıklarınızı veya şifrelerinizi okumaz, saklamaz ya da yüklemez."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Wasdo için root, bilgisayar veya etkinleştirme gerekir mi?",
           "a": [
-            "Hayır. Wasdo, Android'in erişilebilirlik hizmeti üzerinden çalışır. Root, bilgisayar, ADB, kablosuz hata ayıklama ya da yardımcı uygulama gerekmez. Hizmeti bir kez açarsınız; yeniden başlattıktan sonra tekrarlamanız gereken bir etkinleştirme adımı yoktur."
+            "Hayır. Wasdo, Android'in erişilebilirlik hizmeti üzerinden çalışır. Root, bilgisayar, ADB, kablosuz hata ayıklama ya da yardımcı uygulama gerekmez. Hizmeti bir kez açarsınız; yeniden başlattıktan sonra tekrarlamanız gereken bir etkinleştirme adımı yoktur. Bilgisayarınızın klavyesini ve faresini kullanmak isterseniz kullanabilirsiniz, ama bu isteğe bağlıdır (bkz. «Bilgisayarımın klavyesi ve faresiyle oynayabilir miyim?»)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Wasdo ile oynamak için neye ihtiyacım var?",
           "a": [
-            "Fiziksel bir klavye ve fiziksel bir fare. Bunları USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayabilirsiniz. Ekran klavyesi sayılmaz, dokunmatik yüzeyle de kamera çevrilemez. Bazı oyunlar klavye takıldığında yeniden yüklendiği için bunları oyunu açmadan önce bağlayın. Mobil oyunlar için üretilmiş bir klavye ve fare dönüştürücüsü kullanıyorsanız onu aradan çıkarın, klavye ve fareyi doğrudan telefona bağlayın. Dönüştürücüler genellikle yalnızca ekran dokunuşu gönderir, bu yüzden Wasdo tuşlarınızı göremez. Wasdo'nun ikisini de görüp görmediğini kontrol etmek için aşağıdaki «Cihaz testi» düğmesine dokunun. Chromebook'ta yerleşik klavyeyi normal bir fareyle kullanın. Esc tuşuna ilk bastığınızda fare kilitlenmezse tekrar basın."
+            "Fiziksel bir klavye ve fiziksel bir fare. Bilgisayarınız aynı Wi-Fi ağındaysa onun klavyesini ve faresini kullanabilirsiniz (bkz. «Bilgisayarımın klavyesi ve faresiyle oynayabilir miyim?»). Değilse bunları telefona USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayın. Ekran klavyesi sayılmaz, dokunmatik yüzeyle de kamera çevrilemez. Bazı oyunlar klavye takıldığında yeniden yüklendiği için bunları oyunu açmadan önce bağlayın. Mobil oyunlar için üretilmiş bir klavye ve fare dönüştürücüsü kullanıyorsanız onu aradan çıkarın, klavye ve fareyi doğrudan telefona bağlayın. Dönüştürücüler genellikle yalnızca ekran dokunuşu gönderir, bu yüzden Wasdo tuşlarınızı göremez. Wasdo'nun ikisini de görüp görmediğini kontrol etmek için aşağıdaki «Cihaz testi» düğmesine dokunun. Chromebook'ta yerleşik klavyeyi normal bir fareyle kullanın. Esc tuşuna ilk bastığınızda fare kilitlenmezse tekrar basın."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Bazı oyunlar, ekranın giriş odağı başka bir penceredeyken hiçbir dokunuşa tepki vermez; Wasdo ise fareyi normalde tam olarak bu yolla kilitler. Standoff 2 bunlardan biridir. Bu oyunlarda Wasdo uyumluluk modunu kullanır: fareyi kendi klavye hizmeti üzerinden okur, böylece oyun odağını korur ve yeniden tepki verir.",
             "• Buna ihtiyaç duyduğunu bildiğimiz oyunlarda uyumluluk modu kendiliğinden açılır ve sizi bir kez bilgilendirir.",
-            "• Eşleme açıkken tepki vermeyen başka bir oyunda oyunu açın, yüzen düğmeye dokunun ve «Uyumluluk modu» seçeneğini açın. Aynı yerden kapatabilirsiniz.",
+            "• Eşleme açıkken tepki vermeyen başka bir oyunda oyunu açın, yüzen düğmeye dokunun, «Daha fazla» seçeneğini seçin ve «Uyumluluk modu» seçeneğini açın. Aynı yerden kapatabilirsiniz.",
             "Oynarken klavyeniz Wasdo'ya geçer; yazı yazdığınızda, eşlemeyi duraklattığınızda veya oyundan çıktığınızda eski klavyenize döner. Wasdo klavyesinin yazma ekranı yoktur ve yazdıklarınızı okumaz. Diğer her şey her zamanki gibi çalışır: Esc yine kamera modu ile imleç modu arasında geçiş yapar. Fare, oyun onu kendisi kilitledikten sonra Wasdo'ya ulaşır; bu genellikle maç başladığında olur. Oyunun menülerinde normal sistem imleciyle tıklarsınız.",
             "Android 13 ve sonrasında hiçbir ayar gerekmez. Android 11 ve 12'de istendiğinde Wasdo klavyesini sistem ayarlarından bir kez açmanız yeterlidir. Uyumluluk modu Android 10 ve önceki sürümlerde kullanılamaz."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Yüzen düğme neler yapabilir?",
           "a": [
-            "Yüzen düğme, oyun içi kontrol merkezinizdir. Dokunduğunuzda panel açılır: düzen değiştirebilir, imleç, kamera ve yazma modları arasında geçiş yapabilir, «Tuşları düzenle» ile tuşları oyunun üzerinde taşıyabilir, eşlemeyi duraklatabilir, hassasiyeti ayarlayabilir veya yayın modunu açabilirsiniz. «Tuşları düzenle» ekranında «Tuş ekle» düğmesine dokunarak yeni bir tuş ekleyebilir veya bir tuşa dokunarak onu silebilirsiniz. İstediğiniz yere sürükleyin; kenara saklamak için ekranın kenarına, oyunu yeniden açana kadar gizlemek için alttaki ✕ işaretinin üzerine bırakın. Paneli klavyeden açmak için Ayarlar → Klavye ve fare → Oyun içi panel bölümünden bir tuş atayın. Oyunda yüzen düğmeyi görmüyorsanız klavye veya fare bağlayın ya da oyunu Wasdo'dan başlatın."
+            "Yüzen düğme, oyun içi kontrol merkezinizdir. Dokunduğunuzda panel açılır: düzen değiştirebilir, imleç, kamera ve yazma modları arasında geçiş yapabilir, eşlemeyi duraklatabilir, hassasiyeti ayarlayabilir veya yayın modunu açabilirsiniz. Düzeni doğrudan oyunun üzerinde değiştirmek için «Tuşları düzenle» düğmesine dokunun: tuşları sürükleyin, ekleyin veya silin, bir tuşun işlevini değiştirin, başka bir düzene geçin veya yeni düzen ekleyin. Değişiklikler anında kaydedilir. Yüzen düğmeyi istediğiniz yere sürükleyin; kenara saklamak için ekranın kenarına, oyunu yeniden açana kadar gizlemek için alttaki ✕ işaretinin üzerine bırakın. Paneli klavyeden açmak için Ayarlar → Klavye ve fare → Oyun içi panel bölümünden bir tuş atayın. Oyunda yüzen düğmeyi görmüyorsanız klavye veya fare bağlayın ya da oyunu Wasdo'dan başlatın."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Telefonumu bilgisayardan kontrol ederken (örneğin scrcpy ile) Wasdo'yu kullanabilir miyim?",
           "a": [
-            "Evet. Bilgisayarınızdaki klavye ve fare, telefonunuzda bağlı cihaz olarak görünmez; bu yüzden ana ekranda «Klavye yok» yazabilir. Wasdo'da herhangi bir harf tuşuna basın, Wasdo klavyenizi tanır; ardından her zamanki gibi oyununuzu ekleyip eşlemeye başlayın. Kamera modu, göreli hareket gönderen bir fare gerektirir. scrcpy'nin varsayılan modunda fare mutlak koordinatlar kullanır, bu yüzden kamera modu fareyi kilitleyemeyebilir. Fiziksel bir fareyi taklit etmek için scrcpy'yi --mouse=uhid (veya -M) ile başlatın. Diğer ekran yansıtma araçları farklı çalışabilir."
+            "Evet. Bilgisayarınızdaki klavye ve fare, telefonunuzda bağlı cihaz olarak görünmez; bu yüzden ana ekranda «Klavye yok» yazabilir. Wasdo'da herhangi bir harf tuşuna basın, Wasdo klavyenizi tanır; ardından her zamanki gibi oyununuzu ekleyip eşlemeye başlayın. Kamera modu, göreli hareket gönderen bir fare gerektirir. scrcpy'nin varsayılan modunda fare mutlak koordinatlar kullanır, bu yüzden kamera modu fareyi kilitleyemeyebilir. Fiziksel bir fareyi taklit etmek için scrcpy'yi --mouse=uhid (veya -M) ile başlatın. Diğer ekran yansıtma araçları farklı çalışabilir.",
+            "Ekran yansıtma araçlarını hiç kullanmayabilirsiniz de: Wasdo'daki «PC'den oyna», bilgisayarınızın klavyesini ve faresini kullanır ve telefonun ekranını doğrudan tarayıcıda gösterebilir."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Bir kez basınca açık kalsın, tekrar basınca dursun (eğilme, koşma): bir tuşa dokunun, ayarlarını açın ve «Aç/kapat» seçeneğini etkinleştirin.",
             "• Hızlı geçiş veya kombo: bir tuşa dokunun ve «Makroya dönüştür» seçeneğini seçin; böylece tek basış tüm dokunma ve kaydırma zincirini oynatır. Bunun yerine her basışta yalnızca bir sonraki noktaya dokunmak istiyorsanız + simgesine dokunup bir «Dizi» tuşu ekleyin.",
             "• Araç kullanma gibi, aynı oyunun başka bir düzenine geçiren bir tuş: + simgesine dokunup bir «Sahne» tuşu ekleyin.",
+            "• Silah, bomba veya eşya çarkından seçim yapma: + simgesine dokunup o düğmenin üzerine bir «Seçim çarkı» tuşu ekleyin. Çark açılana kadar tuşu basılı tutun, seçmek için fareyi hareket ettirin, sonra bırakın.",
             "Wasdo yalnızca sizin ayarladığınızı tekrarlar. Sekmeyi sizin yerinize kontrol etmez, sizin yerinize nişan da almaz."
           ]
         },
@@ -252,6 +254,89 @@
             "• Ayar yapmak için düzeninizi açıp «MOBA ayarları» seçeneğine dokunun: kahraman konumu, nişan menzili, savaş alanı çerçevesi, fare tuşlarını yer değiştirme ve tüm yeteneklerde hızlı kullanım buradadır. Dikey modda bu ayarlar «Düzen ayarları» içindedir.",
             "• Kahramanınızın ekranda her yere gittiği oyunlarda (örneğin Brawl Stars) MOBA modunu kapatıp her yeteneği «Fare hareketini takip et» olarak ayarlamanız daha iyi olur."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Bilgisayarımın klavyesi ve faresiyle oynayabilir miyim?",
+          "a": [
+            "Evet. «PC'den oyna», bunları bilgisayarınızdan bu telefona kendi ağınız üzerinden gönderir. Kablo yok, bilgisayara yüklenecek bir şey de yok.",
+            "1. Telefonu ve bilgisayarı aynı Wi-Fi ağına bağlayın.",
+            "2. Wasdo'da «PC'den oyna» sayfasını açın ve «Bilgisayar bağlantısına izin ver» seçeneğini açın.",
+            "3. Bilgisayarda Chrome, Edge veya Firefox ile wasdo.app adresini açın ve telefonunuzun yanındaki «Bağlan» düğmesine tıklayın.",
+            "4. Telefonda «İzin ver» düğmesine dokunun ve oyununuzu orada başlatın. Klavye hemen çalışır. Fareyi kullanmak için bilgisayardaki sayfaya bir kez tıklayın.",
+            "Oyunu bilgisayardan da başlatabilirsiniz: Faresi Wasdo'da da çalışır (bkz. «Bilgisayarı oyunların dışında da kullanabilir miyim?»).",
+            "Bilgisayarın klavyesini ve faresini kullanmak ücretsizdir. Telefona takılı bir klavyede olduğu gibi, erişilebilirlik hizmetinin açık olması gerekir."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Telefonun ekranını bilgisayarımda görebilir miyim? Ücretli mi?",
+          "a": [
+            "Evet. «PC'den oyna» sayfasında «Oyunu bilgisayarda göster» seçeneğini açın ya da bilgisayardaki sayfada «Telefon ekranını göster» düğmesine tıklayın. Android ardından telefonda onayınızı ister ve buna yalnızca siz izin verebilirsiniz: bilgisayardan yapılan tıklamalar o kutuya ulaşmaz. Düğmeyi göremiyorsanız o kutuda aşağı kaydırın.",
+            "Aktarım, 720p ve 30 fps'ye kadar ücretsizdir. Daha yüksek çözünürlük, kare hızı veya bit hızı için Pro gerekir.",
+            "Bildirimler ve diğer uygulamalar dahil, telefonun ekranındaki her şey bilgisayarda görünür. Ses telefonda çalmaya devam eder ve hiçbir şey kaydedilmez. Telefonun ekranı açık kalmalıdır: kilitlenirse görüntü durur."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Bilgisayarım telefonumu bulamıyor. Ne yapmalıyım?",
+          "a": [
+            "1. İkisinin de aynı Wi-Fi ağında olduğunu ve «Bilgisayar bağlantısına izin ver» seçeneğinin açık olduğunu kontrol edin. Misafir, okul ve ofis Wi-Fi ağları çoğu zaman cihazları birbirinden ayırır. Evinizdeki Wi-Fi'yi kullanın veya bilgisayarı telefonun hotspot'una bağlayın.",
+            "2. Her iki cihazda da VPN veya proxy varsa kapatın. Açık kalması gerekiyorsa «PC'den oyna» sayfasında «Diğer bağlantı yolları» bölümünü açın ve bağlantı kodunu wasdo.app sayfasına yazın.",
+            "3. Hâlâ olmuyor mu ya da internet yok mu? Aynı yerde gösterilen telefon adresini bilgisayarın tarayıcısına yazın.",
+            "4. Telefonunuz listede görünüyor ama bağlanmıyorsa bilgisayarın güvenlik duvarında tarayıcıya izin verin. Mac'te ayrıca Sistem Ayarları → Gizlilik ve Güvenlik → Yerel Ağ bölümünden de izin verin.",
+            "«PC'den oyna» sayfasının altındaki «Bağlanamıyor musunuz?» bölümü telefon tarafını sizin için kontrol eder."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Bilgisayarımdan oynarken gecikme oluyor. Nasıl daha akıcı hâle getiririm?",
+          "a": [
+            "1. 5 GHz Wi-Fi kullanın ve yönlendiriciye yakın durun. Mümkünse bilgisayarı yönlendiriciye ağ kablosuyla bağlayın.",
+            "2. «PC'den oyna» → «Aktarım seçenekleri» bölümünden daha düşük bir çözünürlük seçin.",
+            "3. Telefon ısındığında Wasdo, soğuyana kadar görüntü kalitesini düşürür. «Aktarım sırasında telefonu karart» seçeneğini açmak telefonu serin tutmaya yardımcı olur.",
+            "4. Görüntü bilgisayara her zaman telefonun kendi ekranından biraz sonra ulaşır. Nişancı oyunlarında ve diğer hızlı oyunlarda aktarımı kapatın; bilgisayarın klavyesini ve faresini kullanırken telefona bakın."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Telefon adresini kullanınca Esc ve bazı tuşlar neden çalışmıyor?",
+          "a": [
+            "Tarayıcılar https kullanmayan sayfaları kısıtlar ve telefon adresindeki sayfa da bunlardan biridir. Esc oyuna gitmek yerine sayfayı duraklatır, bazı kısayollar tarayıcıda kalır ve fare daha az akıcı gelebilir.",
+            "Telefonunuzu bulabildiği her zaman bunun yerine wasdo.app adresini açın. Bulamıyorsa önce orada bağlantı kodunu deneyin.",
+            "Telefon adresini kullanmak zorundaysanız Ayarlar → Klavye ve fare bölümünden başka bir kamera modu tuşu seçin, çünkü varsayılan tuş Esc'dir."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "«PC'den oyna» gizli mi? Kimler bağlanabilir?",
+          "a": [
+            "Tuşlarınız, fareniz ve görüntü, şifreli olarak ve kendi ağınızın içinde doğrudan bilgisayarınızla telefonunuz arasında gider. Sunucularımızdan geçmez. wasdo.app yalnızca ikisinin birbirini bulmasına ve bağlantıyı başlatmasına yardımcı olur.",
+            "• «Bilgisayar bağlantısına izin ver» kapalıyken hiçbir şey bağlanamaz.",
+            "• Yeni bir bilgisayar ancak siz telefonda «İzin ver» düğmesine dokunduktan sonra bağlanır. Hatırlanmasını seçtiğiniz bir bilgisayar sormadan bağlanır; onu «Hatırlanan bilgisayarlar» bölümünden kaldırabilirsiniz.",
+            "• Bağlı bir bilgisayar yalnızca Wasdo'yu ve ona eklediğiniz oyunları kullanabilir. Ana ekran, ayarlar ve diğer uygulamalar gibi başka yerlerdeki tıklamalar iletilmez. İzin istekleri için yine telefonda sizin dokunmanız gerekir.",
+            "• Yalnızca kendi kullandığınız bir bilgisayara, güvendiğiniz bir Wi-Fi ağında izin verin.",
+            "Bu, gizliliğinizle ilgilidir, oyun kurallarıyla değil. Bazı oyunlar, nasıl bağlanırsanız bağlanın klavye ve fareyle oynamayı kısıtlar (bkz. «Hangi oyunlar hesabımı yasaklayabilir?»)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Oyunun sesini bilgisayarımda duyabilir miyim?",
+          "a": [
+            "Henüz değil. «PC'den oyna» yalnızca görüntüyü gönderir. Oyunun sesi telefonunuzda çalmaya devam eder; telefonun hoparlörünü kullanın veya telefona kulaklık takın."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Bilgisayarı oyunların dışında da kullanabilir miyim?",
+          "a": [
+            "Wasdo'da, evet. Bağlı bir bilgisayar Wasdo'nun kendisinde ve eklediğiniz oyunlarda çalışır; böylece telefona dokunmadan oyun seçebilir, oyunu başlatabilir ve tuşlarınızı değiştirebilirsiniz. Ana ekran, ayarlar, bildirimler ve diğer uygulamalar ona yanıt vermez. Bunlar için telefonu kullanın.",
+            "• Sol tıklama dokunur, basılı tutup hareket ettirmek sürükler, tekerlek kaydırır.",
+            "• Sağ tıklama veya Esc geri gider. Orta tıklama veya Home, nerede olursanız olun Wasdo'yu açar. Hiçbir şey olmazsa telefonunuz bunu engellemiştir. Wasdo'yu telefonda açın.",
+            "• Henüz bilgisayarın klavyesiyle metin yazamazsınız. Bunun yerine telefonun kendi klavyesindeki tuşlara tıklayın.",
+            "• İzin istekleri, ekran paylaşım kutusu, kilit ekranı ve Wasdo'nun kendi onayları için yine telefonda sizin dokunmanız gerekir.",
+            "Oyununuz başlayınca her zamanki gibi düzeniniz devreye girer."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Wasdo Pro neleri içerir?",
           "a": [
-            "Pro; sınırsız oyun ve düzen, popüler oyunlar için hazır düzenler, değiştirici tuş kombinasyonları (Shift, Ctrl veya Alt artı bir tuş), ayrı X ve Y hassasiyetiyle fare hassasiyet eğrileri, yumuşatma ve dürbün yakınlaştırma hassasiyeti, kaydırma tekerleği tuşları, tek tuşla makrolar, sahne değiştirme, aç/kapat ve dizi tuşları ile MOBA için Smart Cast'in kilidini açar. Önce deneyebilirsiniz: Pro özelliği kullanan bir düzeni kaydettiğinizde veya içe aktardığınızda, Pro gerekmeden önce birkaç ücretsiz deneme hakkınız olur. Google Play üzerinden tek seferlik bir satın alımdır: abonelik yok, reklam yok."
+            "Pro; sınırsız oyun ve düzen, popüler oyunlar için hazır düzenler, değiştirici tuş kombinasyonları (Shift, Ctrl veya Alt artı bir tuş), ayrı X ve Y hassasiyetiyle fare hassasiyet eğrileri, yumuşatma ve dürbün yakınlaştırma hassasiyeti, kaydırma tekerleği tuşları, tek tuşla makrolar, sahne değiştirme, aç/kapat ve dizi tuşları, MOBA için Smart Cast, seçim çarkı ve «PC'den oyna» özelliğinde daha yüksek kaliteli ekran aktarımının kilidini açar. Önce deneyebilirsiniz: Pro özelliği kullanan bir düzeni kaydettiğinizde veya içe aktardığınızda, Pro gerekmeden önce birkaç ücretsiz deneme hakkınız olur. Google Play üzerinden tek seferlik bir satın alımdır: abonelik yok, reklam yok."
           ]
         },
         {

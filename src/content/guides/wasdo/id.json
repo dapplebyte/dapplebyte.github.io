@@ -1,7 +1,7 @@
 {
   "slug": "wasdo",
   "locale": "id",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "guides": [
     {
       "slug": "keyboard-mouse-on-android-without-pc",
@@ -510,6 +510,10 @@
                 [
                   "Apakah kamu mengetuk kolom teks saat Wasdo mengambil alih mouse, tidak pernah isinya",
                   "Supaya Wasdo bisa menyingkir dan kamu bisa mengetik"
+                ],
+                [
+                  "Dengan Main dari PC: keyboard, mouse, dan klik dari komputer yang kamu izinkan, hanya di Wasdo dan di game yang kamu tambahkan",
+                  "Agar bisa bermain dengan keyboard dan mouse komputer"
                 ]
               ]
             }
@@ -533,6 +537,10 @@
             {
               "type": "p",
               "text": "Beberapa data teknis, misalnya ID instalasi acak, tidak bisa dimatikan. Kebijakan privasi Wasdo di dapplebyte.com/wasdo/privacy/ mencantumkan setiap data dan siapa yang menerimanya."
+            },
+            {
+              "type": "p",
+              "text": "Main dari PC (sejak versi 2.2.1.0) nonaktif sampai kamu mengaktifkannya. Tombol, mouse, dan gambar dikirim langsung antara komputer dan ponsel lewat jaringanmu sendiri, terenkripsi, dan tidak melewati server kami. Agar keduanya bisa saling menemukan, layanan penyandingan di wasdo.app memproses alamat IP publik, model ponsel, kode koneksi, dan ID perangkat acak."
             }
           ]
         },
@@ -719,7 +727,7 @@
                 ],
                 [
                   "Keyboard dan mouse disambungkan ke mana",
-                  "Ke HP atau tablet, lewat USB, receiver 2,4 GHz, atau Bluetooth",
+                  "Ke ponsel atau tablet lewat USB, receiver 2,4 GHz, atau Bluetooth, atau ke komputer dengan Main dari PC",
                   "Ke komputer"
                 ],
                 [
@@ -756,6 +764,15 @@
                 "Tambahkan game dan taruh tombol di atas tombol layarnya, dari template atau preset (Pro).",
                 "Mulai game di HP dan main."
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Pakai keyboard dan mouse komputer tanpa emulator",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Sejak versi 2.2.1.0, Wasdo punya Main dari PC. Game tetap berjalan di ponsel. Buka wasdo.app di browser komputer, ketuk Izinkan di ponsel, lalu keyboard dan mouse komputer mengendalikan game lewat jaringanmu sendiri. Halaman itu juga bisa menampilkan layar ponsel: gratis hingga 720p pada 30 fps, kualitas lebih tinggi dengan Pro. Suara tetap di ponsel."
             }
           ]
         },

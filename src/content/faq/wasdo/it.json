@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Perché serve l'autorizzazione di accessibilità? È sicura?",
           "a": [
-            "Il servizio di accessibilità permette a Wasdo di leggere tastiera e mouse mentre una mappatura è in esecuzione e di eseguire tocchi nel gioco che hai davanti, anche fuori dall'app. Le mappature funzionano solo dopo averlo attivato. Wasdo lo usa solo per eseguire le azioni che hai configurato — non legge, non memorizza e non invia ciò che vedi sullo schermo, ciò che digiti o le tue password."
+            "Il servizio di accessibilità permette a Wasdo di leggere tastiera e mouse mentre una mappatura è in esecuzione e di eseguire tocchi nel gioco che hai davanti, anche fuori dall'app. Le mappature funzionano solo dopo averlo attivato. Se usi «Gioca da PC», esegue tocchi anche in Wasdo e nei giochi che hai aggiunto, nel punto in cui fai clic con il mouse del computer. Wasdo lo usa solo per questo — non legge, non memorizza e non invia ciò che vedi sullo schermo, ciò che digiti o le tue password."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Wasdo richiede il root, un PC o un'attivazione?",
           "a": [
-            "No. Wasdo funziona tramite il servizio di accessibilità di Android. Niente root, niente computer, niente ADB o debug wireless e nessuna app di supporto. Attivi il servizio una volta sola; dopo un riavvio non c'è nessuna attivazione da ripetere."
+            "No. Wasdo funziona tramite il servizio di accessibilità di Android. Niente root, niente computer, niente ADB o debug wireless e nessuna app di supporto. Attivi il servizio una volta sola; dopo un riavvio non c'è nessuna attivazione da ripetere. Se vuoi usare la tastiera e il mouse del tuo computer puoi farlo, ma è facoltativo (vedi «Posso giocare con la tastiera e il mouse del mio computer?»)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "Cosa mi serve per giocare con Wasdo?",
           "a": [
-            "Una tastiera e un mouse fisici. Collegali con un adattatore o un hub USB-C, un ricevitore a 2,4 GHz o via Bluetooth. La tastiera sullo schermo non conta e il touchpad non può ruotare la camera. Collegali prima di aprire il gioco, perché alcuni giochi si ricaricano quando colleghi una tastiera. Se usi un convertitore per tastiera e mouse pensato per i giochi mobile, lascialo da parte e collega tastiera e mouse direttamente al telefono. Di solito un convertitore invia solo tocchi sullo schermo, quindi Wasdo non vede i tuoi tasti. Per verificare che Wasdo li rilevi entrambi, tocca «Test dei dispositivi» qui sotto. Su un Chromebook, usa la tastiera integrata con un normale mouse. Se il mouse non si blocca la prima volta che premi Esc, premilo di nuovo."
+            "Una tastiera e un mouse fisici. Se il computer è sulla stessa rete Wi-Fi, puoi usare la sua tastiera e il suo mouse (vedi «Posso giocare con la tastiera e il mouse del mio computer?»). Altrimenti, collegali al telefono con un adattatore o un hub USB-C, un ricevitore a 2,4 GHz o via Bluetooth. La tastiera sullo schermo non conta e il touchpad non può ruotare la camera. Collegali prima di aprire il gioco, perché alcuni giochi si ricaricano quando colleghi una tastiera. Se usi un convertitore per tastiera e mouse pensato per i giochi mobile, lascialo da parte e collega tastiera e mouse direttamente al telefono. Di solito un convertitore invia solo tocchi sullo schermo, quindi Wasdo non vede i tuoi tasti. Per verificare che Wasdo li rilevi entrambi, tocca «Test dei dispositivi» qui sotto. Su un Chromebook, usa la tastiera integrata con un normale mouse. Se il mouse non si blocca la prima volta che premi Esc, premilo di nuovo."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Alcuni giochi ignorano qualsiasi tocco mentre un'altra finestra ha il focus di input dello schermo, ed è proprio così che Wasdo blocca normalmente il mouse. Standoff 2 è uno di questi. In questi casi Wasdo usa la modalità compatibilità: legge il mouse tramite il proprio servizio di tastiera, così il gioco mantiene il focus e torna a rispondere.",
             "• Per i giochi che sappiamo averne bisogno, la modalità compatibilità si attiva da sola e te lo segnala una volta.",
-            "• Per qualsiasi altro gioco che smetta di rispondere con la mappatura attiva, apri il gioco, tocca il pulsante mobile e attiva «Modalità compatibilità». Per disattivarla, segui gli stessi passaggi.",
+            "• Per qualsiasi altro gioco che smetta di rispondere con la mappatura attiva, apri il gioco, tocca il pulsante mobile, scegli «Altro» e attiva «Modalità compatibilità». Per disattivarla, segui gli stessi passaggi.",
             "Mentre giochi, la tastiera passa a Wasdo e torna quella di prima quando scrivi, metti in pausa la mappatura o esci dal gioco. La tastiera Wasdo non ha una schermata di digitazione e non legge ciò che scrivi. Tutto il resto funziona come al solito: con Esc passi ancora dalla modalità camera alla modalità cursore e viceversa. Il mouse arriva a Wasdo quando è il gioco stesso a bloccarlo, di solito all'inizio di una partita; nei menu del gioco fai clic con il normale puntatore di sistema.",
             "Su Android 13 e versioni successive non serve configurare nulla. Su Android 11 e 12 ti verrà chiesto di attivare una volta la tastiera Wasdo nelle impostazioni di sistema. La modalità compatibilità non è disponibile su Android 10 e versioni precedenti."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Cosa può fare il pulsante mobile?",
           "a": [
-            "Il pulsante mobile è il tuo centro di controllo durante il gioco. Toccalo per aprire il pannello: cambia schema, passa tra le modalità cursore, camera e digitazione, sposta i tasti sopra il gioco con Modifica tasti, metti in pausa la mappatura, regola la sensibilità o attiva la modalità streaming. In Modifica tasti puoi anche toccare Aggiungi tasto per aggiungere un nuovo tasto, oppure toccare un tasto per eliminarlo. Trascinalo dove vuoi; rilascialo su un bordo dello schermo per ritirarlo a lato, oppure sulla ✕ in basso per nasconderlo finché non riapri il gioco. Per aprire il pannello dalla tastiera, assegna un tasto in Impostazioni → Tastiera e mouse → Pannello in gioco. Se non vedi il pulsante mobile nel gioco, collega tastiera o mouse, oppure avvia il gioco da Wasdo."
+            "Il pulsante mobile è il tuo centro di controllo durante il gioco. Toccalo per aprire il pannello: cambia schema, passa tra le modalità cursore, camera e digitazione, metti in pausa la mappatura, regola la sensibilità o attiva la modalità streaming. Tocca Modifica tasti per modificare lo schema direttamente sopra il gioco: trascina i tasti, aggiungili o eliminali, cambia la funzione di un tasto e passa a un altro schema o aggiungine di nuovi. Le modifiche si salvano man mano. Trascina il pulsante mobile dove vuoi; rilascialo su un bordo dello schermo per ritirarlo a lato, oppure sulla ✕ in basso per nasconderlo finché non riapri il gioco. Per aprire il pannello dalla tastiera, assegna un tasto in Impostazioni → Tastiera e mouse → Pannello in gioco. Se non vedi il pulsante mobile nel gioco, collega tastiera o mouse, oppure avvia il gioco da Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Posso usare Wasdo se controllo il telefono dal computer (ad esempio con scrcpy)?",
           "a": [
-            "Sì. La tastiera e il mouse del computer non compaiono tra i dispositivi connessi del telefono, quindi la schermata Home potrebbe mostrare «Nessuna tastiera». Premi un tasto lettera qualsiasi dentro Wasdo e riconoscerà la tua tastiera, poi aggiungi il tuo gioco e crea la mappatura come al solito. La modalità camera richiede un mouse che invii movimenti relativi. Nella modalità predefinita di scrcpy il mouse usa coordinate assolute, quindi la modalità camera potrebbe non riuscire a bloccarlo. Avvia scrcpy con --mouse=uhid (o -M) per simulare un mouse fisico. Altri strumenti di mirroring potrebbero funzionare in modo diverso."
+            "Sì. La tastiera e il mouse del computer non compaiono tra i dispositivi connessi del telefono, quindi la schermata Home potrebbe mostrare «Nessuna tastiera». Premi un tasto lettera qualsiasi dentro Wasdo e riconoscerà la tua tastiera, poi aggiungi il tuo gioco e crea la mappatura come al solito. La modalità camera richiede un mouse che invii movimenti relativi. Nella modalità predefinita di scrcpy il mouse usa coordinate assolute, quindi la modalità camera potrebbe non riuscire a bloccarlo. Avvia scrcpy con --mouse=uhid (o -M) per simulare un mouse fisico. Altri strumenti di mirroring potrebbero funzionare in modo diverso.",
+            "Puoi anche fare a meno degli strumenti di mirroring: «Gioca da PC», in Wasdo, usa la tastiera e il mouse del computer e può mostrare lo schermo del telefono, direttamente nel browser."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Premi una volta per attivare, di nuovo per fermare (accovacciarsi, correre): tocca un tasto, apri le sue impostazioni e attiva «Toggle».",
             "• Cambio rapido o combo: tocca un tasto e scegli «Converti in macro», così una sola pressione riproduce l'intera serie di tocchi e scorrimenti. Se invece vuoi che ogni pressione tocchi solo il punto successivo, tocca + e aggiungi un tasto «Sequenza».",
             "• Un tasto che passa a un altro schema dello stesso gioco, ad esempio per guidare: tocca + e aggiungi un tasto «Scena».",
+            "• Scegliere da un menu radiale di armi, granate o oggetti: tocca + e aggiungi un tasto «Menu radiale» su quel pulsante. Tieni premuto il tasto finché non si apre il menu, muovi il mouse per scegliere, poi rilascia.",
             "Wasdo ripete solo ciò che hai impostato tu. Non controlla il rinculo e non mira al posto tuo."
           ]
         },
@@ -252,6 +254,89 @@
             "• Per regolare, apri il tuo schema e tocca «Impostazioni MOBA»: posizione dell'eroe, area di mira, cornice del campo di battaglia, inversione dei pulsanti del mouse e lancio rapido per tutte le abilità. In verticale si trova in «Impostazioni dello schema».",
             "• Nei giochi in cui il tuo eroe si sposta per lo schermo (ad esempio Brawl Stars) è meglio disattivare la modalità MOBA e impostare ogni abilità su «Segui il movimento del mouse»."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Posso giocare con la tastiera e il mouse del mio computer?",
+          "a": [
+            "Sì. «Gioca da PC» li invia dal computer a questo telefono attraverso la tua rete. Niente cavi e niente da installare sul computer.",
+            "1. Collega il telefono e il computer alla stessa rete Wi-Fi.",
+            "2. In Wasdo, apri «Gioca da PC» e attiva «Consenti a un computer di connettersi».",
+            "3. Sul computer, apri wasdo.app in Chrome, Edge o Firefox e fai clic su «Connetti» accanto al tuo telefono.",
+            "4. Tocca «Consenti» sul telefono e avvia lì il gioco. La tastiera funziona subito. Per usare il mouse, fai clic una volta sulla pagina del computer.",
+            "Puoi anche avviare il gioco dal computer: il suo mouse funziona anche in Wasdo (vedi «Posso usare il computer anche fuori dai giochi?»).",
+            "Usare la tastiera e il mouse del computer è gratis. Il servizio di accessibilità deve essere attivo, proprio come con una tastiera collegata al telefono."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Posso vedere lo schermo del telefono sul computer? Costa qualcosa?",
+          "a": [
+            "Sì. In «Gioca da PC», attiva «Mostra il gioco sul computer», oppure fai clic su «Mostra schermo del telefono» nella pagina del computer. Android ti chiede quindi il consenso sul telefono, e solo tu puoi darlo: i clic del computer non arrivano a quel riquadro. Se non vedi il pulsante, scorri in basso in quel riquadro.",
+            "La trasmissione è gratis fino a 720p a 30 fps. Per risoluzione, frequenza fotogrammi o bitrate superiori serve Pro.",
+            "Tutto ciò che è sullo schermo del telefono si vede sul computer, comprese le notifiche e le altre app. L'audio continua a uscire dal telefono e non viene registrato nulla. Lo schermo del telefono deve restare acceso: se si blocca, l'immagine si ferma."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Il computer non trova il mio telefono. Cosa devo fare?",
+          "a": [
+            "1. Controlla che siano entrambi sulla stessa rete Wi-Fi e che «Consenti a un computer di connettersi» sia attivo. Le reti Wi-Fi per ospiti, di scuole e uffici spesso isolano i dispositivi. Usa il Wi-Fi di casa o collega il computer all'hotspot del telefono.",
+            "2. Disattiva VPN e proxy su entrambi i dispositivi. Se devi tenerli attivi, apri «Altri modi per connettersi» in «Gioca da PC» e scrivi il codice di connessione su wasdo.app.",
+            "3. Ancora niente, o sei senza internet? Scrivi nel browser del computer l'indirizzo del telefono, che trovi nello stesso punto.",
+            "4. Se il telefono è nell'elenco ma non si connette, consenti il browser nel firewall del computer. Su un Mac, consentilo anche in Impostazioni di Sistema → Privacy e sicurezza → Rete locale.",
+            "«Non si connette?», in fondo a «Gioca da PC», controlla per te il lato telefono."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Quando gioco dal computer c'è ritardo. Come lo rendo più fluido?",
+          "a": [
+            "1. Usa una rete Wi-Fi a 5 GHz e resta vicino al router. Se puoi, collega il computer al router con un cavo di rete.",
+            "2. In «Gioca da PC» → «Opzioni di trasmissione», scegli una risoluzione più bassa.",
+            "3. Quando il telefono si scalda, Wasdo riduce la qualità dell'immagine finché non si raffredda. Attivare «Attenua il telefono durante la trasmissione» aiuta a non farlo scaldare.",
+            "4. L'immagine arriva sempre al computer un attimo dopo rispetto allo schermo del telefono. Per gli sparatutto e altri giochi veloci, disattiva la trasmissione e guarda il telefono mentre usi la tastiera e il mouse del computer."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Perché Esc e alcuni altri tasti non funzionano quando uso l'indirizzo del telefono?",
+          "a": [
+            "I browser limitano le pagine che non usano https, e la pagina all'indirizzo del telefono è una di queste. Esc mette in pausa la pagina invece di arrivare al gioco, alcune scorciatoie restano al browser e il mouse può risultare meno fluido.",
+            "Apri wasdo.app ogni volta che riesce a trovare il tuo telefono. Se non ci riesce, prova prima lì il codice di connessione.",
+            "Se devi per forza usare l'indirizzo del telefono, scegli un altro tasto modalità camera in Impostazioni → Tastiera e mouse, perché quello predefinito è Esc."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "«Gioca da PC» è privato? Chi può connettersi?",
+          "a": [
+            "Tasti, mouse e immagini passano direttamente tra il computer e il telefono, crittografati e dentro la tua rete. Non passano dai nostri server. wasdo.app aiuta solo i due dispositivi a trovarsi e ad avviare la connessione.",
+            "• Niente può connettersi finché «Consenti a un computer di connettersi» è disattivato.",
+            "• Un nuovo computer entra solo dopo che tocchi «Consenti» sul telefono. Un computer che hai scelto di ricordare si connette senza chiedere, e puoi rimuoverlo in «Computer memorizzati».",
+            "• Un computer connesso può usare solo Wasdo e i giochi che hai aggiunto. I clic altrove, per esempio nella schermata Home, nelle impostazioni o in altre app, non vengono trasmessi. Le richieste di autorizzazione devi comunque toccarle tu sul telefono.",
+            "• Consenti solo un computer che stai usando tu, su una rete Wi-Fi di cui ti fidi.",
+            "Qui si parla della tua privacy, non delle regole dei giochi. Alcuni giochi limitano l'uso di tastiera e mouse, comunque ti connetti (vedi «Quali giochi possono bannarmi?»)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Posso sentire il gioco sul computer?",
+          "a": [
+            "Non ancora. «Gioca da PC» invia solo l'immagine. L'audio del gioco continua a uscire dal telefono, quindi usa l'altoparlante del telefono o collega le cuffie al telefono."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Posso usare il computer anche fuori dai giochi?",
+          "a": [
+            "In Wasdo, sì. Un computer connesso funziona in Wasdo stesso e nei giochi che hai aggiunto, quindi puoi scegliere un gioco, avviarlo e cambiare i tuoi tasti senza toccare il telefono. La schermata Home, le impostazioni, le notifiche e le altre app non rispondono al computer. Per quelle usa il telefono.",
+            "• Il clic sinistro tocca, tenendolo premuto mentre muovi il mouse trascini, e la rotellina scorre.",
+            "• Il clic destro o Esc torna indietro. Il clic centrale o Home apre Wasdo, ovunque ti trovi. Se non succede nulla, il telefono l'ha bloccato. Apri Wasdo sul telefono.",
+            "• Non puoi ancora scrivere testo con la tastiera del computer. Fai clic sui tasti della tastiera su schermo del telefono.",
+            "• Le richieste di autorizzazione, il riquadro di condivisione dello schermo, la schermata di blocco e le conferme di Wasdo devi comunque toccarle tu sul telefono.",
+            "Quando il gioco parte, entra in funzione il tuo schema come al solito."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Cosa include Wasdo Pro?",
           "a": [
-            "Pro sblocca giochi e schemi illimitati, schemi pronti per i giochi più popolari, combinazioni con modificatori (Shift, Ctrl o Alt più un tasto), curve di sensibilità del mouse con sensibilità X e Y separate, smussatura e zoom del mirino, tasti della rotellina, macro a un tasto, cambio scena, tasti Toggle e sequenza, oltre a Smart Cast per MOBA. Puoi provarle prima: quando salvi o importi uno schema che usa una funzione Pro, hai qualche prova gratuita prima di aver bisogno di Pro. È un acquisto unico tramite Google Play: nessun abbonamento e nessuna pubblicità."
+            "Pro sblocca giochi e schemi illimitati, schemi pronti per i giochi più popolari, combinazioni con modificatori (Shift, Ctrl o Alt più un tasto), curve di sensibilità del mouse con sensibilità X e Y separate, smussatura e zoom del mirino, tasti della rotellina, macro a un tasto, cambio scena, tasti Toggle e sequenza, Smart Cast per MOBA, menu radiale e trasmissione dello schermo di qualità superiore in «Gioca da PC». Puoi provarle prima: quando salvi o importi uno schema che usa una funzione Pro, hai qualche prova gratuita prima di aver bisogno di Pro. È un acquisto unico tramite Google Play: nessun abbonamento e nessuna pubblicità."
           ]
         },
         {

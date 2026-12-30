@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Pourquoi l'autorisation d'accessibilité est-elle nécessaire ? Est-ce sûr ?",
           "a": [
-            "Le service d'accessibilité permet à Wasdo de lire ton clavier et ta souris pendant l'exécution d'un mappage et de placer des appuis dans le jeu affiché au premier plan, même hors de l'app. Les mappages ne fonctionnent qu'après son activation. Wasdo l'utilise uniquement pour exécuter les actions que tu as configurées — il ne lit, ne stocke et n'envoie ni le contenu de ton écran, ni ce que tu saisis, ni tes mots de passe."
+            "Le service d'accessibilité permet à Wasdo de lire ton clavier et ta souris pendant l'exécution d'un mappage et de placer des appuis dans le jeu affiché au premier plan, même hors de l'app. Les mappages ne fonctionnent qu'après son activation. Si tu utilises « Jouer via PC », il place aussi des appuis dans Wasdo et dans les jeux que tu as ajoutés, là où tu cliques avec la souris de ton ordinateur. Wasdo ne l'utilise pour rien d'autre — il ne lit, ne stocke et n'envoie ni le contenu de ton écran, ni ce que tu saisis, ni tes mots de passe."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Wasdo a-t-il besoin du root, d'un PC ou d'une activation ?",
           "a": [
-            "Non. Wasdo fonctionne via le service d'accessibilité d'Android. Pas de root, pas d'ordinateur, pas d'ADB ni de débogage sans fil, et aucune app auxiliaire. Tu actives le service une seule fois ; il n'y a aucune activation à refaire après un redémarrage."
+            "Non. Wasdo fonctionne via le service d'accessibilité d'Android. Pas de root, pas d'ordinateur, pas d'ADB ni de débogage sans fil, et aucune app auxiliaire. Tu actives le service une seule fois ; il n'y a aucune activation à refaire après un redémarrage. Si tu veux utiliser le clavier et la souris de ton ordinateur, c'est possible, mais facultatif (voir « Puis-je jouer avec le clavier et la souris de mon ordinateur ? »)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "De quoi ai-je besoin pour jouer avec Wasdo ?",
           "a": [
-            "Un vrai clavier et une vraie souris. Connecte-les avec un adaptateur ou un hub USB-C, un récepteur 2,4 GHz ou en Bluetooth. Le clavier à l'écran ne compte pas, et un pavé tactile ne peut pas faire tourner la caméra. Connecte-les avant d'ouvrir le jeu, car certains jeux se rechargent quand on branche un clavier. Si tu utilises un convertisseur clavier-souris conçu pour les jeux mobiles, ne passe pas par lui : connecte le clavier et la souris directement au téléphone. En général, un convertisseur n'envoie que des appuis sur l'écran, donc Wasdo ne voit pas tes touches. Pour vérifier que Wasdo détecte les deux, touche « Test des appareils » ci-dessous. Sur un Chromebook, utilise le clavier intégré avec une souris classique. Si la souris ne se verrouille pas au premier appui sur Esc, appuie de nouveau."
+            "Un vrai clavier et une vraie souris. Si ton ordinateur est sur le même Wi-Fi, tu peux utiliser son clavier et sa souris (voir « Puis-je jouer avec le clavier et la souris de mon ordinateur ? »). Sinon, connecte-les au téléphone avec un adaptateur ou un hub USB-C, un récepteur 2,4 GHz ou en Bluetooth. Le clavier à l'écran ne compte pas, et un pavé tactile ne peut pas faire tourner la caméra. Connecte-les avant d'ouvrir le jeu, car certains jeux se rechargent quand on branche un clavier. Si tu utilises un convertisseur clavier-souris conçu pour les jeux mobiles, ne passe pas par lui : connecte le clavier et la souris directement au téléphone. En général, un convertisseur n'envoie que des appuis sur l'écran, donc Wasdo ne voit pas tes touches. Pour vérifier que Wasdo détecte les deux, touche « Test des appareils » ci-dessous. Sur un Chromebook, utilise le clavier intégré avec une souris classique. Si la souris ne se verrouille pas au premier appui sur Esc, appuie de nouveau."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "Certains jeux ignorent tous les appuis tant qu'une autre fenêtre détient le focus de saisie de l'écran, or c'est ainsi que Wasdo verrouille normalement la souris. Standoff 2 en fait partie. Pour ces jeux, Wasdo utilise le mode de compatibilité : il lit la souris via son propre service de clavier, le jeu garde le focus et réagit de nouveau.",
             "• Pour les jeux dont on sait qu'ils en ont besoin, le mode de compatibilité s'active tout seul et te prévient une fois.",
-            "• Pour tout autre jeu qui ne réagit plus quand le mappage est actif, ouvre le jeu, touche la bulle flottante et active « Mode de compatibilité ». Tu peux le désactiver au même endroit.",
+            "• Pour tout autre jeu qui ne réagit plus quand le mappage est actif, ouvre le jeu, touche la bulle flottante, choisis « Plus » et active « Mode de compatibilité ». Tu peux le désactiver au même endroit.",
             "Pendant que tu joues, ton clavier passe sur Wasdo, puis revient quand tu tapes du texte, suspends le mappage ou quittes le jeu. Le clavier Wasdo n'a pas d'écran de saisie et ne lit pas ce que tu tapes. Tout le reste fonctionne comme d'habitude : Esc bascule toujours entre le mode caméra et le mode curseur. La souris n'arrive à Wasdo qu'une fois que le jeu lui-même l'a verrouillée, en général au début d'une partie ; dans les menus du jeu, tu cliques avec le pointeur normal du système.",
             "Sur Android 13 et versions ultérieures, il n'y a rien à configurer. Sur Android 11 et 12, active une fois le clavier Wasdo dans les paramètres système quand on te le demande. Le mode de compatibilité n'est pas disponible sur Android 10 et versions antérieures."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "Que peut faire la bulle flottante ?",
           "a": [
-            "La bulle est ton centre de contrôle en jeu. Touche-la pour ouvrir le panneau : change de disposition, bascule entre les modes curseur, caméra et saisie, déplace les touches par-dessus le jeu avec « Modifier les touches », suspends le mappage, règle la sensibilité ou active le mode streaming. Dans « Modifier les touches », tu peux aussi toucher « Ajouter une touche » pour créer une nouvelle touche, ou appuyer sur une touche pour la supprimer. Fais-la glisser où tu veux ; dépose-la sur un bord de l'écran pour la ranger, ou sur le ✕ en bas pour la masquer jusqu'à ce que tu rouvres le jeu. Pour ouvrir le panneau depuis ton clavier, attribue une touche dans Paramètres → Clavier et souris → Panneau en jeu. Tu ne vois pas la bulle en jeu ? Branche ton clavier ou ta souris, ou lance le jeu depuis Wasdo."
+            "La bulle est ton centre de contrôle en jeu. Touche-la pour ouvrir le panneau : change de disposition, bascule entre les modes curseur, caméra et saisie, suspends le mappage, règle la sensibilité ou active le mode streaming. Touche « Modifier les touches » pour modifier la disposition directement par-dessus le jeu : déplace, ajoute ou supprime des touches, change leur fonction, et change de disposition ou ajoutes-en une. Les modifications sont enregistrées au fur et à mesure. Fais glisser la bulle où tu veux ; dépose-la sur un bord de l'écran pour la ranger, ou sur le ✕ en bas pour la masquer jusqu'à ce que tu rouvres le jeu. Pour ouvrir le panneau depuis ton clavier, attribue une touche dans Paramètres → Clavier et souris → Panneau en jeu. Tu ne vois pas la bulle en jeu ? Branche ton clavier ou ta souris, ou lance le jeu depuis Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Puis-je utiliser Wasdo quand je contrôle mon téléphone depuis un ordinateur (par exemple avec scrcpy) ?",
           "a": [
-            "Oui. Le clavier et la souris de ton ordinateur n'apparaissent pas comme des appareils connectés sur ton téléphone, l'écran d'accueil peut donc afficher « Aucun clavier ». Appuie sur n'importe quelle touche de lettre dans Wasdo et il reconnaîtra ton clavier ; ajoute ensuite ton jeu et lance le mappage comme d'habitude. Le mode caméra a besoin d'une souris qui envoie des mouvements relatifs. Dans le mode par défaut de scrcpy, la souris utilise des coordonnées absolues : le mode caméra risque donc de ne pas pouvoir la verrouiller. Lance scrcpy avec --mouse=uhid (ou -M) pour simuler une souris physique. D'autres outils de recopie d'écran peuvent fonctionner différemment."
+            "Oui. Le clavier et la souris de ton ordinateur n'apparaissent pas comme des appareils connectés sur ton téléphone, l'écran d'accueil peut donc afficher « Aucun clavier ». Appuie sur n'importe quelle touche de lettre dans Wasdo et il reconnaîtra ton clavier ; ajoute ensuite ton jeu et lance le mappage comme d'habitude. Le mode caméra a besoin d'une souris qui envoie des mouvements relatifs. Dans le mode par défaut de scrcpy, la souris utilise des coordonnées absolues : le mode caméra risque donc de ne pas pouvoir la verrouiller. Lance scrcpy avec --mouse=uhid (ou -M) pour simuler une souris physique. D'autres outils de recopie d'écran peuvent fonctionner différemment.",
+            "Tu peux aussi te passer d'outils de recopie d'écran : dans Wasdo, « Jouer via PC » utilise le clavier et la souris de ton ordinateur et peut afficher l'écran du téléphone, directement dans le navigateur."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Un appui pour activer, un autre pour arrêter (s'accroupir, sprinter) : sélectionne une touche, ouvre ses réglages et active « Bascule ».",
             "• Changement rapide ou combo : sélectionne une touche et choisis « Convertir en macro » : un seul appui joue alors toute la suite de touchers et de balayages. Pour que chaque appui ne touche que le point suivant, touche + et ajoute une touche « Séquence ».",
             "• Une touche qui passe à une autre disposition du même jeu, par exemple pour conduire : touche + et ajoute une touche « Scène ».",
+            "• Choisir dans une roue d'armes, de grenades ou d'objets : touche + et ajoute une touche « Roue de sélection » sur ce bouton. Maintiens la touche jusqu'à ce que la roue s'ouvre, bouge la souris pour choisir, puis relâche.",
             "Wasdo ne fait que répéter ce que tu as configuré. Il ne contrôle pas le recul et ne vise pas à ta place."
           ]
         },
@@ -252,6 +254,89 @@
             "• Pour ajuster, ouvre ta disposition et appuie sur « Réglages MOBA » : position du héros, zone de visée, cadre du champ de bataille, inversion des boutons de la souris et lancement rapide de toutes les compétences. En portrait, c'est dans « Réglages de la disposition ».",
             "• Pour les jeux où ton héros se déplace partout à l'écran (Brawl Stars, par exemple), mieux vaut désactiver le mode MOBA et régler chaque compétence sur « Suivre le mouvement de la souris »."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Puis-je jouer avec le clavier et la souris de mon ordinateur ?",
+          "a": [
+            "Oui. « Jouer via PC » les envoie de ton ordinateur à ce téléphone par ton propre réseau. Pas de câble, et rien à installer sur l'ordinateur.",
+            "1. Connecte le téléphone et l'ordinateur au même Wi-Fi.",
+            "2. Dans Wasdo, ouvre « Jouer via PC » et active « Autoriser la connexion d'un PC ».",
+            "3. Sur l'ordinateur, ouvre wasdo.app dans Chrome, Edge ou Firefox et clique sur « Connecter » à côté de ton téléphone.",
+            "4. Touche « Autoriser » sur le téléphone et lance ton jeu dessus. Le clavier fonctionne tout de suite. Pour utiliser la souris, clique une fois sur la page de l'ordinateur.",
+            "Tu peux aussi lancer le jeu depuis l'ordinateur : sa souris fonctionne aussi dans Wasdo (voir « Puis-je aussi utiliser l'ordinateur en dehors de mes jeux ? »).",
+            "Utiliser le clavier et la souris de l'ordinateur est gratuit. Le service d'accessibilité doit être activé, comme avec un clavier branché au téléphone."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Puis-je voir l'écran du téléphone sur mon ordinateur ? Est-ce payant ?",
+          "a": [
+            "Oui. Dans « Jouer via PC », active « Afficher le jeu sur l'ordinateur », ou clique sur « Afficher l'écran du téléphone » sur la page de l'ordinateur. Android te demande ensuite ton accord sur le téléphone, et toi seul peux accepter : les clics de l'ordinateur n'arrivent pas jusqu'à cette fenêtre. Si tu ne vois pas le bouton, fais défiler cette fenêtre vers le bas.",
+            "La diffusion est gratuite jusqu'à 720p à 30 fps. Une résolution, une fréquence d'images ou un débit plus élevés nécessitent Pro.",
+            "Tout ce qui est à l'écran du téléphone apparaît sur l'ordinateur, y compris les notifications et les autres apps. Le son reste sur le téléphone, et rien n'est enregistré. L'écran du téléphone doit rester allumé : s'il se verrouille, l'image s'arrête."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "Mon ordinateur ne trouve pas mon téléphone. Que faire ?",
+          "a": [
+            "1. Vérifie que les deux sont sur le même Wi-Fi et que « Autoriser la connexion d'un PC » est activé. Les Wi-Fi invités, d'école ou de bureau isolent souvent les appareils. Utilise ton Wi-Fi à la maison, ou connecte l'ordinateur au point d'accès du téléphone.",
+            "2. Coupe tout VPN ou proxy sur les deux appareils. Si tu dois le garder, ouvre « Autres façons de se connecter » dans « Jouer via PC » et saisis le code de connexion sur wasdo.app.",
+            "3. Toujours rien, ou pas d'accès à Internet ? Saisis l'adresse du téléphone, affichée au même endroit, dans le navigateur de l'ordinateur.",
+            "4. Si ton téléphone apparaît dans la liste mais ne se connecte pas, autorise le navigateur dans le pare-feu de l'ordinateur. Sur Mac, autorise-le aussi dans Réglages Système → Confidentialité et sécurité → Réseau local.",
+            "« Connexion impossible ? », en bas de « Jouer via PC », vérifie pour toi le côté téléphone."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Il y a du retard quand je joue depuis mon ordinateur. Comment rendre ça plus fluide ?",
+          "a": [
+            "1. Utilise un Wi-Fi 5 GHz et reste près du routeur. Si tu peux, relie l'ordinateur au routeur avec un câble réseau.",
+            "2. Dans « Jouer via PC » → « Options de diffusion », choisis une résolution plus basse.",
+            "3. Quand le téléphone chauffe, Wasdo réduit la qualité d'image jusqu'à ce qu'il refroidisse. Activer « Assombrir le téléphone pendant la diffusion » aide à limiter la chauffe.",
+            "4. L'image arrive toujours sur l'ordinateur un instant après l'écran du téléphone. Pour les jeux de tir et les autres jeux rapides, désactive la diffusion et regarde le téléphone tout en utilisant le clavier et la souris de l'ordinateur."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Pourquoi Esc et d'autres touches ne marchent-elles pas quand j'utilise l'adresse du téléphone ?",
+          "a": [
+            "Les navigateurs limitent les pages qui n'utilisent pas https, et la page à l'adresse du téléphone en fait partie. Esc met la page en pause au lieu d'aller au jeu, certains raccourcis restent dans le navigateur, et la souris peut être moins fluide.",
+            "Ouvre plutôt wasdo.app dès qu'il peut trouver ton téléphone. S'il ne le trouve pas, essaie d'abord le code de connexion là-bas.",
+            "Si tu dois utiliser l'adresse du téléphone, choisis une autre touche du mode caméra dans Paramètres → Clavier et souris, car c'est Esc par défaut."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "« Jouer via PC » est-il privé ? Qui peut se connecter ?",
+          "a": [
+            "Tes touches, ta souris et l'image passent directement entre ton ordinateur et ton téléphone, chiffrées et à l'intérieur de ton propre réseau. Elles ne passent pas par nos serveurs. wasdo.app aide seulement les deux à se trouver et à établir la connexion.",
+            "• Rien ne peut se connecter tant que « Autoriser la connexion d'un PC » est désactivé.",
+            "• Un nouvel ordinateur n'entre qu'une fois que tu as touché « Autoriser » sur le téléphone. Un ordinateur que tu as choisi de mémoriser se connecte sans demander, et tu peux le retirer sous « Ordinateurs mémorisés ».",
+            "• Un ordinateur connecté ne peut utiliser que Wasdo et les jeux que tu y as ajoutés. Les clics ailleurs, par exemple sur l'écran d'accueil, dans les réglages ou dans d'autres apps, ne sont pas transmis. Pour les demandes d'autorisation, tu dois toujours appuyer sur le téléphone.",
+            "• N'autorise qu'un ordinateur que tu utilises toi-même, sur un Wi-Fi de confiance.",
+            "Il s'agit ici de ta vie privée, pas des règles des jeux. Certains jeux restreignent le jeu au clavier et à la souris, quelle que soit la façon dont tu te connectes (voir « Quels jeux risquent de me bannir ? »)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Puis-je entendre le jeu sur mon ordinateur ?",
+          "a": [
+            "Pas encore. « Jouer via PC » n'envoie que l'image. Le son du jeu reste sur ton téléphone : utilise son haut-parleur ou branche un casque sur le téléphone."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Puis-je aussi utiliser l'ordinateur en dehors de mes jeux ?",
+          "a": [
+            "Dans Wasdo, oui. Un ordinateur connecté fonctionne dans Wasdo lui-même et dans les jeux que tu as ajoutés : tu peux donc choisir un jeu, le lancer et modifier tes touches sans toucher au téléphone. L'écran d'accueil, les réglages, les notifications et les autres apps n'y réagissent pas. Pour ça, utilise le téléphone.",
+            "• Le clic gauche sert à appuyer, le maintenir en déplaçant la souris fait glisser, et la molette fait défiler.",
+            "• Le clic droit ou Esc revient en arrière. Le clic central ou Home ouvre Wasdo, où que tu sois. S'il ne se passe rien, c'est que ton téléphone l'a bloqué. Ouvre alors Wasdo sur le téléphone.",
+            "• Tu ne peux pas encore écrire de texte avec le clavier de l'ordinateur. Clique plutôt sur les touches du clavier à l'écran du téléphone.",
+            "• Pour les demandes d'autorisation, la fenêtre de partage de l'écran, l'écran de verrouillage et les confirmations de Wasdo, tu dois toujours appuyer sur le téléphone.",
+            "Dès que ton jeu démarre, ta disposition prend le relais comme d'habitude."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "Que comprend Wasdo Pro ?",
           "a": [
-            "Pro débloque les jeux et dispositions illimités, les dispositions prêtes à l'emploi pour les jeux populaires, les combinaisons avec touches de modification (Shift, Ctrl ou Alt plus une touche), les courbes de sensibilité de la souris avec sensibilité X et Y séparée, le lissage et la sensibilité en visée avec lunette, les touches de molette, les macros en une touche, le changement de scène, les touches bascule et séquence, et Smart Cast pour les MOBA. Tu peux d'abord les essayer : quand tu enregistres ou importes une disposition qui utilise une fonction Pro, tu as quelques essais gratuits avant d'avoir besoin de Pro. C'est un achat unique via Google Play : pas d'abonnement et pas de publicité."
+            "Pro débloque les jeux et dispositions illimités, les dispositions prêtes à l'emploi pour les jeux populaires, les combinaisons avec touches de modification (Shift, Ctrl ou Alt plus une touche), les courbes de sensibilité de la souris avec sensibilité X et Y séparée, le lissage et la sensibilité en visée avec lunette, les touches de molette, les macros en une touche, le changement de scène, les touches bascule et séquence, Smart Cast pour les MOBA, la roue de sélection et une diffusion de l'écran de meilleure qualité dans « Jouer via PC ». Tu peux d'abord les essayer : quand tu enregistres ou importes une disposition qui utilise une fonction Pro, tu as quelques essais gratuits avant d'avoir besoin de Pro. C'est un achat unique via Google Play : pas d'abonnement et pas de publicité."
           ]
         },
         {

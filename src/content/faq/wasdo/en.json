@@ -20,7 +20,7 @@
           "id": "q02",
           "q": "Why does it need the Accessibility permission? Is it safe?",
           "a": [
-            "The accessibility service lets Wasdo read your keyboard and mouse while a mapping is running and place touches in the game in front of you, even outside the app. Mappings only work after it is enabled. Wasdo only uses it to perform the actions you set up \\u2014 it does not read, store or upload what is on your screen, what you type or your passwords."
+            "The accessibility service lets Wasdo read your keyboard and mouse while a mapping is running and place touches in the game in front of you, even outside the app. Mappings only work after it is enabled. If you use Play from PC, it also places touches in Wasdo and in the games you added, where your computer's mouse clicks. That's all Wasdo uses it for \\u2014 it does not read, store or upload what is on your screen, what you type or your passwords."
           ],
           "video": "cfunsz-mprQ",
           "tiktok": "7708359131974929694"
@@ -40,7 +40,7 @@
           "id": "q06",
           "q": "Does Wasdo need root, a PC or activation?",
           "a": [
-            "No. Wasdo works through Android's accessibility service. No root, no computer, no ADB or wireless debugging, and no helper app. You turn the service on once; there's no activation step to repeat after a restart."
+            "No. Wasdo works through Android's accessibility service. No root, no computer, no ADB or wireless debugging, and no helper app. You turn the service on once; there's no activation step to repeat after a restart. If you'd like to use your computer's keyboard and mouse, you can, but it's optional (see “Can I play with my computer's keyboard and mouse?”)."
           ]
         },
         {
@@ -54,7 +54,7 @@
           "id": "q24",
           "q": "What do I need to play with Wasdo?",
           "a": [
-            "A physical keyboard and a physical mouse. Connect them with a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth. The on-screen keyboard doesn't count, and a touchpad can't turn the camera. Connect them before you open the game, because some games reload when a keyboard is plugged in. If you use a keyboard and mouse converter made for mobile games, leave it out and connect the keyboard and mouse straight to the phone. A converter usually sends only screen touches, so Wasdo can't see your keys. To check that Wasdo sees both, tap Device test below. On a Chromebook, use the built-in keyboard with a regular mouse. If the mouse doesn't lock the first time you press Esc, press it again."
+            "A physical keyboard and a physical mouse. If your computer is on the same Wi-Fi, you can use its keyboard and mouse (see “Can I play with my computer's keyboard and mouse?”). Otherwise, connect them to the phone with a USB-C adapter or hub, a 2.4 GHz receiver, or Bluetooth. The on-screen keyboard doesn't count, and a touchpad can't turn the camera. Connect them before you open the game, because some games reload when a keyboard is plugged in. If you use a keyboard and mouse converter made for mobile games, leave it out and connect the keyboard and mouse straight to the phone. A converter usually sends only screen touches, so Wasdo can't see your keys. To check that Wasdo sees both, tap Device test below. On a Chromebook, use the built-in keyboard with a regular mouse. If the mouse doesn't lock the first time you press Esc, press it again."
           ]
         }
       ]
@@ -124,7 +124,7 @@
           "a": [
             "A few games ignore every touch while another window holds the screen's input focus, and that is how Wasdo normally locks the mouse. Standoff 2 is one of them. For these games Wasdo uses compatibility mode: it reads the mouse through its own keyboard service instead, so the game keeps its focus and responds again.",
             "• For games we know need it, compatibility mode turns on by itself and tells you once.",
-            "• For any other game that stops responding while mapping is on, open the game, tap the floating pill and turn on Compatibility mode. You can turn it off the same way.",
+            "• For any other game that stops responding while mapping is on, open the game, tap the floating pill, choose More and turn on Compatibility mode. You can turn it off the same way.",
             "While you play, your keyboard is switched to Wasdo and switched back when you type, pause mapping or leave the game. The Wasdo keyboard has no typing screen and doesn't read what you type. Everything else works as usual: Esc still switches between camera and cursor mode. The mouse reaches Wasdo once the game itself locks it, usually when a match starts; in the game's menus you click with the normal system pointer.",
             "On Android 13 and later there is nothing to set up. On Android 11 and 12 you turn on the Wasdo keyboard once in system settings when asked. Compatibility mode isn't available on Android 10 and earlier."
           ]
@@ -201,7 +201,7 @@
           "id": "q21",
           "q": "What can the floating pill do?",
           "a": [
-            "The pill is your in-game control center. Tap it to open the panel: switch layouts, switch between cursor, camera and typing mode, move keys over the game with Edit keys, pause mapping, adjust sensitivity or turn on stream mode. In Edit keys you can also tap Add key to add a new key, or tap a key to delete it. Drag it anywhere; drop it on a screen edge to tuck it away, or on the ✕ at the bottom to hide it until you reopen the game. To open the panel from your keyboard, bind a key in Settings → Keyboard & mouse → In-game panel. If you don't see the pill in a game, connect your keyboard or mouse, or start the game from Wasdo."
+            "The pill is your in-game control center. Tap it to open the panel: switch layouts, switch between cursor, camera and typing mode, pause mapping, adjust sensitivity or turn on stream mode. Tap Edit keys to edit the layout right over the game: drag keys, add or delete them, change what a key does, and switch or add layouts. Changes save as you go. Drag the pill anywhere; drop it on a screen edge to tuck it away, or on the ✕ at the bottom to hide it until you reopen the game. To open the panel from your keyboard, bind a key in Settings → Keyboard & mouse → In-game panel. If you don't see the pill in a game, connect your keyboard or mouse, or start the game from Wasdo."
           ]
         },
         {
@@ -215,7 +215,8 @@
           "id": "q23",
           "q": "Can I use Wasdo when I control my phone from a computer (for example with scrcpy)?",
           "a": [
-            "Yes. The keyboard and mouse on your computer don't show up as connected devices on your phone, so the home screen may say No keyboard. Press any letter key inside Wasdo and it will recognize your keyboard, then add your game and start mapping as usual. Camera mode needs a mouse that sends relative movement. In scrcpy's default mode the mouse uses absolute coordinates, so camera mode may not be able to lock it. Start scrcpy with --mouse=uhid (or -M) to simulate a physical mouse. Other mirroring tools may work differently."
+            "Yes. The keyboard and mouse on your computer don't show up as connected devices on your phone, so the home screen may say No keyboard. Press any letter key inside Wasdo and it will recognize your keyboard, then add your game and start mapping as usual. Camera mode needs a mouse that sends relative movement. In scrcpy's default mode the mouse uses absolute coordinates, so camera mode may not be able to lock it. Start scrcpy with --mouse=uhid (or -M) to simulate a physical mouse. Other mirroring tools may work differently.",
+            "You can also skip mirroring tools: Play from PC in Wasdo uses your computer's keyboard and mouse, and can show the phone's screen, right in the browser."
           ]
         },
         {
@@ -227,6 +228,7 @@
             "• Press once to keep it on, press again to stop (crouch, sprint): tap a key, open its settings and turn on Toggle.",
             "• Quick switch or a combo: tap a key and choose Make a macro, and one press plays the whole string of taps and swipes. To tap one point per press instead, tap + and add a Sequence key.",
             "• A key that swaps to another layout of the same game, such as driving: tap + and add a Scene key.",
+            "• Pick from a weapon, grenade or item wheel: tap + and add a Wheel select key on that button. Hold the key until the wheel opens, move the mouse to choose, then release.",
             "Wasdo only repeats what you set up. It doesn't control recoil or aim for you."
           ]
         },
@@ -252,6 +254,89 @@
             "• To adjust, open your layout and tap MOBA settings: hero position, aim range, the battlefield frame, swapping mouse buttons and quick cast for all skills. In portrait, it's in Layout settings.",
             "• Games where your hero moves around the screen (Brawl Stars, for example) work better with MOBA mode off, with each skill set to Follow mouse movement."
           ]
+        },
+        {
+          "id": "q31",
+          "q": "Can I play with my computer's keyboard and mouse?",
+          "a": [
+            "Yes. Play from PC sends them from your computer to this phone over your own network. There's no cable, and nothing to install on the computer.",
+            "1. Put the phone and the computer on the same Wi-Fi.",
+            "2. In Wasdo, open Play from PC and turn on Let a computer connect.",
+            "3. On the computer, open wasdo.app in Chrome, Edge or Firefox and click Connect next to your phone.",
+            "4. Tap Allow on the phone and start your game there. The keyboard works right away. To use the mouse, click the page on the computer once.",
+            "You can also start the game from the computer: its mouse works in Wasdo too (see “Can I use the computer outside my games too?”).",
+            "Using the computer's keyboard and mouse is free. The accessibility service has to be on, just like with a keyboard plugged into the phone."
+          ]
+        },
+        {
+          "id": "q32",
+          "q": "Can I see the phone's screen on my computer? Does it cost anything?",
+          "a": [
+            "Yes. In Play from PC, turn on Show the game on your computer, or click Show phone screen on the computer's page. Android then asks for your OK on the phone, and only you can allow it: clicks from the computer don't reach that box. If you can't see the button, scroll down in that box.",
+            "Streaming is free up to 720p at 30 fps. Higher resolution, frame rate or bitrate needs Pro.",
+            "Everything on the phone's screen shows up on the computer, including notifications and other apps. Sound keeps playing on the phone, and nothing is recorded. The phone's screen has to stay on: if it locks, the picture stops."
+          ]
+        },
+        {
+          "id": "q33",
+          "q": "My computer can't find my phone. What should I do?",
+          "a": [
+            "1. Check that both are on the same Wi-Fi, and that Let a computer connect is on. Guest, school and office Wi-Fi often keep devices apart. Use your home Wi-Fi, or connect the computer to the phone's hotspot.",
+            "2. Turn off any VPN or proxy on both devices. If you need to keep it on, open Other ways to connect in Play from PC and type the connection code on wasdo.app.",
+            "3. Still nothing, or no internet? Type the phone address, shown in the same place, into the computer's browser.",
+            "4. If your phone is listed but won't connect, allow the browser in the computer's firewall. On a Mac, also allow it in System Settings → Privacy & Security → Local Network.",
+            "Can't connect? at the bottom of Play from PC checks the phone's side for you."
+          ]
+        },
+        {
+          "id": "q34",
+          "q": "Playing from my computer lags. How do I make it smoother?",
+          "a": [
+            "1. Use 5 GHz Wi-Fi and stay close to the router. If you can, connect the computer to the router with a network cable.",
+            "2. In Play from PC → Streaming options, choose a lower resolution.",
+            "3. When the phone gets hot, Wasdo lowers the picture quality until it cools down. Turning on Dim the phone while streaming helps keep it cool.",
+            "4. The picture always reaches the computer a moment later than the phone's own screen. For shooters and other fast games, turn streaming off and look at the phone while you use the computer's keyboard and mouse."
+          ]
+        },
+        {
+          "id": "q35",
+          "q": "Why don't Esc and some other keys work when I use the phone address?",
+          "a": [
+            "Browsers limit pages that don't use https, and the page at the phone address is one of them. Esc pauses the page instead of going to the game, some shortcuts stay with the browser, and the mouse can feel less smooth.",
+            "Open wasdo.app instead whenever it can find your phone. If it can't, try the connection code there first.",
+            "If you have to use the phone address, pick another camera toggle key in Settings → Keyboard & mouse, because Esc is the default one."
+          ]
+        },
+        {
+          "id": "q36",
+          "q": "Is Play from PC private? Who can connect?",
+          "a": [
+            "Your keys, mouse and picture go straight between your computer and your phone, encrypted and inside your own network. They don't pass through our servers. wasdo.app only helps the two find each other and start the connection.",
+            "• Nothing can connect while Let a computer connect is off.",
+            "• A new computer gets in only after you tap Allow on the phone. A computer you chose to remember connects without asking, and you can remove it under Remembered computers.",
+            "• A connected computer can only use Wasdo and the games you added to it. Clicks anywhere else, such as the home screen, settings and other apps, are not passed on. Permission prompts still need your tap on the phone.",
+            "• Only allow a computer you're using yourself, on Wi-Fi you trust.",
+            "This is about your privacy, not about game rules. Some games restrict keyboard and mouse play, however you connect (see “Which games may ban me?”)."
+          ]
+        },
+        {
+          "id": "q37",
+          "q": "Can I hear the game on my computer?",
+          "a": [
+            "Not yet. Play from PC sends the picture only. The game's sound keeps playing on your phone, so use the phone's speaker or plug headphones into the phone."
+          ]
+        },
+        {
+          "id": "q38",
+          "q": "Can I use the computer outside my games too?",
+          "a": [
+            "In Wasdo, yes. A connected computer works in Wasdo itself and in the games you added, so you can pick a game, start it and change your keys without touching the phone. The home screen, settings, notifications and other apps don't respond to it. Use the phone for those.",
+            "• Left-click taps, holding it while you move drags, and the wheel scrolls.",
+            "• Right-click or Esc goes back. Middle-click or Home opens Wasdo, wherever you are. If nothing happens, your phone blocked it. Open Wasdo on the phone.",
+            "• You can't type text with the computer's keyboard yet. Click the keys on the phone's own keyboard instead.",
+            "• Permission prompts, the screen sharing box, the lock screen and Wasdo's own confirmations still need your tap on the phone.",
+            "Once your game starts, your layout takes over as usual."
+          ]
         }
       ]
     },
@@ -263,7 +348,7 @@
           "id": "q14",
           "q": "What does Wasdo Pro include?",
           "a": [
-            "Pro unlocks unlimited games and layouts, ready-made presets for popular games, modifier combos (Shift, Ctrl or Alt plus a key), mouse sensitivity curves with separate X and Y sensitivity, smoothing and scope zoom, scroll wheel keys, one-key macros, scene switching, toggle and sequence keys, and MOBA smart cast. You can try them first: when you save or import a layout that uses a Pro feature, you get a few free tries before you need Pro. It's a one-time purchase through Google Play: no subscription and no ads."
+            "Pro unlocks unlimited games and layouts, ready-made presets for popular games, modifier combos (Shift, Ctrl or Alt plus a key), mouse sensitivity curves with separate X and Y sensitivity, smoothing and scope zoom, scroll wheel keys, one-key macros, scene switching, toggle and sequence keys, MOBA smart cast, wheel select, and higher-quality screen streaming in Play from PC. You can try them first: when you save or import a layout that uses a Pro feature, you get a few free tries before you need Pro. It's a one-time purchase through Google Play: no subscription and no ads."
           ]
         },
         {
