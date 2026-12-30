@@ -1,5 +1,5 @@
 {
-  "$comment": "Games that get their own page under /<product>/presets/<slug>/. Keyed by the preset library's gameId. `slug` is public and never changes once live. `editions` names every package the preset covers (the build fails when a published package is missing here). `roles` overrides the shared action names in game-roles.json for this game, `productRoles` for one product only; `scenes` replaces a pack's scene name; `peripheralRisk` marks games Wasdo tags as detecting peripherals.",
+  "$comment": "Games that get their own page under /<product>/presets/<slug>/. Keyed by the preset library's gameId. `slug` is public and never changes once live. `editions` names every package the preset covers (the build fails when a published package is missing here). `roles` overrides the shared action names in game-roles.json for this game, `productRoles` for one product only; `scenes` replaces a pack's scene name; `peripheralRisk` marks games that players reported as detecting external keyboards and mice.",
   "games": {
     "pubgm": {
       "slug": "pubg-mobile",

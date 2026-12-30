@@ -1,6 +1,8 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { DEFAULT_LOCALE } from '../i18n/locales';
 import { presetLibrary, PRESETS_DIR, type PresetGame } from './presets';
+import { fill, gameNotes, gameWord, gameWordLocales, gameWords, type GameWords } from './game-words';
 
 /**
  * One page per game per product, built from the published preset library:
@@ -11,7 +13,10 @@ import { presetLibrary, PRESETS_DIR, type PresetGame } from './presets';
  * - `src/content/games.json`: public slug, name, aliases, trademark owner, edition name of every package, per-game action names;
  * - `src/content/game-roles.json`: shared action names for preset roles;
  * - `src/content/game-facts/<slug>/<id>.json`: what the game was mapped on, exported by the preset build tool with each
- *   library release. `_catalog.json` next to them names the games that only get a genre template.
+ *   library release. `_catalog.json` next to them names the games that only get a genre template;
+ * - `src/content/game-pages/<locale>.json`: every word of the keyboard and mouse pages, one file per language
+ *   (src/lib/game-words.ts). Its English names must equal those of the files above
+ *   (scripts/game-pages.mjs checks that). Controller pages are English only.
  * A published game, package or role missing from these files fails the build: a page never shows an internal id.
  */
 
@@ -29,7 +34,7 @@ interface GameInfo {
   scenes?: Record<string, string>;
   /** Action names for one product only (site slug → role → name), over `roles`. */
   productRoles?: Record<string, Record<string, string>>;
-  /** Wasdo shows its "Detects peripherals" tag on this game (the app's list of games players reported). */
+  /** Players reported that this game detects external keyboards and mice: its Wasdo page says so. */
   peripheralRisk?: boolean;
 }
 
@@ -68,6 +73,8 @@ export interface GamePage {
   scenes: SceneTable[];
   /** kbm only: scene id → the key that switches to it. */
   sceneKeys: Record<string, string>;
+  /** kbm only: some control is on the mouse. */
+  usesMouse: boolean;
   peripheralRisk: boolean;
   facts: GameFacts;
   libraryVersion: string;
@@ -131,29 +138,33 @@ function padLabels(codes: number[], where: string): [string, string] {
   return [parts.map((p) => p[0]).join(' + '), parts.map((p) => p[1]).join(' + ')];
 }
 
-/** Android KeyEvent keyCode → keyboard label; 310–316 are Wasdo's mouse buttons and wheel. */
+type KeyId = keyof GameWords['keys'];
+/** Android KeyEvent keyCode → keyboard label, for the keys that read the same in every language. */
 const KEYS: Record<number, string> = {
   19: '↑', 20: '↓', 21: '←', 22: '→',
-  55: ',', 56: '.', 57: 'Alt', 58: 'Right Alt', 59: 'Shift', 60: 'Right Shift', 61: 'Tab', 62: 'Space',
-  66: 'Enter', 67: 'Backspace', 68: '`', 69: '-', 70: '=', 71: '[', 72: ']', 73: '\\', 74: ';', 75: "'", 76: '/',
-  111: 'Esc', 112: 'Delete', 113: 'Ctrl', 114: 'Right Ctrl', 115: 'Caps Lock',
-  310: 'Left click', 311: 'Right click', 312: 'Middle click', 313: 'Mouse button 4', 314: 'Mouse button 5',
-  315: 'Wheel up', 316: 'Wheel down',
+  55: ',', 56: '.', 68: '`', 69: '-', 70: '=', 71: '[', 72: ']', 73: '\\', 74: ';', 75: "'", 76: '/',
 };
+/** keyCode → `keys` entry of the language file; 310–316 are Wasdo's mouse buttons and wheel. */
+const NAMED_KEYS: Record<number, KeyId> = {
+  57: 'alt', 58: 'rightAlt', 59: 'shift', 60: 'rightShift', 61: 'tab', 62: 'space', 66: 'enter', 67: 'backspace',
+  111: 'esc', 112: 'delete', 113: 'ctrl', 114: 'rightCtrl', 115: 'capsLock',
+  310: 'leftClick', 311: 'rightClick', 312: 'middleClick', 313: 'mouse4', 314: 'mouse5', 315: 'wheelUp', 316: 'wheelDown',
+};
+const isMouseKey = (code: number) => code >= 310 && code <= 316;
 for (let i = 0; i <= 9; i++) KEYS[7 + i] = String(i);
 for (let i = 0; i < 26; i++) KEYS[29 + i] = String.fromCharCode(65 + i);
 for (let i = 0; i < 12; i++) KEYS[131 + i] = `F${i + 1}`;
-const MODIFIERS: Record<string, string> = { SHIFT: 'Shift', CTRL: 'Ctrl', ALT: 'Alt' };
+const MODIFIERS: Record<string, KeyId> = { SHIFT: 'shift', CTRL: 'ctrl', ALT: 'alt' };
 
-function keyLabel(code: number, where: string): string {
-  const l = KEYS[code];
-  if (!l) throw new Error(`${where}: no keyboard label for keyCode ${code} (add it to KEYS in src/lib/games.ts)`);
+function keyLabel(code: number, words: GameWords, where: string): string {
+  const l = KEYS[code] ?? words.keys[NAMED_KEYS[code]];
+  if (!l) throw new Error(`${where}: no keyboard label for keyCode ${code} (add it to KEYS or NAMED_KEYS in src/lib/games.ts)`);
   return l;
 }
 
-function comboLabel(keys: { keyCode: number; modifiers?: string[] }[], where: string): string {
+function comboLabel(keys: { keyCode: number; modifiers?: string[] }[], words: GameWords, where: string): string {
   return keys
-    .map((k) => [...(k.modifiers ?? []).map((m) => MODIFIERS[m] ?? m), keyLabel(k.keyCode, where)].join(' + '))
+    .map((k) => [...(k.modifiers ?? []).map((m) => words.keys[MODIFIERS[m]] ?? m), keyLabel(k.keyCode, words, where)].join(' + '))
     .join(' + ');
 }
 
@@ -191,6 +202,7 @@ function kbmRows(
   name: (role: string) => string,
   sceneName: (id: string) => string,
   sceneKeys: Record<string, string>,
+  words: GameWords,
   where: string,
 ): KeyRow[] {
   const rows: KeyRow[] = [];
@@ -199,24 +211,24 @@ function kbmRows(
     const c = b.control;
     if (c.type === 'wasd') {
       const k = { ...WASD_DEFAULT, ...Object.fromEntries(Object.entries(c).filter(([key, v]) => key in WASD_DEFAULT && typeof v === 'number')) };
-      rows.push({ action: name(b.role), keys: [[k.up, k.left, k.down, k.right].map((x) => keyLabel(x as number, where)).join(' ')] });
-      if (typeof c.sprintKey === 'number') rows.push({ action: name('sprint'), keys: [`Hold ${keyLabel(c.sprintKey, where)} while moving`] });
+      rows.push({ action: name(b.role), keys: [[k.up, k.left, k.down, k.right].map((x) => keyLabel(x as number, words, where)).join(' ')] });
+      if (typeof c.sprintKey === 'number') rows.push({ action: name('sprint'), keys: [fill(words.page.holdWhileMoving, { key: keyLabel(c.sprintKey, words, where) })] });
       continue;
     }
     if (c.type === 'look') {
-      rows.push({ action: name(b.role), keys: ['Mouse'] });
+      rows.push({ action: name(b.role), keys: [fill(words.keys.mouse, {})] });
       continue;
     }
     if (b.keys.length === 0) throw new Error(`${where}: ${b.role} (${c.type}) has no key`);
     let action: string;
     if (c.type === 'scene') {
       if (!c.target) throw new Error(`${where}: scene key ${b.role} has no target`);
-      action = `Switch to ${sceneName(c.target)}`;
+      action = fill(words.page.switchTo, { scene: sceneName(c.target) });
     } else {
       action = name(b.role);
-      if (c.type === 'smart_cast') action += ' (aim with the mouse, release to cast)';
+      if (c.type === 'smart_cast') action = fill(words.page.aimAndCast, { action });
     }
-    const label = comboLabel(b.keys, where);
+    const label = comboLabel(b.keys, words, where);
     if (c.type === 'scene') {
       if (sceneKeys[c.target!] && sceneKeys[c.target!] !== label) throw new Error(`${where}: two keys switch to ${c.target}`);
       sceneKeys[c.target!] = label;
@@ -288,9 +300,18 @@ const schemeEn = (s: PresetGame['schemes'][number]) => s.displayNames.en ?? s.id
 
 const pagesCache = new Map<string, GamePage[]>();
 
-/** Every game page of a product, in the library's order (by name). Empty when it publishes no preset library. */
-export function gamePages(slug: string): GamePage[] {
-  const cached = pagesCache.get(slug);
+/** Locales a game page exists in: those with all its words for keyboard and mouse, English only for controllers. */
+export function gamePageLocales(page: GamePage): string[] {
+  return page.input === 'kbm' ? gameWordLocales(page.gameId) : [DEFAULT_LOCALE];
+}
+
+/**
+ * Every game page of a product, in the library's order (by name). Empty when it publishes no preset library.
+ * With a `locale`: the keyboard and mouse games that have a page in it, with action, scene and key names in that language.
+ */
+export function gamePages(slug: string, locale: string = DEFAULT_LOCALE): GamePage[] {
+  const cacheKey = `${slug} ${locale}`;
+  const cached = pagesCache.get(cacheKey);
   if (cached) return cached;
   const library = presetLibrary(slug);
   const out: GamePage[] = [];
@@ -300,6 +321,8 @@ export function gamePages(slug: string): GamePage[] {
     const manifest = readJson<{ games: { gameId: string; packageNames: string[] }[] }>(join(dir, 'manifest.json'));
     const info = gamesInfo();
     for (const g of library.games) {
+      // Not translated yet: no page in this language.
+      if (locale !== DEFAULT_LOCALE && !gameWordLocales(g.id).includes(locale)) continue;
       const where = `${slug} ${g.id}`;
       const gi = info[g.id];
       if (!gi) throw new Error(`${where}: add this game to src/content/games.json`);
@@ -319,7 +342,9 @@ export function gamePages(slug: string): GamePage[] {
         if (!s) throw new Error(`${where}: scene key points at unknown scheme "${id}"`);
         return gi.scenes?.[id] ?? schemeEn(s);
       };
+      const facts = readFacts(slug, g.id);
       let input: InputKind | undefined;
+      let usesMouse = false;
       const sceneKeys: Record<string, string> = {};
       const scenes = g.schemes.map((s) => {
         const file = join(dir, 'games', g.id, 'schemes', `${s.id}.json`);
@@ -331,7 +356,11 @@ export function gamePages(slug: string): GamePage[] {
           rows = padRows(data.keymaps, roleName, w);
         } else if (data.bindings) {
           input = 'kbm';
-          rows = kbmRows(data.bindings, roleName, sceneName, sceneKeys, w);
+          usesMouse ||= data.bindings.some((b) => ['look', 'smart_cast'].includes(b.control.type) || b.keys.some((k) => isMouseKey(k.keyCode)));
+          const sceneWord = (id: string) => sceneName(id) && gameWord(locale, g.id, 'scenes', id);
+          rows = kbmRows(data.bindings, (role) => gameWord(locale, g.id, 'actions', role), sceneWord, sceneKeys, gameWords(locale), w);
+          // A single scene has no name of its own on the page.
+          return { id: s.id, name: g.schemes.length > 1 ? sceneWord(s.id) : gi.name, rows };
         } else throw new Error(`${w}: neither keymaps nor bindings`);
         return { id: s.id, name: sceneName(s.id), rows };
       });
@@ -346,14 +375,15 @@ export function gamePages(slug: string): GamePage[] {
         editions,
         scenes,
         sceneKeys,
+        usesMouse,
         peripheralRisk: gi.peripheralRisk === true,
-        facts: readFacts(slug, g.id),
+        facts: input === 'kbm' ? { ...facts, publicNotes: gameNotes(locale, g.id) } : facts,
         libraryVersion: version,
         layoutDate: versionDate(stableVersion(slug, version, g.id)),
       });
     }
   }
-  pagesCache.set(slug, out);
+  pagesCache.set(cacheKey, out);
   return out;
 }
 

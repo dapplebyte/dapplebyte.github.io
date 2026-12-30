@@ -1,0 +1,230 @@
+{
+  "$comment": "English words of the Wasdo game pages (/wasdo/presets/<game>/, src/lib/games.ts). A language gets these pages when <locale>.json exists here. `page` and `keys` must be complete, with the same {placeholders}, or the build fails; when an action or scene name is missing, that language goes without the pages of the games that use it. `npm run check:game-pages` checks both. `page.*.multi` with plural forms is picked by Intl.PluralRules for the number of layouts. `actions`, `scenes` and `games` must say the same as game-roles.json, games.json and the preset library: the build compares them.",
+  "page": {
+    "title": "How to play {game} with keyboard and mouse on Android",
+    "description": {
+      "single": "{game} keyboard and mouse layout for Android: the official {app} preset maps the game to keys and mouse. No root, no PC.",
+      "multi": {
+        "other": "{game} keyboard and mouse layout for Android: the official {app} preset maps {n} layouts to keys and mouse. No root, no PC."
+      }
+    },
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumb": "{app} presets",
+    "lead": {
+      "single": "{app}, a keyboard and mouse mapper for Android made by DappleByte, includes an official {game} preset.",
+      "multi": {
+        "other": "{app}, a keyboard and mouse mapper for Android made by DappleByte, includes an official {game} preset with {n} layouts: {scenes}."
+      }
+    },
+    "leadBody": "It turns a USB or Bluetooth keyboard and mouse into taps on the game's on-screen controls, with no root, no ADB and no activation. It runs on the phone or tablet itself: no PC and no emulator.",
+    "mapped": "The keys were placed on the game's default button layout in {game} {version} on {devices}, {date}.",
+    "verified": "Last tested in a match on {date}.",
+    "editionsHeading": {
+      "single": "Version it covers",
+      "multi": "Versions it covers"
+    },
+    "editionsBody": {
+      "single": "{app} offers the preset for this version of the game:",
+      "multi": "{app} offers the same {game} preset for each of these versions of the game:"
+    },
+    "setupHeading": "Set it up",
+    "steps": {
+      "install": "Install {app} from Google Play and turn on its accessibility service when the app asks. Root, a PC and ADB are not needed.",
+      "connect": "Connect a keyboard and a mouse with a USB-C adapter or hub, a 2.4 GHz receiver or Bluetooth. Do this before you open the game.",
+      "add": {
+        "single": "In {app}, add {game}, then on its page tap New layout and pick {game} under Made for this game.",
+        "multi": "In {app}, add {game}, then on its page tap New layout and pick {game} under Made for this game. The full set is added at once: {scenes}."
+      },
+      "playWithMouse": "Start {game} and press Esc to lock the mouse. The mouse now turns the camera or aims; press Esc again to get the cursor back.",
+      "playKeyboardOnly": "Start {game} and play. This preset uses the keyboard only.",
+      "switch": "Switch layouts with the F keys: {list}.",
+      "switchItem": "{key} for {scene}"
+    },
+    "tableHeading": "Keyboard and mouse layout",
+    "tableIntro": "Every key below comes from the published {app} preset for {game}.",
+    "colAction": "Action",
+    "colKey": "Key",
+    "switchTo": "Switch to {scene}",
+    "aimAndCast": "{action} (aim with the mouse, release to cast)",
+    "holdWhileMoving": "Hold {key} while moving",
+    "notesHeading": "Good to know",
+    "notePeripherals": "Players have reported that {game} detects external keyboards and mice. Some games restrict accounts that use them, and {app} does not hide itself or provide any way around that. Check the game's rules before playing ranked matches.",
+    "noteDefaultLayout": "The preset matches {game}'s default button layout. If you moved buttons in the game's own control settings, switch them back to default, or drag the keys onto the buttons in {app}'s editor. Every key can be moved or changed after you add the preset.",
+    "relatedHeading": "Related",
+    "relatedPresets": "<a>All {app} game presets</a> and genre templates",
+    "relatedFaq": "{app} FAQ",
+    "footerMapped": "Mapped {date}",
+    "footerTested": "Last tested {date}",
+    "footerLibrary": "Preset library {version}",
+    "trademark": "{game} is a trademark of {owner}. {app} and DappleByte are not affiliated with or endorsed by {owner}."
+  },
+  "keys": {
+    "mouse": "Mouse",
+    "leftClick": "Left click",
+    "rightClick": "Right click",
+    "middleClick": "Middle click",
+    "mouse4": "Mouse button 4",
+    "mouse5": "Mouse button 5",
+    "wheelUp": "Wheel up",
+    "wheelDown": "Wheel down",
+    "space": "Space",
+    "enter": "Enter",
+    "backspace": "Backspace",
+    "tab": "Tab",
+    "esc": "Esc",
+    "delete": "Delete",
+    "capsLock": "Caps Lock",
+    "shift": "Shift",
+    "rightShift": "Right Shift",
+    "ctrl": "Ctrl",
+    "rightCtrl": "Right Ctrl",
+    "alt": "Alt",
+    "rightAlt": "Right Alt"
+  },
+  "actions": {
+    "accelerate": "Accelerate",
+    "aim": "Aim down sights",
+    "armor_plate": "Armor plate",
+    "attack": "Fire",
+    "auto_drive": "Auto drive",
+    "backpack": "Backpack",
+    "boost": "Boost",
+    "camera": "Look around",
+    "cancel_throw": "Cancel throw",
+    "crouch": "Crouch",
+    "drop_weapon": "Drop weapon",
+    "emote": "Emote",
+    "execute": "Execute",
+    "fpp_tpp": "First / third person",
+    "gadget": "Gadget",
+    "glider_down": "Descend",
+    "glider_up": "Climb / throttle",
+    "gloo_wall": "Gloo wall",
+    "grenade": "Grenade",
+    "handbrake": "Handbrake",
+    "heal": "Heal",
+    "horn": "Horn",
+    "hypercharge": "Hypercharge",
+    "interact": "Interact",
+    "interact_at_open_door": "Open door",
+    "jump": "Jump",
+    "lean_out": "Lean out and shoot",
+    "lob_pass": "Lofted pass",
+    "map": "Map",
+    "mark": "Mark",
+    "melee": "Melee",
+    "move": "Move",
+    "parachute": "Open parachute",
+    "pause": "Pause",
+    "prone": "Prone",
+    "reload": "Reload",
+    "reverse": "Reverse",
+    "scoreboard": "Scoreboard",
+    "scorestreak_1": "Scorestreak 1",
+    "scorestreak_2": "Scorestreak 2",
+    "scorestreak_3": "Scorestreak 3",
+    "spray": "Spray",
+    "sprint": "Sprint",
+    "steer_left": "Steer left",
+    "steer_right": "Steer right",
+    "super": "Super",
+    "swim_down": "Dive",
+    "swim_up": "Swim up",
+    "switch_seat": "Change seat",
+    "vehicle_exit": "Exit vehicle",
+    "weapon_1": "Weapon 1",
+    "weapon_2": "Weapon 2",
+    "weapon_pickup": "Pick up weapon"
+  },
+  "scenes": {
+    "default": "On foot",
+    "vehicle": "Vehicle",
+    "passenger": "Passenger",
+    "glider": "Glider",
+    "swim": "Swim",
+    "plane": "Plane"
+  },
+  "games": {
+    "pubgm": {
+      "actions": {
+        "weapon_3": "Pistol",
+        "interact": "Open door",
+        "interact_at_vehicle_enter": "Drive",
+        "interact_at_pickup": "Pick up first item",
+        "grenade": "Throwable",
+        "heal": "Healing item",
+        "enter_passenger": "Get in as passenger",
+        "brake": "Handbrake",
+        "auto_drive": "Cruise control",
+        "skydive": "Jump from plane"
+      }
+    },
+    "freefire": {
+      "actions": {
+        "weapon_3": "Fists",
+        "interact": "Interact (drive, open, pick up)",
+        "enter_passenger": "Get in as passenger",
+        "brake": "Brake / reverse",
+        "skydive": "Jump / dive"
+      }
+    },
+    "codm": {
+      "scenes": {
+        "default": "Multiplayer",
+        "br": "Battle Royale"
+      },
+      "actions": {
+        "grenade": "Lethal equipment",
+        "skill_1": "Operator skill",
+        "tactical": "Tactical equipment",
+        "fire_mode": "Fire mode (auto / single)"
+      }
+    },
+    "bloodstrike": {
+      "actions": {
+        "interact": "Context button B (open, ride, parachute)",
+        "interact_at_vehicle_enter": "Context button A (aid, drive, zipline)",
+        "grenade": "Throwable",
+        "skill_1": "Striker skill",
+        "skill_2": "Sub skill",
+        "heal": "Medical item",
+        "brake": "Brake / reverse"
+      }
+    },
+    "standoff2": {
+      "actions": {
+        "weapon_1": "Primary weapon",
+        "weapon_2": "Pistol",
+        "weapon_3": "Knife",
+        "interact": "Plant / defuse bomb",
+        "map": "Map (hold)",
+        "cancel": "Cancel (scope or throw)",
+        "bomb": "C4",
+        "shop": "Buy menu"
+      }
+    },
+    "brawlstars": {
+      "actions": {
+        "attack": "Attack"
+      }
+    },
+    "efootball": {
+      "actions": {
+        "pass": "Pass / switch player",
+        "through_pass": "Through pass / match-up",
+        "shoot": "Shoot / tackle",
+        "sprint": "Dash / press",
+        "auto_play": "Auto play on / off"
+      }
+    },
+    "fcmobile": {
+      "actions": {
+        "pass": "Pass / switch player",
+        "through_pass": "Through pass / second defender",
+        "shoot": "Shoot / slide tackle",
+        "sprint": "Sprint & skill / sprint & tackle",
+        "pause": "Match menu"
+      }
+    }
+  }
+}
