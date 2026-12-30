@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Was brauche ich, um mit Wasdo zu spielen?",
           "a": [
-            "Eine echte Tastatur und eine echte Maus. Verbinde sie über einen USB-C-Adapter oder Hub, einen 2,4-GHz-Empfänger oder per Bluetooth. Die Bildschirmtastatur zählt nicht, und mit einem Touchpad lässt sich die Kamera nicht drehen. Verbinde sie, bevor du das Spiel öffnest, denn manche Spiele laden neu, wenn eine Tastatur angeschlossen wird. Um zu prüfen, ob Wasdo beide erkennt, tippe unten auf „Gerätetest“. Chromebooks werden nicht unterstützt."
+            "Eine echte Tastatur und eine echte Maus. Verbinde sie über einen USB-C-Adapter oder Hub, einen 2,4-GHz-Empfänger oder per Bluetooth. Die Bildschirmtastatur zählt nicht, und mit einem Touchpad lässt sich die Kamera nicht drehen. Verbinde sie, bevor du das Spiel öffnest, denn manche Spiele laden neu, wenn eine Tastatur angeschlossen wird. Wenn du einen Tastatur-Maus-Konverter für Handyspiele nutzt, lass ihn weg und verbinde Tastatur und Maus direkt mit dem Handy. Ein Konverter sendet meist nur Bildschirmberührungen, deshalb sieht Wasdo deine Tasten nicht. Um zu prüfen, ob Wasdo beide erkennt, tippe unten auf „Gerätetest“. Auf einem Chromebook nutzt du die eingebaute Tastatur mit einer normalen Maus. Wird die Maus beim ersten Druck auf Esc nicht gesperrt, drücke noch einmal."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Gibt es ein fertiges Layout für mein Spiel?",
           "a": [
             "Öffne die Seite deines Spiels und tippe auf „Neues Layout“. Hat Wasdo ein Preset für dieses Spiel, steht es unter „Für dieses Spiel“. Wähle es aus, und das komplette Set wird hinzugefügt. Presets gibt es unter anderem für Free Fire, PUBG MOBILE und Call of Duty: Mobile, und sie gelten auch für regionale Versionen wie Free Fire MAX, Free Fire India und BGMI. Nach und nach kommen weitere Spiele dazu.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Ein Spiel reagiert nicht mehr auf Maus und Tasten, sobald die Zuordnung an ist. Was kann ich tun?",
           "a": [
             "Manche Spiele ignorieren jede Berührung, solange ein anderes Fenster den Eingabefokus des Bildschirms hält – und genau so fixiert Wasdo normalerweise die Maus. Standoff 2 ist eines davon. Für diese Spiele nutzt Wasdo den Kompatibilitätsmodus: Die Maus wird dann über einen eigenen Tastaturdienst gelesen, sodass das Spiel den Fokus behält und wieder reagiert.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Welche Spiele können mein Konto sperren?",
           "a": [
-            "Manche Spiele erkennen eine externe Tastatur und Maus und können Konten, die sie nutzen, einschränken oder sperren. Wasdo versteckt sich nicht vor Spielen und bietet keine Möglichkeit, das zu umgehen. Spiele, die Spieler gemeldet haben, tragen in deiner Spieleliste, in der Spielauswahl und bei Preset-Layouts das rote Label „Erkennt Peripheriegeräte“. Wasdo funktioniert auch in diesen Spielen, das Label ist nur ein Hinweis. Fehlt das Label, heißt das nur, dass uns keine Meldungen vorliegen, nicht, dass das Spiel sicher ist. Prüfe deshalb die Regeln des Spiels, bevor du Ranglistenspiele spielst."
+            "Manche Spiele erkennen eine externe Tastatur und Maus und können Konten, die sie nutzen, einschränken oder sperren. Wasdo versteckt sich nicht vor Spielen und bietet keine Möglichkeit, das zu umgehen. Prüfe die Regeln des Spiels, bevor du Ranglistenspiele spielst."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Funktioniert Wasdo auf einem externen Display oder mit Samsung DeX?",
           "a": [
-            "Ja, mit Bildschirmspiegelung. Spiegelt das Display dein Handy oder Tablet, funktioniert Wasdo genau wie auf dem Gerät, inklusive Kameramodus. Bei Samsung schaltest du dafür DeX in den Schnelleinstellungen aus. Kommt der Ton dann aus dem Display und du hörst nichts, tippe in den Schnelleinstellungen auf „Medienausgabe“ und wähle dein Gerät. Im erweiterten Modus (Samsung DeX oder ein angeschlossenes Display bei neueren Pixel-Handys) funktionieren deine Tasten, wenn das Spielfenster maximiert ist, aber Kameramodus, der schwebende Umschalter und Hinweise auf dem Bildschirm sind dort eventuell nicht verfügbar. Chromebooks werden nicht unterstützt."
+            "Ja, mit Bildschirmspiegelung. Spiegelt das Display dein Handy oder Tablet, funktioniert Wasdo genau wie auf dem Gerät, inklusive Kameramodus. Bei Samsung schaltest du dafür DeX in den Schnelleinstellungen aus. Kommt der Ton dann aus dem Display und du hörst nichts, tippe in den Schnelleinstellungen auf „Medienausgabe“ und wähle dein Gerät. Im erweiterten Modus (Samsung DeX oder ein angeschlossenes Display bei neueren Pixel-Handys) funktionieren deine Tasten, wenn das Spielfenster maximiert ist, aber Kameramodus, der schwebende Umschalter und Hinweise auf dem Bildschirm sind dort eventuell nicht verfügbar."
           ]
         },
         {
           "id": "q20",
           "q": "Wie ändere ich die Mausempfindlichkeit in einem Spiel?",
           "a": [
-            "Fang mit einer einmaligen Mauskalibrierung an (Einstellungen → Tastatur & Maus → Mausempfindlichkeit und Fadenkreuz → Mauskalibrierung), damit Wasdo weiß, wie schnell deine Maus ist. Dreht die Kamera im Spiel dann immer noch zu schnell oder zu langsam, drücke im Kameramodus die Taste [ für langsamer oder ] für schneller. Du kannst auch auf den schwebenden Umschalter tippen, „Mausempfindlichkeit“ wählen und auf „Langsamer“ oder „Schneller“ tippen. Beides ändert nur dieses Spiel, und derselbe Wert steht auch auf dieser Einstellungsseite; die Cursorgeschwindigkeit gibt es ebenfalls an beiden Stellen. Die Tasten [ und ] kannst du auf dieser Einstellungsseite neu belegen oder entfernen; sie wirken nicht, wenn dein Layout sie schon belegt. Um alle Spiele auf einmal zu ändern, nutze „Gesamtfaktor“ unter „Erweitert“ auf derselben Einstellungsseite; für genaue Werte öffnest du „Werte“ im Panel oder belegst die Tasten für Empfindlichkeit +5% und −5%. Presets sind auf die Standardempfindlichkeit des jeweiligen Spiels abgestimmt: Hast du die Empfindlichkeit im Spiel selbst geändert, gleich das mit „Langsamer“ oder „Schneller“ aus."
+            "Dreht die Kamera in einem Spiel zu schnell oder zu langsam, drücke im Kameramodus die Taste [ für langsamer oder ] für schneller. Du kannst auch auf den schwebenden Umschalter tippen, „Mausempfindlichkeit“ wählen und auf „Langsamer“ oder „Schneller“ tippen, oder du passt das Spiel unter Einstellungen → Tastatur & Maus → Mausempfindlichkeit und Fadenkreuz an. Alle drei Wege ändern denselben Wert, und zwar nur für dieses Spiel; die Cursorgeschwindigkeit findest du ebenfalls im Panel und auf dieser Einstellungsseite. Die Tasten [ und ] kannst du auf dieser Einstellungsseite neu belegen oder entfernen; sie wirken nicht, wenn dein Layout sie schon belegt. Um alle Spiele auf einmal zu ändern, nutze „Kamera · alle Spiele“ ganz oben auf derselben Einstellungsseite; für genaue Werte öffnest du „Werte“ im Panel oder belegst die Tasten für Empfindlichkeit +5% und −5%. Presets sind auf die Standardempfindlichkeit des jeweiligen Spiels abgestimmt: Hast du die Empfindlichkeit im Spiel selbst geändert, gleich das mit „Langsamer“ oder „Schneller“ aus."
           ]
         },
         {
           "id": "q21",
           "q": "Was kann der schwebende Umschalter?",
           "a": [
-            "Der Umschalter ist deine Steuerzentrale im Spiel. Tippe darauf, um das Panel zu öffnen: Wechsle zwischen Layouts, schalte zwischen Cursor-, Kamera- und Schreibmodus um, verschiebe mit „Tasten bearbeiten“ Tasten über dem Spiel, pausiere die Zuordnung, passe die Empfindlichkeit an oder aktiviere den Streaming-Modus. Zieh ihn an eine beliebige Stelle; leg ihn am Bildschirmrand ab, um ihn einzuklappen, oder auf dem ✕ unten, um ihn auszublenden, bis du das Spiel wieder öffnest. Um das Panel über die Tastatur zu öffnen, belege eine Taste unter Einstellungen → Tastatur & Maus → Ingame-Panel. Siehst du den Umschalter im Spiel nicht, schließ Tastatur oder Maus an oder starte das Spiel über Wasdo."
+            "Der Umschalter ist deine Steuerzentrale im Spiel. Tippe darauf, um das Panel zu öffnen: Wechsle zwischen Layouts, schalte zwischen Cursor-, Kamera- und Schreibmodus um, verschiebe mit „Tasten bearbeiten“ Tasten über dem Spiel, pausiere die Zuordnung, passe die Empfindlichkeit an oder aktiviere den Streaming-Modus. In „Tasten bearbeiten“ kannst du außerdem auf „Taste hinzufügen“ tippen, um eine neue Taste anzulegen, oder auf eine Taste tippen, um sie zu löschen. Zieh ihn an eine beliebige Stelle; leg ihn am Bildschirmrand ab, um ihn einzuklappen, oder auf dem ✕ unten, um ihn auszublenden, bis du das Spiel wieder öffnest. Um das Panel über die Tastatur zu öffnen, belege eine Taste unter Einstellungen → Tastatur & Maus → Ingame-Panel. Siehst du den Umschalter im Spiel nicht, schließ Tastatur oder Maus an oder starte das Spiel über Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Warum dreht die Kamera zu schnell oder zu langsam, oder fühlt sich auf einem anderen Gerät anders an?",
           "a": [
-            "Jede Maus hat ihre eigene DPI, und Wasdo kann sie nicht auslesen. Deshalb kann sich dasselbe Layout von Maus zu Maus schneller oder langsamer anfühlen. Führ die Mauskalibrierung einmal durch und justiere dann mit „Langsamer“ und „Schneller“ nach. Fühlt es sich danach immer noch falsch an, schreib uns eine E-Mail: Mausmodell und Einstellungen werden automatisch angehängt."
+            "Manche Mäuse sind schneller als andere, deshalb kann sich dasselbe Layout nach einem Mauswechsel anders anfühlen. Drücke beim Spielen [, um die Kamera zu verlangsamen, oder ], um sie zu beschleunigen, oder tippe auf den schwebenden Umschalter, wähle „Mausempfindlichkeit“ und tippe auf „Langsamer“ oder „Schneller“. Du kannst auch jedes Spiel einzeln unter Einstellungen → Tastatur & Maus → Mausempfindlichkeit und Fadenkreuz anpassen. Fühlt es sich danach immer noch falsch an, schreib uns eine E-Mail: Mausmodell und Einstellungen werden automatisch angehängt."
           ]
         },
         {
           "id": "q23",
-          "q": "Was, wenn ich die DPI meiner Maus nicht kenne?",
-          "a": [
-            "Kein Problem. Wähle in der Mauskalibrierung „Weiß ich nicht, miss sie für mich“, richte die linke Kante deiner Maus an der ersten Linie auf dem Bildschirm aus und mach einen Linksklick. Lass die Maus dann auf dem Tisch und schieb sie, bis dieselbe Kante die zweite Linie erreicht, und klick noch einmal. Mach das dreimal. Wenn du später die DPI-Taste an deiner Maus drückst, miss einfach noch einmal."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Kann ich Wasdo nutzen, wenn ich mein Handy vom Computer aus steuere (zum Beispiel mit scrcpy)?",
           "a": [
             "Ja. Tastatur und Maus deines Computers tauchen auf dem Handy nicht als verbundene Geräte auf, deshalb zeigt der Startbildschirm eventuell „Keine Tastatur“ an. Drücke in Wasdo eine beliebige Buchstabentaste, dann erkennt es deine Tastatur. Danach fügst du wie gewohnt dein Spiel hinzu und richtest die Zuordnung ein. Der Kameramodus braucht eine Maus, die relative Bewegungen sendet. Im Standardmodus von scrcpy arbeitet die Maus mit absoluten Koordinaten, daher kann der Kameramodus sie eventuell nicht fixieren. Starte scrcpy mit --mouse=uhid (oder -M), um eine physische Maus zu simulieren. Andere Tools zur Bildschirmspiegelung funktionieren unter Umständen anders."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Wie richte ich Dauerfeuer, Schnellwechsel oder ein Makro ein?",
           "a": [
             "All das stellst du im Layout-Editor ein:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "Die Kamera springt, ruckelt oder hängt hinterher. Wie wird sie flüssiger?",
           "a": [
-            "Wasdo dreht die Kamera, indem ein Finger im Kreis „Maus-Kamera“ wischt. Erreicht dieser Finger den Rand, hebt er ab und setzt wieder in der Mitte an, und das Spiel sieht dabei jedes Mal eine kurze Unterbrechung. Ist der Kreis klein oder drehst du schnell, passiert das mehrmals pro Sekunde, und die Kamera springt, ruckelt oder wird abwechselnd schneller und langsamer. So wird es flüssiger:",
-            "1. Öffne dein Layout, tippe auf den Kreis „Maus-Kamera“ und erhöhe „Größe“. Er muss nicht den ganzen Bildschirm abdecken. Lass ihn auf dem Bereich, mit dem das Spiel die Kamera dreht, und halte ihn von Schaltflächen fern.",
-            "2. Führe einmal die Mauskalibrierung durch (Einstellungen → Tastatur & Maus → Mausempfindlichkeit und Fadenkreuz → Mauskalibrierung).",
-            "3. Springt sie immer noch, drücke beim Spielen [, um die Kamera zu verlangsamen, oder senke die Kameraempfindlichkeit im Spiel.",
+            "Wasdo dreht die Kamera mit einem Finger, der am Kreis „Maus-Kamera“ ansetzt und etwa über den halben Bildschirm wischen kann. Erreicht dieser Finger den Rand, hebt er ab und setzt neu an, und das Spiel sieht dabei jedes Mal eine kurze Unterbrechung. Je schneller du drehst, desto öfter passiert das, und die Kamera springt, ruckelt oder wird abwechselnd schneller und langsamer. So wird es flüssiger:",
+            "1. Öffne dein Layout und prüfe, ob der Kreis „Maus-Kamera“ auf dem Bereich liegt, mit dem das Spiel die Kamera dreht, und nicht auf Schaltflächen.",
+            "2. Springt sie immer noch, drücke beim Spielen [, um die Kamera zu verlangsamen. Ist dir die Drehung dann zu langsam, erhöhe die Kameraempfindlichkeit im Spiel.",
             "Android kann Berührungen nur als einzelne Wischbewegungen an ein Spiel weitergeben, deshalb ist eine völlig durchgehende Drehung nicht möglich. Mit diesen Schritten fallen die Unterbrechungen aber deutlich weniger auf."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Wie spiele ich MOBA-Spiele mit Maus und Tastatur?",
+          "a": [
+            "Nutze ein Layout mit aktiviertem MOBA-Modus. In der MOBA-Vorlage ist er schon an. Der Cursor bleibt das ganze Match über auf dem Bildschirm:",
+            "• Linksklick auf dem Schlachtfeld greift an (gedrückt halten für Dauerangriff). Über den Buttons des Spiels, der Minimap oder überall außerhalb des Schlachtfelds tippt Linksklick genau dort.",
+            "• Halte die rechte Maustaste, damit dein Held zum Cursor läuft. WASD funktioniert weiterhin.",
+            "• Fähigkeitstasten zielen von deinem Helden aus in Richtung Cursor.",
+            "• Drück Esc (deine Taste für Kameramodus) für einen freien Cursor, praktisch im Shop oder bei einer Kapitulationsabstimmung. Drück sie noch einmal, um zurückzukehren.",
+            "• Zum Anpassen öffne dein Layout und tippe auf „MOBA-Einstellungen“: Heldenposition, Zielbereich, Schlachtfeld-Rahmen, Maustasten tauschen und Sofort wirken für alle Fähigkeiten. Im Hochformat findest du das unter „Layout-Einstellungen“.",
+            "• Spiele, in denen sich dein Held über den Bildschirm bewegt (zum Beispiel Brawl Stars), laufen besser mit ausgeschaltetem MOBA-Modus, wobei jede Fähigkeit auf „Der Mausbewegung folgen“ steht."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Ist Pro ein einmaliger Kauf? Bleibt es nach Updates erhalten?",
           "a": [
             "Ja. Pro ist ein einmaliger Kauf, kein Abo. Es ist an das Google-Konto gebunden, mit dem du es gekauft hast, bleibt bei jedem Update erhalten, auch wenn Wasdo die Early-Access-Phase verlässt, und umfasst alle Pro-Funktionen, auch solche, die später dazukommen. Melde dich auf einem neuen Handy im Play Store mit demselben Konto an, dann ist Pro von selbst wieder da; falls nicht, tippe unten auf „Kauf wiederherstellen“.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

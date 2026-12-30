@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Cần chuẩn bị gì để chơi bằng Wasdo?",
           "a": [
-            "Một bàn phím thật và một con chuột thật. Kết nối bằng bộ chuyển USB-C hoặc hub, đầu thu 2.4 GHz hoặc Bluetooth. Bàn phím ảo trên màn hình không tính, còn bàn di chuột thì không xoay được góc nhìn. Hãy kết nối trước khi mở game, vì một số game sẽ tải lại khi cắm bàn phím vào. Muốn kiểm tra Wasdo đã nhận cả hai chưa, hãy chạm “Kiểm tra thiết bị” bên dưới. Không hỗ trợ Chromebook."
+            "Một bàn phím thật và một con chuột thật. Kết nối bằng bộ chuyển USB-C hoặc hub, đầu thu 2.4 GHz hoặc Bluetooth. Bàn phím ảo trên màn hình không tính, còn bàn di chuột thì không xoay được góc nhìn. Hãy kết nối trước khi mở game, vì một số game sẽ tải lại khi cắm bàn phím vào. Nếu bạn dùng bộ chuyển đổi bàn phím chuột (converter) dành cho game di động, hãy bỏ nó ra và kết nối bàn phím và chuột thẳng với điện thoại. Converter thường chỉ gửi thao tác chạm màn hình nên Wasdo không nhận được phím bấm của bạn. Muốn kiểm tra Wasdo đã nhận cả hai chưa, hãy chạm “Kiểm tra thiết bị” bên dưới. Trên Chromebook, hãy dùng bàn phím có sẵn cùng với chuột thường. Nếu chuột không khóa ở lần bấm Esc đầu tiên, hãy bấm lại."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Đã có layout dựng sẵn cho game của tôi chưa?",
           "a": [
             "Mở trang game của bạn và chạm “Layout mới”. Nếu Wasdo có layout dựng sẵn cho game đó, nó sẽ nằm trong mục “Dành cho game này”; chọn nó là cả bộ được thêm vào. Hiện đã có layout dựng sẵn cho nhiều game như Free Fire, PUBG MOBILE và Call of Duty: Mobile, dùng được cho cả các bản khu vực như Free Fire MAX, Free Fire India và BGMI. Chúng tôi sẽ bổ sung thêm game theo thời gian.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Khi bật ánh xạ, game không còn phản hồi chuột và phím của tôi. Tôi nên làm gì?",
           "a": [
             "Một số game sẽ bỏ qua mọi thao tác chạm khi có cửa sổ khác giữ tiêu điểm nhập của màn hình, mà Wasdo thường khóa chuột theo cách này. Standoff 2 là một trong số đó. Với những game này, Wasdo dùng chế độ tương thích: chuột được đọc qua dịch vụ bàn phím của riêng Wasdo, nên game vẫn giữ được tiêu điểm và phản hồi trở lại.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Những game nào có thể khóa tài khoản của tôi?",
           "a": [
-            "Một số game phát hiện bàn phím và chuột gắn ngoài và có thể hạn chế hoặc khóa tài khoản sử dụng chúng. Wasdo không ẩn mình khỏi game và không cung cấp bất kỳ cách nào để lách việc này. Những game đã được người chơi báo cáo sẽ có nhãn đỏ “Có phát hiện thiết bị ngoại vi” trong danh sách game, ở trang chọn game và trên các layout có sẵn. Wasdo vẫn dùng được trong những game này, nhãn chỉ để nhắc bạn. Không có nhãn chỉ có nghĩa là chúng tôi chưa nhận được báo cáo nào, không có nghĩa game đó an toàn, nên hãy đọc kỹ quy định của game trước khi chơi xếp hạng."
+            "Một số game phát hiện bàn phím và chuột gắn ngoài và có thể hạn chế hoặc khóa tài khoản sử dụng chúng. Wasdo không ẩn mình khỏi game và không cung cấp bất kỳ cách nào để lách việc này. Hãy đọc kỹ quy định của game trước khi chơi xếp hạng."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Wasdo có dùng được trên màn hình ngoài hoặc Samsung DeX không?",
           "a": [
-            "Có, hãy dùng chế độ phản chiếu màn hình. Khi màn hình ngoài phản chiếu điện thoại hoặc máy tính bảng, Wasdo hoạt động y như trên thiết bị, kể cả chế độ góc nhìn. Trên Samsung, tắt DeX trong cài đặt nhanh để chuyển sang phản chiếu. Nếu âm thanh chuyển sang màn hình và bạn không nghe thấy gì, chạm vào “Đầu ra phương tiện” trong cài đặt nhanh rồi chọn thiết bị của bạn. Ở chế độ mở rộng (Samsung DeX, hoặc màn hình kết nối trên các điện thoại Pixel đời mới), phím vẫn hoạt động nếu cửa sổ game được phóng to, nhưng chế độ góc nhìn, nút nổi và gợi ý trên màn hình có thể không dùng được. Không hỗ trợ Chromebook."
+            "Có, hãy dùng chế độ phản chiếu màn hình. Khi màn hình ngoài phản chiếu điện thoại hoặc máy tính bảng, Wasdo hoạt động y như trên thiết bị, kể cả chế độ góc nhìn. Trên Samsung, tắt DeX trong cài đặt nhanh để chuyển sang phản chiếu. Nếu âm thanh chuyển sang màn hình và bạn không nghe thấy gì, chạm vào “Đầu ra phương tiện” trong cài đặt nhanh rồi chọn thiết bị của bạn. Ở chế độ mở rộng (Samsung DeX, hoặc màn hình kết nối trên các điện thoại Pixel đời mới), phím vẫn hoạt động nếu cửa sổ game được phóng to, nhưng chế độ góc nhìn, nút nổi và gợi ý trên màn hình có thể không dùng được."
           ]
         },
         {
           "id": "q20",
           "q": "Làm sao để chỉnh độ nhạy chuột trong game?",
           "a": [
-            "Trước tiên, hãy hiệu chỉnh chuột một lần (Cài đặt → Bàn phím và chuột → Độ nhạy chuột và tâm ngắm → Hiệu chỉnh chuột) để Wasdo biết chuột của bạn nhanh đến mức nào. Nếu trong game góc nhìn vẫn xoay quá nhanh hoặc quá chậm, hãy bấm phím [ để chậm lại hoặc phím ] để nhanh lên khi đang ở chế độ góc nhìn. Bạn cũng có thể chạm nút nổi, chọn Độ nhạy chuột rồi chạm Chậm hơn hoặc Nhanh hơn. Cách nào cũng chỉ đổi game này, và trang cài đặt đó cũng hiện đúng giá trị này; tốc độ con trỏ cũng chỉnh được ở cả hai nơi. Bạn có thể gán lại hoặc xóa hai phím [ và ] trong trang cài đặt đó; nếu layout của bạn đã dùng các phím này thì chúng sẽ không có tác dụng. Muốn chỉnh mọi game cùng lúc, hãy dùng Hệ số tổng trong Nâng cao ở trang cài đặt đó; muốn đặt số chính xác, hãy mở Thông số trong bảng điều khiển hoặc gán Phím độ nhạy +5% và Phím độ nhạy −5%. Layout dựng sẵn được tinh chỉnh theo độ nhạy mặc định của từng game, nên nếu bạn đã đổi độ nhạy ngay trong game, hãy dùng Chậm hơn hoặc Nhanh hơn để bù lại."
+            "Nếu trong game góc nhìn xoay quá nhanh hoặc quá chậm, hãy bấm phím [ để chậm lại hoặc phím ] để nhanh lên khi đang ở chế độ góc nhìn. Bạn cũng có thể chạm nút nổi, chọn Độ nhạy chuột rồi chạm Chậm hơn hoặc Nhanh hơn, hoặc vào Cài đặt → Bàn phím và chuột → Độ nhạy chuột và tâm ngắm để chỉnh game đó. Cả ba cách đều đổi cùng một giá trị và chỉ áp dụng cho game này; tốc độ con trỏ cũng chỉnh được trong bảng điều khiển và ở trang cài đặt đó. Bạn có thể gán lại hoặc xóa hai phím [ và ] trong trang cài đặt đó; nếu layout của bạn đã dùng các phím này thì chúng sẽ không có tác dụng. Muốn chỉnh mọi game cùng lúc, hãy dùng Góc nhìn · mọi game ở đầu trang cài đặt đó; muốn đặt số chính xác, hãy mở Thông số trong bảng điều khiển hoặc gán Phím độ nhạy +5% và Phím độ nhạy −5%. Layout dựng sẵn được tinh chỉnh theo độ nhạy mặc định của từng game, nên nếu bạn đã đổi độ nhạy ngay trong game, hãy dùng Chậm hơn hoặc Nhanh hơn để bù lại."
           ]
         },
         {
           "id": "q21",
           "q": "Nút nổi làm được những gì?",
           "a": [
-            "Nút nổi là trung tâm điều khiển của bạn trong game. Chạm vào nút để mở bảng điều khiển: đổi layout, chuyển giữa chế độ con trỏ, góc nhìn và gõ chữ, di chuyển phím ngay trên game bằng Sửa phím, tạm dừng ánh xạ, chỉnh độ nhạy hoặc bật Chế độ stream. Kéo nút đi bất cứ đâu; thả vào mép màn hình để thu gọn, hoặc thả vào dấu ✕ ở dưới cùng để ẩn cho đến khi bạn mở lại game. Muốn mở bảng điều khiển bằng bàn phím, hãy gán một phím trong Cài đặt → Bàn phím và chuột → Bảng điều khiển trong game. Nếu không thấy nút nổi trong game, hãy kết nối bàn phím hoặc chuột, hoặc mở game từ Wasdo."
+            "Nút nổi là trung tâm điều khiển của bạn trong game. Chạm vào nút để mở bảng điều khiển: đổi layout, chuyển giữa chế độ con trỏ, góc nhìn và gõ chữ, di chuyển phím ngay trên game bằng Sửa phím, tạm dừng ánh xạ, chỉnh độ nhạy hoặc bật Chế độ stream. Trong Sửa phím, bạn cũng có thể chạm Thêm phím để thêm phím mới, hoặc chạm vào một phím để xóa. Kéo nút đi bất cứ đâu; thả vào mép màn hình để thu gọn, hoặc thả vào dấu ✕ ở dưới cùng để ẩn cho đến khi bạn mở lại game. Muốn mở bảng điều khiển bằng bàn phím, hãy gán một phím trong Cài đặt → Bàn phím và chuột → Bảng điều khiển trong game. Nếu không thấy nút nổi trong game, hãy kết nối bàn phím hoặc chuột, hoặc mở game từ Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Vì sao góc nhìn xoay quá nhanh hoặc quá chậm, hay cảm giác khác đi khi tôi đổi thiết bị?",
           "a": [
-            "Mỗi con chuột có DPI riêng, mà Wasdo lại không đọc được, nên cùng một layout có thể nhanh hơn hoặc chậm hơn khi đổi sang chuột khác. Hãy hiệu chỉnh chuột một lần, rồi tinh chỉnh bằng Chậm hơn và Nhanh hơn. Nếu đã làm hết mà vẫn thấy chưa ổn, hãy gửi email cho chúng tôi: mẫu chuột và cài đặt của bạn sẽ được đính kèm tự động."
+            "Có chuột nhanh hơn, có chuột chậm hơn, nên cùng một layout có thể cho cảm giác khác khi bạn đổi chuột. Trong lúc chơi, hãy bấm [ để góc nhìn chậm lại hoặc ] để nhanh lên, hoặc chạm nút nổi, chọn Độ nhạy chuột rồi chạm Chậm hơn hoặc Nhanh hơn. Bạn cũng có thể chỉnh từng game trong Cài đặt → Bàn phím và chuột → Độ nhạy chuột và tâm ngắm. Nếu đã làm hết mà vẫn thấy chưa ổn, hãy gửi email cho chúng tôi: mẫu chuột và cài đặt của bạn sẽ được đính kèm tự động."
           ]
         },
         {
           "id": "q23",
-          "q": "Nếu tôi không biết DPI của chuột thì sao?",
-          "a": [
-            "Không sao. Trong Hiệu chỉnh chuột, chọn “Tôi không biết, đo giúp tôi”, căn mép trái của chuột thẳng với vạch thứ nhất trên màn hình rồi bấm, sau đó giữ chuột sát mặt bàn và đẩy cho đến khi chính mép trái đó chạm vạch thứ hai rồi bấm lần nữa. Làm như vậy ba lần. Nếu sau này bạn bấm nút DPI trên chuột, hãy đo lại."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Tôi điều khiển điện thoại bằng máy tính (ví dụ dùng scrcpy), có dùng Wasdo được không?",
           "a": [
             "Được. Bàn phím và chuột của máy tính không hiện là thiết bị đã kết nối trên điện thoại, nên màn hình chính có thể báo “Chưa có bàn phím”. Hãy bấm một phím chữ bất kỳ trong Wasdo để Wasdo nhận ra bàn phím của bạn, rồi thêm game và bắt đầu ánh xạ phím như bình thường. Chế độ góc nhìn cần chuột gửi chuyển động tương đối. Ở chế độ mặc định của scrcpy, chuột dùng tọa độ tuyệt đối, nên chế độ góc nhìn có thể không khóa được chuột. Hãy khởi động scrcpy với --mouse=uhid (hoặc -M) để giả lập chuột vật lý. Các công cụ chiếu màn hình khác có thể hoạt động theo cách khác."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Làm sao để cài nhấn liên tục, đổi súng nhanh hoặc macro?",
           "a": [
             "Tất cả đều được cài trong trình chỉnh sửa layout:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "Góc nhìn bị giật, khựng hoặc lúc nhanh lúc chậm. Làm sao cho mượt hơn?",
           "a": [
-            "Wasdo xoay góc nhìn bằng cách trượt một ngón tay bên trong vòng tròn Góc nhìn bằng chuột. Khi ngón tay chạm tới mép, nó sẽ nhấc lên rồi bắt đầu lại từ tâm, và mỗi lần như vậy game sẽ thấy một khoảng ngắt ngắn. Nếu vòng tròn nhỏ hoặc bạn xoay nhanh, việc này xảy ra nhiều lần mỗi giây, nên góc nhìn bị giật, khựng hoặc lúc nhanh lúc chậm. Để mượt hơn:",
-            "1. Mở layout của bạn, chạm vào vòng tròn Góc nhìn bằng chuột và tăng Kích thước. Không cần phủ kín cả màn hình, chỉ cần đặt ở vùng màn hình mà game dùng để xoay góc nhìn và tránh các nút.",
-            "2. Hiệu chỉnh chuột một lần (Cài đặt → Bàn phím và chuột → Độ nhạy chuột và tâm ngắm → Hiệu chỉnh chuột).",
-            "3. Nếu vẫn giật, hãy bấm [ trong lúc chơi để góc nhìn chậm lại, hoặc giảm độ nhạy camera trong game.",
+            "Wasdo xoay góc nhìn bằng cách trượt một ngón tay, bắt đầu từ vòng tròn Góc nhìn bằng chuột và có thể đi khoảng nửa màn hình. Khi ngón tay chạm tới mép, nó sẽ nhấc lên rồi bắt đầu lại, và mỗi lần như vậy game sẽ thấy một khoảng ngắt ngắn. Bạn xoay càng nhanh thì việc này xảy ra càng nhiều, nên góc nhìn bị giật, khựng hoặc lúc nhanh lúc chậm. Để mượt hơn:",
+            "1. Mở layout của bạn và kiểm tra xem vòng tròn Góc nhìn bằng chuột có nằm ở vùng màn hình mà game dùng để xoay góc nhìn và tránh các nút không.",
+            "2. Nếu vẫn giật, hãy bấm [ trong lúc chơi để góc nhìn chậm lại. Nếu sau đó xoay quá chậm, hãy tăng độ nhạy camera trong game.",
             "Android chỉ có thể chuyển thao tác chạm cho game theo từng lần vuốt ngón tay riêng lẻ, nên không thể xoay liền mạch hoàn toàn, nhưng làm theo các bước này thì các khoảng ngắt sẽ khó nhận ra hơn nhiều."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Chơi game MOBA bằng bàn phím và chuột thế nào?",
+          "a": [
+            "Dùng layout đã bật Chế độ MOBA. Mẫu MOBA đã bật sẵn. Con trỏ luôn hiện trên màn hình suốt trận:",
+            "• Chuột trái trong chiến trường là tấn công (giữ để đánh liên tục). Khi trỏ vào nút của game, bản đồ nhỏ hoặc bất kỳ chỗ nào ngoài chiến trường, chuột trái chạm ngay chỗ đó.",
+            "• Giữ chuột phải để tướng đi về phía con trỏ. WASD vẫn dùng được.",
+            "• Phím kỹ năng ngắm từ tướng về phía con trỏ.",
+            "• Bấm Esc (phím chuyển chế độ góc nhìn của bạn) để dùng con trỏ thường, tiện khi mua đồ hay bỏ phiếu đầu hàng. Bấm lần nữa để quay lại.",
+            "• Muốn tinh chỉnh, hãy mở layout rồi chạm Cài đặt MOBA: vị trí tướng, phạm vi ngắm, khung chiến trường, đổi nút chuột và tung chiêu nhanh mọi kỹ năng. Khi màn hình dọc, mục này nằm trong Cài đặt layout.",
+            "• Với game mà tướng chạy khắp màn hình (ví dụ Brawl Stars), nên tắt Chế độ MOBA và đặt từng kỹ năng sang Theo chuyển động chuột."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Pro có phải mua một lần không? Cập nhật rồi có còn không?",
           "a": [
             "Đúng vậy. Pro là giao dịch mua một lần, không phải gói đăng ký. Pro gắn với tài khoản Google bạn dùng để mua, vẫn giữ nguyên qua mọi bản cập nhật, kể cả khi Wasdo kết thúc giai đoạn truy cập sớm, và bao gồm mọi tính năng Pro, kể cả những tính năng được thêm sau này. Trên điện thoại mới, hãy đăng nhập Play Store bằng cùng tài khoản và Pro sẽ tự quay lại; nếu không, hãy chạm “Khôi phục giao dịch mua” bên dưới.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

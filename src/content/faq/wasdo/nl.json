@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Wat heb ik nodig om met Wasdo te spelen?",
           "a": [
-            "Een echt toetsenbord en een echte muis. Sluit ze aan met een USB-C-adapter of hub, een 2,4GHz-ontvanger of via Bluetooth. Het schermtoetsenbord telt niet mee, en met een touchpad kun je de camera niet draaien. Sluit ze aan voordat je de game opent, want sommige games laden opnieuw als er een toetsenbord wordt aangesloten. Wil je controleren of Wasdo ze allebei ziet, tik dan hieronder op “Apparaattest”. Chromebooks worden niet ondersteund."
+            "Een echt toetsenbord en een echte muis. Sluit ze aan met een USB-C-adapter of hub, een 2,4GHz-ontvanger of via Bluetooth. Het schermtoetsenbord telt niet mee, en met een touchpad kun je de camera niet draaien. Sluit ze aan voordat je de game opent, want sommige games laden opnieuw als er een toetsenbord wordt aangesloten. Gebruik je een converter voor toetsenbord en muis die voor mobiele games is gemaakt, laat hem dan weg en verbind het toetsenbord en de muis rechtstreeks met de telefoon. Een converter stuurt meestal alleen schermaanrakingen door, dus Wasdo ziet je toetsen niet. Wil je controleren of Wasdo ze allebei ziet, tik dan hieronder op “Apparaattest”. Gebruik op een Chromebook het ingebouwde toetsenbord met een gewone muis. Wordt de muis niet vergrendeld als je voor het eerst op Esc drukt, druk dan nog een keer."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Is er een kant-en-klare indeling voor mijn game?",
           "a": [
             "Open de pagina van je game en tik op “Nieuwe indeling”. Heeft Wasdo een preset voor die game, dan staat die onder “Voor deze game”. Kies hem en de hele set wordt toegevoegd. Er zijn presets voor onder meer Free Fire, PUBG MOBILE en Call of Duty: Mobile, en ze werken ook voor regionale versies zoals Free Fire MAX, Free Fire India en BGMI. Er komen geleidelijk meer games bij.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Een game reageert niet meer op mijn muis en toetsen als de toewijzing aan staat. Wat kan ik doen?",
           "a": [
             "Sommige games negeren elke aanraking zolang een ander venster de invoerfocus van het scherm vasthoudt, en juist zo vergrendelt Wasdo normaal de muis. Standoff 2 is er een van. Voor deze games gebruikt Wasdo de compatibiliteitsmodus: de muis wordt dan via een eigen toetsenbordservice gelezen, zodat de game de focus houdt en weer reageert.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Welke games kunnen mijn account blokkeren?",
           "a": [
-            "Sommige games detecteren een extern toetsenbord en muis en kunnen accounts die ze gebruiken beperken of blokkeren. Wasdo verbergt zich niet voor games en biedt geen manier om dat te omzeilen. Games waarover spelers meldingen hebben gedaan, krijgen in je gamelijst, bij het kiezen van een game en bij preset-indelingen een rood label “Detecteert randapparaten”. Wasdo werkt ook gewoon in deze games; het label is alleen een herinnering. Geen label betekent alleen dat we geen meldingen hebben, niet dat de game veilig is. Bekijk dus de regels van de game voordat je ranked speelt."
+            "Sommige games detecteren een extern toetsenbord en muis en kunnen accounts die ze gebruiken beperken of blokkeren. Wasdo verbergt zich niet voor games en biedt geen manier om dat te omzeilen. Bekijk de regels van de game voordat je ranked speelt."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Werkt Wasdo op een extern scherm of met Samsung DeX?",
           "a": [
-            "Ja, met schermspiegeling. Als het externe scherm je telefoon of tablet spiegelt, werkt Wasdo precies zoals op het apparaat, cameramodus inbegrepen. Op Samsung zet je DeX uit in de snelle instellingen om naar spiegelen te gaan. Gaat het geluid naar het scherm en hoor je niets, tik dan in de snelle instellingen op ‘Media-uitvoer’ en kies je apparaat. In de uitgebreide modus (Samsung DeX, of een aangesloten scherm bij recente Pixel-telefoons) werken je toetsen als het gamevenster gemaximaliseerd is, maar cameramodus, de zwevende wisselaar en hints op het scherm zijn daar misschien niet beschikbaar. Chromebooks worden niet ondersteund."
+            "Ja, met schermspiegeling. Als het externe scherm je telefoon of tablet spiegelt, werkt Wasdo precies zoals op het apparaat, cameramodus inbegrepen. Op Samsung zet je DeX uit in de snelle instellingen om naar spiegelen te gaan. Gaat het geluid naar het scherm en hoor je niets, tik dan in de snelle instellingen op ‘Media-uitvoer’ en kies je apparaat. In de uitgebreide modus (Samsung DeX, of een aangesloten scherm bij recente Pixel-telefoons) werken je toetsen als het gamevenster gemaximaliseerd is, maar cameramodus, de zwevende wisselaar en hints op het scherm zijn daar misschien niet beschikbaar."
           ]
         },
         {
           "id": "q20",
           "q": "Hoe verander ik de muisgevoeligheid in een game?",
           "a": [
-            "Begin met een eenmalige muiskalibratie (Instellingen → Toetsenbord en muis → Muisgevoeligheid en richtkruis → Muiskalibratie), zodat Wasdo weet hoe snel je muis is. Draait de camera in een game daarna nog steeds te snel of te langzaam, druk dan in cameramodus op [ voor langzamer of op ] voor sneller. Je kunt ook op de zwevende wisselaar tikken, Muisgevoeligheid kiezen en op Langzamer of Sneller tikken. Allebei veranderen ze alleen deze game, en dezelfde waarde zie je op die instellingenpagina; de cursorsnelheid staat ook op beide plekken. De toetsen [ en ] kun je op die instellingenpagina anders toewijzen of wissen; ze werken niet als je indeling ze al gebruikt. Wil je alle games tegelijk aanpassen, gebruik dan Totaalfactor onder Geavanceerd op diezelfde instellingenpagina; voor exacte waarden open je Waarden in het paneel of wijs je de toetsen voor gevoeligheid +5% en −5% toe. Presets zijn afgestemd op de standaardgevoeligheid van elke game, dus heb je de gevoeligheid in de game zelf veranderd, compenseer dat dan met Langzamer of Sneller."
+            "Draait de camera in een game te snel of te langzaam, druk dan in cameramodus op [ voor langzamer of op ] voor sneller. Je kunt ook op de zwevende wisselaar tikken, Muisgevoeligheid kiezen en op Langzamer of Sneller tikken, of de game aanpassen via Instellingen → Toetsenbord en muis → Muisgevoeligheid en richtkruis. Alle drie veranderen ze dezelfde waarde, alleen voor deze game; de cursorsnelheid staat ook in het paneel en op die instellingenpagina. De toetsen [ en ] kun je op die instellingenpagina anders toewijzen of wissen; ze werken niet als je indeling ze al gebruikt. Wil je alle games tegelijk aanpassen, gebruik dan “Camera · alle games” bovenaan diezelfde instellingenpagina; voor exacte waarden open je Waarden in het paneel of wijs je de toetsen voor gevoeligheid +5% en −5% toe. Presets zijn afgestemd op de standaardgevoeligheid van elke game, dus heb je de gevoeligheid in de game zelf veranderd, compenseer dat dan met Langzamer of Sneller."
           ]
         },
         {
           "id": "q21",
           "q": "Wat kan de zwevende wisselaar?",
           "a": [
-            "De wisselaar is je bedieningscentrum in de game. Tik erop om het paneel te openen: wissel van indeling, schakel tussen cursor-, camera- en typmodus, verplaats toetsen boven de game met “Toetsen bewerken”, pauzeer de toewijzing, pas de gevoeligheid aan of zet de streammodus aan. Sleep hem waarheen je maar wilt; zet hem op een schermrand neer om hem weg te klappen, of op de ✕ onderaan om hem te verbergen tot je de game opnieuw opent. Wil je het paneel met je toetsenbord openen, wijs dan een toets toe in Instellingen → Toetsenbord en muis → Gamepaneel. Zie je de wisselaar niet in de game? Sluit je toetsenbord of muis aan, of start de game vanuit Wasdo."
+            "De wisselaar is je bedieningscentrum in de game. Tik erop om het paneel te openen: wissel van indeling, schakel tussen cursor-, camera- en typmodus, verplaats toetsen boven de game met “Toetsen bewerken”, pauzeer de toewijzing, pas de gevoeligheid aan of zet de streammodus aan. In “Toetsen bewerken” kun je ook op “Toets toevoegen” tikken om een nieuwe toets te maken, of op een toets tikken om hem te verwijderen. Sleep hem waarheen je maar wilt; zet hem op een schermrand neer om hem weg te klappen, of op de ✕ onderaan om hem te verbergen tot je de game opnieuw opent. Wil je het paneel met je toetsenbord openen, wijs dan een toets toe in Instellingen → Toetsenbord en muis → Gamepaneel. Zie je de wisselaar niet in de game? Sluit je toetsenbord of muis aan, of start de game vanuit Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Waarom draait de camera te snel of te langzaam, of voelt het anders als ik van apparaat wissel?",
           "a": [
-            "Elke muis heeft zijn eigen DPI en Wasdo kan die niet uitlezen, dus dezelfde indeling kan per muis sneller of langzamer aanvoelen. Doe één keer de muiskalibratie en stel daarna fijn af met Langzamer en Sneller. Voelt het daarna nog steeds niet goed, stuur ons dan een e-mail: je muismodel en instellingen worden automatisch meegestuurd."
+            "Sommige muizen zijn sneller dan andere, dus dezelfde indeling kan anders aanvoelen als je van muis wisselt. Druk tijdens het spelen op [ om de camera te vertragen of op ] om hem te versnellen, of tik op de zwevende wisselaar, kies Muisgevoeligheid en tik op Langzamer of Sneller. Je kunt ook elke game apart aanpassen via Instellingen → Toetsenbord en muis → Muisgevoeligheid en richtkruis. Voelt het daarna nog steeds niet goed, stuur ons dan een e-mail: je muismodel en instellingen worden automatisch meegestuurd."
           ]
         },
         {
           "id": "q23",
-          "q": "Wat als ik de DPI van mijn muis niet weet?",
-          "a": [
-            "Geen probleem. Kies in de muiskalibratie ‘Weet ik niet, meet het voor me’, lijn de linkerrand van je muis uit met de eerste lijn op het scherm en klik. Houd de muis daarna op het bureau en schuif tot dezelfde rand bij de tweede lijn is, en klik nog een keer. Doe dat drie keer. Druk je later op de DPI-knop van je muis, meet dan opnieuw."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Kan ik Wasdo gebruiken als ik mijn telefoon vanaf een computer bedien (bijvoorbeeld met scrcpy)?",
           "a": [
             "Ja. Het toetsenbord en de muis van je computer verschijnen op je telefoon niet als verbonden apparaten, dus op het startscherm kan “Geen toetsenbord” staan. Druk in Wasdo op een willekeurige lettertoets, dan herkent Wasdo je toetsenbord. Daarna voeg je zoals altijd je game toe en stel je de toewijzing in. Cameramodus heeft een muis nodig die relatieve bewegingen doorgeeft. In de standaardmodus van scrcpy gebruikt de muis absolute coördinaten, waardoor cameramodus de muis misschien niet kan vergrendelen. Start scrcpy met --mouse=uhid (of -M) om een fysieke muis te simuleren. Andere tools voor schermspiegeling werken mogelijk anders."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Hoe stel ik snelvuur, snel wisselen of een macro in?",
           "a": [
             "Dit stel je allemaal in de indelingseditor in:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "De camera springt, hapert of loopt achter. Hoe maak ik hem soepeler?",
           "a": [
-            "Wasdo draait de camera door een vinger binnen de cirkel “Muiscamera” te laten schuiven. Zodra die vinger de rand bereikt, gaat hij omhoog en begint hij opnieuw in het midden, en de game ziet daarbij elke keer een korte onderbreking. Is de cirkel klein of draai je snel, dan gebeurt dat meerdere keren per seconde en springt of hapert de camera, of gaat hij afwisselend sneller en langzamer. Zo wordt het soepeler:",
-            "1. Open je indeling, tik op de cirkel “Muiscamera” en verhoog “Grootte”. Hij hoeft niet het hele scherm te bedekken. Houd hem op het deel van het scherm waarmee de game de camera draait, uit de buurt van knoppen.",
-            "2. Voer één keer de muiskalibratie uit (Instellingen → Toetsenbord en muis → Muisgevoeligheid en richtkruis → Muiskalibratie).",
-            "3. Springt hij nog steeds, druk dan tijdens het spelen op [ om de camera te vertragen, of verlaag de cameragevoeligheid in de game.",
+            "Wasdo draait de camera met een vinger die begint bij de cirkel “Muiscamera” en over ongeveer het halve scherm kan schuiven. Zodra die vinger de rand bereikt, gaat hij omhoog en begint hij opnieuw, en de game ziet daarbij elke keer een korte onderbreking. Hoe sneller je draait, hoe vaker dat gebeurt, en dan springt of hapert de camera, of gaat hij afwisselend sneller en langzamer. Zo wordt het soepeler:",
+            "1. Open je indeling en controleer of de cirkel “Muiscamera” op het deel van het scherm staat waarmee de game de camera draait, uit de buurt van knoppen.",
+            "2. Springt hij nog steeds, druk dan tijdens het spelen op [ om de camera te vertragen. Draait hij daarna te langzaam, verhoog dan de cameragevoeligheid in de game.",
             "Android kan aanrakingen alleen als losse vingerbewegingen aan een game doorgeven, dus een volledig doorlopende draai is niet mogelijk. Met deze stappen vallen de onderbrekingen wel veel minder op."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Hoe speel ik MOBA-games met muis en toetsenbord?",
+          "a": [
+            "Gebruik een indeling met MOBA-modus aan. In het MOBA-sjabloon staat die al aan. De cursor blijft de hele match op het scherm:",
+            "• Linksklikken op het slagveld valt aan (ingedrukt houden om door te blijven aanvallen). Boven de knoppen van de game, de minimap of overal buiten het slagveld tikt linksklikken precies op die plek.",
+            "• Houd rechtsklik ingedrukt om je held naar de cursor te laten lopen. WASD werkt gewoon.",
+            "• Vaardigheidstoetsen richten vanaf je held richting de cursor.",
+            "• Druk op Esc (je toets voor cameramodus) voor een gewone cursor, handig in de shop of bij een surrender-stemming. Druk nog eens om terug te gaan.",
+            "• Om bij te stellen open je je indeling en tik je op “MOBA-instellingen”: heldpositie, richtbereik, het slagveldkader, muisknoppen omwisselen en direct casten voor alle vaardigheden. In staande stand vind je dit onder “Instellingen van indeling”.",
+            "• Games waarin je held over het scherm beweegt (bijvoorbeeld Brawl Stars) werken beter met MOBA-modus uit, met elke vaardigheid op “Muisbeweging volgen”."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Is Pro een eenmalige aankoop? Blijft het na updates behouden?",
           "a": [
             "Ja. Pro is een eenmalige aankoop, geen abonnement. Het is gekoppeld aan het Google-account waarmee je het hebt gekocht, blijft bij elke update behouden, ook wanneer Wasdo uit de vroege toegang komt, en omvat alle Pro-functies, ook functies die later worden toegevoegd. Log op een nieuwe telefoon in de Play Store in met hetzelfde account, dan komt Pro vanzelf terug; gebeurt dat niet, tik dan hieronder op “Aankoop herstellen”.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

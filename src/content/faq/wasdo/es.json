@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "¿Qué necesito para jugar con Wasdo?",
           "a": [
-            "Un teclado físico y un ratón físico. Conéctalos con un adaptador o hub USB-C, un receptor de 2,4 GHz o por Bluetooth. El teclado en pantalla no cuenta, y un panel táctil no puede girar la cámara. Conéctalos antes de abrir el juego, porque algunos juegos se recargan al conectar un teclado. Para comprobar que Wasdo detecta los dos, toca Prueba de dispositivos aquí abajo. Los Chromebook no son compatibles."
+            "Un teclado físico y un ratón físico. Conéctalos con un adaptador o hub USB-C, un receptor de 2,4 GHz o por Bluetooth. El teclado en pantalla no cuenta, y un panel táctil no puede girar la cámara. Conéctalos antes de abrir el juego, porque algunos juegos se recargan al conectar un teclado. Si usas un convertidor de teclado y ratón para juegos móviles, prescinde de él y conecta el teclado y el ratón directamente al móvil. Un convertidor normalmente solo envía toques de pantalla, así que Wasdo no ve tus teclas. Para comprobar que Wasdo detecta los dos, toca Prueba de dispositivos aquí abajo. En un Chromebook, usa el teclado integrado con un ratón normal. Si el ratón no se bloquea la primera vez que pulsas Esc, púlsalo otra vez."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "¿Hay un esquema listo para mi juego?",
           "a": [
             "Abre la página de tu juego y toca «Nuevo esquema». Si Wasdo tiene un esquema predefinido para ese juego, aparece en «Para este juego»; elígelo y se añade el conjunto completo. Hay esquemas predefinidos para juegos como Free Fire, PUBG MOBILE y Call of Duty: Mobile, y también sirven para versiones regionales como Free Fire MAX, Free Fire India y BGMI. Con el tiempo se irán añadiendo más juegos.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Un juego deja de responder al ratón y a las teclas cuando la asignación está activada. ¿Qué puedo hacer?",
           "a": [
             "Algunos juegos ignoran todos los toques mientras otra ventana tiene el foco de entrada de la pantalla, y así es como Wasdo bloquea normalmente el ratón. Standoff 2 es uno de ellos. En estos juegos, Wasdo usa el modo de compatibilidad: lee el ratón con su propio servicio de teclado, así el juego conserva el foco y vuelve a responder.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "¿Qué juegos pueden banearme?",
           "a": [
-            "Algunos juegos detectan teclados y ratones externos y pueden restringir o banear las cuentas que los usan. Wasdo no se oculta de los juegos y no ofrece ninguna forma de evitarlo. Los juegos de los que han informado otros jugadores muestran la etiqueta roja «Detecta periféricos» en tu lista de juegos, al elegir un juego y en los esquemas predefinidos. Wasdo sigue funcionando en estos juegos; la etiqueta es solo un aviso. Que no haya etiqueta solo significa que no tenemos informes, no que el juego sea seguro, así que revisa las normas del juego antes de jugar partidas clasificatorias."
+            "Algunos juegos detectan teclados y ratones externos y pueden restringir o banear las cuentas que los usan. Wasdo no se oculta de los juegos y no ofrece ninguna forma de evitarlo. Revisa las normas del juego antes de jugar partidas clasificatorias."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "¿Wasdo funciona en una pantalla externa o con Samsung DeX?",
           "a": [
-            "Sí, con la duplicación de pantalla. Cuando la pantalla externa duplica tu teléfono o tablet, Wasdo funciona igual que en el dispositivo, modo cámara incluido. En Samsung, desactiva DeX en los ajustes rápidos para pasar a la duplicación. Si el sonido sale por la pantalla y no lo oyes, toca «Salida multimedia» en los ajustes rápidos y elige tu dispositivo. En el modo extendido (Samsung DeX o una pantalla conectada en los Pixel recientes), tus teclas siguen funcionando si maximizas la ventana del juego, pero puede que el modo cámara, el botón flotante y los avisos en pantalla no estén disponibles. Los Chromebook no son compatibles."
+            "Sí, con la duplicación de pantalla. Cuando la pantalla externa duplica tu teléfono o tablet, Wasdo funciona igual que en el dispositivo, modo cámara incluido. En Samsung, desactiva DeX en los ajustes rápidos para pasar a la duplicación. Si el sonido sale por la pantalla y no lo oyes, toca «Salida multimedia» en los ajustes rápidos y elige tu dispositivo. En el modo extendido (Samsung DeX o una pantalla conectada en los Pixel recientes), tus teclas siguen funcionando si maximizas la ventana del juego, pero puede que el modo cámara, el botón flotante y los avisos en pantalla no estén disponibles."
           ]
         },
         {
           "id": "q20",
           "q": "¿Cómo cambio la sensibilidad del ratón en un juego?",
           "a": [
-            "Empieza con una calibración del ratón, que solo hay que hacer una vez (Ajustes → Teclado y ratón → Sensibilidad del ratón y punto de mira → Calibración del ratón), para que Wasdo sepa lo rápido que es tu ratón. Si en un juego la cámara sigue girando demasiado rápido o demasiado lento, en el modo cámara pulsa la tecla [ para que gire más lento o la tecla ] para que gire más rápido. También puedes tocar el botón flotante, elegir Sensibilidad del ratón y tocar Más lento o Más rápido. En ambos casos cambia solo este juego, y el mismo valor aparece en esa página de ajustes; la velocidad del cursor también está en los dos sitios. Las teclas [ y ] se pueden reasignar o quitar en esa página de ajustes, y no hacen nada si tu esquema ya las usa. Para cambiar todos los juegos a la vez, usa Multiplicador general en Avanzado, en esa misma página de ajustes; para valores exactos, abre Valores en el panel o asigna la tecla de sensibilidad +5% y la de −5%. Los esquemas predefinidos están ajustados a la sensibilidad predeterminada de cada juego, así que si cambiaste la sensibilidad dentro del propio juego, usa Más lento o Más rápido para compensarlo."
+            "Si en un juego la cámara gira demasiado rápido o demasiado lento, en el modo cámara pulsa [ para que gire más lento o ] para que gire más rápido. También puedes tocar el botón flotante, elegir Sensibilidad del ratón y tocar Más lento o Más rápido, o ir a Ajustes → Teclado y ratón → Sensibilidad del ratón y punto de mira y ajustar ahí ese juego. Las tres formas cambian el mismo valor, y solo para este juego; la velocidad del cursor también está en el panel y en esa página de ajustes. Las teclas [ y ] se pueden reasignar o quitar en esa página de ajustes, y no hacen nada si tu esquema ya las usa. Para cambiar todos los juegos a la vez, usa «Cámara · todos los juegos», arriba del todo en esa misma página de ajustes; para valores exactos, abre Valores en el panel o asigna la tecla de sensibilidad +5% y la de −5%. Los esquemas predefinidos están ajustados a la sensibilidad predeterminada de cada juego, así que si cambiaste la sensibilidad dentro del propio juego, usa Más lento o Más rápido para compensarlo."
           ]
         },
         {
           "id": "q21",
           "q": "¿Qué puede hacer el botón flotante?",
           "a": [
-            "El botón flotante es tu centro de control dentro del juego. Tócalo para abrir el panel: cambia de esquema, alterna entre los modos cursor, cámara y escritura, mueve las teclas sobre el juego con Editar teclas, pausa la asignación, ajusta la sensibilidad o activa el modo streaming. Arrástralo a donde quieras; suéltalo en un borde de la pantalla para recogerlo, o sobre la ✕ de abajo para ocultarlo hasta que vuelvas a abrir el juego. Para abrir el panel desde el teclado, asigna una tecla en Ajustes → Teclado y ratón → Panel en el juego. Si no ves el botón flotante en el juego, conecta el teclado o el ratón, o inicia el juego desde Wasdo."
+            "El botón flotante es tu centro de control dentro del juego. Tócalo para abrir el panel: cambia de esquema, alterna entre los modos cursor, cámara y escritura, mueve las teclas sobre el juego con Editar teclas, pausa la asignación, ajusta la sensibilidad o activa el modo streaming. En Editar teclas también puedes tocar Añadir tecla para crear una tecla nueva, o tocar una tecla para eliminarla. Arrástralo a donde quieras; suéltalo en un borde de la pantalla para recogerlo, o sobre la ✕ de abajo para ocultarlo hasta que vuelvas a abrir el juego. Para abrir el panel desde el teclado, asigna una tecla en Ajustes → Teclado y ratón → Panel en el juego. Si no ves el botón flotante en el juego, conecta el teclado o el ratón, o inicia el juego desde Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "¿Por qué la cámara gira demasiado rápido o demasiado lento, o se nota distinta al cambiar de dispositivo?",
           "a": [
-            "Cada ratón tiene sus propios DPI y Wasdo no puede leerlos, así que el mismo esquema puede ir más rápido o más lento de un ratón a otro. Haz la calibración del ratón una vez y luego afina con Más lento y Más rápido. Si después de todo eso sigue sin ir bien, escríbenos un correo: el modelo de tu ratón y tus ajustes se adjuntan automáticamente."
+            "Algunos ratones son más rápidos que otros, así que el mismo esquema puede sentirse distinto al cambiar de ratón. Mientras juegas, pulsa [ para que la cámara gire más lento o ] para que gire más rápido, o toca el botón flotante, elige Sensibilidad del ratón y toca Más lento o Más rápido. También puedes ajustar cada juego en Ajustes → Teclado y ratón → Sensibilidad del ratón y punto de mira. Si después de todo eso sigue sin ir bien, escríbenos un correo: el modelo de tu ratón y tus ajustes se adjuntan automáticamente."
           ]
         },
         {
           "id": "q23",
-          "q": "¿Y si no sé cuántos DPI tiene mi ratón?",
-          "a": [
-            "No pasa nada. En Calibración del ratón, elige «No lo sé, mídelo por mí», alinea el borde izquierdo del ratón con la primera línea de la pantalla y haz clic; después, sin levantarlo de la mesa, empújalo hasta que ese mismo borde llegue a la segunda línea y vuelve a hacer clic. Hazlo tres veces. Si más adelante pulsas el botón de DPI del ratón, vuelve a medir."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "¿Puedo usar Wasdo si controlo el teléfono desde el ordenador (por ejemplo, con scrcpy)?",
           "a": [
             "Sí. El teclado y el ratón del ordenador no aparecen como dispositivos conectados en el teléfono, así que la pantalla de inicio puede mostrar «Sin teclado». Pulsa cualquier tecla de letra dentro de Wasdo y reconocerá tu teclado; después añade tu juego y crea tu asignación como siempre. El modo cámara necesita un ratón que envíe movimiento relativo. En el modo predeterminado de scrcpy, el ratón usa coordenadas absolutas, así que puede que el modo cámara no consiga bloquearlo. Inicia scrcpy con --mouse=uhid (o -M) para simular un ratón físico. Otras herramientas de duplicación de pantalla pueden funcionar de otra manera."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "¿Cómo configuro toques rápidos (turbo), cambio rápido o una macro?",
           "a": [
             "Todo esto se configura en el editor de esquemas:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "La cámara pega saltos, va a tirones o con retraso. ¿Cómo la hago más fluida?",
           "a": [
-            "Wasdo gira la cámara deslizando un dedo dentro del círculo «Cámara con ratón». Cuando ese dedo llega al borde, se levanta y vuelve a empezar desde el centro, y el juego ve un pequeño corte cada vez. Si el círculo es pequeño o giras rápido, esto pasa varias veces por segundo, así que la cámara pega saltos, va a tirones o se acelera y se frena. Para que vaya más fluida:",
-            "1. Abre tu esquema, toca el círculo «Cámara con ratón» y sube «Tamaño». No hace falta que cubra toda la pantalla: déjalo en la zona que usa el juego para girar la cámara, lejos de los botones.",
-            "2. Haz la calibración del ratón una vez (Ajustes → Teclado y ratón → Sensibilidad del ratón y punto de mira → Calibración del ratón).",
-            "3. Si sigue saltando, pulsa [ mientras juegas para que la cámara vaya más lenta, o baja la sensibilidad de la cámara en el juego.",
+            "Wasdo gira la cámara deslizando un dedo que empieza en el círculo «Cámara con ratón» y puede recorrer más o menos media pantalla. Cuando ese dedo llega al borde, se levanta y vuelve a empezar, y el juego ve un pequeño corte cada vez. Cuanto más rápido giras, más a menudo pasa, así que la cámara pega saltos, va a tirones o se acelera y se frena. Para que vaya más fluida:",
+            "1. Abre tu esquema y comprueba que el círculo «Cámara con ratón» esté en la zona que usa el juego para girar la cámara, lejos de los botones.",
+            "2. Si sigue saltando, pulsa [ mientras juegas para que la cámara vaya más lenta. Si luego gira demasiado despacio, sube la sensibilidad de la cámara en el juego.",
             "Android solo puede pasar los toques a un juego como deslizamientos de dedo separados, así que un giro totalmente continuo no es posible, pero con estos pasos los cortes se notan mucho menos."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "¿Cómo juego a los MOBA con ratón y teclado?",
+          "a": [
+            "Usa un esquema con el modo MOBA activado. La plantilla MOBA ya lo trae activado. El cursor se queda en pantalla toda la partida:",
+            "• En el campo de batalla, el clic izquierdo ataca (mantenlo pulsado para atacar sin parar). Sobre los botones del juego, el minimapa o cualquier zona fuera del campo de batalla, el clic izquierdo toca justo ahí.",
+            "• Mantén pulsado el clic derecho para que tu héroe camine hacia el cursor. WASD sigue funcionando.",
+            "• Las teclas de habilidad apuntan desde tu héroe hacia el cursor.",
+            "• Pulsa Esc (tu tecla del modo cámara) para tener un cursor normal, útil para la tienda o para votar la rendición. Vuelve a pulsarla para regresar.",
+            "• Para ajustarlo, abre tu esquema y toca «Ajustes MOBA»: posición del héroe, rango de apuntado, marco del campo de batalla, invertir los botones del ratón y lanzamiento rápido en todas las habilidades. En vertical, está en «Ajustes del esquema».",
+            "• En juegos en los que tu héroe se mueve por la pantalla (por ejemplo, Brawl Stars), funciona mejor desactivar el modo MOBA y poner cada habilidad en «Seguir el movimiento del ratón»."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "¿Pro es una compra única? ¿Lo conservo después de las actualizaciones?",
           "a": [
             "Sí. Pro es una compra única, no una suscripción. Queda vinculado a la cuenta de Google con la que lo compraste, se mantiene con cada actualización, también cuando Wasdo salga del acceso anticipado, e incluye todas las funciones Pro, también las que se añadan más adelante. En un teléfono nuevo, inicia sesión en la Play Store con la misma cuenta y Pro volverá solo; si no vuelve, toca Restaurar compra aquí abajo.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Do que eu preciso para jogar com o Wasdo?",
           "a": [
-            "Um teclado físico e um mouse físico. Conecte com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. O teclado da tela não conta, e um touchpad não consegue girar a câmera. Conecte antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado. Para conferir se o Wasdo reconhece os dois, toque em Teste de dispositivos aqui embaixo. Chromebooks não são compatíveis."
+            "Um teclado físico e um mouse físico. Conecte com um adaptador ou hub USB-C, um receptor de 2,4 GHz ou por Bluetooth. O teclado da tela não conta, e um touchpad não consegue girar a câmera. Conecte antes de abrir o jogo, porque alguns jogos recarregam quando um teclado é conectado. Se você usa um conversor de teclado e mouse feito para jogos de celular, deixe-o de lado e conecte o teclado e o mouse direto no celular. Um conversor normalmente só envia toques na tela, então o Wasdo não vê suas teclas. Para conferir se o Wasdo reconhece os dois, toque em Teste de dispositivos aqui embaixo. No Chromebook, use o teclado integrado com um mouse comum. Se o mouse não travar na primeira vez que você pressionar Esc, pressione de novo."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Tem um esquema pronto para o meu jogo?",
           "a": [
             "Abra a página do seu jogo e toque em “Novo esquema”. Se o Wasdo tiver um esquema predefinido para esse jogo, ele aparece em “Para este jogo”; escolha-o e o conjunto inteiro é adicionado. Há esquemas predefinidos para jogos como Free Fire, PUBG MOBILE e Call of Duty: Mobile, e eles também valem para versões regionais como Free Fire MAX, Free Fire India e BGMI. Novos jogos vão sendo adicionados com o tempo.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Um jogo para de responder ao mouse e às teclas com o mapeamento ativado. O que posso fazer?",
           "a": [
             "Alguns jogos ignoram todos os toques enquanto outra janela está com o foco de entrada da tela, e é assim que o Wasdo normalmente trava o mouse. Standoff 2 é um deles. Nesses jogos, o Wasdo usa o modo de compatibilidade: ele passa a ler o mouse pelo próprio serviço de teclado, assim o jogo mantém o foco e volta a responder.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Quais jogos podem me banir?",
           "a": [
-            "Alguns jogos detectam teclado e mouse externos e podem restringir ou banir as contas que os usam. O Wasdo não se esconde dos jogos e não oferece nenhuma forma de contornar isso. Os jogos relatados por outros jogadores mostram a etiqueta vermelha «Detecta periféricos» na sua lista de jogos, na tela de escolha de jogo e nos esquemas predefinidos. O Wasdo continua funcionando nesses jogos; a etiqueta é só um lembrete. A falta de etiqueta só significa que não recebemos relatos, não que o jogo seja seguro, então confira as regras do jogo antes de jogar partidas ranqueadas."
+            "Alguns jogos detectam teclado e mouse externos e podem restringir ou banir as contas que os usam. O Wasdo não se esconde dos jogos e não oferece nenhuma forma de contornar isso. Confira as regras do jogo antes de jogar partidas ranqueadas."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "O Wasdo funciona em uma tela externa ou no Samsung DeX?",
           "a": [
-            "Sim, com o espelhamento de tela. Quando a tela externa espelha seu celular ou tablet, o Wasdo funciona igual ao aparelho, com modo câmera e tudo. No Samsung, desative o DeX nas configurações rápidas para mudar para o espelhamento. Se o som for para a tela e você não ouvir nada, toque em “Saída de mídia” nas configurações rápidas e escolha seu aparelho. No modo estendido (Samsung DeX ou uma tela conectada em celulares Pixel recentes), suas teclas funcionam se a janela do jogo estiver maximizada, mas o modo câmera, o botão flutuante e os avisos na tela podem não estar disponíveis. Chromebooks não são compatíveis."
+            "Sim, com o espelhamento de tela. Quando a tela externa espelha seu celular ou tablet, o Wasdo funciona igual ao aparelho, com modo câmera e tudo. No Samsung, desative o DeX nas configurações rápidas para mudar para o espelhamento. Se o som for para a tela e você não ouvir nada, toque em “Saída de mídia” nas configurações rápidas e escolha seu aparelho. No modo estendido (Samsung DeX ou uma tela conectada em celulares Pixel recentes), suas teclas funcionam se a janela do jogo estiver maximizada, mas o modo câmera, o botão flutuante e os avisos na tela podem não estar disponíveis."
           ]
         },
         {
           "id": "q20",
           "q": "Como mudo a sensibilidade do mouse em um jogo?",
           "a": [
-            "Comece com uma calibração do mouse, que só precisa ser feita uma vez (Configurações → Teclado e mouse → Sensibilidade do mouse e mira → Calibração do mouse), para o Wasdo saber a velocidade do seu mouse. Se a câmera ainda girar rápido ou devagar demais no jogo, no modo câmera pressione a tecla [ para deixá-la mais lenta ou ] para deixá-la mais rápida. Você também pode tocar no botão flutuante, escolher Sensibilidade do mouse e tocar em Mais devagar ou Mais rápido. Nos dois casos, isso muda só este jogo, e o mesmo valor aparece naquela página de configurações; a velocidade do cursor também fica nos dois lugares. As teclas [ e ] podem ser trocadas ou removidas naquela página de configurações, e não fazem nada se o seu esquema já usa essas teclas. Para mudar todos os jogos de uma vez, use Multiplicador geral em Avançado, nessa mesma página de configurações; para valores exatos, abra Valores no painel ou defina a tecla de sensibilidade +5% e a de −5%. Os esquemas predefinidos são ajustados para a sensibilidade padrão de cada jogo, então, se você mudou a sensibilidade dentro do próprio jogo, use Mais devagar ou Mais rápido para compensar."
+            "Se a câmera girar rápido ou devagar demais em um jogo, no modo câmera pressione [ para deixá-la mais lenta ou ] para deixá-la mais rápida. Você também pode tocar no botão flutuante, escolher Sensibilidade do mouse e tocar em Mais devagar ou Mais rápido, ou ir em Configurações → Teclado e mouse → Sensibilidade do mouse e mira e ajustar esse jogo por lá. As três formas mudam o mesmo valor, só para este jogo; a velocidade do cursor também fica no painel e naquela página de configurações. As teclas [ e ] podem ser trocadas ou removidas naquela página de configurações, e não fazem nada se o seu esquema já usa essas teclas. Para mudar todos os jogos de uma vez, use “Câmera · todos os jogos”, no topo dessa mesma página de configurações; para valores exatos, abra Valores no painel ou defina a tecla de sensibilidade +5% e a de −5%. Os esquemas predefinidos são ajustados para a sensibilidade padrão de cada jogo, então, se você mudou a sensibilidade dentro do próprio jogo, use Mais devagar ou Mais rápido para compensar."
           ]
         },
         {
           "id": "q21",
           "q": "O que o botão flutuante faz?",
           "a": [
-            "O botão flutuante é sua central de controle dentro do jogo. Toque nele para abrir o painel: troque de esquema, alterne entre os modos cursor, câmera e digitação, mova as teclas por cima do jogo com Editar teclas, pause o mapeamento, ajuste a sensibilidade ou ative o modo streaming. Arraste-o para qualquer lugar; solte-o na borda da tela para recolhê-lo, ou no ✕ embaixo para ocultá-lo até você abrir o jogo de novo. Para abrir o painel pelo teclado, defina uma tecla em Configurações → Teclado e mouse → Painel no jogo. Se o botão flutuante não aparecer no jogo, conecte o teclado ou o mouse, ou inicie o jogo pelo Wasdo."
+            "O botão flutuante é sua central de controle dentro do jogo. Toque nele para abrir o painel: troque de esquema, alterne entre os modos cursor, câmera e digitação, mova as teclas por cima do jogo com Editar teclas, pause o mapeamento, ajuste a sensibilidade ou ative o modo streaming. Em Editar teclas, você também pode tocar em Adicionar tecla para criar uma tecla nova, ou tocar numa tecla para excluí-la. Arraste-o para qualquer lugar; solte-o na borda da tela para recolhê-lo, ou no ✕ embaixo para ocultá-lo até você abrir o jogo de novo. Para abrir o painel pelo teclado, defina uma tecla em Configurações → Teclado e mouse → Painel no jogo. Se o botão flutuante não aparecer no jogo, conecte o teclado ou o mouse, ou inicie o jogo pelo Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Por que a câmera gira rápido ou devagar demais, ou muda quando eu troco de aparelho?",
           "a": [
-            "Cada mouse tem seu próprio DPI, e o Wasdo não consegue lê-lo, então o mesmo esquema pode ficar mais rápido ou mais lento de um mouse para outro. Faça a calibração do mouse uma vez e depois ajuste com Mais devagar e Mais rápido. Se mesmo assim continuar estranho, mande um e-mail para a gente: o modelo do seu mouse e suas configurações vão anexados automaticamente."
+            "Alguns mouses são mais rápidos que outros, então o mesmo esquema pode parecer diferente quando você troca de mouse. Durante o jogo, pressione [ para deixar a câmera mais lenta ou ] para deixá-la mais rápida, ou toque no botão flutuante, escolha Sensibilidade do mouse e toque em Mais devagar ou Mais rápido. Você também pode ajustar cada jogo em Configurações → Teclado e mouse → Sensibilidade do mouse e mira. Se mesmo assim continuar estranho, mande um e-mail para a gente: o modelo do seu mouse e suas configurações vão anexados automaticamente."
           ]
         },
         {
           "id": "q23",
-          "q": "E se eu não souber o DPI do meu mouse?",
-          "a": [
-            "Sem problema. Na Calibração do mouse, escolha “Não sei, meça para mim”, alinhe a borda esquerda do mouse com a primeira linha na tela e clique; depois, sem tirar o mouse da mesa, empurre até essa mesma borda chegar à segunda linha e clique de novo. Faça isso três vezes. Se depois você apertar o botão de DPI do mouse, meça de novo."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Posso usar o Wasdo quando controlo o celular pelo computador (por exemplo, com o scrcpy)?",
           "a": [
             "Sim. O teclado e o mouse do computador não aparecem como dispositivos conectados no celular, então a tela inicial pode mostrar “Nenhum teclado”. Pressione qualquer tecla de letra dentro do Wasdo para ele reconhecer seu teclado; depois adicione seu jogo e crie o mapeamento como sempre. O modo câmera precisa de um mouse que envie movimento relativo. No modo padrão do scrcpy, o mouse usa coordenadas absolutas, então o modo câmera pode não conseguir travá-lo. Inicie o scrcpy com --mouse=uhid (ou -M) para simular um mouse físico. Outras ferramentas de espelhamento podem funcionar de outro jeito."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Como configuro tiro rápido (turbo), troca rápida ou macro?",
           "a": [
             "Tudo isso é configurado no editor de esquemas:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "A câmera pula, trava ou atrasa. Como deixo ela mais suave?",
           "a": [
-            "O Wasdo gira a câmera deslizando um dedo dentro do círculo “Câmera com mouse”. Quando esse dedo chega à borda, ele é levantado e começa de novo do centro, e o jogo vê uma pequena interrupção a cada vez. Se o círculo for pequeno ou você girar rápido, isso acontece várias vezes por segundo, e a câmera pula, trava ou fica acelerando e desacelerando. Para deixar mais suave:",
-            "1. Abra seu esquema, toque no círculo “Câmera com mouse” e aumente “Tamanho”. Ele não precisa cobrir a tela inteira. Deixe-o na parte da tela que o jogo usa para girar a câmera, longe dos botões.",
-            "2. Faça a calibração do mouse uma vez (Configurações → Teclado e mouse → Sensibilidade do mouse e mira → Calibração do mouse).",
-            "3. Se ainda pular, pressione [ durante o jogo para deixar a câmera mais lenta, ou diminua a sensibilidade da câmera no jogo.",
+            "O Wasdo gira a câmera deslizando um dedo que começa no círculo “Câmera com mouse” e pode percorrer cerca de metade da tela. Quando esse dedo chega à borda, ele é levantado e recomeça, e o jogo vê uma pequena interrupção a cada vez. Quanto mais rápido você gira, mais isso acontece, e a câmera pula, trava ou fica acelerando e desacelerando. Para deixar mais suave:",
+            "1. Abra seu esquema e confira se o círculo “Câmera com mouse” está na parte da tela que o jogo usa para girar a câmera, longe dos botões.",
+            "2. Se ainda pular, pressione [ durante o jogo para deixar a câmera mais lenta. Se depois disso ela girar devagar demais, aumente a sensibilidade da câmera no jogo.",
             "O Android só consegue passar os toques para um jogo como deslizes de dedo separados, então um giro totalmente contínuo não é possível, mas esses passos deixam as interrupções bem menos perceptíveis."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Como jogar MOBA com mouse e teclado?",
+          "a": [
+            "Use um esquema com o modo MOBA ligado. O modelo MOBA já vem com ele ligado. O cursor fica na tela durante a partida toda:",
+            "• No campo de batalha, o clique esquerdo ataca (segure para atacar sem parar). Em cima dos botões do jogo, do minimapa ou em qualquer lugar fora do campo de batalha, o clique esquerdo toca ali mesmo.",
+            "• Segure o clique direito para seu herói andar na direção do cursor. O WASD continua funcionando.",
+            "• As teclas de habilidade miram do seu herói na direção do cursor.",
+            "• Pressione Esc (sua tecla do modo câmera) para ter um cursor comum, prático para a loja ou para votar a rendição. Pressione de novo para voltar.",
+            "• Para ajustar, abra seu esquema e toque em “Configurações MOBA”: posição do herói, área de mira, moldura do campo de batalha, inverter botões do mouse e lançamento rápido em todas as habilidades. Na vertical, fica em “Configurações do esquema”.",
+            "• Em jogos em que o herói anda pela tela (como Brawl Stars), é melhor desligar o modo MOBA e colocar cada habilidade em “Seguir o movimento do mouse”."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "O Pro é uma compra única? Continuo com ele depois das atualizações?",
           "a": [
             "Sim. O Pro é uma compra única, não uma assinatura. Ele fica vinculado à conta do Google usada na compra, continua com você em todas as atualizações, inclusive quando o Wasdo sair do acesso antecipado, e inclui todos os recursos Pro, inclusive os que forem adicionados depois. Em um celular novo, entre na Play Store com a mesma conta e o Pro volta sozinho; se não voltar, toque em Restaurar compra aqui embaixo.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

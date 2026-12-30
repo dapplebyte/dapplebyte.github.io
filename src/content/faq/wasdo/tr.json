@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Wasdo ile oynamak için neye ihtiyacım var?",
           "a": [
-            "Fiziksel bir klavye ve fiziksel bir fare. Bunları USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayabilirsiniz. Ekran klavyesi sayılmaz, dokunmatik yüzeyle de kamera çevrilemez. Bazı oyunlar klavye takıldığında yeniden yüklendiği için bunları oyunu açmadan önce bağlayın. Wasdo'nun ikisini de görüp görmediğini kontrol etmek için aşağıdaki «Cihaz testi» düğmesine dokunun. Chromebook'lar desteklenmez."
+            "Fiziksel bir klavye ve fiziksel bir fare. Bunları USB-C adaptör veya hub, 2,4 GHz alıcı ya da Bluetooth ile bağlayabilirsiniz. Ekran klavyesi sayılmaz, dokunmatik yüzeyle de kamera çevrilemez. Bazı oyunlar klavye takıldığında yeniden yüklendiği için bunları oyunu açmadan önce bağlayın. Mobil oyunlar için üretilmiş bir klavye ve fare dönüştürücüsü kullanıyorsanız onu aradan çıkarın, klavye ve fareyi doğrudan telefona bağlayın. Dönüştürücüler genellikle yalnızca ekran dokunuşu gönderir, bu yüzden Wasdo tuşlarınızı göremez. Wasdo'nun ikisini de görüp görmediğini kontrol etmek için aşağıdaki «Cihaz testi» düğmesine dokunun. Chromebook'ta yerleşik klavyeyi normal bir fareyle kullanın. Esc tuşuna ilk bastığınızda fare kilitlenmezse tekrar basın."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Oyunum için hazır bir düzen var mı?",
           "a": [
             "Oyununuzun sayfasını açın ve «Yeni düzen» seçeneğine dokunun. Wasdo'da o oyun için hazır bir düzen varsa «Bu oyuna özel» bölümünde listelenir; onu seçtiğinizde setin tamamı eklenir. Free Fire, PUBG MOBILE ve Call of Duty: Mobile gibi oyunlar için hazır düzenler var; bunlar Free Fire MAX, Free Fire India ve BGMI gibi bölgesel sürümleri de kapsar. Zamanla yeni oyunlar eklenir.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Eşleme açıkken oyun fareme ve tuşlarıma tepki vermiyor. Ne yapabilirim?",
           "a": [
             "Bazı oyunlar, ekranın giriş odağı başka bir penceredeyken hiçbir dokunuşa tepki vermez; Wasdo ise fareyi normalde tam olarak bu yolla kilitler. Standoff 2 bunlardan biridir. Bu oyunlarda Wasdo uyumluluk modunu kullanır: fareyi kendi klavye hizmeti üzerinden okur, böylece oyun odağını korur ve yeniden tepki verir.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Hangi oyunlar hesabımı yasaklayabilir?",
           "a": [
-            "Bazı oyunlar harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir veya yasaklayabilir. Wasdo kendini oyunlardan gizlemez ve bunu aşmak için hiçbir yol sunmaz. Oyuncuların bildirdiği oyunlar, oyun listenizde, oyun seçme ekranında ve hazır düzenlerde kırmızı «Çevre birimlerini algılar» etiketiyle gösterilir. Wasdo bu oyunlarda da çalışır, etiket yalnızca bir hatırlatmadır. Etiketin olmaması yalnızca henüz bildirim almadığımız anlamına gelir, oyunun güvenli olduğu anlamına gelmez; dereceli maçlara girmeden önce oyunun kurallarını kontrol edin."
+            "Bazı oyunlar harici klavye ve fareyi algılar ve bunları kullanan hesapları kısıtlayabilir veya yasaklayabilir. Wasdo kendini oyunlardan gizlemez ve bunu aşmak için hiçbir yol sunmaz. Dereceli maçlara girmeden önce oyunun kurallarını kontrol edin."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Wasdo harici ekranda veya Samsung DeX'te çalışır mı?",
           "a": [
-            "Evet, ekran yansıtma ile. Harici ekran telefonunuzu ya da tabletinizi yansıttığında Wasdo cihazdaki gibi çalışır, kamera modu dahil. Samsung'da yansıtmaya geçmek için hızlı ayarlardan DeX'i kapatın. Ses ekrana gidiyor ve hiçbir şey duymuyorsanız hızlı ayarlarda “Medya çıkışı”na dokunup cihazınızı seçin. Genişletilmiş modda (Samsung DeX veya yeni Pixel telefonlarda bağlı ekran) oyun penceresi tam ekransa tuşlar çalışır, ancak kamera modu, yüzen düğme ve ekrandaki ipuçları kullanılamayabilir. Chromebook desteklenmez."
+            "Evet, ekran yansıtma ile. Harici ekran telefonunuzu ya da tabletinizi yansıttığında Wasdo cihazdaki gibi çalışır, kamera modu dahil. Samsung'da yansıtmaya geçmek için hızlı ayarlardan DeX'i kapatın. Ses ekrana gidiyor ve hiçbir şey duymuyorsanız hızlı ayarlarda “Medya çıkışı”na dokunup cihazınızı seçin. Genişletilmiş modda (Samsung DeX veya yeni Pixel telefonlarda bağlı ekran) oyun penceresi tam ekransa tuşlar çalışır, ancak kamera modu, yüzen düğme ve ekrandaki ipuçları kullanılamayabilir."
           ]
         },
         {
           "id": "q20",
           "q": "Oyunda fare hassasiyetini nasıl değiştiririm?",
           "a": [
-            "Önce bir kez fare kalibrasyonu yapın (Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh → Fare kalibrasyonu); böylece Wasdo farenizin ne kadar hızlı olduğunu bilir. Oyunda kamera hâlâ çok hızlı ya da çok yavaş dönüyorsa kamera modundayken yavaşlatmak için [ tuşuna, hızlandırmak için ] tuşuna basın. Ya da yüzen düğmeye dokunun, «Fare hassasiyeti» seçeneğini seçin ve «Daha yavaş» veya «Daha hızlı» düğmesine dokunun. İki yol da yalnızca bu oyunu değiştirir ve aynı değer o ayarlar sayfasında da görünür; imleç hızı da her iki yerde bulunur. Bu [ ve ] tuşlarını o ayarlar sayfasında değiştirebilir veya kaldırabilirsiniz; düzeniniz bu tuşları zaten kullanıyorsa çalışmazlar. Tüm oyunları aynı anda değiştirmek için aynı ayarlar sayfasındaki «Gelişmiş» bölümünde yer alan «Genel çarpan» seçeneğini kullanın; tam değerler için paneldeki «Sayılar» bölümünü açın veya hassasiyeti yüzde 5 artırma ve azaltma tuşlarını atayın. Hazır düzenler her oyunun varsayılan hassasiyetine göre ayarlanmıştır; oyunun kendi içindeki hassasiyeti değiştirdiyseniz aradaki farkı «Daha yavaş» veya «Daha hızlı» ile kapatın."
+            "Oyunda kamera çok hızlı ya da çok yavaş dönüyorsa kamera modundayken yavaşlatmak için [ tuşuna, hızlandırmak için ] tuşuna basın. Ya da yüzen düğmeye dokunun, «Fare hassasiyeti» seçeneğini seçin ve «Daha yavaş» veya «Daha hızlı» düğmesine dokunun; isterseniz Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh sayfasına gidip o oyunu oradan ayarlayın. Üç yol da aynı değeri, yalnızca bu oyun için değiştirir; imleç hızı da hem panelde hem o ayarlar sayfasında bulunur. Bu [ ve ] tuşlarını o ayarlar sayfasında değiştirebilir veya kaldırabilirsiniz; düzeniniz bu tuşları zaten kullanıyorsa çalışmazlar. Tüm oyunları aynı anda değiştirmek için aynı ayarlar sayfasının en üstündeki «Kamera · tüm oyunlar» seçeneğini kullanın; tam değerler için paneldeki «Sayılar» bölümünü açın veya hassasiyeti yüzde 5 artırma ve azaltma tuşlarını atayın. Hazır düzenler her oyunun varsayılan hassasiyetine göre ayarlanmıştır; oyunun kendi içindeki hassasiyeti değiştirdiyseniz aradaki farkı «Daha yavaş» veya «Daha hızlı» ile kapatın."
           ]
         },
         {
           "id": "q21",
           "q": "Yüzen düğme neler yapabilir?",
           "a": [
-            "Yüzen düğme, oyun içi kontrol merkezinizdir. Dokunduğunuzda panel açılır: düzen değiştirebilir, imleç, kamera ve yazma modları arasında geçiş yapabilir, «Tuşları düzenle» ile tuşları oyunun üzerinde taşıyabilir, eşlemeyi duraklatabilir, hassasiyeti ayarlayabilir veya yayın modunu açabilirsiniz. İstediğiniz yere sürükleyin; kenara saklamak için ekranın kenarına, oyunu yeniden açana kadar gizlemek için alttaki ✕ işaretinin üzerine bırakın. Paneli klavyeden açmak için Ayarlar → Klavye ve fare → Oyun içi panel bölümünden bir tuş atayın. Oyunda yüzen düğmeyi görmüyorsanız klavye veya fare bağlayın ya da oyunu Wasdo'dan başlatın."
+            "Yüzen düğme, oyun içi kontrol merkezinizdir. Dokunduğunuzda panel açılır: düzen değiştirebilir, imleç, kamera ve yazma modları arasında geçiş yapabilir, «Tuşları düzenle» ile tuşları oyunun üzerinde taşıyabilir, eşlemeyi duraklatabilir, hassasiyeti ayarlayabilir veya yayın modunu açabilirsiniz. «Tuşları düzenle» ekranında «Tuş ekle» düğmesine dokunarak yeni bir tuş ekleyebilir veya bir tuşa dokunarak onu silebilirsiniz. İstediğiniz yere sürükleyin; kenara saklamak için ekranın kenarına, oyunu yeniden açana kadar gizlemek için alttaki ✕ işaretinin üzerine bırakın. Paneli klavyeden açmak için Ayarlar → Klavye ve fare → Oyun içi panel bölümünden bir tuş atayın. Oyunda yüzen düğmeyi görmüyorsanız klavye veya fare bağlayın ya da oyunu Wasdo'dan başlatın."
           ]
         },
         {
           "id": "q22",
           "q": "Kamera neden çok hızlı veya çok yavaş dönüyor ya da cihaz değiştirince neden farklı hissettiriyor?",
           "a": [
-            "Her farenin kendi DPI değeri vardır ve Wasdo bunu okuyamaz; bu yüzden aynı düzen bir fareden diğerine daha hızlı ya da daha yavaş gelebilir. Bir kez fare kalibrasyonu yapın, sonra «Daha yavaş» ve «Daha hızlı» ile ince ayar yapın. Bunlardan sonra hâlâ bir terslik varsa bize e-posta gönderin: fare modeliniz ve ayarlarınız otomatik olarak eklenir."
+            "Bazı fareler diğerlerinden daha hızlıdır; bu yüzden fare değiştirdiğinizde aynı düzen farklı hissettirebilir. Oynarken kamerayı yavaşlatmak için [ tuşuna, hızlandırmak için ] tuşuna basın ya da yüzen düğmeye dokunup «Fare hassasiyeti» seçeneğini seçin ve «Daha yavaş» veya «Daha hızlı» düğmesine dokunun. Her oyunu Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh sayfasından da ayarlayabilirsiniz. Bunlardan sonra hâlâ bir terslik varsa bize e-posta gönderin: fare modeliniz ve ayarlarınız otomatik olarak eklenir."
           ]
         },
         {
           "id": "q23",
-          "q": "Faremin DPI değerini bilmiyorsam ne yapmalıyım?",
-          "a": [
-            "Sorun değil. Fare kalibrasyonunda «Bilmiyorum, benim için ölçün» seçeneğini seçin, farenizin sol kenarını ekrandaki ilk çizgiyle hizalayıp sol tıklayın, ardından fareyi masadan kaldırmadan aynı sol kenar ikinci çizgiye gelene kadar itip yeniden tıklayın. Bunu üç kez yapın. Daha sonra farenizdeki DPI düğmesine basarsanız yeniden ölçün."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Telefonumu bilgisayardan kontrol ederken (örneğin scrcpy ile) Wasdo'yu kullanabilir miyim?",
           "a": [
             "Evet. Bilgisayarınızdaki klavye ve fare, telefonunuzda bağlı cihaz olarak görünmez; bu yüzden ana ekranda «Klavye yok» yazabilir. Wasdo'da herhangi bir harf tuşuna basın, Wasdo klavyenizi tanır; ardından her zamanki gibi oyununuzu ekleyip eşlemeye başlayın. Kamera modu, göreli hareket gönderen bir fare gerektirir. scrcpy'nin varsayılan modunda fare mutlak koordinatlar kullanır, bu yüzden kamera modu fareyi kilitleyemeyebilir. Fiziksel bir fareyi taklit etmek için scrcpy'yi --mouse=uhid (veya -M) ile başlatın. Diğer ekran yansıtma araçları farklı çalışabilir."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Seri dokunma (turbo), hızlı geçiş veya makro nasıl ayarlanır?",
           "a": [
             "Bunların hepsi düzen düzenleyicisinde ayarlanır:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "Kamera zıplıyor, takılıyor ya da gecikiyor. Nasıl daha akıcı hâle getiririm?",
           "a": [
-            "Wasdo kamerayı «Fareyle kamera» dairesinin içinde bir parmağı kaydırarak döndürür. Parmak kenara ulaştığında kalkar ve yeniden merkezden başlar; oyun da her seferinde kısa bir kesinti görür. Daire küçükse ya da hızlı dönüyorsanız bu saniyede birkaç kez olur ve kamera zıplar, takılır ya da bir hızlanıp bir yavaşlar. Daha akıcı hâle getirmek için:",
-            "1. Düzeninizi açın, «Fareyle kamera» dairesine dokunun ve «Boyut» değerini artırın. Tüm ekranı kaplaması gerekmez; oyunun kamerayı döndürmek için kullandığı bölgede, düğmelerden uzakta tutun.",
-            "2. Bir kez fare kalibrasyonu yapın (Ayarlar → Klavye ve fare → Fare hassasiyeti ve nişangâh → Fare kalibrasyonu).",
-            "3. Hâlâ zıplıyorsa oynarken kamerayı yavaşlatmak için [ tuşuna basın ya da oyun içindeki kamera hassasiyetini düşürün.",
+            "Wasdo kamerayı, «Fareyle kamera» dairesinden başlayan ve ekranın yaklaşık yarısı boyunca ilerleyebilen bir parmağı kaydırarak döndürür. Parmak kenara ulaştığında kalkar ve yeniden başlar; oyun da her seferinde kısa bir kesinti görür. Ne kadar hızlı dönerseniz bu o kadar sık olur ve kamera zıplar, takılır ya da bir hızlanıp bir yavaşlar. Daha akıcı hâle getirmek için:",
+            "1. Düzeninizi açın ve «Fareyle kamera» dairesinin, oyunun kamerayı döndürmek için kullandığı bölgede ve düğmelerden uzakta olduğundan emin olun.",
+            "2. Hâlâ zıplıyorsa oynarken kamerayı yavaşlatmak için [ tuşuna basın. Dönüş bu kez çok yavaş gelirse oyun içindeki kamera hassasiyetini artırın.",
             "Android dokunuşları oyuna yalnızca ayrı ayrı parmak hareketleri olarak iletebilir; bu yüzden tamamen kesintisiz bir dönüş mümkün değil, ama bu adımlarla kesintiler çok daha az fark edilir."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "MOBA oyunlarını klavye ve fareyle nasıl oynarım?",
+          "a": [
+            "MOBA modu açık bir düzen kullanın. MOBA şablonunda zaten açıktır. İmleç maç boyunca ekranda kalır:",
+            "• Savaş alanında sol tık saldırır (sürekli saldırmak için basılı tutun). Oyunun düğmelerinde, mini haritada ya da savaş alanı dışında herhangi bir yerde sol tık tam o noktaya dokunur.",
+            "• Kahramanınızı imlece doğru yürütmek için sağ tıkı basılı tutun. WASD de çalışmaya devam eder.",
+            "• Yetenek tuşları kahramanınızdan imlece doğru nişan alır.",
+            "• Düz bir imleç için Esc tuşuna (kamera modu tuşunuz) basın; mağaza ya da teslim olma oylaması için kullanışlıdır. Geri dönmek için yeniden basın.",
+            "• Ayar yapmak için düzeninizi açıp «MOBA ayarları» seçeneğine dokunun: kahraman konumu, nişan menzili, savaş alanı çerçevesi, fare tuşlarını yer değiştirme ve tüm yeteneklerde hızlı kullanım buradadır. Dikey modda bu ayarlar «Düzen ayarları» içindedir.",
+            "• Kahramanınızın ekranda her yere gittiği oyunlarda (örneğin Brawl Stars) MOBA modunu kapatıp her yeteneği «Fare hareketini takip et» olarak ayarlamanız daha iyi olur."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Pro tek seferlik bir satın alım mı? Güncellemelerden sonra da kalır mı?",
           "a": [
             "Evet. Pro tek seferlik bir satın alımdır, abonelik değildir. Satın aldığınız Google hesabına bağlıdır, Wasdo erken erişimden çıktığında da dahil olmak üzere her güncellemede kalır ve daha sonra eklenenler dahil tüm Pro özelliklerini kapsar. Yeni bir telefonda Play Store'da aynı hesapla oturum açtığınızda Pro kendiliğinden geri gelir; gelmezse aşağıdaki «Satın alımı geri yükle» düğmesine dokunun.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

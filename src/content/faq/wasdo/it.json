@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Cosa mi serve per giocare con Wasdo?",
           "a": [
-            "Una tastiera e un mouse fisici. Collegali con un adattatore o un hub USB-C, un ricevitore a 2,4 GHz o via Bluetooth. La tastiera sullo schermo non conta e il touchpad non può ruotare la camera. Collegali prima di aprire il gioco, perché alcuni giochi si ricaricano quando colleghi una tastiera. Per verificare che Wasdo li rilevi entrambi, tocca «Test dei dispositivi» qui sotto. I Chromebook non sono supportati."
+            "Una tastiera e un mouse fisici. Collegali con un adattatore o un hub USB-C, un ricevitore a 2,4 GHz o via Bluetooth. La tastiera sullo schermo non conta e il touchpad non può ruotare la camera. Collegali prima di aprire il gioco, perché alcuni giochi si ricaricano quando colleghi una tastiera. Se usi un convertitore per tastiera e mouse pensato per i giochi mobile, lascialo da parte e collega tastiera e mouse direttamente al telefono. Di solito un convertitore invia solo tocchi sullo schermo, quindi Wasdo non vede i tuoi tasti. Per verificare che Wasdo li rilevi entrambi, tocca «Test dei dispositivi» qui sotto. Su un Chromebook, usa la tastiera integrata con un normale mouse. Se il mouse non si blocca la prima volta che premi Esc, premilo di nuovo."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Esiste uno schema già pronto per il mio gioco?",
           "a": [
             "Apri la pagina del tuo gioco e tocca «Nuovo schema». Se Wasdo ha uno schema predefinito per quel gioco, lo trovi in «Per questo gioco»: sceglilo e viene aggiunto l'intero set. Ci sono schemi predefiniti per giochi come Free Fire, PUBG MOBILE e Call of Duty: Mobile, validi anche per versioni regionali come Free Fire MAX, Free Fire India e BGMI. Col tempo si aggiungono altri giochi.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Un gioco smette di rispondere a mouse e tasti con la mappatura attiva. Cosa posso fare?",
           "a": [
             "Alcuni giochi ignorano qualsiasi tocco mentre un'altra finestra ha il focus di input dello schermo, ed è proprio così che Wasdo blocca normalmente il mouse. Standoff 2 è uno di questi. In questi casi Wasdo usa la modalità compatibilità: legge il mouse tramite il proprio servizio di tastiera, così il gioco mantiene il focus e torna a rispondere.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Quali giochi possono bannarmi?",
           "a": [
-            "Alcuni giochi rilevano tastiera e mouse esterni e possono limitare o bannare gli account che li usano. Wasdo non si nasconde ai giochi e non offre alcun modo per aggirare questo controllo. I giochi segnalati dai giocatori mostrano l'etichetta rossa «Rileva le periferiche» nel tuo elenco di giochi, nella scelta del gioco e sugli schemi predefiniti. Wasdo funziona comunque in questi giochi: l'etichetta è solo un promemoria. L'assenza di etichetta significa solo che non abbiamo segnalazioni, non che il gioco sia sicuro, quindi controlla le regole del gioco prima di giocare partite classificate."
+            "Alcuni giochi rilevano tastiera e mouse esterni e possono limitare o bannare gli account che li usano. Wasdo non si nasconde ai giochi e non offre alcun modo per aggirare questo controllo. Leggi le regole del gioco prima di giocare partite classificate."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Wasdo funziona su un display esterno o con Samsung DeX?",
           "a": [
-            "Sì, con il mirroring dello schermo. Quando il display esterno replica il telefono o il tablet, Wasdo funziona esattamente come sul dispositivo, modalità camera inclusa. Sui Samsung, disattiva DeX nelle impostazioni rapide per passare al mirroring. Se l'audio va al display e non senti nulla, tocca «Uscita multimediale» nelle impostazioni rapide e scegli il tuo dispositivo. In modalità estesa (Samsung DeX o un display collegato ai Pixel più recenti) i tasti funzionano se la finestra del gioco è ingrandita, ma modalità camera, pulsante mobile e suggerimenti a schermo potrebbero non essere disponibili. I Chromebook non sono supportati."
+            "Sì, con il mirroring dello schermo. Quando il display esterno replica il telefono o il tablet, Wasdo funziona esattamente come sul dispositivo, modalità camera inclusa. Sui Samsung, disattiva DeX nelle impostazioni rapide per passare al mirroring. Se l'audio va al display e non senti nulla, tocca «Uscita multimediale» nelle impostazioni rapide e scegli il tuo dispositivo. In modalità estesa (Samsung DeX o un display collegato ai Pixel più recenti) i tasti funzionano se la finestra del gioco è ingrandita, ma modalità camera, pulsante mobile e suggerimenti a schermo potrebbero non essere disponibili."
           ]
         },
         {
           "id": "q20",
           "q": "Come cambio la sensibilità del mouse in un gioco?",
           "a": [
-            "Inizia con una calibrazione del mouse, basta farla una volta (Impostazioni → Tastiera e mouse → Sensibilità del mouse e mirino → Calibrazione del mouse), così Wasdo sa quanto è veloce il tuo mouse. Se nel gioco la camera gira ancora troppo veloce o troppo lenta, in modalità camera premi il tasto [ per rallentarla o il tasto ] per velocizzarla. Puoi anche toccare il pulsante mobile, scegliere Sensibilità del mouse e toccare Più lento o Più veloce. In entrambi i casi cambi solo questo gioco, e lo stesso valore compare in quella pagina delle impostazioni; anche la velocità del cursore si trova in entrambi i posti. I tasti [ e ] si possono riassegnare o rimuovere in quella pagina delle impostazioni, e non hanno effetto se il tuo schema li usa già. Per cambiare tutti i giochi insieme, usa Moltiplicatore generale in Avanzate, nella stessa pagina delle impostazioni; per valori precisi, apri Valori nel pannello oppure assegna il tasto sensibilità +5% e quello −5%. Gli schemi predefiniti sono tarati sulla sensibilità predefinita di ogni gioco, quindi se hai cambiato la sensibilità nel gioco stesso, usa Più lento o Più veloce per compensare."
+            "Se in un gioco la camera gira troppo veloce o troppo lenta, in modalità camera premi [ per rallentarla o ] per velocizzarla. Puoi anche toccare il pulsante mobile, scegliere Sensibilità del mouse e toccare Più lento o Più veloce, oppure andare in Impostazioni → Tastiera e mouse → Sensibilità del mouse e mirino e regolare lì quel gioco. In tutti e tre i casi cambi lo stesso valore, solo per questo gioco; anche la velocità del cursore si trova nel pannello e in quella pagina delle impostazioni. I tasti [ e ] si possono riassegnare o rimuovere in quella pagina delle impostazioni, e non hanno effetto se il tuo schema li usa già. Per cambiare tutti i giochi insieme, usa «Camera · tutti i giochi», in cima alla stessa pagina delle impostazioni; per valori precisi, apri Valori nel pannello oppure assegna il tasto sensibilità +5% e quello −5%. Gli schemi predefiniti sono tarati sulla sensibilità predefinita di ogni gioco, quindi se hai cambiato la sensibilità nel gioco stesso, usa Più lento o Più veloce per compensare."
           ]
         },
         {
           "id": "q21",
           "q": "Cosa può fare il pulsante mobile?",
           "a": [
-            "Il pulsante mobile è il tuo centro di controllo durante il gioco. Toccalo per aprire il pannello: cambia schema, passa tra le modalità cursore, camera e digitazione, sposta i tasti sopra il gioco con Modifica tasti, metti in pausa la mappatura, regola la sensibilità o attiva la modalità streaming. Trascinalo dove vuoi; rilascialo su un bordo dello schermo per ritirarlo a lato, oppure sulla ✕ in basso per nasconderlo finché non riapri il gioco. Per aprire il pannello dalla tastiera, assegna un tasto in Impostazioni → Tastiera e mouse → Pannello in gioco. Se non vedi il pulsante mobile nel gioco, collega tastiera o mouse, oppure avvia il gioco da Wasdo."
+            "Il pulsante mobile è il tuo centro di controllo durante il gioco. Toccalo per aprire il pannello: cambia schema, passa tra le modalità cursore, camera e digitazione, sposta i tasti sopra il gioco con Modifica tasti, metti in pausa la mappatura, regola la sensibilità o attiva la modalità streaming. In Modifica tasti puoi anche toccare Aggiungi tasto per aggiungere un nuovo tasto, oppure toccare un tasto per eliminarlo. Trascinalo dove vuoi; rilascialo su un bordo dello schermo per ritirarlo a lato, oppure sulla ✕ in basso per nasconderlo finché non riapri il gioco. Per aprire il pannello dalla tastiera, assegna un tasto in Impostazioni → Tastiera e mouse → Pannello in gioco. Se non vedi il pulsante mobile nel gioco, collega tastiera o mouse, oppure avvia il gioco da Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Perché la camera gira troppo veloce o troppo lenta, o cambia sensazione quando passo a un altro dispositivo?",
           "a": [
-            "Ogni mouse ha i suoi DPI e Wasdo non può leggerli, quindi lo stesso schema può sembrare più veloce o più lento da un mouse all'altro. Fai la calibrazione del mouse una volta, poi regola con Più lento e Più veloce. Se dopo tutto questo non va ancora bene, scrivici un'email: il modello del mouse e le tue impostazioni vengono allegati automaticamente."
+            "Alcuni mouse sono più veloci di altri, quindi lo stesso schema può sembrarti diverso quando cambi mouse. Mentre giochi, premi [ per rallentare la camera o ] per velocizzarla, oppure tocca il pulsante mobile, scegli Sensibilità del mouse e tocca Più lento o Più veloce. Puoi anche regolare ogni gioco in Impostazioni → Tastiera e mouse → Sensibilità del mouse e mirino. Se dopo tutto questo non va ancora bene, scrivici un'email: il modello del mouse e le tue impostazioni vengono allegati automaticamente."
           ]
         },
         {
           "id": "q23",
-          "q": "E se non conosco i DPI del mio mouse?",
-          "a": [
-            "Nessun problema. In Calibrazione del mouse scegli «Non lo so, misuralo tu», allinea il bordo sinistro del mouse con la prima linea sullo schermo e fai clic, poi tienilo sulla scrivania e spingilo finché lo stesso bordo non arriva alla seconda linea e fai di nuovo clic. Ripeti tre volte. Se in seguito premi il pulsante DPI del mouse, misura di nuovo."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Posso usare Wasdo se controllo il telefono dal computer (ad esempio con scrcpy)?",
           "a": [
             "Sì. La tastiera e il mouse del computer non compaiono tra i dispositivi connessi del telefono, quindi la schermata Home potrebbe mostrare «Nessuna tastiera». Premi un tasto lettera qualsiasi dentro Wasdo e riconoscerà la tua tastiera, poi aggiungi il tuo gioco e crea la mappatura come al solito. La modalità camera richiede un mouse che invii movimenti relativi. Nella modalità predefinita di scrcpy il mouse usa coordinate assolute, quindi la modalità camera potrebbe non riuscire a bloccarlo. Avvia scrcpy con --mouse=uhid (o -M) per simulare un mouse fisico. Altri strumenti di mirroring potrebbero funzionare in modo diverso."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Come imposto il fuoco rapido, il cambio rapido o una macro?",
           "a": [
             "Si imposta tutto nell'editor dello schema:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "La camera salta, va a scatti o è in ritardo. Come la rendo più fluida?",
           "a": [
-            "Wasdo gira la camera facendo scorrere un dito dentro il cerchio «Camera con il mouse». Quando il dito arriva al bordo, si solleva e riparte dal centro, e ogni volta il gioco vede una breve interruzione. Se il cerchio è piccolo o giri in fretta, succede più volte al secondo, così la camera salta, va a scatti o accelera e rallenta. Per renderla più fluida:",
-            "1. Apri il tuo schema, tocca il cerchio «Camera con il mouse» e aumenta «Dimensione». Non serve che copra tutto lo schermo: tienilo sulla parte dello schermo che il gioco usa per girare la camera, lontano dai pulsanti.",
-            "2. Fai una volta la calibrazione del mouse (Impostazioni → Tastiera e mouse → Sensibilità del mouse e mirino → Calibrazione del mouse).",
-            "3. Se salta ancora, mentre giochi premi [ per rallentare la camera, oppure abbassa la sensibilità della camera nel gioco.",
+            "Wasdo gira la camera facendo scorrere un dito che parte dal cerchio «Camera con il mouse» e può percorrere circa mezzo schermo. Quando il dito arriva al bordo, si solleva e ricomincia, e ogni volta il gioco vede una breve interruzione. Più giri in fretta, più spesso succede, così la camera salta, va a scatti o accelera e rallenta. Per renderla più fluida:",
+            "1. Apri il tuo schema e controlla che il cerchio «Camera con il mouse» sia sulla parte dello schermo che il gioco usa per girare la camera, lontano dai pulsanti.",
+            "2. Se salta ancora, mentre giochi premi [ per rallentare la camera. Se poi gira troppo lentamente, aumenta la sensibilità della camera nel gioco.",
             "Android può passare i tocchi a un gioco solo come singoli trascinamenti del dito, quindi una rotazione perfettamente continua non è possibile, ma con questi passaggi le interruzioni si notano molto meno."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Come si gioca ai MOBA con mouse e tastiera?",
+          "a": [
+            "Usa uno schema con la modalità MOBA attiva. Nel modello MOBA è già attiva. Il cursore resta sullo schermo per tutta la partita:",
+            "• Sul campo di battaglia il clic sinistro attacca (tienilo premuto per attaccare di continuo). Sopra i pulsanti del gioco, sulla minimappa o in qualsiasi punto fuori dal campo di battaglia, il clic sinistro tocca proprio lì.",
+            "• Tieni premuto il clic destro per far camminare il tuo eroe verso il cursore. WASD funziona comunque.",
+            "• I tasti abilità mirano dal tuo eroe verso il cursore.",
+            "• Premi Esc (il tuo tasto modalità camera) per avere un cursore normale, comodo per il negozio o per votare la resa. Premilo di nuovo per tornare indietro.",
+            "• Per regolare, apri il tuo schema e tocca «Impostazioni MOBA»: posizione dell'eroe, area di mira, cornice del campo di battaglia, inversione dei pulsanti del mouse e lancio rapido per tutte le abilità. In verticale si trova in «Impostazioni dello schema».",
+            "• Nei giochi in cui il tuo eroe si sposta per lo schermo (ad esempio Brawl Stars) è meglio disattivare la modalità MOBA e impostare ogni abilità su «Segui il movimento del mouse»."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Pro è un acquisto una tantum? Resta dopo gli aggiornamenti?",
           "a": [
             "Sì. Pro è un acquisto una tantum, non un abbonamento. È legato all'account Google con cui l'hai acquistato, resta a ogni aggiornamento, anche quando Wasdo uscirà dall'accesso anticipato, e include tutte le funzioni Pro, comprese quelle aggiunte in futuro. Su un nuovo telefono, accedi al Play Store con lo stesso account e Pro torna da solo; se non succede, tocca «Ripristina acquisto» qui sotto.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }

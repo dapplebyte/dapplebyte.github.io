@@ -51,10 +51,10 @@
           ]
         },
         {
-          "id": "q25",
+          "id": "q24",
           "q": "Czego potrzebuję, żeby grać z Wasdo?",
           "a": [
-            "Fizyczna klawiatura i fizyczna mysz. Podłącz je przez przejściówkę USB-C lub hub, odbiornik 2,4 GHz albo Bluetooth. Klawiatura ekranowa się nie liczy, a touchpadem nie obrócisz kamery. Podłącz je przed uruchomieniem gry, bo niektóre gry przeładowują się po podłączeniu klawiatury. Aby sprawdzić, czy Wasdo widzi oba urządzenia, dotknij przycisku „Test urządzeń” poniżej. Chromebooki nie są obsługiwane."
+            "Fizyczna klawiatura i fizyczna mysz. Podłącz je przez przejściówkę USB-C lub hub, odbiornik 2,4 GHz albo Bluetooth. Klawiatura ekranowa się nie liczy, a touchpadem nie obrócisz kamery. Podłącz je przed uruchomieniem gry, bo niektóre gry przeładowują się po podłączeniu klawiatury. Jeśli używasz konwertera klawiatury i myszy do gier mobilnych, pomiń go i podłącz klawiaturę i mysz bezpośrednio do telefonu. Konwerter zwykle wysyła tylko dotknięcia ekranu, więc Wasdo nie widzi twoich klawiszy. Aby sprawdzić, czy Wasdo widzi oba urządzenia, dotknij przycisku „Test urządzeń” poniżej. Na Chromebooku używaj wbudowanej klawiatury i zwykłej myszy. Jeśli po pierwszym naciśnięciu Esc mysz się nie zablokuje, naciśnij go ponownie."
           ]
         }
       ]
@@ -110,7 +110,7 @@
           ]
         },
         {
-          "id": "q26",
+          "id": "q25",
           "q": "Czy jest gotowy układ do mojej gry?",
           "a": [
             "Otwórz stronę gry i dotknij „Nowy układ”. Jeśli Wasdo ma gotowy układ do tej gry, znajdziesz go w sekcji „Dla tej gry”: wybierz go, a dodany zostanie cały zestaw. Gotowe układy są m.in. do Free Fire, PUBG MOBILE i Call of Duty: Mobile i pasują też do wersji regionalnych, takich jak Free Fire MAX, Free Fire India i BGMI. Z czasem dochodzą kolejne gry.",
@@ -119,7 +119,7 @@
           ]
         },
         {
-          "id": "q29",
+          "id": "q28",
           "q": "Gra przestaje reagować na mysz i klawisze, gdy mapowanie jest włączone. Co mogę zrobić?",
           "a": [
             "Niektóre gry ignorują każde dotknięcie, gdy inne okno trzyma fokus wprowadzania na ekranie, a właśnie w ten sposób Wasdo zwykle blokuje mysz. Jedną z nich jest Standoff 2. W takich grach Wasdo używa trybu zgodności: odczytuje wtedy mysz przez własną usługę klawiatury, więc gra zachowuje fokus i znów reaguje.",
@@ -164,7 +164,7 @@
           "id": "q11",
           "q": "Które gry mogą zablokować moje konto?",
           "a": [
-            "Niektóre gry wykrywają zewnętrzną klawiaturę i mysz i mogą ograniczać lub blokować konta, które z nich korzystają. Wasdo nie ukrywa się przed grami i nie daje żadnego sposobu, aby to obejść. Gry zgłoszone przez graczy mają czerwoną etykietę „Wykrywa urządzenia zewnętrzne” na liście gier, przy wyborze gry i przy gotowych układach. Wasdo nadal działa w tych grach, a etykieta to tylko przypomnienie. Brak etykiety oznacza tylko, że nie mamy zgłoszeń, a nie że gra jest bezpieczna, więc przed meczami rankingowymi sprawdź regulamin gry."
+            "Niektóre gry wykrywają zewnętrzną klawiaturę i mysz i mogą ograniczać lub blokować konta, które z nich korzystają. Wasdo nie ukrywa się przed grami i nie daje żadnego sposobu, aby to obejść. Przed meczami rankingowymi sprawdź regulamin gry."
           ]
         },
         {
@@ -187,46 +187,39 @@
           "id": "q19",
           "q": "Czy Wasdo działa na zewnętrznym wyświetlaczu lub z Samsung DeX?",
           "a": [
-            "Tak, w trybie dublowania ekranu. Gdy zewnętrzny wyświetlacz dubluje ekran telefonu lub tabletu, Wasdo działa dokładnie tak jak na urządzeniu, łącznie z trybem kamery. Na Samsungu wyłącz DeX w szybkich ustawieniach, aby przełączyć się na dublowanie. Jeśli dźwięk trafia do wyświetlacza i nic nie słychać, dotknij „Wyjście multimediów” w szybkich ustawieniach i wybierz swoje urządzenie. W trybie rozszerzonym (Samsung DeX lub podłączony wyświetlacz w nowszych telefonach Pixel) klawisze działają, jeśli okno gry jest zmaksymalizowane, ale tryb kamery, pływający przełącznik i podpowiedzi na ekranie mogą być niedostępne. Chromebooki nie są obsługiwane."
+            "Tak, w trybie dublowania ekranu. Gdy zewnętrzny wyświetlacz dubluje ekran telefonu lub tabletu, Wasdo działa dokładnie tak jak na urządzeniu, łącznie z trybem kamery. Na Samsungu wyłącz DeX w szybkich ustawieniach, aby przełączyć się na dublowanie. Jeśli dźwięk trafia do wyświetlacza i nic nie słychać, dotknij „Wyjście multimediów” w szybkich ustawieniach i wybierz swoje urządzenie. W trybie rozszerzonym (Samsung DeX lub podłączony wyświetlacz w nowszych telefonach Pixel) klawisze działają, jeśli okno gry jest zmaksymalizowane, ale tryb kamery, pływający przełącznik i podpowiedzi na ekranie mogą być niedostępne."
           ]
         },
         {
           "id": "q20",
           "q": "Jak zmienić czułość myszy w grze?",
           "a": [
-            "Zacznij od jednorazowej kalibracji myszy (Ustawienia → Klawiatura i mysz → Czułość myszy i krzyżyk → Kalibracja myszy), żeby Wasdo wiedziało, jak szybka jest Twoja mysz. Jeśli kamera w grze nadal obraca się za szybko lub za wolno, w trybie kamery naciśnij klawisz [, aby ją spowolnić, albo klawisz ], aby ją przyspieszyć. Możesz też dotknąć pływającego przełącznika, wybrać Czułość myszy i dotknąć Wolniej lub Szybciej. Oba sposoby zmieniają tylko tę grę, a ta sama wartość widnieje na tej stronie ustawień; szybkość kursora też jest w obu miejscach. Klawisze [ i ] możesz zmienić albo usunąć na tej samej stronie ustawień; jeśli Twój układ już ich używa, nie działają. Aby zmienić wszystkie gry naraz, użyj opcji Mnożnik ogólny w sekcji Zaawansowane na tej samej stronie ustawień; dokładne wartości ustawisz w zakładce Wartości w panelu albo przypisując klawisze czułości +5% i −5%. Gotowe układy są dopasowane do domyślnej czułości każdej gry, więc jeśli czułość w samej grze jest zmieniona, wyrównaj to przyciskami Wolniej lub Szybciej."
+            "Jeśli kamera w grze obraca się za szybko lub za wolno, w trybie kamery naciśnij klawisz [, aby ją spowolnić, albo klawisz ], aby ją przyspieszyć. Możesz też dotknąć pływającego przełącznika, wybrać Czułość myszy i dotknąć Wolniej lub Szybciej albo dostosować tę grę w Ustawienia → Klawiatura i mysz → Czułość myszy i krzyżyk. Wszystkie trzy sposoby zmieniają tę samą wartość, tylko dla tej gry; szybkość kursora też znajdziesz w panelu i na tej stronie ustawień. Klawisze [ i ] możesz zmienić albo usunąć na tej samej stronie ustawień; jeśli Twój układ już ich używa, nie działają. Aby zmienić wszystkie gry naraz, użyj opcji Kamera · wszystkie gry na górze tej samej strony ustawień; dokładne wartości ustawisz w zakładce Wartości w panelu albo przypisując klawisze czułości +5% i −5%. Gotowe układy są dopasowane do domyślnej czułości każdej gry, więc jeśli czułość w samej grze jest zmieniona, wyrównaj to przyciskami Wolniej lub Szybciej."
           ]
         },
         {
           "id": "q21",
           "q": "Co potrafi pływający przełącznik?",
           "a": [
-            "Przełącznik to Twoje centrum sterowania w grze. Dotknij go, aby otworzyć panel: przełączaj układy, przechodź między trybem kursora, kamery i pisania, przesuwaj klawisze nad grą za pomocą opcji „Edytuj klawisze”, wstrzymuj mapowanie, dostosowuj czułość lub włączaj tryb streamowania. Przeciągnij go w dowolne miejsce; upuść go przy krawędzi ekranu, aby go schować, albo na ✕ na dole, aby ukryć go do ponownego otwarcia gry. Aby otwierać panel z klawiatury, przypisz klawisz w sekcji Ustawienia → Klawiatura i mysz → Panel w grze. Jeśli nie widzisz przełącznika w grze, podłącz klawiaturę lub mysz albo uruchom grę z Wasdo."
+            "Przełącznik to Twoje centrum sterowania w grze. Dotknij go, aby otworzyć panel: przełączaj układy, przechodź między trybem kursora, kamery i pisania, przesuwaj klawisze nad grą za pomocą opcji „Edytuj klawisze”, wstrzymuj mapowanie, dostosowuj czułość lub włączaj tryb streamowania. W trybie „Edytuj klawisze” możesz też dotknąć „Dodaj klawisz”, aby utworzyć nowy klawisz, albo dotknąć klawisza, aby go usunąć. Przeciągnij go w dowolne miejsce; upuść go przy krawędzi ekranu, aby go schować, albo na ✕ na dole, aby ukryć go do ponownego otwarcia gry. Aby otwierać panel z klawiatury, przypisz klawisz w sekcji Ustawienia → Klawiatura i mysz → Panel w grze. Jeśli nie widzisz przełącznika w grze, podłącz klawiaturę lub mysz albo uruchom grę z Wasdo."
           ]
         },
         {
           "id": "q22",
           "q": "Dlaczego kamera obraca się za szybko lub za wolno albo działa inaczej po zmianie urządzenia?",
           "a": [
-            "Każda mysz ma własne DPI, a Wasdo nie potrafi go odczytać, więc ten sam układ może z inną myszą działać szybciej lub wolniej. Przeprowadź raz kalibrację myszy, a potem dopracuj ustawienie przyciskami Wolniej i Szybciej. Jeśli nadal coś jest nie tak, napisz do nas e-mail: model myszy i ustawienia zostaną dołączone automatycznie."
+            "Niektóre myszy są szybsze od innych, więc po zmianie myszy ten sam układ może działać inaczej. Podczas gry naciśnij klawisz [, aby spowolnić kamerę, albo klawisz ], aby ją przyspieszyć. Możesz też dotknąć pływającego przełącznika, wybrać Czułość myszy i dotknąć Wolniej lub Szybciej. Każdą grę dostosujesz też osobno w Ustawienia → Klawiatura i mysz → Czułość myszy i krzyżyk. Jeśli nadal coś jest nie tak, napisz do nas e-mail: model myszy i ustawienia zostaną dołączone automatycznie."
           ]
         },
         {
           "id": "q23",
-          "q": "Co zrobić, jeśli nie znam DPI swojej myszy?",
-          "a": [
-            "Nic nie szkodzi. W kalibracji myszy wybierz „Nie wiem, zmierz za mnie”, wyrównaj lewą krawędź myszy z pierwszą linią na ekranie i kliknij. Potem, nie odrywając myszy od biurka, przesuń ją, aż ta sama krawędź dojdzie do drugiej linii, i kliknij jeszcze raz. Zrób to trzy razy. Jeśli później naciśniesz przycisk DPI na myszy, zmierz ponownie."
-          ]
-        },
-        {
-          "id": "q24",
           "q": "Czy mogę używać Wasdo, gdy steruję telefonem z komputera (na przykład przez scrcpy)?",
           "a": [
             "Tak. Klawiatura i mysz komputera nie są widoczne w telefonie jako podłączone urządzenia, więc na ekranie głównym może się pojawić „Brak klawiatury”. Naciśnij w Wasdo dowolny klawisz z literą, a aplikacja rozpozna klawiaturę. Potem jak zwykle dodaj grę i ustaw mapowanie. Tryb kamery wymaga myszy, która wysyła ruch względny. W domyślnym trybie scrcpy mysz używa współrzędnych bezwzględnych, więc tryb kamery może nie zablokować myszy. Uruchom scrcpy z opcją --mouse=uhid (lub -M), aby zasymulować fizyczną mysz. Inne narzędzia do dublowania ekranu mogą działać inaczej."
           ]
         },
         {
-          "id": "q27",
+          "id": "q26",
           "q": "Jak ustawić szybkie klikanie, szybką zmianę broni lub makro?",
           "a": [
             "Wszystko to ustawisz w edytorze układu:",
@@ -238,14 +231,26 @@
           ]
         },
         {
-          "id": "q30",
+          "id": "q29",
           "q": "Kamera skacze, przycina lub laguje. Jak sprawić, żeby chodziła płynniej?",
           "a": [
-            "Wasdo obraca kamerę, przesuwając palec wewnątrz koła „Kamera myszą”. Gdy palec dojdzie do krawędzi, odrywa się i zaczyna od nowa ze środka, a gra za każdym razem widzi krótką przerwę. Jeśli koło jest małe albo obracasz się szybko, dzieje się to kilka razy na sekundę, więc kamera skacze, przycina albo raz przyspiesza, raz zwalnia. Aby to wygładzić:",
-            "1. Otwórz swój układ, dotknij koła „Kamera myszą” i zwiększ „Rozmiar”. Nie musi zajmować całego ekranu. Umieść je w tej części ekranu, której gra używa do obracania kamery, z dala od przycisków.",
-            "2. Przeprowadź raz kalibrację myszy (Ustawienia → Klawiatura i mysz → Czułość myszy i krzyżyk → Kalibracja myszy).",
-            "3. Jeśli kamera nadal skacze, podczas gry naciśnij klawisz [, aby ją spowolnić, albo obniż czułość kamery w ustawieniach samej gry.",
+            "Wasdo obraca kamerę, przesuwając palec, który zaczyna od koła „Kamera myszą” i może przejechać mniej więcej połowę ekranu. Gdy palec dojdzie do krawędzi, odrywa się i zaczyna od nowa, a gra za każdym razem widzi krótką przerwę. Im szybciej się obracasz, tym częściej się to dzieje, więc kamera skacze, przycina albo raz przyspiesza, raz zwalnia. Aby to wygładzić:",
+            "1. Otwórz swój układ i sprawdź, czy koło „Kamera myszą” leży w tej części ekranu, której gra używa do obracania kamery, z dala od przycisków.",
+            "2. Jeśli kamera nadal skacze, podczas gry naciśnij klawisz [, aby ją spowolnić. Jeśli potem obraca się za wolno, zwiększ czułość kamery w ustawieniach samej gry.",
             "Android może przekazywać dotyk do gry tylko jako osobne ruchy palcem, więc idealnie ciągły obrót nie jest możliwy, ale po tych krokach przerwy będą dużo mniej widoczne."
+          ]
+        },
+        {
+          "id": "q30",
+          "q": "Jak grać w gry MOBA na klawiaturze i myszy?",
+          "a": [
+            "Użyj układu, w którym włączony jest „Tryb MOBA” (w szablonie MOBA jest już włączony). Kursor zostaje na ekranie przez cały mecz:",
+            "• Lewy klik na polu bitwy atakuje (przytrzymaj, aby atakować bez przerwy). Nad przyciskami gry, minimapą albo gdziekolwiek poza polem bitwy lewy klik naciska dokładnie to miejsce.",
+            "• Przytrzymaj prawy przycisk myszy, aby bohater szedł w stronę kursora. WASD nadal działa.",
+            "• Klawisze umiejętności celują od bohatera w stronę kursora.",
+            "• Naciśnij Esc (twój klawisz trybu kamery), aby mieć zwykły kursor – przydaje się w sklepie albo przy głosowaniu o poddanie. Naciśnij ponownie, aby wrócić.",
+            "• Aby coś dopasować, otwórz układ i dotknij „Ustawienia MOBA”: pozycja bohatera, zakres celowania, ramka pola bitwy, zamiana przycisków myszy i szybkie rzucanie wszystkich umiejętności. W pionie znajdziesz to w sekcji „Ustawienia układu”.",
+            "• Gry, w których bohater porusza się po całym ekranie (np. Brawl Stars), działają lepiej, gdy „Tryb MOBA” jest wyłączony, a każda umiejętność ustawiona na „Za ruchem myszy”."
           ]
         }
       ]
@@ -269,7 +274,7 @@
           ]
         },
         {
-          "id": "q28",
+          "id": "q27",
           "q": "Czy Pro to jednorazowy zakup? Czy zostanie po aktualizacjach?",
           "a": [
             "Tak. Pro to jednorazowy zakup, a nie subskrypcja. Jest przypisane do konta Google, na którym je kupiono, zostaje po każdej aktualizacji, także gdy Wasdo wyjdzie z wczesnego dostępu, i obejmuje wszystkie funkcje Pro, również te dodane później. Na nowym telefonie zaloguj się w Sklepie Google Play na to samo konto, a Pro wróci samo; jeśli nie, dotknij „Przywróć zakup” poniżej.",
@@ -280,5 +285,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-12-12"
+  "extractedAt": "2026-12-30"
 }
