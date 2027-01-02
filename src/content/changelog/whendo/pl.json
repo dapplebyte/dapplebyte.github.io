@@ -3,6 +3,22 @@
   "locale": "pl",
   "entries": [
     {
+      "code": 183,
+      "name": "1.8.2",
+      "date": "2027-01-01",
+      "items": [
+        "Nowość",
+        "Sceny: Inteligentne rekomendacje to teraz gotowe zadania dodawane jednym stuknięciem, w tym 4 nowe do jazdy i na dobranoc.",
+        "Wybierz, które Przełączniki scen widać na Pulpicie nawigacyjnym.",
+        "Ulepszenia",
+        "Zadania działają po restarcie telefonu lub WhenDo bez otwierania aplikacji.",
+        "Poprawki",
+        "Naprawiono błąd generowania zadań przez AI.",
+        "Tryb Shizuku: naprawiono kroki ładowania, Toast i Bluetooth.",
+        "Naprawiono awarię przy stuknięciu w tył."
+      ]
+    },
+    {
       "code": 182,
       "name": "1.8.1",
       "date": "2026-09-16",
@@ -45,5 +61,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-15"
+  "extractedAt": "2027-01-02"
 }

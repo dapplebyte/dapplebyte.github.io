@@ -3,6 +3,22 @@
   "locale": "en",
   "entries": [
     {
+      "code": 183,
+      "name": "1.8.2",
+      "date": "2027-01-01",
+      "items": [
+        "New",
+        "Scenes: Smart Recommendations are now ready-made tasks you add with one tap, with 4 new ones for driving and bedtime.",
+        "Pick which Scene Switches show on the Dashboard.",
+        "Improved",
+        "Tasks keep running after a reboot or when the system restarts WhenDo, without opening the app.",
+        "Fixed",
+        "AI task generation failing.",
+        "Shizuku mode: charging, toast and Bluetooth steps not working.",
+        "A crash with the back tap trigger."
+      ]
+    },
+    {
       "code": 182,
       "name": "1.8.1",
       "date": "2026-09-16",
@@ -45,5 +61,5 @@
       ]
     }
   ],
-  "extractedAt": "2026-10-15"
+  "extractedAt": "2027-01-02"
 }
